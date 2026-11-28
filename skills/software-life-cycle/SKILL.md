@@ -52,6 +52,18 @@ information management, measurement and quality assurance. Where software or a s
 acquired or supplied, the agreement processes, acquisition and supply, apply; the
 organizational project-enabling processes support the project from outside it.
 
+## An AI system
+
+An AI system is a system whose software contains or uses a machine learning model or a heuristic
+model, or would contain or use one under a concept being considered. For an AI system the agent
+shall apply the rules of `references/ai-system.md` as well. The agent shall not treat a system as an
+AI system on the ground that the agent doing the work is itself an AI.
+
+Where a concept being considered would make the system an AI system, the agent shall have the
+chosen concept state whether the system is to be an AI system or a traditional one, and shall
+present that choice for the decision at the gate of Concept after the feasibility study, with the
+requirements, the risks, the business needs and the stakeholders' needs it rests on.
+
 ## The project's life cycle model
 
 Where the project describes its own life cycle model, the agent shall follow that life cycle model rather
@@ -67,6 +79,10 @@ The agent should reconcile a request of the user for work on the project with th
 rules: where the project's life cycle model requires a decision or a step the request does not carry, the
 agent shall neither ignore the request nor bypass the rules; it should agree the order of actions
 with the user.
+
+Where a rule has the agent follow the organization's policy and procedures, the agent shall find
+them in the project's rules on how work is done, wherever they are recorded, such as a contributor
+guide, agent instructions or process descriptions.
 
 ## Decision gates
 

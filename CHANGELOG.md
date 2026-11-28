@@ -43,6 +43,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ### Changed
 
 - [software-life-cycle] Proposed the default life cycle model before work in a project with none
+- [software-life-cycle] Covered the life cycle of an AI system
+- [software-life-cycle] Pointed the agent to the project's rules for policy and procedures
 - [plugin] Moved installation to `claude plugin marketplace add ssoft-ai/marketplace`
 - [licence] Relicensed under MIT, which requires keeping the author's copyright notice
 
