@@ -39,7 +39,7 @@ definition and validation, and leading to the decision gate of Utilization or of
 options include a return to Concept.
 
 Retraining or updating a model in use is a change of the software: the agent shall not start it
-before the decision that opens its development. The agent need not wait for a new decision for
+before the decision that opens its Development. The agent need not wait for a new decision for
 retraining that the decision putting the model into use already set, together with the criterion
 for replacing the model, nor for learning that is part of the system's design, which is operation
 watched by continuous validation.
