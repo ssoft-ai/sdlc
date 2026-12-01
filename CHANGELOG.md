@@ -15,7 +15,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [portfolio-management] Added `portfolio-management`: starting, sustaining and closing projects
 - [human-resource-management] Added `human-resource-management`: the people the projects need
 - [quality-management] Added `quality-management`: the project's rules on quality
-- [knowledge-management] Added the process skill
+- [knowledge-management] Added `knowledge-management`: the project's knowledge and reusable assets
 - [project-planning] Added the process skill
 - [project-assessment-and-control] Added the process skill
 - [decision-management] Added the process skill
