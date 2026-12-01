@@ -22,7 +22,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [risk-management] Added `risk-management`: the project's risks and opportunities
 - [configuration-management] Added `configuration-management`: items, baselines, changes and releases
 - [information-management] Added `information-management`: the project's information items
-- [measurement] Added the process skill
+- [measurement] Added `measurement`: values measured and reported
 - [quality-assurance] Added the process skill
 - [business-or-mission-analysis] Added the process skill
 - [stakeholder-needs-and-requirements-definition] Added the process skill
