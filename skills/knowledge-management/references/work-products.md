@@ -1,11 +1,11 @@
 # Work products of knowledge management
 
-The outcomes are those `references/process.md` names. Where this process is both the source and the receiver, the
-work product is the version in force that the process updates, or passes from one task of knowledge
-management to a later one. The users of an asset, the experts and users of knowledge, and the
-participants of the reuse program are roles in the organization, not processes. "All life cycle
-processes" means every process of the life cycle takes the work product: what is distributed across
-the organization reaches each of them.
+The outcomes are those `references/process.md` names. Where this process is the source and the
+receiver, the work product is the version in force that the process updates, or passes from a task
+of knowledge management to a later task. The users of an asset, the experts and users of knowledge,
+and the participants of the reuse program are roles in the organization, not processes. "All life
+cycle processes" means every process of the life cycle takes the work product: what is distributed
+across the organization reaches each of them.
 
 ## Inputs
 
@@ -40,12 +40,13 @@ the organization reaches each of them.
 | the asset use data | strategy defined, knowledge available, use analysed | this process, from monitoring the use of assets |
 | the analysis report | knowledge developed | the disposal process, for the operating knowledge and the experience of a system withdrawn |
 | the process repository | use analysed | the life cycle model management process |
+| the lessons learned: on risks, on the project's work | knowledge developed | the risk management process; the project assessment and control process |
 
 ## Outputs
 
 | Work product | Outcomes it serves | Receiver |
 |---|---|---|
-| the knowledge management strategy | strategy defined | this process: the tasks of distributing and managing knowledge and assets are carried out under it |
+| the knowledge management strategy | strategy defined | this process: the tasks of distributing and managing knowledge and assets are carried out under it; the human resource management process, for the training of the contributors and users of knowledge assets |
 | the asset management strategy | strategy defined, taxonomy defined | this process, for the asset criteria, the classification scheme and the retirement of assets |
 | the reuse strategy | strategy defined, knowledge developed, knowledge available, use analysed | this process, for identifying domains, running the program and assessing it |
 | the reuse policy | strategy defined, knowledge developed, knowledge available | the architecture definition process; the implementation process, each applying assets |
@@ -72,3 +73,5 @@ the organization reaches each of them.
 | the asset use data | strategy defined, knowledge available, use analysed | this process, for the readiness assessment, the revaluation of assets and the assessment of the program; the measurement process |
 | the reuse evaluation report | knowledge developed, knowledge available, use analysed | the portfolio management process |
 | the process repository | use analysed | the life cycle model management process, for the lessons learned |
+| the evaluation of the process: the competitive advantages, the methods and technologies that raise effectiveness, the know-how and innovations, the results of the systems analysis | use analysed, knowledge applied | organization management; the portfolio management process |
+| the risks found in the evaluation | use analysed | the risk management process |
