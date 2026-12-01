@@ -25,6 +25,8 @@ sources are the bodies that publish documentation standards.
 | the change history | information handled, information available | the maintenance process; the disposal process, for the change history of the system kept in the archive |
 | the backup / recovery record | information handled | the infrastructure management process; the life cycle model management process |
 | the assessment results repository | information handled | the life cycle model management process |
+| the revocation of a leaving person's access rights | information available | the human resource management process |
+| the project documentation | information defined, information handled | the project planning process |
 
 ## Outputs
 
@@ -40,3 +42,4 @@ sources are the bodies that publish documentation standards.
 | the review record | information handled, information available | every process whose information items are managed |
 | the change history | information handled, information available | every process whose information items are managed |
 | the work product distribution register | representations defined, information handled | the stakeholders who receive the items; the measurement process, for the receivers of its results |
+| the change request: a change of a document under configuration management | information handled | the configuration management process |
