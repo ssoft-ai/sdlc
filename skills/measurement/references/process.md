@@ -2,7 +2,7 @@
 
 | Name | Statement | Observable as |
 |---|---|---|
-| purpose | objective data and information on the products, services and processes are collected, analysed and reported, to support effective management and to demonstrate their quality | - |
+| purpose | objective data and information on the products, services and processes are collected, analysed and reported, to support effective management and to demonstrate their quality; the possible operation of the system is estimated by direct calculation or by modelling, hypothetical operating conditions included, and the processes, the data and the results of modelling are analysed, to give insight into its capabilities, to forecast its risks, effectiveness and capabilities, to demonstrate the quality or safety of the product, and to keep it effective and stable under unauthorized information and technical impacts; at its retirement, the meeting of the requirements and constraints of its withdrawal and disposal is assessed | - |
 | needs defined | the information needs of the technical and management processes are defined | the information need named for each measurement; for the project, the needs defined with their priority |
 | measures defined | a set of measures based on the information needs is defined or developed | each measure recorded with the information need it serves |
 | data collected | the measurement activities are defined and planned, and the needed data are collected, checked and stored | the data stored with their context: when, where from and how each value was obtained; the strategy and the procedures defined, or the project's rules serving as them |

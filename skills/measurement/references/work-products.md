@@ -13,10 +13,10 @@ benchmarking data come from.
 | the customer request | needs defined, measures defined | the acquirer |
 | the process description | needs defined, data collected, information provided | the life cycle model management process |
 | the field measure | measures defined, data collected, data analysed | the operation process |
-| the process measure | data collected, data analysed, information provided | the life cycle model management process |
-| the project measure | data collected, data analysed, information provided | this process, for the measure in force |
-| the quality measure | data collected, data analysed, information provided | the quality management process |
-| the service level measure | data collected, data analysed, information provided | the operation process |
+| the process measure | data collected, data analysed | the life cycle model management process |
+| the project measure | data collected, data analysed | this process, for the measure in force |
+| the quality measure | data collected, data analysed | the quality management process |
+| the service level measure | data collected, data analysed | the operation process |
 | the process performance data | data collected, data analysed | the quality assurance process; every process whose performance is measured, for the data of its performance |
 | the customer satisfaction data | data collected, data analysed | the acquirer; the users of the product; the supply process, for feedback and complaints; the operation process |
 | the customer satisfaction survey | data collected, data analysed, information provided | this process, for the survey in force |
@@ -31,8 +31,8 @@ benchmarking data come from.
 
 | Work product | Outcomes it serves | Receiver |
 |---|---|---|
-| the process description | needs defined, data collected, information provided | the life cycle model management process, for the improvements of the measurement process |
-| the field measure | measures defined, data collected, data analysed | every process that decides on the results |
+| the process description | information provided | the life cycle model management process, for the improvements of the measurement process |
+| the field measure | data collected, data analysed | every process that decides on the results |
 | the process measure | data collected, data analysed, information provided | the life cycle model management process; the quality assurance process |
 | the project measure | data collected, data analysed, information provided | the project assessment and control process |
 | the quality measure | data collected, data analysed, information provided | the life cycle model management process; the quality assurance process; the verification process; the project assessment and control process, for the management reviews |
@@ -40,7 +40,7 @@ benchmarking data come from.
 | the process performance data | data collected, data analysed | the project planning process; the project assessment and control process; the portfolio management process; the life cycle model management process; the quality management process; the quality assurance process |
 | the customer satisfaction data | data collected, data analysed | the life cycle model management process, for the improvement opportunities; every other process that decides on the results |
 | the customer satisfaction survey | data collected, data analysed, information provided | every process that decides on the results |
-| the benchmarking data | data collected, data analysed, information provided | every process that decides on the results |
+| the benchmarking data | information provided | every process that decides on the results |
 | the data and models for analysis | data collected, data analysed | the system analysis process, for the data of its analysis |
 | the analysis report | data collected, data analysed, information provided | every process that decides on the results |
 | the evaluation report | data collected, data analysed, information provided | every process that decides on the results |
