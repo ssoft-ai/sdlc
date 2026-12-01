@@ -23,7 +23,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [configuration-management] Added `configuration-management`: items, baselines, changes and releases
 - [information-management] Added `information-management`: the project's information items
 - [measurement] Added `measurement`: values measured and reported
-- [quality-assurance] Added the process skill
+- [quality-assurance] Added `quality-assurance`: products and processes evaluated, problems resolved
 - [business-or-mission-analysis] Added the process skill
 - [stakeholder-needs-and-requirements-definition] Added the process skill
 - [requirements-definition] Added the process skill
