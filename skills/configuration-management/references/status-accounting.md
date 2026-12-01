@@ -6,8 +6,10 @@ Outcomes served: status maintained.
 
 | Subject | What the agent does |
 |---|---|
-| Status information | shall develop and maintain the configuration status information of the elements, the baselines and the releases at an acceptable level of integrity and security, its records and reports showing the status and the history of the managed elements, the baseline included, and how the elements relate in the current integration |
+| Status information | shall develop and maintain the configuration status information of the system, of its elements where needed, the baselines and the releases at an acceptable level of integrity and security, its records and reports showing the status and the history of the managed elements, the baseline included, and how the elements relate in the current integration |
 | Data | shall collect, store and report the configuration management data, and make the changes and the releases available to the stakeholders |
+| Access | shall give the stakeholders authorized access to the configuration and to its state, of the system and of its elements, throughout their life cycle |
+| Description | should describe the configuration taking the nature of the items into account and, where possible, after the product and technology standards |
 | Use of the information | should make the status information give the data for decisions on the elements throughout the life cycle, and forward and backward traceability to the other states of the configuration |
 | Rationale | should record the rationale of the baselines, the releases and the authorizations |
 | Keeping | should keep the records throughout the life cycle and then archive them as the agreements, the legislation or best practice require |
