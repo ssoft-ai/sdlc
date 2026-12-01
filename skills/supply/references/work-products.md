@@ -17,7 +17,7 @@ The outcomes are those `references/process.md` names.
 | the proposal review record | response given | the decision management process, for the decision on the proposal |
 | the risk management plan | agreement established | the risk management process |
 | the risk analysis report | response given, agreement established, obligations satisfied | the risk management process |
-| the record of meeting the licence conditions of the third-party components the product includes | agreement established | the acquisition process |
+| the record of meeting the licence conditions of the third-party components the product includes | agreement established, product provided | the acquisition process |
 | the change request | agreement established | the acquirer; the project assessment and control process |
 | the meeting support record: the meeting agenda and minutes | obligations satisfied | the acquirer |
 | the tracking system | product provided, obligations satisfied | the infrastructure management process |
@@ -27,13 +27,12 @@ The outcomes are those `references/process.md` names.
 | the review record: of the acceptance reviews the transition process supports | product provided, obligations satisfied | the transition process |
 | the product release strategy | product provided | the project planning process; the maintenance process |
 | the configuration item | product provided | the configuration management process |
-| the product release approval record | product provided | the configuration management process, for the approval of the release |
 | the product | product provided | the implementation process; the integration process |
 | the product release criteria | product provided | the quality assurance process |
 | the customer support procedure | product provided, obligations satisfied | the operation process |
 | the acceptance test plan | product provided | the acquirer |
 | the problem record | product provided | the acquirer |
-| the acceptance record | product provided, obligations satisfied | the acquirer |
+| the acceptance record | product provided, obligations satisfied, responsibility transferred | the acquirer |
 
 ## Outputs
 
