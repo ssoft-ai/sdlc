@@ -9,7 +9,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ### Added
 
 - [acquisition] Added `acquisition`: obtaining a product or service from a supplier
-- [supply] Added the process skill after ISO/IEC/IEEE 12207:2017 6.1.2
+- [supply] Added `supply`: providing a product or a service to an acquirer, an AI system included
 - [life-cycle-model-management] Added the process skill after ISO/IEC/IEEE 12207:2017 6.2.1
 - [infrastructure-management] Added the process skill after ISO/IEC/IEEE 12207:2017 6.2.2
 - [portfolio-management] Added the process skill after ISO/IEC/IEEE 12207:2017 6.2.3
