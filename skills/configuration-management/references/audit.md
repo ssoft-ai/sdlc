@@ -8,7 +8,7 @@ Outcomes served: audits performed.
 
 | Subject | What the agent does |
 |---|---|
-| Product configuration | shall verify the product configuration against the configuration requirements, the interface documents and the other requirements of the agreement |
+| Product configuration | shall verify the product configuration against the configuration requirements, the drawings, the interface documents and the other requirements of the agreement |
 | Verification results | should compare the requirements, the constraints and the variances with the results of formal verification, which the verification process produces |
 | The process | shall evaluate the configuration management processes and maintain them so that the approved changes are carried out |
 | Adequacy | should confirm by that evaluation that the plans and the processes are adequate and maintainable and that the approved changes are taken into account |
