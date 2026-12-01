@@ -15,7 +15,7 @@ subcontractor, the agent should acquire that part from the subcontractor by this
 process carries the requirements the prime agreement sets for that part into the agreement with the
 subcontractor.
 
-The project may have the activities and tasks of acquisition performed by one or more
+The project may have the activities and tasks of acquisition performed by an organization or several
 organizations it selects to perform the acquisition for it. The agent should inform such an
 organization of the acquisition requirements.
 
@@ -27,17 +27,18 @@ Outcomes served: request prepared, supplier selected.
 
 | Step | What the agent does |
 |---|---|
-| Strategy | shall define and record the acquisition strategy for the chosen option, with each item the table below marks shall |
+| Strategy | shall define and record the acquisition strategy for the chosen option, with each item the table below marks shall, and carry out the acquisition by it |
 | Further items | should settle in the acquisition strategy each item the table below marks should |
 
 | The acquisition strategy carries | Force |
 |---|---|
 | the sourcing strategy: where the product or the service comes from | shall |
+| the provision for reducing risks and problems: the risks considered and the methods of managing them | shall |
+| the milestones and the dates of the acquisition | shall |
+| the supplier selection criteria of `references/choosing.md`, where the supplier is external | shall |
 | the acquisition life cycle model, described or referred to | should |
-| the provision for reducing risks and problems | should |
-| the milestone dates | should |
 | a schedule and a budget | should |
-| the supplier selection criteria of `references/choosing.md`, where the supplier is external | should |
+| the requirements on the system, its planned use, the type of contract, the responsibilities of the organizations taking part, and the support concept | shall |
 
 ### The requirements and the request for supply
 
@@ -48,18 +49,18 @@ Outcomes served: request prepared, supplier selected.
 | Readings | shall check each requirement for a reading a supplier could take differently from the one meant |
 | Acceptance strategy | shall define and record how and by whom each acceptance criterion is checked |
 | Request | shall prepare a request for supply that carries each item the table below marks shall |
-| Further items | should add to a request sent to suppliers each item the table below marks should |
+| Further items | should add to a request sent to suppliers, as the option chosen calls for, each item the table below marks should |
 | Tailoring | should determine which life cycle processes apply in the acquisition and record the requirements for tailoring them |
 | Other parties | should name the processes that parties other than the supplier perform, so that the supplier states in its proposal how it will support their work |
 | Scope | shall establish the scope of the tasks the contract defines and carry it into the request and into the agreement |
-| Milestones | shall name in the acquisition documentation the milestones at which the supplier's activities are reviewed and checked as part of monitoring |
+| Milestones | shall name in the acquisition documentation the milestones the contract sets at which the supplier's activities are reviewed and audited as part of monitoring |
 
 | The request for supply carries | Force |
 |---|---|
 | the requirements | shall |
 | the acceptance criteria | shall |
 | the supplier selection criteria | should |
-| the scope | should |
+| the scope | shall |
 | the instructions to bidders | should |
 | the list of software products | should |
 | the terms and conditions, the business practice the supplier is expected to agree with included | should |
@@ -84,26 +85,29 @@ Outcomes served: agreement established.
 
 | Step | What the agent does |
 |---|---|
-| Content | shall check, before the project agrees, that the agreement, whichever party drafted it, carries each item the table below marks shall |
+| Content | shall check, before the project agrees, that the agreement, whichever party drafted it, carries each item the table below marks shall, stated clearly and unambiguously |
+| Missing term | shall propose to the supplier each item the table below marks shall that the agreement lacks |
+| Without them | shall not have the project agree without the items "Missing term" proposes unless a decision names each such item |
 | Further terms | should settle in the agreement each item the table below marks should |
 | Negotiation | shall negotiate the agreement with the supplier |
-| Established | shall treat the agreement as established once both parties have accepted it |
-| Oral understanding | should record an oral understanding |
+| Established | shall treat the agreement as established once the parties have accepted it |
+| Oral understanding | shall record an oral understanding in writing |
 | Parts | may provide in the agreement for delivering the product or the service, and paying for it, in parts |
 | Tailoring parties | may involve other parties - potential suppliers, third parties such as regulatory bodies - in defining the requirements for tailoring the processes, before the contract is concluded |
-| Tailoring requirements | shall define the requirements for tailoring the processes with regard to the processes the supplier has adopted |
-| In the contract | shall have the contract include the requirements for tailoring the processes or refer to them |
+| Tailoring requirements | shall, where it defines requirements for tailoring the processes, define them with regard to the processes the supplier has adopted |
+| In the contract | shall have the contract include the requirements for tailoring the processes, where they are defined, or refer to them |
 
 | The agreement carries | Force |
 |---|---|
-| the requirements on the product or the service | shall |
-| the cost, and the schedule with its milestones | shall |
+| the stakeholder requirements or the system requirements on the product or the service | shall |
+| the cost, and the dates of development and delivery with their milestones | shall |
 | the acceptance criteria | shall |
-| the expectations and duties of both parties | shall |
+| the expectations, duties and liabilities of each party | shall |
 | the proprietary, usage, ownership, warranty and licensing rights of the reused off-the-shelf products | shall |
-| the conditions of verification, validation and acceptance | should |
-| the procedures for handling exceptions and for change control | should |
-| the payment schedule | should |
+| the conditions of verification, validation, acceptance and qualification | shall |
+| the procedures for handling exceptions | shall |
+| the procedure for controlling and evaluating a change to the agreement | shall |
+| the payment schedule | shall |
 | the rights and restrictions on technical data and intellectual property | should |
 | the acquisition logistics - support, spare parts, scheduled servicing -, where the maintenance of the product requires it | should |
 
@@ -113,8 +117,8 @@ Outcomes served: agreement established.
 |---|---|
 | Own need | shall name a change the acquirer needs - a new or changed requirement, the redirection, suspension or cancellation of the project - and propose it to the supplier as a change to the agreement |
 | Supplier's change | shall consider a change the supplier proposes |
-| Impact | shall evaluate, before the project agrees to a change, its impact on the cost, the dates, the quality, the benefit, the duties of both parties and the project's plans, stating "none" for each the change leaves as it is |
-| Made | shall not treat a change as made until both parties have agreed it and the agreement records it |
+| Impact | shall evaluate, before the project agrees to a change, its impact on the cost, the dates, the quality, the benefit, the duties of each party and the project's plans, stating "none" for each the change leaves as it is |
+| Made | shall not treat a change as made until the parties have agreed it and the agreement records it |
 | Record | shall treat a message as the agreement's record of a change only where the agreement is informal and the supplier confirmed the change in that message |
 | Affected documents | shall name, once a change is agreed, each document and plan it affects - the requirements, the acceptance criteria, the schedule, the acceptance plan - and whether each needs a correction |
 | Mechanism | should define, in a mechanism for managing changes to the agreement it proposes, the roles and responsibilities of management, the formality of change requests and of renegotiation, and the links with the stakeholders |
@@ -130,10 +134,11 @@ Outcomes served: product accepted, obligations satisfied.
 | Technical progress | shall exchange information with the supplier regularly on the technical progress of the deliveries, the risks to their successful completion included |
 | Performance | shall check the supplier's progress against the agreement regularly - technical characteristics, quality, cost, dates - so that the constraints on them are met |
 | Deviations | shall name each deviation and risk and discuss it with the supplier |
+| Risks | shall forecast, as the agreement is carried out, the risks to meeting it, analyse the course of the acquisition as a whole, and pass the risks to the risk management process |
 | Duties | shall check that every party meets its duties under the agreement, the acquirer included |
 | Reviews and audits | shall monitor the supplier's progress through the reviews and audits the agreement and the acquisition plan define |
 | Joint reviews | shall hold the joint reviews with the supplier on the acquirer's side and record each |
-| Audit | shall commission the audit of the supplier and receive its result; the quality assurance process conducts the audit |
+| Audit | shall commission each audit of the supplier the agreement or the acquisition plan defines and receive its result; the quality assurance process conducts the audit |
 | Verification and validation | should supplement the monitoring, where needed, with the verification and validation of the supplier's products, done by those processes |
 | What the acquirer owes | shall name what the acquirer owes the supplier, and each open item with whom it is owed to and by when |
 | Data | shall provide the data the supplier needs in time and within the limits the agreement sets: data beyond them reaches a party with no obligation on its use |
@@ -146,7 +151,7 @@ Outcomes served: obligations satisfied.
 | Step | What the agent does |
 |---|---|
 | Payment | shall make the payment or the other agreed action as the agreement defines |
-| Closure | shall close the agreement once the payment or the other agreed action is done, the deliveries are accepted and no open item remains, each resolved as both parties agreed |
+| Closure | shall close the agreement once the payment or the other agreed action is done, the deliveries are accepted and no open item remains, each resolved as the parties agreed |
 | Open items | shall name each item that keeps the agreement open |
 | Notice of completion | should send the supplier a notice of completion, which is the record of closure |
 | Portfolio | should pass the record of closure to the portfolio management process, which closes the project |

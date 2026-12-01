@@ -65,7 +65,7 @@ later one.
 | the reusable object: a knowledge asset accepted | product accepted | the knowledge management process |
 | the problem record | product accepted | the supplier; the quality assurance process; the decision management process; the project assessment and control process |
 | the test incident report | product accepted | the supplier; the quality assurance process |
-| the acceptance record | product accepted | the supplier; the configuration management process |
+| the acceptance record | supplier selected, product accepted | the supplier; the configuration management process |
 | the payment or the other agreed action | obligations satisfied | the supplier |
 | the record of meeting the licence conditions | obligations satisfied | the supply process, where the product the accepted one is built into is distributed |
 | the record of closure of the agreement | obligations satisfied | the supplier; the portfolio management process |
