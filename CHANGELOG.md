@@ -14,7 +14,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [infrastructure-management] Added `infrastructure-management`: the means the work is done with
 - [portfolio-management] Added `portfolio-management`: starting, sustaining and closing projects
 - [human-resource-management] Added `human-resource-management`: the people the projects need
-- [quality-management] Added the process skill after ISO/IEC/IEEE 12207:2017 6.2.5
+- [quality-management] Added `quality-management`: the project's rules on quality
 - [knowledge-management] Added the process skill after ISO/IEC/IEEE 12207:2017 6.2.6
 - [project-planning] Added the process skill after ISO/IEC/IEEE 12207:2017 6.3.1
 - [project-assessment-and-control] Added the process skill after ISO/IEC/IEEE 12207:2017 6.3.2
