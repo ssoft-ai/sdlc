@@ -8,5 +8,5 @@
 | concepts defined | the preliminary operational concept and other life cycle concepts are defined | the operational concept recorded with its modes or states, scenarios and use cases, and the concepts of acquisition, operation, support and withdrawal from operation |
 | classes analysed | alternative solution classes are identified and analysed | each class recorded with its evaluation against the criteria |
 | class selected | the preferred solution class or classes are selected | the request naming the class, or the recorded decision selecting a class or rejecting all of them |
-| enabling systems available | the enabling systems and services the analysis needs are available | access obtained to each enabling system and service the analysis uses |
-| traceability established | traceability of the problems and opportunities to the preferred solution classes is established | each preferred class traced to the problem or the opportunity it resolves |
+| enabling systems available | the enabling systems and services the analysis needs are available | access obtained to each enabling system and service the analysis uses, recorded with its documentation |
+| traceability established | traceability of the problems and opportunities to the preferred solution classes is established | each preferred class traced to the problem or the opportunity it resolves, the traces recorded |
