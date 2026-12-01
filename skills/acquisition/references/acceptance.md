@@ -14,4 +14,5 @@ Outcomes served: product accepted.
 | Resolution | shall resolve each nonconformity by the procedure the agreement sets |
 | Conformity | shall confirm that what is delivered conforms to the terms of the agreement |
 | Acceptance | shall accept what is delivered, once the decision that opens the act is taken, from the supplier or from another party the agreement names |
-| Notice | shall tell the supplier of the acceptance where the supplier expects it |
+| Acceptance documents | shall have the acceptance documented as the agreement defines, the project's taking on of responsibility for what is delivered included |
+| Notice | shall tell the supplier of the acceptance |

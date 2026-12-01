@@ -14,7 +14,7 @@ Outcomes served: request prepared, supplier selected.
 | Step | What the agent does |
 |---|---|
 | Options | shall compare, where the acquisition option is not yet chosen, the options for meeting the requirements - buying an off-the-shelf product, development within the acquiring organization, development under contract, a combination of these, enhancement of a product already in use - by risk, cost and benefit |
-| Recommendation | shall recommend one option and leave the choice to the user |
+| Recommendation | shall recommend an option and leave the choice to the user |
 
 ### The supplier selection criteria
 
@@ -37,8 +37,8 @@ documentation, its licence and its support terms.
 
 | Step | What the agent does |
 |---|---|
-| Evaluation | shall evaluate each candidate - its stated or assumed capabilities and, where it answered a request for supply, its proposal and its process capabilities - against the requirements and the supplier selection criteria, in line with the acquisition strategy |
+| Evaluation | shall evaluate each candidate - its stated or assumed capabilities and, where it answered a request for supply, its proposal and its process capabilities - against the requirements and the supplier selection criteria, in line with the acquisition strategy, the acceptance strategy and the acceptance criteria |
 | Ranking | should rank competing candidates by that evaluation |
-| Recommendation | shall recommend one or more candidates and leave the choice to the user |
-| Grounds | should name the grounds of the evaluation for the recommended candidate and for each rejected one |
-| Register | shall record the candidate chosen in the preferred suppliers register, for later selection: the list of approved off-the-shelf products or suppliers the project keeps, or, where it keeps none, the acceptance record with the grounds of the choice |
+| Recommendation | shall recommend a candidate or several and leave the choice to the user |
+| Grounds | shall name the grounds of the evaluation for the recommended candidate and for each rejected one |
+| Register | shall record the candidate chosen in the preferred suppliers register, for later selection: the list of approved off-the-shelf products or suppliers the project keeps, or, where it keeps none, the record of the decision on the choice - for an off-the-shelf product, the acceptance record - with the grounds of the choice |
