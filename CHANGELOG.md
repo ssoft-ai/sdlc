@@ -18,7 +18,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [knowledge-management] Added `knowledge-management`: the project's knowledge and reusable assets
 - [project-planning] Added `project-planning`: the project's plans
 - [project-assessment-and-control] Added `project-assessment-and-control`: status against the plan
-- [decision-management] Added the process skill
+- [decision-management] Added `decision-management`: choices among alternatives
 - [risk-management] Added the process skill
 - [configuration-management] Added the process skill
 - [information-management] Added the process skill
