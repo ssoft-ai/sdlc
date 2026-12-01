@@ -1,6 +1,6 @@
 # Work products of project assessment and control
 
-The outcomes are those `references/process.md` names. Where this process is both the source and the
+The outcomes are those `references/process.md` names. Where this process is the source and the
 receiver, the work product is the version in force that the process updates, or the previous one.
 The acquirer is the external party to an agreement; organization management is a party within the
 organization; the project's stakeholders are parties outside the project or within the organization;
@@ -28,7 +28,7 @@ the participating parties of a review are those who agreed on it. None of them i
 | the quality measure | assessment results available, progress analysed | the quality management process; the measurement process |
 | the quality plan | assessment results available, progress analysed | the quality assurance process: the project's quality assurance plan |
 | the quality policy | assessment results available, progress analysed | the quality management process |
-| the review plan in force | assessment results available, progress analysed | this process, from the strategy for assessment and control |
+| the review plan | assessment results available, progress analysed | this process, from the strategy for assessment and control |
 | the risk management plan | assessment results available, progress analysed | the project planning process; the risk management process |
 | the risk mitigation plan | assessment results available, progress analysed | the risk management process |
 | the customer request | assessment results available, progress analysed | the acquirer |
@@ -36,6 +36,8 @@ the participating parties of a review are those who agreed on it. None of them i
 | the training record | roles assessed | the human resource management process |
 | the personnel performance criteria | roles assessed | the human resource management process |
 | the personnel performance evaluation | roles assessed | the human resource management process |
+| the report on the project's execution: the evaluation of the human resource management process and of how the personnel bear on the system | roles assessed, resources assessed | the human resource management process |
+| the corrective actions for the deviations of a project's indicators from the planned ones | deviations analysed, actions defined | the portfolio management process |
 | the review record | assessment results available, progress analysed, deviations analysed, status communicated, actions defined, goals achieved | the acquisition process; the portfolio management process; the integration process; the transition process; the verification process, for the technical reviews |
 | the audit report | progress analysed, actions defined | the quality assurance process, for the audits this process assigns |
 | the problem record | assessment results available, progress analysed, deviations analysed, status communicated, actions defined | the quality assurance process; the maintenance process; the acquisition process |
@@ -50,6 +52,10 @@ the participating parties of a review are those who agreed on it. None of them i
 | the project plan | actions defined, goals achieved | the project planning process, for replanning |
 | the progress status record | assessment results available, progress analysed, deviations analysed, status communicated | the quality management process; the supply process, for the status reported to the acquirer |
 | the project status report | assessment results available, deviations analysed, status communicated, goals achieved | the portfolio management process; organization management; the acquirer, under the contract |
+| the unacceptable risks found, with the information to respond to them | deviations analysed, actions defined | the risk management process |
+| the recommendations for improving the system | assessment results available | organization management |
+| the decision declaring the project complete | goals achieved | the portfolio management process |
+| the lessons learned: of the project, with its data | goals achieved | the knowledge management process; the life cycle model management process |
 | the communication record | assessment results available, deviations analysed, status communicated, actions defined | the project's stakeholders |
 | the analysis report | assessment results available, deviations analysed, status communicated, actions defined | the participating parties of a review |
 | the review plan | assessment results available, progress analysed | the verification process, for the technical reviews this process assigns |

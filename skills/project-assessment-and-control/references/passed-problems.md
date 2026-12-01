@@ -8,6 +8,7 @@ communicated, actions defined.
 | Source process | What it passes | What the agent does with it |
 |---|---|---|
 | quality management | a corrective action within the project that it assigns | shall handle it as a problem of the assessment |
+| portfolio management | a corrective action for a deviation of the project's indicators from the planned ones | shall handle it as a problem of the assessment |
 | risk management | a selected risk response passed on as a problem | shall handle it as a problem of the assessment |
 | quality assurance | a response to a problem that changes the plan, the resources or the schedule | shall handle it as a problem of the assessment |
 | implementation, integration, verification, transition, validation, operation, maintenance | their problems and deviations | shall analyse the root cause of each, take the actions for correction or improvement, and resolve the problem together with the quality assurance process |
