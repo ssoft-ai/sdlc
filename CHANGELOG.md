@@ -16,7 +16,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [human-resource-management] Added `human-resource-management`: the people the projects need
 - [quality-management] Added `quality-management`: the project's rules on quality
 - [knowledge-management] Added `knowledge-management`: the project's knowledge and reusable assets
-- [project-planning] Added the process skill after ISO/IEC/IEEE 12207:2017 6.3.1
+- [project-planning] Added `project-planning`: the project's plans
 - [project-assessment-and-control] Added the process skill after ISO/IEC/IEEE 12207:2017 6.3.2
 - [decision-management] Added the process skill after ISO/IEC/IEEE 12207:2017 6.3.3
 - [risk-management] Added the process skill after ISO/IEC/IEEE 12207:2017 6.3.4
