@@ -27,7 +27,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [business-or-mission-analysis] Added `business-or-mission-analysis`: problems and solution classes
 - [stakeholder-needs-and-requirements-definition] Added the skill: needs turned into requirements
 - [requirements-definition] Added `requirements-definition`: measurable software requirements
-- [architecture-definition] Added the process skill
+- [architecture-definition] Added `architecture-definition`: the software's parts and interfaces
 - [design-definition] Added the process skill
 - [system-analysis] Added the process skill
 - [implementation] Added the process skill
