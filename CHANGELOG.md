@@ -25,7 +25,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [measurement] Added `measurement`: values measured and reported
 - [quality-assurance] Added `quality-assurance`: products and processes evaluated, problems resolved
 - [business-or-mission-analysis] Added `business-or-mission-analysis`: problems and solution classes
-- [stakeholder-needs-and-requirements-definition] Added the process skill
+- [stakeholder-needs-and-requirements-definition] Added the skill: needs turned into requirements
 - [requirements-definition] Added the process skill
 - [architecture-definition] Added the process skill
 - [design-definition] Added the process skill
