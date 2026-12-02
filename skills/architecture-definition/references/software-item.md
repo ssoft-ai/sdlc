@@ -10,7 +10,7 @@ achieved, aligned with the requirements.
 | Subject | What the agent does |
 |---|---|
 | Top-level structure | shall transform the requirements of the software item into an architecture that describes its top-level structure and identifies its main software components, allocate all the requirements of the item to the components and refine them for detailed design, and record the architecture |
-| Main components | should take as main software components, for example, data storage and access to it, the communication mechanism, the business logic and the user interface |
+| Main components | should consider among the main software components data storage and access to it, the communication mechanism, the business logic and the user interface |
 | Basis | should make the architecture the basis for verifying the software items, combining them and integrating them with the rest of the system |
 | Interfaces | shall develop and record a top-level design of the external interfaces of the software item and of the interfaces between it and its components |
 | Database | shall develop and record a top-level design of the database, where the item has one |
