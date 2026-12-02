@@ -1,8 +1,8 @@
 # Work products of architecture definition
 
-The outcomes are those `references/process.md` names. The stakeholders are the individuals and organizations
-with an interest in the system, who formally agree to the architecture and to whom it is
-communicated. The processes that work to the architecture receive it as the system architectural
+The outcomes are those `references/process.md` names. The stakeholders are the individuals and
+organizations with an interest in the system, who formally agree to the architecture and to whom it
+is communicated. The processes that work to the architecture receive it as the system architectural
 design, the system element, the high level software design, the software item and the database
 design.
 
@@ -23,7 +23,8 @@ design.
 | the domain interface specification | context defined, elements defined | the knowledge management process |
 | the reuse policy | candidates evaluated | the knowledge management process |
 | the reuse proposal | candidates evaluated | the knowledge management process, for its decision on the proposal |
-| the change request | concerns addressed, concepts allocated | the design definition process; the implementation process; the integration process; the verification process |
+| the change request | concerns addressed, concepts allocated | the system/software requirements definition process; the infrastructure management process, for the interfaces of the infrastructure with the system; the design definition process; the implementation process; the integration process; the verification process |
+| the design of the infrastructure: its subsystems, their functions, boundaries and interfaces with the system | context defined, elements defined | the infrastructure management process, for the interfaces with the system |
 | the traceability record | aligned with the requirements, traceability developed | the system/software requirements definition process |
 
 ## Outputs
@@ -36,7 +37,8 @@ design.
 | the product configuration | views developed, elements defined | the configuration management process |
 | the reuse proposal | candidates evaluated | the knowledge management process |
 | the infrastructure requirements, for the enabling systems of the process | enabling systems available | the infrastructure management process |
-| the change request | concerns addressed, concepts allocated | the system/software requirements definition process |
+| the change request | concerns addressed, concepts allocated | the system/software requirements definition process; the stakeholder needs and requirements definition process |
+| the risks other processes find: the risks the evaluation of the candidates finds | candidates evaluated | the risk management process |
 | the system architectural design | concerns addressed, context defined, views developed, concepts allocated, elements defined | the system/software requirements definition process; the design definition process; the implementation process; the integration process; the verification process; the transition process |
 | the system element | views developed, concepts allocated, elements defined, traceability developed | the design definition process; the implementation process |
 | the high level software design | context defined, views developed, elements defined, baseline achieved, traceability developed | the design definition process; the implementation process; the integration process; the verification process |
