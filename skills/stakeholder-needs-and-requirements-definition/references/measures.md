@@ -13,5 +13,5 @@ Outcomes served: measures defined.
 
 | Subject | What the agent does |
 |---|---|
-| Critical performance measures | shall define and record the critical performance measures by which technical achievement is assessed |
+| Critical performance measures | shall define and record the critical performance measures by which technical achievement and the effectiveness of the solutions adopted are assessed |
 | Their content | should define for each measure of effectiveness in the requirements the technical measures, the quality measures and the critical performance parameters, and define, analyse and examine the key measures to show conformance to the requirements and to identify the risks to cost, dates and operation from nonconformance |
