@@ -2,12 +2,13 @@
 
 ## Defining system requirements
 
-Outcomes served: system described, requirements defined.
+Outcomes served: requirements defined.
 
 | Subject | What the agent does |
 |---|---|
-| Critical requirements | shall define the system requirements that relate to risks, to the criticality of the system and to critical quality characteristics, those for security, adaptability and resilience against parties acting against the system included |
+| Critical requirements | shall define the system requirements that relate to risks, to the criticality of the system and to critical quality characteristics, those for security, adaptability and resilience against parties acting against the system included, and among them the protection level or class, or the significance category, the system is to meet, its measures of protection against the threats to information security, and the measures of protection of the environment and of the health of personnel, users and the population, where needed |
+| Information protection | shall define the characteristics and the conditions of use of the system's capabilities for information protection, and the critical measures of the impact of the proposed protection measures on the operation of the system and on reducing the risks of the threats or keeping them within acceptable limits |
 | Critical characteristics | should cover health, safety, security, reliability, availability and maintainability |
 | Functions | should define the functions that follow from critical quality characteristics, such as diagnostics or backup |
 | Safety | should consider the aspects of safety - the methods of operation and support, the environmental impact, injury to personnel - and each safety-related function with its integrity in terms of the risk reduction required |
-| Security | should consider the aspects of security, trade-offs and the protection of critical information and data included, and identify the security risks under the applicable standards: administrative, personnel, physical, computer, communications, network, emanations, environment |
+| Security | should consider the aspects of security, trade-offs and the protection of critical information, data and materials included, and identify the security risks under the applicable standards: administrative, personnel, physical, computer, communications, network, emanations, environment |
