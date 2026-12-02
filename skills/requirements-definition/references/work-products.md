@@ -1,10 +1,10 @@
 # Work products of system/software requirements definition
 
-The outcomes are those `references/process.md` names. "This process" as a source is the work product of the
-system level, which the same process takes at the level of the software elements. The acquirer is
-the other party to the agreement, from which the customer's requests and change requests come; the
-stakeholders are the individuals and organizations with an interest in the system, to whom the
-analysed requirements are fed back and who agree them; neither is a process.
+The outcomes are those `references/process.md` names. "This process" as a source is the work product
+of the system level, which the same process takes at the level of the software elements. The
+acquirer is the other party to the agreement, from which the customer's requests and change requests
+come; the stakeholders are the individuals and organizations with an interest in the system, to whom
+the analysed requirements are fed back and who agree them; neither is a process.
 
 ## Inputs
 
@@ -18,15 +18,16 @@ analysed requirements are fed back and who agree them; neither is a process.
 | the system requirements | system described, requirements defined, traceability established | this process, at the system level |
 | the analysis report: feasibility, affordability and balance | requirements analysed | the system analysis process |
 | the customer request | requirements defined, requirements analysed | the acquirer; the stakeholders |
-| the change request | requirements defined, requirements analysed | the stakeholders; the acquirer; the architecture definition process; the design definition process; the implementation process; the integration process; the verification process; the validation process |
+| the change request | requirements defined, requirements analysed | the stakeholders; the acquirer; the infrastructure management process, for the constraints the infrastructure places on the system, and the requirements on their interaction; the architecture definition process; the design definition process; the implementation process; the integration process; the verification process; the validation process |
 | the traceability record | traceability established | the stakeholder needs and requirements definition process |
+| the risk category report: the risk profile | requirements defined | the risk management process, for an AI system |
 
 ## Outputs
 
 | Work product | Outcomes it serves | Receiver |
 |---|---|---|
-| the system requirements | system described, requirements defined, traceability established | the architecture definition process; the design definition process; the implementation process; the integration process; the verification process; the transition process; the maintenance process; the disposal process |
-| the product requirements, the service requirements | requirements defined | the acquisition process; the supply process |
+| the system requirements | system described, requirements defined, traceability established | the infrastructure management process, for those on the interaction of the system with the infrastructure; the architecture definition process; the design definition process; the implementation process; the integration process; the verification process; the transition process; the maintenance process; the disposal process |
+| the product requirements and the service requirements | requirements defined | the acquisition process; the supply process |
 | the software requirements | system described, requirements defined, requirements analysed, traceability established | the architecture definition process; the design definition process; the implementation process; the integration process; the verification process; the transition process; the maintenance process |
 | the interface requirements | system described, requirements defined, requirements analysed | the architecture definition process; the design definition process; the implementation process; the integration process |
 | the requirement specification: the system requirements in the role of the specification the validation process takes | requirements analysed | the validation process |
@@ -38,3 +39,4 @@ analysed requirements are fed back and who agree them; neither is a process.
 | the traceability record | traceability established | the quality assurance process; the architecture definition process; the design definition process; the verification process; the validation process |
 | the infrastructure requirements: for the enabling systems of the process | enabling inputs defined | the infrastructure management process |
 | the configuration item: the baseline of the requirements | requirements defined | the configuration management process |
+| the terms of reference: the work the implementation of the system requirements needs | requirements defined | the implementation process; the acquisition process |
