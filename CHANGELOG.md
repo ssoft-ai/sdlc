@@ -26,7 +26,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [quality-assurance] Added `quality-assurance`: products and processes evaluated, problems resolved
 - [business-or-mission-analysis] Added `business-or-mission-analysis`: problems and solution classes
 - [stakeholder-needs-and-requirements-definition] Added the skill: needs turned into requirements
-- [requirements-definition] Added the process skill after ISO/IEC/IEEE 12207:2017 6.4.3
+- [requirements-definition] Added `requirements-definition`: measurable software requirements
 - [architecture-definition] Added the process skill after ISO/IEC/IEEE 12207:2017 6.4.4
 - [design-definition] Added the process skill after ISO/IEC/IEEE 12207:2017 6.4.5
 - [system-analysis] Added the process skill after ISO/IEC/IEEE 12207:2017 6.4.6
