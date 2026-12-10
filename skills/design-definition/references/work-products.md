@@ -10,7 +10,7 @@ The outcomes are those `references/process.md` names.
 | the system element | characteristics defined, requirements allocated | the architecture definition process |
 | the high level software design | characteristics defined, interfaces defined, artifacts developed | the architecture definition process |
 | the software item | characteristics defined | the architecture definition process |
-| the database design: its top-level design | characteristics defined, artifacts developed | the architecture definition process |
+| the database design | characteristics defined, artifacts developed | the architecture definition process |
 | the customer manual: the preliminary user documentation | artifacts developed | the architecture definition process |
 | the software integration test plan: the preliminary test requirements and the software integration schedule | artifacts developed | the architecture definition process |
 | the system requirements | requirements allocated | the system/software requirements definition process |
@@ -19,13 +19,16 @@ The outcomes are those `references/process.md` names.
 | the reusable object | characteristics defined, enablers selected | the knowledge management process |
 | the implementation, integration, verification, transition, operation, maintenance and disposal constraints | characteristics defined | the implementation, integration, verification, transition, operation, maintenance and disposal processes, each for its own constraints |
 | the analysis report | characteristics defined | the system analysis process |
-| the change request: a design defect | characteristics defined, artifacts developed | the implementation process; the integration process; the verification process |
+| the change request: an agreed change | characteristics defined, artifacts developed | the configuration management process |
+| the change request: a defect of an accepted output | characteristics defined, artifacts developed | the implementation process; the integration process |
+| the change request | characteristics defined, artifacts developed | the verification process |
 | the traceability record | traceability established | the architecture definition process; the system/software requirements definition process |
 
 ## Outputs
 
 | Work product | Outcomes it serves | Receiver |
 |---|---|---|
+| the analysis question | characteristics defined | the system analysis process |
 | the alternative solution: the design alternatives and the non-developmental items | characteristics defined | the system analysis process; the decision management process |
 | the infrastructure requirements, for the enabling systems of the process | enabling systems available | the infrastructure management process |
 | the change request | characteristics defined, artifacts developed | the architecture definition process; the system/software requirements definition process |
