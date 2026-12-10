@@ -28,7 +28,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [stakeholder-needs-and-requirements-definition] Added the skill: needs turned into requirements
 - [requirements-definition] Added `requirements-definition`: measurable software requirements
 - [architecture-definition] Added `architecture-definition`: the software's parts and interfaces
-- [design-definition] Added the process skill after ISO/IEC/IEEE 12207:2017 6.4.5
+- [design-definition] Added `design-definition`: the detailed design of software parts
 - [system-analysis] Added the process skill after ISO/IEC/IEEE 12207:2017 6.4.6
 - [implementation] Added the process skill after ISO/IEC/IEEE 12207:2017 6.4.7
 - [integration] Added the process skill after ISO/IEC/IEEE 12207:2017 6.4.8
