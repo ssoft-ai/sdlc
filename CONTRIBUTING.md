@@ -1,5 +1,9 @@
 # Contributing to SDLC
 
+The requirements a skill and the catalog meet stand in the specification, `docs/spec/skill.md`
+and `docs/spec/catalog.md`; the decisions behind them stand in the records of `docs/adr/`. This
+file holds the rules every contribution meets.
+
 ## Taking part
 
 A person should report a defect or suggest an enhancement in an
@@ -18,18 +22,18 @@ shall enforce the Covenant as its Enforcement Guidelines state.
 
 ## Issues
 
-A reporter should open an issue for one problem or one goal, where no open issue carries it
-already.
+A reporter should open an issue for a problem or a goal of its own, where no open issue carries
+it already.
 
 | Part | Force | Rule |
 |---|---|---|
 | Title | shall | `Type(scope): Subject`, the scope optional; the subject imperative, capitalised, with no final period; the whole title at most 80 characters |
-| Type | should | one of the table below |
+| Type | should | a type of the table below |
 | Body of a `Fix` | shall | the sections `Problem`, `Steps to reproduce`, `Expected behaviour`, `Actual behaviour`, `Acceptance criteria` and `Environment` |
 | Body of any other type | shall | the sections `Goal` and `Acceptance criteria` |
 | `Goal`, `Problem` | shall | the symptom or the missing capability, its cost and what triggers it; no history of the discovery, no alternative weighed |
-| `Steps to reproduce` | shall | one action per step |
-| Acceptance criterion | shall | one condition, `Given ..., when ..., then ...`, ticked by one observation of what the work delivers by the time the issue closes |
+| `Steps to reproduce` | shall | an action per step |
+| Acceptance criterion | shall | a condition of its own, `Given ..., when ..., then ...`, ticked by an observation of what the work delivers by the time the issue closes |
 | Plan of checks | shall | none in the body |
 
 ```
@@ -54,28 +58,9 @@ Feat(verification): Add the verification process skill
 |---|---|---|
 | `main` | released versions; the default branch, from which the catalog is installed | a pull request from `dev` at a release |
 | `dev` | everything done and not yet released | a pull request from a working branch |
-| working branch | one issue | branched from `dev` |
+| working branch | an issue | branched from `dev` |
 
 No commit shall land on `main` or `dev` directly.
-
-## Agents
-
-The catalog serves any agent reading the open
-[Agent Skills](https://agentskills.io/specification) format: Claude Code, Codex, Cursor and
-others. Each part of the repository is read by every such agent or by one alone:
-
-| Part | Read by | Holds |
-|---|---|---|
-| `skills/` | every agent reading the Agent Skills format | the skills of the catalog |
-| `AGENTS.md` | every agent reading that file | the instructions for an agent working in this repository |
-| `.claude-plugin/` | Claude Code | the plugin manifest |
-| `evals/` | an evaluation tool, such as `claude plugin eval` of Claude Code | the eval cases of the skills |
-
-| Subject | Force | Rule |
-|---|---|---|
-| A skill | shall | holds its rules whole in `skills/<name>/`, so that every agent applies it alike |
-| A part of one agent | shall | holds nothing a skill needs: a manifest, a hook or a setting of one agent adds to the skills and changes none of their rules |
-| A new agent | shall | a part one more agent alone reads stands in its own directory, named after that agent's convention, and enters the table above |
 
 ## Workflow
 
@@ -114,8 +99,11 @@ request and contributes it under the terms of `LICENSE.md`.
 | Subject | Force | Rule |
 |---|---|---|
 | Language | shall | English: skills, agents, commands, code, comments, commits, issues, pull requests |
-| Terms | shall | a term of ISO/IEC/IEEE 12207:2017 or ISO/IEC/IEEE 24765:2017; where both lack one, a term of the standard refining the process, such as ISO/IEC/IEEE 29119 for testing; where no standard has one, the term of the documentation of the language or the tool; where none has one, the term agreed in the issue |
 | Punctuation | shall | keyboard characters in text for human readers: `-` for a dash, `"` and `'` for quotes, `...` for an ellipsis |
+| Standards | shall | named by their ISO, IEC or IEEE designation, with no year, clause or edition, and never by a national adoption |
+| Quantities | shall | no word or numeral counting the items of a set the text does not fix, such as "one", "two" or "single" |
+| Life cycle model | shall | written in full, never shortened to "model" |
+| Comments | shall | none in code, forms or templates; a name carries the meaning |
 
 ## Checks
 
@@ -123,94 +111,10 @@ request and contributes it under the terms of `LICENSE.md`.
 node scripts/ci/check.js
 ```
 
-- A test holds the behaviour of code or a relation between two artifacts; a test comparing
-  one text with another shall not be written.
-
-## Writing a skill
-
-### Level and name
-
-| Level | Covers | Refines | Name | Example |
-|---|---|---|---|---|
-| Life cycle | the life cycle model, its stages and their decision gates | - | `software-life-cycle` | - |
-| Process | one life cycle process of ISO/IEC/IEEE 12207:2017 | the life cycle | the name of the process in 12207, without the word "process" and the qualifier "System/Software" | `verification`, `requirements-definition` |
-| Practice | one way of carrying out one process, after the standard refining it where one exists | one process | the name of the practice in ISO/IEC/IEEE 24765, or where it has none, in the standard refining the process, or where neither has one, the name agreed in the issue of the skill | `testing` |
-| Language or tool | what a language or a tool adds to a practice | a practice | the name of the language or the tool in `a-z` and `0-9`, then the name of the practice | `cpp-testing` for C++ |
-
-| Subject | Force | Rule |
-|---|---|---|
-| Format | shall | a skill follows the [Agent Skills specification](https://agentskills.io/specification), each of its rules at the force the specification gives it |
-| Place | shall | a skill lives in `skills/<name>/SKILL.md` |
-| Name | shall | the letters and digits of the name are the ASCII `a-z` and `0-9` only, though the specification admits other lowercase letters |
-| Description | shall | the `description` key of `SKILL.md` says what the skill does and when an agent applies it |
-| File references | shall | `SKILL.md` refers to a file in `references/` or another directory of the skill by its path `<directory>/<file>`, alone in backticks, one level below `SKILL.md` |
-| Parent | shall | `SKILL.md` of a skill of the Life cycle level, a root, carries no metadata key `sdlc-refines`; `SKILL.md` of a skill of any other level carries `sdlc-refines` holding the name of the one skill it refines |
-| Chain | shall | following `sdlc-refines` from any skill reaches a root |
-| Level key | shall | `SKILL.md` carries the metadata key `sdlc-level` naming the level its chain of `sdlc-refines` places it at: `life-cycle` for a root, then `process`, `practice`, `language-or-tool` |
-
-```
----
-name: testing
-description: ...
-metadata:
-  sdlc-refines: verification
-  sdlc-level: practice
----
-```
-
-### What a skill holds
-
-| Level | Force | Holds |
-|---|---|---|
-| Life cycle | shall | the stages of the life cycle, the processes each stage draws on, and the decision gates that open and close the work of each stage |
-| Process | shall | at least the parts of the table below; of ISO/IEC/IEEE 12207 the purpose, the outcomes, the activities and the tasks of the process, of ISO/IEC 33061 its base practices, each as a task, and its work products, and of any other standard only what changes a task of it |
-| Practice | shall | a reference by name to the outcomes of the process it refines that the practice achieves, and how it achieves them |
-| Language or tool | shall | what the language or the tool changes in how the practice achieves its outcomes: a command, a construct, a limit |
-
-| Part of a process skill | Holds | After |
-|---|---|---|
-| Purpose | the goal of performing the process, in one statement | ISO/IEC 33004, 5.4 |
-| Outcomes | the results that show the purpose achieved, together necessary and sufficient for it; each one named and observable as an artifact produced, a change of state or a constraint met | ISO/IEC 33004, 5.4 |
-| Activities and tasks | how the outcomes are reached, each task tied to the outcomes it contributes to | ISO/IEC/IEEE 24774 |
-| Inputs | the work products the process uses, each with the outcomes it serves and its source: the process or the party outside the life cycle it comes from | ISO/IEC 15504-5, now ISO/IEC 33061, for the work products and their outcomes; the source is this catalog's addition |
-| Outputs | the work products the process produces, each with the outcomes it serves and its receiver: the process or the party outside the life cycle it passes to | ISO/IEC 15504-5, now ISO/IEC 33061, for the work products and their outcomes; the receiver is this catalog's addition |
-
-| Subject | Force | Rule |
-|---|---|---|
-| Any project | shall | the text holds in any project of a user, since an agent reads it there: it names no file, branch or path of this repository outside the skill's own directory, and cites no clause of a standard |
-| Substance | shall | a skill names no standard and carries no remark on a rule's source or its verification |
-| Force | shall | every rule states its force with a verbal form of ISO/IEC Directives, Part 2: shall or shall not for a requirement, should or should not for a recommendation, may or need not for a permission; can or cannot state a possibility and must an external constraint, and neither states the force of a rule; a section of a skill carries no force marker; the force follows what the agent has to do - shall where the work is wrong or harmful without the rule, should where the rule is right by default and the agent can justify an exception, may where it states an admissible option -, and is never weaker than a clear requirement the rule rests on |
-| Practice content | shall | content of a standard refining a process that changes no task of it - that adds, removes or replaces no task and changes no outcome, input or output of one, such as how a task is performed - is left to a practice skill refining that process |
-| A narrower skill | shall | it refers to the skill it refines by its name in backticks, takes that skill's purpose, outcomes, activities, tasks, inputs, outputs and names as given, contradicts none of them and refers to them by name rather than restating them |
-| References | shall | a skill refers in backticks to no skill of the catalog outside its chain of `sdlc-refines`, so a root refers in backticks to no other skill |
-| Standards | shall | a skill follows ISO/IEC/IEEE 12207, and for an AI system also ISO/IEC 5338 with the same standing, each in its current edition; it contradicts none of the standards this file names, nor the standard refining its process |
-| Beyond the standards | may | a skill holds what no standard states, such as a convention, a practice of the field or the command of a tool; a process skill holds nothing the rule Practice content leaves to a practice skill |
-| One concern | should | a concern an existing skill covers becomes a rule of that skill, not a new skill |
-| Hooks | shall | a skill names no hook, and no rule of a skill relies on a hook being present |
-
-### Eval cases
-
-Where a skill has eval cases, they meet the rules below; whether a task gives a skill cases,
-and which rules they reach, its issue sets.
-
-| Subject | Force | Rule |
-|---|---|---|
-| Place | shall | the cases of a skill stand in `evals/<name>/` |
-| Verdict | shall | a case is judged by the result a response leaves, never by the way it reached that result |
-| Known responses | shall | beside every case, a response known to pass and one known to fail |
-| Indicator | may | a case may carry an indicator that the skill was loaded; the indicator reports and is no part of the verdict |
-| Kept cases | shall | a case stays in the suite even where a response without the skill passes it |
-| Results | shall | the results of a run are not committed |
-
-A skill may be measured by running its own cases with the skill and without it, or, for a
-change, before the change and after it. Each run shall load the ancestors of the measured skill
-along `sdlc-refines` up to its root and, in every run but the one without the skill, the skill
-itself, and no other skill, so that no other narrower skill shows in the score. A comparison
-with the whole catalog and without it is no such measurement.
-
-## Hooks
-
-A hook shall check only a rule a skill states, and shall carry no rule of its own.
+- A test holds the behaviour of code or a relation between artifacts; a test comparing a text
+  with another text shall not be written.
+- A change that breaks a check shall fix, in the same pull request, every skill the check
+  reports.
 
 ## Commits and branches
 
@@ -220,7 +124,7 @@ specification leaves to the project:
 
 | Part | Force | Rule |
 |---|---|---|
-| `<type>` | shall | `feat`, `fix`, `docs`, `style`, `refactor`, `perf`, `test`, `build`, `ci`, `chore`, or one more lowercase word for a recurring kind of work none of these names |
+| `<type>` | shall | `feat`, `fix`, `docs`, `style`, `refactor`, `perf`, `test`, `build`, `ci`, `chore`, or another lowercase word for a recurring kind of work none of these names |
 | `(scope)` | should | the skill or the part of the catalog the change touches |
 | `!` | shall | marks a change that removes or renames a skill, an agent, a command or a hook, or changes a rule of a skill so that a response its cases passed before now fails; the body says what changes for a user |
 | First line | shall | at most 72 characters |
@@ -243,15 +147,15 @@ rules below bind every entry a change adds or corrects.
 |---|---|
 | An entry records a key change a user notices: a new skill, agent, command or hook, a change of behaviour, a break, a fix of a visible defect | should |
 | A refactoring, a test, a tooling or a pipeline change takes no entry | should |
-| Subsections appear once each, in the order `Added`, `Changed`, `Deprecated`, `Removed`, `Fixed` | shall |
-| An entry is one sentence of at most 100 characters saying what changed, with no detail or retelling | shall |
-| No two entries of a release cover the same change: the entry already covering it is extended to the change, and no new one is added | shall |
+| Subsections appear in the order `Added`, `Changed`, `Deprecated`, `Removed`, `Fixed`, none repeated | shall |
+| An entry is a sentence of at most 100 characters saying what changed, with no detail or retelling | shall |
+| No entry of a release covers a change another entry covers: the entry already covering it is extended to the change, and no new entry is added | shall |
 | An entry of the release in progress that a change makes untrue is corrected in place | shall |
 | No entry contradicts the catalog | shall |
 
 ```
-- [verification] Added `verification`, the process skill after ISO/IEC/IEEE 12207 6.4.9
-- [testing] Added `cpp-testing`, the C++ refinement of `testing`
+- [verification] Added `verification`, the skill of the verification process
+- [testing] Added `testing`, the practice refining `verification`
 ```
 
 ## Release
