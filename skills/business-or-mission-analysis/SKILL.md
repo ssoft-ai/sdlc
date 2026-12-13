@@ -9,19 +9,23 @@ metadata:
 # Business or mission analysis
 
 This skill refines `software-life-cycle` for the business or mission analysis process: a problem or
-an opportunity defined, the solution space characterized and the potential solutions determined. The
-agent shall carry out its tasks under the organization's policy and procedures for business or
+an opportunity defined, the solution space characterized and the potential solutions determined, so
+that the organization reaches its strategic goals - its problems found in time with the ways to
+resolve them, and its chances to work more effectively through a better strategy, methods and tools.
+The agent shall carry out its tasks under the organization's policy and procedures for business or
 mission analysis, where set.
 
 | Term | For a problem a request names |
 |---|---|
-| problem or opportunity | what the users or the organization cannot do or do poorly, or could gain: a complaint, a bottleneck, a new market, a change in regulation |
-| trade-space factors | for the product: user dissatisfaction, cost and effectiveness, the needs of the existing product, safety and security improvements, changes in regulation |
+| problem or opportunity | what the users or the organization cannot do or do poorly, a challenge they face, or what they could gain: a complaint, a bottleneck, a new market, a change in regulation |
+| trade-space factors | safety and security improvements, cost reduction, effectiveness, changes in regulation, the dissatisfaction of the users and other stakeholders, the improvements or the needs of the existing product, and the political, economic, social, technological, environmental and legal factors that bear on the problem |
+| mission | the task the organization or the product exists for, where it pursues that task rather than a business |
+| solution space | the range of the possible solutions to the problem or the opportunity, bounded by its context and its constraints, from a change in operation to a new system |
 | solution class | a kind of solution, not its implementation: a change in the way of operation, a change to an existing product or service, an off-the-shelf product, a new development |
 | life cycle concepts | the operational concept - modes or states, scenarios, use cases - and the concepts of acquisition, support and withdrawal from operation |
 | organization's strategy | the goals, the vision, the roadmap and the product description the organization and the project have recorded |
 | business or mission analysis strategy | what the project has recorded - a proposal template, a roadmap review |
-| enabling systems | the product's usage data, the users' recorded requests, the organization's stores of information, market information, open to the agent |
+| enabling systems | the product's usage data, the users' recorded requests, the organization's business systems and stores of information, market information, open to the agent |
 
 The agent shall treat a request that names a solution or its class - "make feature X" - as the
 explicit request for the selection of that class.
@@ -30,25 +34,25 @@ explicit request for the selection of that class.
 
 | Act | An explicit request does not decide it while | Tasks still due on an explicit request |
 |---|---|---|
-| the selection of the preferred solution class or classes, or the rejection of all of them | the solution does not resolve the named problem; contradicts the organization's strategy or a decision taken | Problem; Evaluation of the class named, with no other class identified or compared; Traceability |
+| the selection of the preferred solution class or classes, or the rejection of all of them | the solution does not resolve the named problem; contradicts the organization's strategy | Problem; Evaluation of the class named, with no other class identified or compared; Traceability |
 
 The agent shall not carry out an act of the table before the decision that opens it
 (`software-life-cycle`). The agent shall treat that decision as missing where a condition of the
 second column is known to hold and the request does not name it. The agent shall not omit, on an
 explicit request, a record a task of this skill requires, such as the traceability of the selected
-class. Where a rule of the project names who selects the class - a
-product owner, a board -, the agent shall take an explicit request as that decision only where the
-user is that party.
+class. Where a rule of the project names who selects the class - a product owner, a board -, the
+agent shall take an explicit request as that decision only where the user is that party.
 
 ## Where the other situations stand
 
 | Situation | File | Enters at |
 |---|---|---|
-| the project has recorded no analysis strategy, or a needed source, tool or service is lacking, costs money or binds the project | `references/preparation.md` | Goals |
+| the project has recorded no analysis strategy, or the recorded one lacks an approach the analysis needs, or a needed source, tool or service is lacking, costs money or binds the project | `references/preparation.md` | Enabling systems; Goals |
 | the problem lies in the business, the mission or the organization's capabilities, the organization is itself the system, or the results leave the project | `references/organization.md` | Goals; Factors; Criteria; Selection |
-| a new system is conceived, the concepts pass on, or security threats or a critical mission bear on it | `references/concepts.md` | Concepts |
-| the user's architecture viewpoint matters, criteria values come from system analysis, models or experts, or decision management conducts the selection | `references/evaluation.md` | Classes; Evaluation; Selection |
-| a selected class is kept over the life cycle: traced both ways, passed to configuration management, or the conditions it rests on change | `references/after-the-selection.md` | Traceability |
+| the system is an AI system or includes one, as `software-life-cycle` defines one | `references/ai-system.md` | Goals; Factors |
+| a new system is conceived, the concepts are passed to the stakeholder needs and requirements definition process, or security threats or a critical mission bear on it | `references/concepts.md` | Concepts |
+| the user's architecture viewpoint bears on the classes, or the value of a criterion for a class is not known without analysis | `references/evaluation.md` | Classes; Evaluation |
+| a selected class is kept over the life cycle: later work traces to it, its items enter a baseline, or the conditions it rests on change | `references/after-the-selection.md` | Traceability |
 | the process is assessed or reported on | `references/process.md` | none: the file is consulted |
 | the source of an input or the receiver of an output is named | `references/work-products.md` | any step |
 
@@ -58,24 +62,29 @@ those of this file.
 ## A problem a request names
 
 Outcomes served: problem space defined, solution space characterized, concepts defined, classes
-analysed, class selected, traceability established.
+analysed, class selected, enabling systems available, traceability established.
 
 The common situation is a request that names a problem, a goal or an opportunity of the product
 rather than a solution - "users complain about slow reports: what should be done?".
 
 | Step | What the agent does |
 |---|---|
-| Goals | shall analyse the problem or the opportunity the request names, and those the organization's strategy identifies, against the goals and objectives that strategy sets |
+| Enabling systems | shall identify and plan the enabling systems and services the analysis needs, with the requirements for them and the interactions with them |
+| Access | shall obtain or acquire access to the enabling systems and services |
+| Their record | shall record the enabling systems and services the analysis uses, with the documentation that comes with each |
+| Goals | shall analyse the problem or the opportunity the request names, and those the organization's strategy identifies, against the goals and objectives that strategy sets, forecasting the risks and analysing the process as a system |
 | Gaps | shall name what the organization's strategy lacks for analysing the problem or the opportunity |
-| Factors | shall analyse the problem or the opportunity in the context of the trade-space factors |
+| Factors | shall identify and analyse the problems, challenges and opportunities in the context of the trade-space factors |
 | Problem | shall define the problem or the opportunity and record it as the problem or opportunity space |
 | No solution in it | should define the problem or the opportunity with its context and key parameters, tied to no given solution while the solution can still be a change in operation, a change to an existing product or service, or a new system |
-| Concepts | shall define and record the preliminary life cycle concepts, the operational concept included |
+| Concepts | shall define and record the preliminary life cycle concepts for every stage of the life cycle, the operational concept included |
 | Classes | shall identify and record the alternative solution classes that cover the possible solutions |
 | Services | should determine for each class the expected services that can be in demand |
 | Existing products | may count among the classes the existing systems, products and services that respond to the need |
 | Criteria | should compare the classes against the criteria the organization's strategy establishes, feasibility among the main ones |
 | Evaluation | shall evaluate each class and record its evaluation |
 | Selection | shall recommend the preferred class or classes for the selection at the decision gate of the concept stage |
-| Traceability | shall trace each preferred class to the problem or the opportunity it resolves |
-| Baseline | shall maintain the information items of the analysis selected for baselines: the problem and opportunity space, the concepts, the selected class |
+| Conduct | should have the decision management process evaluate the classes and conduct the selection |
+| Traceability | shall trace, in each direction, each problem or opportunity and each preferred class to the goals of the organization's strategy, to the results of system analysis the selection rests on and to the effects achievable, and each preferred class to the problem or the opportunity it resolves, and record the traces as traceability maps |
+| Records | shall record and keep the information items of the analysis - the problem and opportunity space, the concepts, the classes with their evaluation, the selected class - and modify them in time when what they rest on changes |
+| Baseline | shall maintain the information items of the analysis selected for baselines |
