@@ -13,7 +13,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [life-cycle-model-management] Added `life-cycle-model-management`: the rules on how work is done
 - [infrastructure-management] Added `infrastructure-management`: the means the work is done with
 - [portfolio-management] Added `portfolio-management`: starting, sustaining and closing projects
-- [human-resource-management] Added the process skill
+- [human-resource-management] Added `human-resource-management`: the people the projects need
 - [quality-management] Added the process skill
 - [knowledge-management] Added the process skill
 - [project-planning] Added the process skill
