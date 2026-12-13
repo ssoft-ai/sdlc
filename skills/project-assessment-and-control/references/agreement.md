@@ -15,6 +15,7 @@ Outcomes served: actions defined.
 
 | Subject | What the agent does |
 |---|---|
-| Change of the agreement | shall define the action to change the agreement when changes in cost, time or quality affect it |
+| Change of the agreement | shall define the action to change the agreement when changes in cost, time or quality of the product affect what the acquirer or the supplier requires |
+| Interaction | shall interact with the acquirer or the supplier to resolve the problem behind such a change |
 | Its content | should consider in that action changed delivery dates and terms, or the selection of a new supplier |
 | Its passing | shall pass a change request to the acquisition or the supply process, which decides it, for a change that requires a correction of the agreement |
