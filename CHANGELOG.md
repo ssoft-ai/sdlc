@@ -12,7 +12,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [supply] Added `supply`: providing a product or a service to an acquirer, an AI system included
 - [life-cycle-model-management] Added `life-cycle-model-management`: the rules on how work is done
 - [infrastructure-management] Added `infrastructure-management`: the means the work is done with
-- [portfolio-management] Added the process skill
+- [portfolio-management] Added `portfolio-management`: starting, sustaining and closing projects
 - [human-resource-management] Added the process skill
 - [quality-management] Added the process skill
 - [knowledge-management] Added the process skill
