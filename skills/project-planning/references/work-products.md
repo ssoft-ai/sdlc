@@ -1,6 +1,6 @@
 # Work products of project planning
 
-The outcomes are those `references/process.md` names. Where this process is both the source and the
+The outcomes are those `references/process.md` names. Where this process is the source and the
 receiver, the work product is the version in force that the process updates. The acquirer is a party
 outside the life cycle; the project's stakeholders are parties outside the project or within the
 organization, not processes.
@@ -32,12 +32,15 @@ organization, not processes.
 | the risk mitigation plan | plans defined | the risk management process, for the risk responses selected |
 | the human resource management plan | plans defined, roles defined, resources requested | the human resource management process |
 | the human resource needs analysis | roles defined, resources requested | the human resource management process |
+| the organizational structure documents | roles defined | the human resource management process |
 | the personnel evaluation record | roles defined | the human resource management process |
 | the personnel record | roles defined | the human resource management process |
 | the training plan | roles defined | the human resource management process |
 | the infrastructure requirements in force | plans defined, resources requested | the infrastructure management process |
+| the infrastructure strategy | plans defined, resources requested | the infrastructure management process |
+| the project plan: the staffing and the skill development the project needs | roles defined, resources requested | the human resource management process |
 | the development environment plan in force | plans defined, resources requested | this process; the infrastructure management process |
-| the logistics support plan in force | plans defined, resources requested | this process |
+| the logistics support plan in force | plans defined, resources requested | this process; the infrastructure management process |
 | the product release strategy in force | plans defined | this process |
 | the release plan in force | plans defined | this process |
 | the acquisition plan in force | plans defined, resources requested | this process; the acquisition process, for the plan it keeps |
@@ -61,6 +64,9 @@ organization, not processes.
 | the infrastructure requirements | plans defined, resources requested | the infrastructure management process, for the project's requirements |
 | the development environment plan | plans defined, resources requested | the infrastructure management process |
 | the logistics support plan | plans defined, resources requested | the infrastructure management process |
+| the resource requests: the project's need for personnel | roles defined, resources requested | the human resource management process |
+| the communication plan; the plans for quality, risk response and the exchange of information; the handling of changes | plans defined, plans activated | every process that carries out the project's work under its plans; the configuration management process, for the versions of documents and outputs |
+| the project documentation | plans defined | the information management process |
 | the acquisition plan | plans defined, resources requested | the acquisition process; the infrastructure management process; the knowledge management process |
 | the product release strategy | plans defined | the supply process; the maintenance process; the disposal process |
 | the release plan | plans defined | the configuration management process; the maintenance process |
