@@ -58,7 +58,6 @@ with the requirements.
 | Interfaces | Define and record the interfaces and interactions between the system elements and with external entities: the internal and external interfaces of each element |
 | Their detail | You may define the interfaces only to the detail the architecture intent needs, leaving their refinement to the design definition process |
 | Requirements | Partition, align and allocate all the system requirements to the architectural entities and the system elements, those of information protection included |
-| Protection system | Describe the information protection system of the architecture, or the change the decision makes to it |
 | Element requirements | Establish the functional and non-functional requirements of each element |
 | Allocation record | Record the allocation of the requirements |
 | Design characteristics | Allocate the system elements and the architectural entities to design characteristics |

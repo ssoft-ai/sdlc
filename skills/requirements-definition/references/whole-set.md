@@ -10,8 +10,6 @@ Outcomes served: requirements defined, traceability established.
 | Specification | Have the requirements specification describe the functions and capabilities of the system; the business, organizational and user requirements; the safety, security, ergonomics, interface, operation and maintenance requirements; the design constraints and the qualification requirements |
 | All requirements | You should define, iteratively and recursively with the other processes down the system hierarchy, all the system requirements related to the stakeholder requirements, the functional boundaries, the functions, the constraints, the cost targets, the interactions and the critical quality characteristics, and record them in a form fit for management throughout the life cycle, with their rationale, decisions and assumptions |
 | Product and service requirements | State the system requirements as the product or service requirements where the system is acquired or supplied under an agreement |
-| Terms of reference | Form the terms of reference for the work the implementation of the system requirements needs |
-| Survey and research materials | Provide, where the project reports on a survey of the system's objects or on the research it needs, the materials for those reports |
 
 ## Managing system requirements
 
