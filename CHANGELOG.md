@@ -9,7 +9,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ### Added
 
 - [acquisition] Added `acquisition`: obtaining a product or service from a supplier
-- [supply] Added the process skill
+- [supply] Added `supply`: providing a product or a service to an acquirer, an AI system included
 - [life-cycle-model-management] Added the process skill
 - [infrastructure-management] Added the process skill
 - [portfolio-management] Added the process skill
