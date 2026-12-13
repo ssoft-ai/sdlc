@@ -19,7 +19,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [project-planning] Added `project-planning`: the project's plans
 - [project-assessment-and-control] Added `project-assessment-and-control`: status against the plan
 - [decision-management] Added `decision-management`: choices among alternatives
-- [risk-management] Added the process skill
+- [risk-management] Added `risk-management`: the project's risks and opportunities
 - [configuration-management] Added the process skill
 - [information-management] Added the process skill
 - [measurement] Added the process skill

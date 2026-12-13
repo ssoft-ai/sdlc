@@ -4,9 +4,9 @@
 
 Outcomes served: risks identified.
 
-The agent may handle an opportunity by this skill. The agent should link each opportunity pursued
-to the risks that diminish its expected benefit. The agent should consider the risk of underusing
-the opportunity and the risk of not achieving its effect.
+The agent may handle an opportunity by this skill. The agent should link each opportunity explored
+to the risks that diminish its expected benefit. The risks of underusing an opportunity and of not
+achieving its effect enter the list of risks by the row Events of `references/planning.md`.
 
 ## Analysing risks
 
