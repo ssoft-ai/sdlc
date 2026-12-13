@@ -28,7 +28,7 @@ supplier organization, which supplied the product.
 | the customer support procedure | services delivered, customer supported | this process |
 | the customer request | customer supported | the acquirer and the users |
 | the problem record | performance monitored, customer supported | the acquirer and the users |
-| the software retirement plan: the transition to the new product, the parallel operation | services delivered | the disposal process |
+| the software retirement plan: the transition to the new product and the parallel operation | services delivered | the disposal process |
 
 ## Outputs
 
@@ -36,6 +36,7 @@ supplier organization, which supplied the product.
 |---|---|---|
 | the operation constraints | constraints identified | the system/software requirements definition process; the architecture definition process; the design definition process |
 | the infrastructure requirements, for the enabling systems of the process | enabling systems available | the infrastructure management process |
+| the qualification and training requirements of the operators, with their number | operators available | the human resource management process |
 | the service requirements | services delivered, customer supported | the acquirer |
 | the product operation guide | services delivered, performance monitored, customer supported | the operators and the users; the maintenance process; the transition process, for the criteria for operational use |
 | the acceptance test plan | services delivered | this process, for the operational testing of releases |

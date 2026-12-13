@@ -23,7 +23,7 @@ the organization that sets its strategy, not a process.
 | the problem and opportunity space | problem space defined | the portfolio management process |
 | the life cycle concepts: the operational concept and others | concepts defined | the architecture definition process |
 | the alternative solution: the alternative solution classes | classes analysed | the system analysis process; the decision management process |
-| the analysis question: the problem, the goals, the fidelity required | classes analysed | the system analysis process |
+| the analysis question: the problem, its goals and the fidelity required | classes analysed | the system analysis process |
 | the analysis report: the evaluation of the alternative classes | classes analysed | the decision management process; the portfolio management process |
 | the selected solution class: the decision record | class selected | the portfolio management process; the architecture definition process; the acquisition process; the supply process |
 | the preliminary life cycle concepts, the problem and opportunity space and the selected solution class | problem space defined, concepts defined, class selected | the stakeholder needs and requirements definition process |

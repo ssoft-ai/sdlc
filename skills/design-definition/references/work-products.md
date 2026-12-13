@@ -17,7 +17,13 @@ The outcomes are those `references/process.md` names.
 | the software requirements | characteristics defined, artifacts developed, traceability established | the system/software requirements definition process |
 | the interface requirements | interfaces defined | the system/software requirements definition process |
 | the reusable object | characteristics defined, enablers selected | the knowledge management process |
-| the implementation, integration, verification, transition, operation, maintenance and disposal constraints | characteristics defined | the implementation, integration, verification, transition, operation, maintenance and disposal processes, each for its own constraints |
+| the implementation constraints | characteristics defined | the implementation process |
+| the integration constraints | characteristics defined | the integration process |
+| the verification constraints | characteristics defined | the verification process |
+| the transition constraints | characteristics defined | the transition process |
+| the operation constraints | characteristics defined | the operation process |
+| the maintenance constraints | characteristics defined | the maintenance process |
+| the disposal constraints | characteristics defined | the disposal process |
 | the analysis report | characteristics defined | the system analysis process |
 | the change request: an agreed change | characteristics defined, artifacts developed | the configuration management process |
 | the change request: a defect of an accepted output | characteristics defined, artifacts developed | the implementation process; the integration process |

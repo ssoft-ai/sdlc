@@ -11,6 +11,7 @@ cycle processes" means every process of the life cycle takes or gives the work p
 | Work product | Outcomes it serves | Source |
 |---|---|---|
 | the process strategy in force | rules established | this process |
+| the quality policy | rules established | the quality management process, for the standard processes |
 | the requirement specification: the requirements of customers, regulatory bodies and applicable normative documents | processes maintained | the stakeholders of the organization |
 | the benchmarking data | processes maintained, improvements implemented | data of other organizations and of the industry |
 | the process description | processes maintained, improvements implemented | this process, for the descriptions in force; the measurement process, for improvements of the measurement process |
@@ -34,7 +35,7 @@ cycle processes" means every process of the life cycle takes or gives the work p
 | the goals: the improvement goals | improvements implemented | this process, from the analysis of the current state |
 | the improvement plan in force | improvements implemented | this process |
 | the plan | improvements implemented | the project planning process |
-| the lessons learned of a completed project | improvements implemented | the project assessment and control process, for distributing them |
+| the lessons learned: of a completed project | improvements implemented | the project assessment and control process, for distributing them |
 
 ## Outputs
 
@@ -43,7 +44,7 @@ cycle processes" means every process of the life cycle takes or gives the work p
 | the process strategy | rules established | all life cycle processes, for putting into effect |
 | the policy | rules established, authority defined | the information management process; the acquisition process, for the policy on supplier selection and licences; all other life cycle processes |
 | the quality policy, put into effect as part of the standard processes | rules established | all life cycle processes |
-| the process description | processes maintained, improvements implemented | the project planning process; the information management process; the infrastructure management process; all other life cycle processes |
+| the process description | processes maintained, improvements implemented | the project planning process; the information management process; the infrastructure management process; the measurement process; the quality assurance process; all other life cycle processes |
 | the process repository | processes maintained, improvements implemented | the project planning process; the knowledge management process; the portfolio management process; the quality management process |
 | the life cycle model | rules established, processes maintained | the project planning process; the implementation process |
 | the software development methodology | processes maintained | the project planning process; the technical processes |

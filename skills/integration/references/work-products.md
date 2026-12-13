@@ -59,3 +59,4 @@ lower in the system hierarchy.
 | the test incident report | internal interfaces checked, external interfaces checked, anomalies recorded | the quality assurance process, for problem resolution; the verification process |
 | the defect report | internal interfaces checked, external interfaces checked | the quality assurance process, for problem resolution; the implementation process |
 | the configuration item: the baseline, the integration strategy | system integrated | the configuration management process |
+| the integration strategy | approach defined | the configuration management process, for the baseline |

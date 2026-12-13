@@ -17,7 +17,10 @@ stakeholders are those the items and their status are made available to.
 | the product: accepted | items managed | the acquisition process |
 | the acceptance record | items managed, status maintained, releases approved | the acquisition process, for the product accepted; the transition process; the operation process; the maintenance process; the disposal process |
 | the hardware resources register, the software assets register | items managed | the infrastructure management process |
-| the verification strategy, the validation strategy, the transition strategy: items for a baseline | items managed, baselines established | the verification process; the validation process; the transition process |
+| the verification strategy: an item for a baseline | items managed, baselines established | the verification process |
+| the validation strategy: an item for a baseline | items managed, baselines established | the validation process |
+| the transition strategy: an item for a baseline | items managed, baselines established | the transition process |
+| the integration strategy: an item for a baseline | items managed, baselines established | the integration process |
 | the verification results | baselines established, changes managed | the verification process, for the baseline |
 | the change request | changes managed | the project assessment and control process; the quality management process, for a corrective action; the infrastructure management process; the knowledge management process; the information management process; the acquisition process; the supply process; the maintenance process; the verification process; the validation process; the quality assurance process |
 | the change control record | changes managed | this process, for the record in force; the knowledge management process; the stakeholder needs and requirements definition process; the system/software requirements definition process; the maintenance process |
@@ -39,7 +42,7 @@ stakeholders are those the items and their status are made available to.
 | the handling and storage guide | items managed, releases approved | the transition process |
 | the product configuration | items managed, baselines established | the architecture definition process; every other process whose outputs are configuration items |
 | the configuration item | items managed, baselines established, changes managed, status maintained, audits performed, releases approved | every process whose outputs are configuration items; the supply process |
-| the change request: an agreed change | changes managed | the implementation process |
+| the change request: an agreed change | changes managed | the implementation process; the design definition process |
 | the change control record | changes managed | the knowledge management process |
 | the change history | changes managed, status maintained, releases approved | every process whose outputs are configuration items |
 | the configuration management record | items managed, baselines established, changes managed, status maintained, audits performed, releases approved | the project assessment and control process; the quality assurance process |

@@ -37,7 +37,7 @@ Outcomes served: report made.
 
 | Subject | What the agent does |
 |---|---|
-| Analysis | Analyse the technical review report - identify and record the risks and the problems, propose solutions on the results, determine the priority of the actions - and pass the problems, where required, to problem resolution by the step "Problems" of `references/problems.md` |
+| Analysis | Analyse the technical review report - identify and record the risks and the problems, propose solutions on the results, determine the priority of the actions - pass the risks to the risk management process, and pass the problems, where required, to problem resolution by the step "Problems" of `references/problems.md` |
 | Outcome | Record the results of the review with the evaluation of its adequacy - acceptance, non-acceptance, or conditional acceptance -, distribute them, and make them available to all the participating and interested parties |
 | Agreed outcome | Have the participants agree on the outcome of the review, on the responsibility for the action items and on the criteria for closing them |
 | Actions | Track the actions on the problems found to closure, and report and record the changes of the work products and processes |

@@ -99,6 +99,11 @@ metadata:
 | Inputs | the work products the process uses, each with the outcomes it serves and its source: the process or the party outside the life cycle it comes from |
 | Outputs | the work products the process produces, each with the outcomes it serves and its receiver: the process or the party outside the life cycle it passes to |
 
+Inputs and Outputs stand in the skill's `references/work-products.md`, under the headings
+`## Inputs` and `## Outputs`, each a table whose first column, headed "Work product", names
+the work product and whose last column, headed "Source" or "Receiver", names where it comes
+from or goes to.
+
 ## Files and references
 
 - `SKILL.md` holds what applies whenever the skill is active. Material that applies only under a

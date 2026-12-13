@@ -16,9 +16,13 @@ function makeCatalog(skills, testBody) {
   const base = fs.mkdtempSync(path.join(os.tmpdir(), 'check-catalog-'));
   const root = path.join(base, 'repo');
   fs.cpSync(path.join(REPO, 'scripts'), path.join(root, 'scripts'), { recursive: true });
-  for (const [dir, frontmatter, body] of skills) {
+  for (const [dir, frontmatter, body, files = {}] of skills) {
     fs.mkdirSync(path.join(root, 'skills', dir), { recursive: true });
     fs.writeFileSync(path.join(root, 'skills', dir, 'SKILL.md'), `---\n${frontmatter.join('\n')}\n---\n\n${body}\n`);
+    for (const [file, text] of Object.entries(files)) {
+      fs.mkdirSync(path.dirname(path.join(root, 'skills', dir, file)), { recursive: true });
+      fs.writeFileSync(path.join(root, 'skills', dir, file), text);
+    }
   }
   fs.mkdirSync(path.join(root, 'test'));
   fs.writeFileSync(path.join(root, 'test', 'catalog.test.js'), `require('node:test')${testBody};\n`);
@@ -41,6 +45,7 @@ describe('over a catalog breaking each check once, with a failing test', () => {
     'refinement-chain': /orphan: sdlc-refines names "nowhere"/,
     'file-references': /top: refers to references\/missing\.md, which does not exist/,
     frontmatter: /^misnamed: \S/m,
+    'work-products': /orphan: carries no references\/work-products\.md/,
   };
   const FAILING_TEST = /a test of the catalog that fails/;
   const FAILED = ['tests', ...Object.keys(BREACHES)].map((name) => new RegExp(`check: ${name} failed`));
@@ -119,14 +124,18 @@ describe('over a catalog breaking each check once, with a failing test', () => {
 });
 
 describe('over a catalog breaking no check, with a passing test', () => {
-  const TOOLS = ['refinement-chain', 'file-references', 'frontmatter'];
+  const TOOLS = ['refinement-chain', 'file-references', 'frontmatter', 'work-products'];
+  const WORK_PRODUCTS = [
+    '## Inputs', '', '| Work product | Outcomes it serves | Source |', '|---|---|---|', '',
+    '## Outputs', '', '| Work product | Outcomes it serves | Receiver |', '|---|---|---|', '',
+  ].join('\n');
   let catalog;
 
   before(() => {
     catalog = makeCatalog(
       [
         ['top', ['name: top', DESCRIPTION, 'metadata:', '  sdlc-level: life-cycle'], 'The root of the catalog.'],
-        ['child', ['name: child', DESCRIPTION, 'metadata:', '  sdlc-refines: top', '  sdlc-level: process'], 'Refines `top`.'],
+        ['child', ['name: child', DESCRIPTION, 'metadata:', '  sdlc-refines: top', '  sdlc-level: process'], 'Refines `top`.', { 'references/work-products.md': WORK_PRODUCTS }],
       ],
       "('a test of the catalog that passes', () => {})",
     );

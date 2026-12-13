@@ -14,7 +14,7 @@ management process.
 | the human resource policy | skills identified, people provided, skills developed | organization management |
 | the human resource management plan in force | skills identified, people provided, skills developed | this process |
 | the resource requests: the project's need for personnel | skills identified, people provided | the project planning process |
-| the qualification, training and number of the operators | people provided, skills developed | the operation process |
+| the qualification and training requirements of the operators, with their number | people provided, skills developed | the operation process |
 | the number and proficiency of the operators | people provided, skills developed | the maintenance process |
 | the knowledge management strategy: the training of contributors and users of knowledge assets | skills developed | the knowledge management process |
 | the human resource needs analysis | skills identified, people provided, skills developed | this process, from the identification of skill needs |
@@ -31,7 +31,7 @@ management process.
 
 | Work product | Outcomes it serves | Receiver |
 |---|---|---|
-| the human resource management plan, the recruitment plan included | skills identified, people provided, skills developed | the project planning process |
+| the human resource management plan, with the recruitment plan | skills identified, people provided, skills developed | the project planning process |
 | the project plan: the staffing and the skill development the project needs | people provided, skills developed | the project planning process |
 | the human resource needs analysis | skills identified, people provided, skills developed | the project planning process |
 | the knowledge repository | skills identified, people provided, skills developed | the knowledge management process, for the skills recorded |

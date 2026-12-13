@@ -24,9 +24,9 @@ organization, not processes.
 | the analysis report | plans defined | the life cycle model management process, for the analysis of processes |
 | the improvement plan | plans defined | the life cycle model management process |
 | the plan | plans defined | this process; the life cycle model management process |
-| the work breakdown structure in force | plans defined, resources requested | this process |
-| the project network diagram in force | plans defined | this process |
-| the schedule in force | plans defined, resources requested | this process |
+| the work breakdown structure | plans defined, resources requested | this process |
+| the project network diagram | plans defined | this process |
+| the schedule | plans defined, resources requested | this process |
 | the process performance data | plans defined, resources requested | the measurement process; the life cycle model management process, for the data of the organization's processes |
 | the risk management plan | plans defined | the risk management process |
 | the risk mitigation plan | plans defined | the risk management process, for the risk responses selected |
@@ -36,19 +36,19 @@ organization, not processes.
 | the personnel evaluation record | roles defined | the human resource management process |
 | the personnel record | roles defined | the human resource management process |
 | the training plan | roles defined | the human resource management process |
-| the infrastructure requirements in force | plans defined, resources requested | the infrastructure management process |
+| the infrastructure requirements | plans defined, resources requested | the infrastructure management process |
 | the infrastructure strategy | plans defined, resources requested | the infrastructure management process |
 | the project plan: the staffing and the skill development the project needs | roles defined, resources requested | the human resource management process |
-| the development environment plan in force | plans defined, resources requested | this process; the infrastructure management process |
-| the logistics support plan in force | plans defined, resources requested | this process; the infrastructure management process |
-| the product release strategy in force | plans defined | this process |
-| the release plan in force | plans defined | this process |
-| the acquisition plan in force | plans defined, resources requested | this process; the acquisition process, for the plan it keeps |
+| the development environment plan | plans defined, resources requested | this process; the infrastructure management process |
+| the logistics support plan | plans defined, resources requested | this process; the infrastructure management process |
+| the product release strategy | plans defined | this process |
+| the release plan | plans defined | this process |
+| the acquisition plan | plans defined, resources requested | this process; the acquisition process, for the plan it keeps |
 | the reuse plan | plans defined | the knowledge management process |
 | the verification strategy | plans defined | the verification process |
 | the verification plan | plans defined | the verification process |
 | the validation test plan | plans defined | the validation process |
-| the project plan in force | plans defined, roles defined, resources requested, plans activated | this process; the project assessment and control process, for replanning; the portfolio management process, for the plan it authorized; the implementation process, for the implementation plans |
+| the project plan | plans defined, roles defined, resources requested, plans activated | this process; the project assessment and control process, for replanning; the portfolio management process, for the plan it authorized; the implementation process, for the implementation plans |
 | the change request | plans defined, plans activated | the project assessment and control process; the acquisition process; the decision management process, for a decision that changes the project plan |
 
 ## Outputs
@@ -65,7 +65,8 @@ organization, not processes.
 | the development environment plan | plans defined, resources requested | the infrastructure management process |
 | the logistics support plan | plans defined, resources requested | the infrastructure management process |
 | the resource requests: the project's need for personnel | roles defined, resources requested | the human resource management process |
-| the communication plan; the plans for quality, risk response and the exchange of information; the handling of changes | plans defined, plans activated | every process that carries out the project's work under its plans; the configuration management process, for the versions of documents and outputs |
+| the communication plan; the plans for quality; the plans for risk response; the plans for the exchange of information | plans defined, plans activated | every process that carries out the project's work under its plans |
+| the handling of changes | plans defined, plans activated | every process that carries out the project's work under its plans; the configuration management process, for the versions of documents and outputs |
 | the project documentation | plans defined | the information management process |
 | the acquisition plan | plans defined, resources requested | the acquisition process; the infrastructure management process; the knowledge management process |
 | the product release strategy | plans defined | the supply process; the maintenance process; the disposal process |
