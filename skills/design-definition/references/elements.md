@@ -12,4 +12,4 @@ Outcomes served: characteristics defined.
 
 | Step | What the agent does |
 |---|---|
-| Mixed technologies | should provide for an element that needs technologies of different kinds, such as software and operator roles |
+| Mixed technologies | You should provide for an element that needs technologies of different kinds, such as software and operator roles |

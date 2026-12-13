@@ -15,5 +15,5 @@ Outcomes served: installed and capable.
 
 | Subject | What the agent does |
 |---|---|
-| Migration | should account in the installation for the migration of the data it requires |
-| Parallel operation | shall support the parallel activities the agreement requires where the release replaces an existing system - a system retired by its disposal included -: the product evaluated in its environment in parallel with the existing systems or processes until it passes the acceptance test |
+| Migration | You should account in the installation for the migration of the data it requires |
+| Parallel operation | Support the parallel activities the agreement requires where the release replaces an existing system - a system retired by its disposal included -: the product evaluated in its environment in parallel with the existing systems or processes until it passes the acceptance test |

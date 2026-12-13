@@ -48,6 +48,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [software-life-cycle] Judged a stage at its decision gate by exit criteria taken from its outputs
 - [software-life-cycle] Covered the enabling systems and the needs of later stages across the stages
 - [software-life-cycle] Let a requested fix of an accepted output proceed without a separate decision
+- [software-life-cycle] Sent the agent to a narrower skill covering the work at hand
 - [plugin] Moved installation to `claude plugin marketplace add ssoft-ai/marketplace`
 - [licence] Relicensed under MIT, which requires keeping the author's copyright notice
 

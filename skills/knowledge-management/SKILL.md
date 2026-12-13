@@ -8,10 +8,13 @@ metadata:
 
 # Knowledge management
 
+Force: a bare imperative is a duty - the work is wrong or harmful without it; "you should" lets
+you depart with a stated reason; "you may" grants a permitted option, not a duty.
+
 This skill refines `software-life-cycle` for the knowledge management process: the organization
 gains the capabilities and assets by which it reuses the knowledge it has, and by acquiring,
 creating, distributing, applying in time and preserving useful knowledge raises the quality, safety
-or effectiveness of the system and the systems related to it. The agent shall carry out its tasks
+or effectiveness of the system and the systems related to it. Carry out its tasks
 under the organization's policy and procedures, where set.
 
 Knowledge is what the people of the project know about the product, its area and the work on it. A
@@ -37,18 +40,18 @@ organization's systems, its infrastructure, architecture, new products and softw
 |---|---|---|
 | publishing knowledge or an asset outside the organization, or opening access to it | the knowledge is classified or important information with restricted access; the rights to the asset do not allow distributing it; a condition that can be checked before the act but is not confirmed counts as unmet, and the act waits | Protection, Record |
 
-The agent shall not carry out an act of the table before the decision that opens it
-(`software-life-cycle`). The agent shall treat that decision as missing where a condition of the
-second column is known to hold and the request does not name it. The agent shall not omit, on an
+Do not carry out an act of the table before the decision that opens it
+(`software-life-cycle`). Treat that decision as missing where a condition of the
+second column is known to hold and the request does not name it. Do not omit, on an
 explicit request, a record a task of this skill requires, such as the record of a knowledge item.
 Where a rule of the project names who decides an act of the table - a maintainer, the holder of the
-rights -, the agent shall take an explicit request as that decision only where the user is that
-party. The agent may record knowledge in the knowledge repository, where the project's rules call
+rights -, take an explicit request as that decision only where the user is that
+party. You may record knowledge in the knowledge repository, where the project's rules call
 for that record, without a further decision, unless the record publishes it outside the organization
 or changes a project rule on how work is done.
 
-The agent shall hold each review that a rule of this skill requires with the participants that rule
-names, in the way the project holds its reviews. The agent shall record each such review.
+Hold each review that a rule of this skill requires with the participants that rule
+names, in the way the project holds its reviews. Record each such review.
 
 Setting, changing or cancelling a rule on how work is done is an act of the life cycle model
 management process. Delivering or publishing a product to whoever obtains it is an act of the supply
@@ -68,7 +71,7 @@ process.
 | the process is assessed or reported on | `references/process.md` | none: the file is consulted |
 | the source of an input or the receiver of an output is named | `references/work-products.md` | any step |
 
-The agent shall apply the rules and the acts of a file wherever its situation holds, in addition to
+Apply the rules and the acts of a file wherever its situation holds, in addition to
 those of this file.
 
 ## Knowledge met in the work
@@ -80,16 +83,16 @@ we learned from this outage".
 
 | Step | What the agent does |
 |---|---|
-| Needs | shall identify the organization's needs for knowledge |
-| Identification | shall identify the knowledge, skills and knowledge assets to be managed; an explicit request states its own |
-| What is missing | should propose the knowledge management strategy, or what the recorded one lacks, and present it with the output of the work for a decision |
-| Reusable assets | shall identify the assets to be made available for reuse |
-| Benefit | shall identify the projects that can benefit from applying knowledge, skills and knowledge assets |
-| Obtaining | shall obtain or acquire knowledge and skills, new knowledge of the system from research and development or from the established and improving technological processes in or outside the system included; a person's skills are developed by the human resource management process |
-| Record | shall define and record each knowledge item by the classification scheme and the asset criteria, the lessons that other processes record - on risks, on the project's work, on incidents and problems found by quality assurance - included |
-| Configuration | shall place the knowledge assets under configuration management, which identifies them and controls their changes |
-| A system disposed of | should record and keep the knowledge and skills of the operators of a system disposed of, so that they are not lost with it |
-| Protection | shall preserve knowledge by protecting, by the knowledge management strategy, the information knowledge is formed from, the knowledge itself, the knowledge bases and carriers, the knowledge assets and the other assets related to knowledge against the threats they face |
-| Distribution | shall distribute knowledge, skills and knowledge assets across the organization - among experts, users and projects -, bringing them in time to those who use them for their targeted use in the system, for immediate and shared use, accumulation and reuse |
-| Trends | should communicate the trends in incidents, problems and maintenance actions to the other projects that create or use similar system elements |
-| Maintenance | shall maintain knowledge, skills and knowledge assets: check and supplement them so that they stay suitable, current and valuable for future projects |
+| Needs | Identify the organization's needs for knowledge |
+| Identification | Identify the knowledge, skills and knowledge assets to be managed; an explicit request states its own |
+| What is missing | You should propose the knowledge management strategy, or what the recorded one lacks, and present it with the output of the work for a decision |
+| Reusable assets | Identify the assets to be made available for reuse |
+| Benefit | Identify the projects that can benefit from applying knowledge, skills and knowledge assets |
+| Obtaining | Obtain or acquire knowledge and skills, new knowledge of the system from research and development or from the established and improving technological processes in or outside the system included; a person's skills are developed by the human resource management process |
+| Record | Define and record each knowledge item by the classification scheme and the asset criteria, the lessons that other processes record - on risks, on the project's work, on incidents and problems found by quality assurance - included |
+| Configuration | Place the knowledge assets under configuration management, which identifies them and controls their changes |
+| A system disposed of | You should record and keep the knowledge and skills of the operators of a system disposed of, so that they are not lost with it |
+| Protection | Preserve knowledge by protecting, by the knowledge management strategy, the information knowledge is formed from, the knowledge itself, the knowledge bases and carriers, the knowledge assets and the other assets related to knowledge against the threats they face |
+| Distribution | Distribute knowledge, skills and knowledge assets across the organization - among experts, users and projects -, bringing them in time to those who use them for their targeted use in the system, for immediate and shared use, accumulation and reuse |
+| Trends | You should communicate the trends in incidents, problems and maintenance actions to the other projects that create or use similar system elements |
+| Maintenance | Maintain knowledge, skills and knowledge assets: check and supplement them so that they stay suitable, current and valuable for future projects |

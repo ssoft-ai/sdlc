@@ -7,7 +7,7 @@ defines one, under an agreement the parties negotiate.
 
 Outcomes served: response given, agreement established.
 
-When the agent prepares the response to a request or establishes the agreement, it should propose
+When you prepare the response to a request or establish the agreement, you should propose
 that the project and the acquirer negotiate and agree:
 
 - a proof of concept, to start the development of the AI system before it is deployed;

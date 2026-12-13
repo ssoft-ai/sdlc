@@ -8,9 +8,12 @@ metadata:
 
 # Requirements definition
 
+Force: a bare imperative is a duty - the work is wrong or harmful without it; "you should" lets
+you depart with a stated reason; "you may" grants a permitted option, not a duty.
+
 This skill refines `software-life-cycle` for the system/software requirements definition process:
 from the stakeholders' view of a capability to measurable requirements for the system and its
-software elements. The agent shall carry out its tasks under the organization's policy and
+software elements. Carry out its tasks under the organization's policy and
 procedures, where set.
 
 | Term | For a requirement of a feature |
@@ -22,8 +25,7 @@ procedures, where set.
 
 An explicit request that names a requirement or a change to it first states a stakeholder need,
 which the stakeholder needs and requirements definition process records with the user as its source
-and transforms into the stakeholder requirement the new or changed requirement traces to. The agent
-shall take such a request as the explicit request for approving the new requirement or the change it
+and transforms into the stakeholder requirement the new or changed requirement traces to. Take such a request as the explicit request for approving the new requirement or the change it
 names and for entering it into the baseline.
 
 ## Acts that bind the project
@@ -32,12 +34,12 @@ names and for entering it into the baseline.
 |---|---|---|
 | baselining requirements, their agreement included, and approving or rejecting a change or a new requirement | the requirement contradicts an accepted stakeholder requirement, a system requirement, a constraint or the accepted architecture; is not traceable to any stakeholder requirement; is unrealizable or unverifiable | Change, Change record, Evaluation, Feedback, Agreement, Not on their behalf, Baseline, Communication, Traceability, Key information items; Joint evaluation, Evaluation, Reviews and Software traceability of `references/software-elements.md`, for software requirements |
 
-The agent shall not carry out an act of the table before the decision that opens it
-(`software-life-cycle`). The agent shall treat that decision as missing where a condition of the
-second column is known to hold and the request does not name it. The agent shall not omit, on an
+Do not carry out an act of the table before the decision that opens it
+(`software-life-cycle`). Treat that decision as missing where a condition of the
+second column is known to hold and the request does not name it. Do not omit, on an
 explicit request, a record a task of this skill requires, such as the change record. Where the
 agreement or a rule of the project names who accepts requirements or approves a change - the
-acquirer, a change board, a product owner -, the agent shall take an explicit request as that
+acquirer, a change board, a product owner -, take an explicit request as that
 decision only where the user is that party.
 
 ## Where the other situations stand
@@ -57,7 +59,7 @@ decision only where the user is that party.
 | the process is assessed or reported on | `references/process.md` | none: the file is consulted |
 | the source of an input or the receiver of an output is named | `references/work-products.md` | any step |
 
-The agent shall apply the rules and the acts of a file wherever its situation holds, in addition to
+Apply the rules and the acts of a file wherever its situation holds, in addition to
 those of this file.
 
 ## A requirement of a feature
@@ -70,32 +72,32 @@ The common situation is a requirement of a feature written or changed with its a
 
 | Step | What the agent does |
 |---|---|
-| Enabling systems | shall identify the enabling systems and services the definition needs, tools for requirements included, and plan their acquisition and use, with the requirements for them and the interactions with them |
-| Access | shall obtain or acquire access to the enabling systems and services |
-| Function | shall define from the stakeholder requirements each function the system is to perform - for a requirement, those it concerns |
-| How well | should define for each function how well the system with its operators performs it, the conditions under which it can perform it, performs it nominally and stops, and the enabling functions it needs |
-| Basis | shall record the functions and capabilities in the system requirements basis |
-| Constraints | shall define the necessary implementation constraints, those following from existing agreements and from management and technical capabilities included |
-| Content of the constraints | should include in the constraints the implementation decisions that the architecture definition process allocates at a higher level, those that stakeholder requirements introduce, and those that constrain the solution, such as an accepted platform, a language or a mandatory component |
-| Source of a constraint | should name for each constraint its source: the process, the requirement or the decision that introduced it |
-| Requirement | shall define the requirements with their rationale, consistent with the scenarios, interactions, constraints and critical characteristics of quality, safety and effectiveness of the system over its life cycle, and record them in the specification, a new or changed requirement once Its decision has approved it |
-| No implementation | shall keep a requirement from dictating a specific implementation, as far as the constraints allow |
-| Acceptance criteria | shall define from the requirements the acceptance criteria for testing the software product, whose tests are to show the requirements met |
-| Analysis | shall analyse the complete set: prioritize, check correctness, completeness, consistency, feasibility and testability, and identify the system elements needed |
-| Evaluation | shall evaluate the requirements for traceability to and consistency with the acquisition needs, the stakeholder requirements baseline included, testability, feasibility of architectural design, operation and maintenance, and record the results |
-| Characteristics | should check each requirement and the set as necessary, implementation-independent, unambiguous, consistent, complete, singular, feasible, traceable, verifiable, affordable and bounded, and identify the deficiencies, conflicts and bottlenecks of the set |
-| Verification and validation | should apply verification and validation in the analysis |
-| Change | shall evaluate the impact of the change or new requirement on cost, dates, risks and technical consequences |
-| Change rationale | should give a change request for a requirement the rationale that shows its acceptability and its conformance to the stakeholder requirements |
-| Its decision | shall have the change or the new requirement approved or rejected before it enters the specification |
-| Change record | shall record the change or the new requirement with its evaluation and decision |
-| Feedback | shall feed back the analysed requirements to the stakeholders concerned for examination, to confirm that their needs, requirements and expectations are interpreted and expressed correctly in the system requirements |
-| Its purpose | should confirm by it that they are a necessary and sufficient response to the stakeholder requirements and a necessary and sufficient input to architecture and design |
-| Agreement | shall obtain the detailed agreement of the stakeholders concerned that their needs and requirements are reflected correctly in the system requirements |
-| Its content | should confirm in it that they are feasible for their builders, and that resolving conflicts has not distorted or compromised the stakeholders' intentions |
-| Not on their behalf | shall not declare agreement on a stakeholder's behalf |
-| Baseline | shall accept and baseline the requirements that passed evaluation and review |
-| Communication | shall communicate the baselined requirements to all parties involved |
-| Communication record | shall record each feedback and communication with the answers, with the requirement, in the place the project keeps it |
-| Traceability | shall keep the system requirements consistent with and traced to the stakeholder requirements baseline |
-| Key information items | shall keep the key information items of the process - the requirements, their rationale, the evaluations, the traceability - and modify them in time when what they rest on changes |
+| Enabling systems | Identify the enabling systems and services the definition needs, tools for requirements included, and plan their acquisition and use, with the requirements for them and the interactions with them |
+| Access | Obtain or acquire access to the enabling systems and services |
+| Function | Define from the stakeholder requirements each function the system is to perform - for a requirement, those it concerns |
+| How well | You should define for each function how well the system with its operators performs it, the conditions under which it can perform it, performs it nominally and stops, and the enabling functions it needs |
+| Basis | Record the functions and capabilities in the system requirements basis |
+| Constraints | Define the necessary implementation constraints, those following from existing agreements and from management and technical capabilities included |
+| Content of the constraints | You should include in the constraints the implementation decisions that the architecture definition process allocates at a higher level, those that stakeholder requirements introduce, and those that constrain the solution, such as an accepted platform, a language or a mandatory component |
+| Source of a constraint | You should name for each constraint its source: the process, the requirement or the decision that introduced it |
+| Requirement | Define the requirements with their rationale, consistent with the scenarios, interactions, constraints and critical characteristics of quality, safety and effectiveness of the system over its life cycle, and record them in the specification, a new or changed requirement once Its decision has approved it |
+| No implementation | Keep a requirement from dictating a specific implementation, as far as the constraints allow |
+| Acceptance criteria | Define from the requirements the acceptance criteria for testing the software product, whose tests are to show the requirements met |
+| Analysis | Analyse the complete set: prioritize, check correctness, completeness, consistency, feasibility and testability, and identify the system elements needed |
+| Evaluation | Evaluate the requirements for traceability to and consistency with the acquisition needs, the stakeholder requirements baseline included, testability, feasibility of architectural design, operation and maintenance, and record the results |
+| Characteristics | You should check each requirement and the set as necessary, implementation-independent, unambiguous, consistent, complete, singular, feasible, traceable, verifiable, affordable and bounded, and identify the deficiencies, conflicts and bottlenecks of the set |
+| Verification and validation | You should apply verification and validation in the analysis |
+| Change | Evaluate the impact of the change or new requirement on cost, dates, risks and technical consequences |
+| Change rationale | You should give a change request for a requirement the rationale that shows its acceptability and its conformance to the stakeholder requirements |
+| Its decision | Have the change or the new requirement approved or rejected before it enters the specification |
+| Change record | Record the change or the new requirement with its evaluation and decision |
+| Feedback | Feed back the analysed requirements to the stakeholders concerned for examination, to confirm that their needs, requirements and expectations are interpreted and expressed correctly in the system requirements |
+| Its purpose | You should confirm by it that they are a necessary and sufficient response to the stakeholder requirements and a necessary and sufficient input to architecture and design |
+| Agreement | Obtain the detailed agreement of the stakeholders concerned that their needs and requirements are reflected correctly in the system requirements |
+| Its content | You should confirm in it that they are feasible for their builders, and that resolving conflicts has not distorted or compromised the stakeholders' intentions |
+| Not on their behalf | Do not declare agreement on a stakeholder's behalf |
+| Baseline | Accept and baseline the requirements that passed evaluation and review |
+| Communication | Communicate the baselined requirements to all parties involved |
+| Communication record | Record each feedback and communication with the answers, with the requirement, in the place the project keeps it |
+| Traceability | Keep the system requirements consistent with and traced to the stakeholder requirements baseline |
+| Key information items | Keep the key information items of the process - the requirements, their rationale, the evaluations, the traceability - and modify them in time when what they rest on changes |

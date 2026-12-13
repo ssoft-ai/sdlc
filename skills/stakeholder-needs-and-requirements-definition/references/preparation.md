@@ -13,7 +13,7 @@ enabling systems available.
 
 | Subject | What the agent does |
 |---|---|
-| Strategy | shall define the stakeholder needs and requirements definition strategy |
-| Its content | shall name in the strategy how the common set of agreed, acceptable requirements is established |
-| What is missing | should propose the stakeholder needs and requirements definition strategy, or what the recorded one lacks, and present it with the output of the work for a decision |
-| Enabling system fitness | should have the validation process confirm objectively that each enabling system achieves its intended use |
+| Strategy | Define the stakeholder needs and requirements definition strategy |
+| Its content | Name in the strategy how the common set of agreed, acceptable requirements is established |
+| What is missing | You should propose the stakeholder needs and requirements definition strategy, or what the recorded one lacks, and present it with the output of the work for a decision |
+| Enabling system fitness | You should have the validation process confirm objectively that each enabling system achieves its intended use |

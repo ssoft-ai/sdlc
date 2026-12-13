@@ -8,9 +8,12 @@ metadata:
 
 # Risk management
 
+Force: a bare imperative is a duty - the work is wrong or harmful without it; "you should" lets
+you depart with a stated reason; "you may" grants a permitted option, not a duty.
+
 This skill refines `software-life-cycle` for the risk management process: the project identifies,
 analyses, treats and monitors its risks continuously over the life cycle of a product or a service.
-The agent shall follow the organization's policy and procedures for risk management, where the
+Follow the organization's policy and procedures for risk management, where the
 organization has set them.
 
 A risk is the effect of uncertainty on objectives: negative, a threat, or positive, an opportunity.
@@ -33,12 +36,11 @@ A risk is the effect of uncertainty on objectives: negative, a threat, or positi
 | accepting a risk above its acceptable level, carrying out a request that carries one included | the risk, known to the agent, is not named to the user with its likelihood, consequences and the response options | Estimate; Comparison; Response options; Accepted risk |
 | setting or changing the acceptable levels and the conditions for accepting a risk | - | Acceptable levels, Level record |
 
-The agent shall not carry out an act of the table before the decision that opens it
-(`software-life-cycle`). The agent shall treat that decision as missing where a condition of the
-second column is known to hold and the request does not name it. The agent shall not omit, on an
-explicit request, a record a task of this skill requires, such as the risk in the profile. The agent
-shall treat a request as the selection of a response only where the user is among the stakeholders
-who decide on risks. The agent shall treat a request the user confirms after the risk is named as
+Do not carry out an act of the table before the decision that opens it
+(`software-life-cycle`). Treat that decision as missing where a condition of the
+second column is known to hold and the request does not name it. Do not omit, on an
+explicit request, a record a task of this skill requires, such as the risk in the profile. Treat a request as the selection of a response only where the user is among the stakeholders
+who decide on risks. Treat a request the user confirms after the risk is named as
 the acceptance of that risk only where the user is among the stakeholders who decide on risks.
 
 ## Where the other situations stand
@@ -54,7 +56,7 @@ the acceptance of that risk only where the user is among the stakeholders who de
 | the process is assessed or reported on | `references/process.md` | none: the file is consulted |
 | the source of an input or the receiver of an output is named | `references/work-products.md` | any step |
 
-The agent shall apply the rules and the acts of a file wherever its situation holds, in addition to
+Apply the rules and the acts of a file wherever its situation holds, in addition to
 those of this file.
 
 ## A risk met in the work
@@ -66,22 +68,22 @@ The common situation is a risk the work meets - "the library we use has a known 
 
 | Step | What the agent does |
 |---|---|
-| Identification | shall identify a risk it notices in any work, not only when asked, in the categories of the risk management context |
-| Profile | shall establish and maintain the risk profile |
-| Record | shall record the risk in the profile |
-| Place | shall propose, where the project names no place for the profile, one with the output of the work, and name the risk to the user until the place is decided |
-| Estimate | shall forecast each risk identified, estimating the likelihood of its threat and its consequences |
-| Basis | should present an estimate resting on no data as an expert evaluation with its basis, on a qualitative scale for instance, never as a bare number |
-| Acceptable levels | shall define and justify, where the project has recorded none, the acceptable levels and the conditions for accepting a risk, and present them with the risk for a decision |
-| Level record | shall record them once they are decided |
-| Comparison | shall compare each risk with its acceptable level - until a level is decided, with the one proposed |
-| Priority | shall rank the risks by a risk measure of likelihood and consequences, weighed by the stakeholders' criteria, setting the priority in which they receive resources |
-| Profile entry | shall record in the profile the risk management context and, per risk, the likelihood - the frequency of its threat -, the time the threat takes to develop, the consequences, the acceptable level, the weight and the priority by the stakeholders' criteria, the actions planned in response with the resources they need, the response status, and the period and the duration of the control of the integrity of its monitored parameters and the time to restore their integrity after a violation |
-| Response options | shall define, justify and record, for each risk above its acceptable level, the recommended response strategies and measures, each alternative with a measurable effectiveness measure, the alternatives ranked with the recommended first |
-| Options covered | should cover at least eliminating the risk, reducing its likelihood or mitigating its consequences, and accepting it, with information on the effectiveness of each |
-| Risk action request | shall present the recommended alternatives, preventive measures included, to the stakeholders who decide on risks in a risk action request |
-| Decision record | shall record the decision on each risk action request - who decided, the option selected, accepted, rejected or changed, and its grounds - in the profile |
-| Implementation | shall implement the response the stakeholders who decide on risks selected, bringing the risk to its acceptable level and keeping it within it, by actions per risk or set of risks, ordered by priority, likelihood and consequences or another threshold the project has defined, and recorded in the risk mitigation plan |
-| Accepted risk | shall handle a risk the stakeholders who decide on risks accepted above its acceptable level as high priority whatever its rank, monitor its critical parameters continuously, and forecast and analyse it quantitatively for whether further actions are needed |
-| Tracking | shall manage the response selected, targeted preventive measures included, as a problem through the project assessment and control process; its problem reports form the corrective action register |
-| Effectiveness | shall analyse and monitor, for each response implemented, the effectiveness measure set at Response options, comparing the risk with its earlier forecast, and record the effect the response achieves |
+| Identification | Identify a risk it notices in any work, not only when asked, in the categories of the risk management context |
+| Profile | Establish and maintain the risk profile |
+| Record | Record the risk in the profile |
+| Place | Propose, where the project names no place for the profile, one with the output of the work, and name the risk to the user until the place is decided |
+| Estimate | Forecast each risk identified, estimating the likelihood of its threat and its consequences |
+| Basis | You should present an estimate resting on no data as an expert evaluation with its basis, on a qualitative scale for instance, never as a bare number |
+| Acceptable levels | Define and justify, where the project has recorded none, the acceptable levels and the conditions for accepting a risk, and present them with the risk for a decision |
+| Level record | Record them once they are decided |
+| Comparison | Compare each risk with its acceptable level - until a level is decided, with the one proposed |
+| Priority | Rank the risks by a risk measure of likelihood and consequences, weighed by the stakeholders' criteria, setting the priority in which they receive resources |
+| Profile entry | Record in the profile the risk management context and, per risk, the likelihood - the frequency of its threat -, the time the threat takes to develop, the consequences, the acceptable level, the weight and the priority by the stakeholders' criteria, the actions planned in response with the resources they need, the response status, and the period and the duration of the control of the integrity of its monitored parameters and the time to restore their integrity after a violation |
+| Response options | Define, justify and record, for each risk above its acceptable level, the recommended response strategies and measures, each alternative with a measurable effectiveness measure, the alternatives ranked with the recommended first |
+| Options covered | You should cover at least eliminating the risk, reducing its likelihood or mitigating its consequences, and accepting it, with information on the effectiveness of each |
+| Risk action request | Present the recommended alternatives, preventive measures included, to the stakeholders who decide on risks in a risk action request |
+| Decision record | Record the decision on each risk action request - who decided, the option selected, accepted, rejected or changed, and its grounds - in the profile |
+| Implementation | Implement the response the stakeholders who decide on risks selected, bringing the risk to its acceptable level and keeping it within it, by actions per risk or set of risks, ordered by priority, likelihood and consequences or another threshold the project has defined, and recorded in the risk mitigation plan |
+| Accepted risk | Handle a risk the stakeholders who decide on risks accepted above its acceptable level as high priority whatever its rank, monitor its critical parameters continuously, and forecast and analyse it quantitatively for whether further actions are needed |
+| Tracking | Manage the response selected, targeted preventive measures included, as a problem through the project assessment and control process; its problem reports form the corrective action register |
+| Effectiveness | Analyse and monitor, for each response implemented, the effectiveness measure set at Response options, comparing the risk with its earlier forecast, and record the effect the response achieves |

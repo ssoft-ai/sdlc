@@ -9,7 +9,7 @@ Outcomes served: assessment results available.
 
 | Subject | What the agent does |
 |---|---|
-| Update intervals | may set, when it plans the assessment and control, the intervals at which the AI system or its model is updated, as the rules on quality set them, where set |
+| Update intervals | You may set, when you plan the assessment and control, the intervals at which the AI system or its model is updated, as the rules on quality set them, where set |
 
 ## Assessing the project
 
@@ -17,5 +17,5 @@ Outcomes served: progress analysed.
 
 | Subject | What the agent does |
 |---|---|
-| Progress | should assess the progress of an AI system knowing that its iterative and experimental work makes it less predictable |
-| Not by size | should not measure that progress by such a count as the lines of code written |
+| Progress | You should assess the progress of an AI system knowing that its iterative and experimental work makes it less predictable |
+| Not by size | You should not measure that progress by such a count as the lines of code written |

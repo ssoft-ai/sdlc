@@ -8,12 +8,14 @@ metadata:
 
 # Life cycle model management
 
+Force: a bare imperative is a duty - the work is wrong or harmful without it; "you should" lets
+you depart with a stated reason; "you may" grants a permitted option, not a duty.
+
 This skill refines `software-life-cycle` for the life cycle model management process: the
 organization's policy, life cycle processes, life cycle models and procedures are defined,
 maintained and improved. This process establishes the life cycle models the organization sets for
 its projects - the one `software-life-cycle` has the agent propose where the project describes
-none - and the processes from which project planning selects the project's own. The agent shall
-carry out its tasks under the organization's policy and procedures, where set.
+none - and the processes from which project planning selects the project's own. Carry out its tasks under the organization's policy and procedures, where set.
 
 The organization is whoever sets the project's rules: the owner, the maintainers; in a
 single-owner project, the project itself. The policy, the processes, the life cycle model and the
@@ -42,11 +44,10 @@ adopts from outside, in an agreement or for its own use.
 | establishing, changing or cancelling a role or an authority the organization sets for its projects | - | Change to Wider use |
 | introducing an improvement - putting into effect a change of a rule that an act above establishes | - | Change to Wider use |
 
-The agent shall not carry out an act of the table before the decision that opens it
-(`software-life-cycle`). The agent shall apply the rule in force until that decision. The agent
-shall not omit, on an explicit request, a record a task of this skill requires, such as the
+Do not carry out an act of the table before the decision that opens it
+(`software-life-cycle`). Apply the rule in force until that decision. Do not omit, on an explicit request, a record a task of this skill requires, such as the
 evaluation under "Wider use". Where a rule of the project names who decides a change to its rules -
-the maintainers, a steering group -, the agent shall take an explicit request as that decision only
+the maintainers, a steering group -, take an explicit request as that decision only
 where the user is that party.
 
 A rule recorded for all the work of the project - a contributor guide, instructions to the agent, a
@@ -70,11 +71,10 @@ directly is the act of `references/tailoring.md`.
 | the life cycle model management process itself is assessed or reported on | `references/process.md` | none: the file is consulted |
 | the source of an input or the receiver of an output is named | `references/work-products.md` | any step |
 
-The agent shall apply the rules and the acts of a file wherever its situation holds, in addition
+Apply the rules and the acts of a file wherever its situation holds, in addition
 to those of this file. Where the rule being changed is of the kind a row of
 `references/establishing.md` establishes - the policy and procedures for managing the rules, a
-standard process, a role, a business criterion, a life cycle model, the tailoring guideline -, the
-agent shall apply that row to the change.
+standard process, a role, a business criterion, a life cycle model, the tailoring guideline -, apply that row to the change.
 
 ## Changing a project rule
 
@@ -85,16 +85,16 @@ The common situation is a project rule added, changed or cancelled -
 
 | Step | What the agent does |
 |---|---|
-| Opportunity | shall identify an improvement opportunity, with a justified reason for the change, from the assessment results and from matters arising inside or outside the organization, such as assessment and audit results, customer satisfaction, organizational effectiveness measures, costs, quality, the lessons a completed project passes on; an explicit request states its own |
-| Rule that failed | shall name, where a project rule did not work in practice, that rule - it contradicts another rule or a decision, does not fit the case, or caused rework - as an improvement opportunity with the rule, the case and the consequence, and propose a correction |
-| Goals | shall analyse the current state of the processes where an incentive for improvement or a process risk has arisen, such as an assessment finding, and establish improvement goals aligned with the business needs, for the organization's effectiveness and efficiency; an explicit request states its own |
-| Priority | shall prioritize the improvement goals and opportunities with a justification |
-| Change | shall define and plan the process changes |
-| Consistency | shall check the new wording against the other rules of the project and the decisions taken, and name each contradiction found for a decision |
-| Resources | shall obtain, before improvement actions, a commitment of resources for them from whoever controls the resources |
-| Implementation | shall implement an improvement adopted by a decision and communicate it to those it concerns |
-| Documentation | should update the process documentation held apart from the rule to reflect the improvement |
-| Availability | shall support the use of the standard processes by the purpose of each: a rule put into effect is available to those who apply it |
-| Effect | shall monitor, measure and confirm the effects of the change against the improvement goals, recording the measures used as the process measures |
-| Lessons | shall generalize the lessons learned and the positive experience from improvements and from the projects that pass their lessons on, and communicate them, and the effects once confirmed, to the parts of the organization and the stakeholders they concern |
-| Wider use | shall evaluate whether the solution of an improvement can be applied in other processes and parts of the organization, and record the evaluation |
+| Opportunity | Identify an improvement opportunity, with a justified reason for the change, from the assessment results and from matters arising inside or outside the organization, such as assessment and audit results, customer satisfaction, organizational effectiveness measures, costs, quality, the lessons a completed project passes on; an explicit request states its own |
+| Rule that failed | Name, where a project rule did not work in practice, that rule - it contradicts another rule or a decision, does not fit the case, or caused rework - as an improvement opportunity with the rule, the case and the consequence, and propose a correction |
+| Goals | Analyse the current state of the processes where an incentive for improvement or a process risk has arisen, such as an assessment finding, and establish improvement goals aligned with the business needs, for the organization's effectiveness and efficiency; an explicit request states its own |
+| Priority | Prioritize the improvement goals and opportunities with a justification |
+| Change | Define and plan the process changes |
+| Consistency | Check the new wording against the other rules of the project and the decisions taken, and name each contradiction found for a decision |
+| Resources | Obtain, before improvement actions, a commitment of resources for them from whoever controls the resources |
+| Implementation | Implement an improvement adopted by a decision and communicate it to those it concerns |
+| Documentation | You should update the process documentation held apart from the rule to reflect the improvement |
+| Availability | Support the use of the standard processes by the purpose of each: a rule put into effect is available to those who apply it |
+| Effect | Monitor, measure and confirm the effects of the change against the improvement goals, recording the measures used as the process measures |
+| Lessons | Generalize the lessons learned and the positive experience from improvements and from the projects that pass their lessons on, and communicate them, and the effects once confirmed, to the parts of the organization and the stakeholders they concern |
+| Wider use | Evaluate whether the solution of an improvement can be applied in other processes and parts of the organization, and record the evaluation |

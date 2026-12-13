@@ -6,10 +6,10 @@ Outcomes served: system described, requirements defined.
 
 | Subject | What the agent does |
 |---|---|
-| Software requirements | shall establish, prioritize and record in the software requirements specification, for each software element or configuration item, its functional and non-functional requirements and its interfaces, the specifications of quality characteristics included, and define the derived requirements |
-| Quality model | should specify the quality characteristics of the software under a quality model |
+| Software requirements | Establish, prioritize and record in the software requirements specification, for each software element or configuration item, its functional and non-functional requirements and its interfaces, the specifications of quality characteristics included, and define the derived requirements |
+| Quality model | You should specify the quality characteristics of the software under a quality model |
 
-The requirements for a software element shall cover the content of the table below.
+Make the requirements for a software element cover the content of the table below.
 
 | Subject | Content |
 |---|---|
@@ -31,9 +31,9 @@ Outcomes served: requirements analysed.
 
 | Subject | What the agent does |
 |---|---|
-| Analysis | shall analyse the software requirements for correctness, completeness, consistency, feasibility and testability |
-| Evaluation | shall evaluate the software requirements against their traceability to the system requirements and the system design, their external consistency with the system requirements, their internal consistency, their testability, the feasibility of the software design and the feasibility of operation and maintenance, and record the results |
-| Reviews | shall have the software requirements pass the technical review, which the verification process conducts, and the management review, which the project assessment and control process conducts |
+| Analysis | Analyse the software requirements for correctness, completeness, consistency, feasibility and testability |
+| Evaluation | Evaluate the software requirements against their traceability to the system requirements and the system design, their external consistency with the system requirements, their internal consistency, their testability, the feasibility of the software design and the feasibility of operation and maintenance, and record the results |
+| Reviews | Have the software requirements pass the technical review, which the verification process conducts, and the management review, which the project assessment and control process conducts |
 
 ## Managing system requirements
 
@@ -41,5 +41,5 @@ Outcomes served: requirements analysed, traceability established.
 
 | Subject | What the agent does |
 |---|---|
-| Joint evaluation | shall evaluate the impact of a change to the software requirements jointly with the user or the acquirer |
-| Software traceability | shall trace the software requirements to the system requirements |
+| Joint evaluation | Evaluate the impact of a change to the software requirements jointly with the user or the acquirer |
+| Software traceability | Trace the software requirements to the system requirements |

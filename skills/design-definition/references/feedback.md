@@ -16,7 +16,7 @@ Outcomes served: characteristics defined.
 
 | Step | What the agent does |
 |---|---|
-| Unachievable | shall name a characteristic that cannot be achieved without reworking the accepted architecture or an accepted requirement as a defect of an accepted output, with the outputs it affects, and pass a change request to the process that owns that output - the architecture definition or the system/software requirements definition process -, which decides it |
+| Unachievable | Name a characteristic that cannot be achieved without reworking the accepted architecture or an accepted requirement as a defect of an accepted output, with the outputs it affects, and pass a change request to the process that owns that output - the architecture definition or the system/software requirements definition process -, which decides it |
 
 ## Managing the design
 
@@ -24,4 +24,4 @@ Outcomes served: traceability established.
 
 | Step | What the agent does |
 |---|---|
-| Changing elements | should give the architecture definition process, through the traceability of the detailed design characteristics to the architectural entities, the feedback on changing elements for architectural characteristics - modularity, usability, interoperability, protection - that meet the expectations of the architecture for the stakeholders' concerns |
+| Changing elements | You should give the architecture definition process, through the traceability of the detailed design characteristics to the architectural entities, the feedback on changing elements for architectural characteristics - modularity, usability, interoperability, protection - that meet the expectations of the architecture for the stakeholders' concerns |
