@@ -2,7 +2,7 @@
 
 | Name | Statement | Observable as |
 |---|---|---|
-| purpose | data and information on the system and its elements are provided in enough detail to enable an implementation consistent with the architectural entities as the models and views of the system architecture define them; for software, a design is provided that can be implemented, verified against the requirements and the software architecture, and detailed for coding and testing | - |
+| purpose | in creating, modernizing, developing and operating the system, for its safety and effectiveness, data and information on the system, its elements and their interactions with each other and with the external environment are provided in enough detail to enable an implementation and an integration that meet the requirements and are consistent with the architectural entities as the models and views of the system architecture define them; for software, a design is provided that can be implemented, verified against the requirements and the software architecture, and detailed for coding and testing | - |
 | characteristics defined | the design characteristics of each system element are defined | the design characteristics of each element recorded with their representation and limits, and the technologies each element needs |
 | requirements allocated | the system requirements are allocated to the system elements | the allocation of every requirement to the elements recorded, down to the software units |
 | enablers selected | the necessary design enablers are selected or defined | the models, algorithms, patterns and other enablers the characteristics rest on recorded |
