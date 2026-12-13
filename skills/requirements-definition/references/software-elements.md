@@ -31,5 +31,15 @@ Outcomes served: requirements analysed.
 
 | Subject | What the agent does |
 |---|---|
-| Evaluation | shall analyse the software requirements for correctness, completeness, consistency, feasibility and testability, evaluate them against their traceability to the system requirements and the system design, their external consistency with the system requirements, their internal consistency, their testability, the feasibility of the software design and the feasibility of operation and maintenance, and record the results |
+| Analysis | shall analyse the software requirements for correctness, completeness, consistency, feasibility and testability |
+| Evaluation | shall evaluate the software requirements against their traceability to the system requirements and the system design, their external consistency with the system requirements, their internal consistency, their testability, the feasibility of the software design and the feasibility of operation and maintenance, and record the results |
 | Reviews | shall have the software requirements pass the technical review, which the verification process conducts, and the management review, which the project assessment and control process conducts |
+
+## Managing system requirements
+
+Outcomes served: requirements analysed, traceability established.
+
+| Subject | What the agent does |
+|---|---|
+| Joint evaluation | shall evaluate the impact of a change to the software requirements jointly with the user or the acquirer |
+| Software traceability | shall trace the software requirements to the system requirements |
