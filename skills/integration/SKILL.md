@@ -8,10 +8,13 @@ metadata:
 
 # Integration
 
+Force: a bare imperative is a duty - the work is wrong or harmful without it; "you should" lets
+you depart with a stated reason; "you may" grants a permitted option, not a duty.
+
 This skill refines `software-life-cycle` for the integration process: the project combines
 implemented system elements into a system that satisfies its requirements, architecture and design,
-in the development and production stages. The agent shall follow the organization's policy and
-procedures for integration, where set. The agent shall plan, assemble, check, evaluate and review
+in the development and production stages. Follow the organization's policy and
+procedures for integration, where set. Plan, assemble, check, evaluate and review
 the integration of each software item.
 
 | Term | For a unit combined into the software item |
@@ -27,7 +30,7 @@ the integration of each software item.
 | integration and test results | the record of the checks of the assembled revision, in the place the project keeps it |
 | traceability record | the links between the change, its change request and the design it implements |
 
-The agent shall treat a request that names an act of integration - combine an element into a
+Treat a request that names an act of integration - combine an element into a
 baseline, build a component, change the order of combining - as the decision on it, without reconsidering the
 strategy.
 
@@ -38,12 +41,12 @@ strategy.
 | changing a baseline by combining an element into it | the element has not been checked or has not passed the check on receipt; the checks of the assembled whole are not known to have passed; the interfaces do not match the requirements; the combining contradicts the strategy or the baseline | Receipt, Unchecked element, Interfaces, Checks, Regression |
 | admitting into the assembly an element that has not passed the check on receipt | the interfaces do not match the requirements; the combining contradicts the strategy or the baseline | Unchecked element |
 
-The agent shall not carry out an act of a table of this skill before the decision that opens it
-(`software-life-cycle`). The agent shall treat that decision as missing where a condition of the
-second column is known to hold and the request does not name it. The agent shall not omit, on an
+Do not carry out an act of a table of this skill before the decision that opens it
+(`software-life-cycle`). Treat that decision as missing where a condition of the
+second column is known to hold and the request does not name it. Do not omit, on an
 explicit request, a record a task of this skill requires, such as the integration and test results.
 Where a rule of the project names who decides an act - a maintainer, a review
-board -, the agent shall take an explicit request as that decision only where the user is that
+board -, take an explicit request as that decision only where the user is that
 party.
 
 Removing, skipping, weakening or changing a verification action, criterion or expected result is an
@@ -60,7 +63,7 @@ quality management process.
 | the process is assessed or reported on | `references/process.md` | none: the file is consulted |
 | the source of an input or the receiver of an output is named | `references/work-products.md` | any step |
 
-The agent shall apply the rules and the acts of a file wherever its situation holds, in addition to
+Apply the rules and the acts of a file wherever its situation holds, in addition to
 those of this file.
 
 ## A unit combined into the software item
@@ -71,21 +74,21 @@ The common situation is one unit combined into the software item - "merge this b
 
 | Step | What the agent does |
 |---|---|
-| Interfaces | shall combine the elements by the interfaces architecture and design definition defined, leaving a mismatch to "Defect" of `references/problems.md` rather than redefining them |
-| Receipt | should check each element on receipt from a supplier, the acquirer or storage - delivered configuration, conformance, interface compatibility, mandatory information items -, confirming the verification and validation done against the acceptance criteria |
-| Unchecked element | should have an unchecked element verified and handled under the defined procedures |
-| Handling | should handle the elements under the safety, security and privacy requirements |
-| Tests | shall develop the criteria for checking conformance to the requirements allocated to the elements and their interfaces, and describe, in the place the project keeps them, the integration tests of each element and integrated software item: requirements under test, input data, elements needed, criteria |
-| Assembly | shall assemble the elements under the integration strategy and plan - units, components and their tests combined into the software item as they become ready - and record the build list |
-| Configuration | should produce the configuration the strategy prescribes, under the defined assembly and control procedures, with the enabling systems |
-| Checks | shall check the interfaces, the selected functions and the critical quality characteristics of the assembled whole: test each assembled element and integrated software item against the criteria on the operational platform or its equivalent, each combination satisfying the requirements |
-| Their scope | should cover the external and internal interfaces, the functions and the quality characteristics |
-| Regression | shall perform regression testing of the whole under the regression strategy after a change of the elements, the units, the design or the requirements |
-| Results | shall record the integration and test results and each anomaly met (`references/problems.md`) |
-| User documentation | shall update the user documentation as necessary |
-| Traceability | shall maintain and record the traceability of the elements integrated: the design and the integrated elements consistent and traced to each other |
-| Its extent | should keep it bidirectional through the life cycle, to the strategy, architecture, design, and system and interface requirements |
-| Baseline | shall maintain the key information items selected for baselines: the assembled revision and its build list |
+| Interfaces | Combine the elements by the interfaces architecture and design definition defined, leaving a mismatch to "Defect" of `references/problems.md` rather than redefining them |
+| Receipt | You should check each element on receipt from a supplier, the acquirer or storage - delivered configuration, conformance, interface compatibility, mandatory information items -, confirming the verification and validation done against the acceptance criteria |
+| Unchecked element | You should have an unchecked element verified and handled under the defined procedures |
+| Handling | You should handle the elements under the safety, security and privacy requirements |
+| Tests | Develop the criteria for checking conformance to the requirements allocated to the elements and their interfaces, and describe, in the place the project keeps them, the integration tests of each element and integrated software item: requirements under test, input data, elements needed, criteria |
+| Assembly | Assemble the elements under the integration strategy and plan - units, components and their tests combined into the software item as they become ready - and record the build list |
+| Configuration | You should produce the configuration the strategy prescribes, under the defined assembly and control procedures, with the enabling systems |
+| Checks | Check the interfaces, the selected functions and the critical quality characteristics of the assembled whole: test each assembled element and integrated software item against the criteria on the operational platform or its equivalent, each combination satisfying the requirements |
+| Their scope | You should cover the external and internal interfaces, the functions and the quality characteristics |
+| Regression | Perform regression testing of the whole under the regression strategy after a change of the elements, the units, the design or the requirements |
+| Results | Record the integration and test results and each anomaly met (`references/problems.md`) |
+| User documentation | Update the user documentation as necessary |
+| Traceability | Maintain and record the traceability of the elements integrated: the design and the integrated elements consistent and traced to each other |
+| Its extent | You should keep it bidirectional through the life cycle, to the strategy, architecture, design, and system and interface requirements |
+| Baseline | Maintain the key information items selected for baselines: the assembled revision and its build list |
 
 The configuration management process establishes and maintains the baselines and the configuration
 items, the integration strategy among them; the verification process verifies the interfaces in

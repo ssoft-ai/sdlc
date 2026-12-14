@@ -52,3 +52,4 @@ organization's policy and procedures.
 | the review record | policy improved | the life cycle model management process; the quality assurance process |
 | the analysis report | results analysed, policy improved | organization management; this process, for the review of the quality policy and procedures |
 | the corrective action register | results analysed, policy improved | the quality assurance process; the project assessment and control process |
+| the change request: for a corrective action on a controlled item | results analysed | the configuration management process |

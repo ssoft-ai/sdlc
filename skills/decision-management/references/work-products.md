@@ -14,7 +14,7 @@ product to a later one.
 | the alternative solution | alternatives evaluated, course selected | the system analysis process; the business or mission analysis process; the architecture definition process; the design definition process |
 | the analysis report | decisions identified, alternatives evaluated, course selected | the acquisition process, for supplier selection; the system analysis process, for the values of the criteria and the feasibility of the alternatives; the business or mission analysis process, for the evaluation of the classes of solution; the stakeholder needs and requirements definition process, for the priorities of the needs; the architecture definition process, for the selection of the architecture; the maintenance process, for the trade-offs of maintenance and logistics |
 | the product needs assessment, the supplier selection criteria, the supplier proposal response, the assessment report, the audit report, the supplier evaluation report | alternatives evaluated, course selected | the acquisition process, for supplier selection |
-| the analysis question: the problem, the goals, the fidelity required | alternatives evaluated | this process |
+| the analysis question: the problem, its goals and the fidelity required | alternatives evaluated | this process |
 | the decision | alternatives evaluated, course selected, rationale recorded | this process, for a decision taken earlier; the process whose decision it is, for a decision taken that it brings back |
 | the selected solution class: the decision record | course selected, rationale recorded | this process |
 | the proposal review record | course selected | the supply process |

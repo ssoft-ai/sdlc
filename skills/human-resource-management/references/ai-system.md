@@ -12,5 +12,5 @@ Outcomes served: skills identified, people provided, skills developed.
 
 | Step | What the agent does |
 |---|---|
-| AI roles | shall take into account the skills and competencies of these roles in every task of this skill: when it identifies the skills the projects need and those of the personnel, obtains and assigns people, and develops their skills |
-| Staff review | should, where the organization is new to AI, analyse its staff and evaluate whether their competencies are adequate to the work |
+| AI roles | Take into account the skills and competencies of these roles in every task of this skill: when you identify the skills the projects need and those of the personnel, obtain and assign people, and develop their skills |
+| Staff review | Where the organization is new to AI, you should analyse its staff and evaluate whether their competencies are adequate to the work |

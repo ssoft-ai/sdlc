@@ -16,9 +16,9 @@ Outcomes served: elements disposed.
 
 | Step | What the agent does |
 |---|---|
-| Plan | shall develop and record the plan for ending the operation and the active support of the software by those who operate and maintain it |
-| Its items | shall have the plan carry each item of the table below |
-| Users | shall include the participation of the users in the planned actions |
+| Plan | Develop and record the plan for ending the operation and the active support of the software by those who operate and maintain it |
+| Its items | Have the plan carry each item of the table below |
+| Users | Include the participation of the users in the planned actions |
 
 | The plan for ending the support carries |
 |---|
@@ -34,7 +34,7 @@ Outcomes served: constraints provided, elements disposed, environment restored, 
 
 | Step | What the agent does |
 |---|---|
-| Notification | shall notify the users of the plans and activities for retiring the software products and services - the replacements or upgrades with their dates, why the product is no longer supported, the other support options once support ends -, recording each notification |
-| Parallel operation | shall run the old and the new product in parallel where a new product replaces the old, while the old is removed and the new comes into use, for a smooth transition, leaving the installation of the new one to the transition process |
-| Its support | shall support the transition and train the users during the parallel operation as the contract defines |
-| Retirement | shall notify all concerned when the scheduled retirement arrives, recording each notification |
+| Notification | Notify the users of the plans and activities for retiring the software products and services - the replacements or upgrades with their dates, why the product is no longer supported, the other support options once support ends -, recording each notification |
+| Parallel operation | Run the old and the new product in parallel where a new product replaces the old, while the old is removed and the new comes into use, for a smooth transition, leaving the installation of the new one to the transition process |
+| Its support | Support the transition and train the users during the parallel operation as the contract defines |
+| Retirement | Notify all concerned when the scheduled retirement arrives, recording each notification |

@@ -78,3 +78,4 @@ review record are left to the processes that hold the management and joint revie
 | the corrective action register | report made | the quality assurance process; the project assessment and control process |
 | the communication record | report made, evidence provided | the acquirer and the other stakeholders |
 | the configuration item: the baseline, the verification strategy | evidence provided | the configuration management process |
+| the risks a technical review finds | report made | the risk management process |

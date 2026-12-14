@@ -11,11 +11,11 @@ Outcomes served: viewpoints developed, views developed.
 
 | Subject | What the agent does |
 |---|---|
-| Viewpoints | shall select, adapt or develop the viewpoints and model kinds on the basis of the stakeholder concerns, the user's viewpoint on the solution space included |
-| Framework | shall establish or define the potential architecture framework or frameworks for the models and views |
-| Its kind | should choose viewpoints that define the model kinds and how the models prepare the views |
-| Justification | shall justify and record the selection of the framework, the viewpoints and the model kinds |
-| Techniques and tools | shall select or develop the modelling techniques and tools |
+| Viewpoints | Select, adapt or develop the viewpoints and model kinds on the basis of the stakeholder concerns, the user's viewpoint on the solution space included |
+| Framework | Establish or define the potential architecture framework or frameworks for the models and views |
+| Its kind | You should choose viewpoints that define the model kinds and how the models prepare the views |
+| Justification | Justify and record the selection of the framework, the viewpoints and the model kinds |
+| Techniques and tools | Select or develop the modelling techniques and tools |
 
 ## Developing models and views of candidate architectures
 
@@ -23,8 +23,8 @@ Outcomes served: views developed, concerns addressed.
 
 | Subject | What the agent does |
 |---|---|
-| Models | shall select, adapt or develop the models of the architecture candidates |
-| Their kinds | should use the models that best capture the stakeholder concerns, logical and physical ones included |
-| Views | shall compose from the models the views that show how the architecture addresses the stakeholder concerns and meets the stakeholder and system requirements, and record them |
-| Consistency | shall make the models and views consistent with each other |
-| Correspondence rules | should consider the correspondence rules of the architecture framework as a way of making the views consistent |
+| Models | Select, adapt or develop the models of the architecture candidates |
+| Their kinds | You should use the models that best capture the stakeholder concerns, logical and physical ones included |
+| Views | Compose from the models the views that show how the architecture addresses the stakeholder concerns and meets the stakeholder and system requirements, and record them |
+| Consistency | Make the models and views consistent with each other |
+| Correspondence rules | You should consider the correspondence rules of the architecture framework as a way of making the views consistent |

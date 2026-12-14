@@ -17,7 +17,7 @@ across the organization reaches each of them.
 | the reuse policy in force | strategy defined, knowledge developed, knowledge available | this process |
 | the process assessment plan | strategy defined | the life cycle model management process |
 | the reuse plan in force | knowledge developed, knowledge available | this process |
-| the knowledge repository in force | strategy defined, knowledge available | this process; the human resource management process, for the skills it records |
+| the knowledge repository | strategy defined, knowledge available | this process; the human resource management process, for the skills it records |
 | the communication record | knowledge available, use analysed | the experts and users of knowledge, for feedback |
 | the domain representation standard in force | taxonomy defined | this process |
 | the domain model in force | strategy defined, taxonomy defined | this process |
@@ -73,5 +73,6 @@ across the organization reaches each of them.
 | the asset use data | strategy defined, knowledge available, use analysed | this process, for the readiness assessment, the revaluation of assets and the assessment of the program; the measurement process |
 | the reuse evaluation report | knowledge developed, knowledge available, use analysed | the portfolio management process |
 | the process repository | use analysed | the life cycle model management process, for the lessons learned |
-| the evaluation of the process: the competitive advantages, the methods and technologies that raise effectiveness, the know-how and innovations, the results of the systems analysis | use analysed, knowledge applied | organization management; the portfolio management process |
+| the evaluation of the process: its competitive advantages, methods and technologies that raise effectiveness, know-how and innovations, and results of the systems analysis | use analysed, knowledge applied | organization management; the portfolio management process |
 | the risks found in the evaluation | use analysed | the risk management process |
+| the change request: for a change of a knowledge asset under configuration management | knowledge available | the configuration management process |

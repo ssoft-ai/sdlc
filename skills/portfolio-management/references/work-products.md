@@ -16,7 +16,7 @@ party whose accountability and authority this process defines.
 | the problem and opportunity space | opportunities qualified | the business or mission analysis process |
 | the analysis report | opportunities qualified | the business or mission analysis process, for the evaluation of alternative solution classes; the system analysis process, for the analysis of alternatives |
 | the selected solution class, a decision record | opportunities qualified, projects defined | the business or mission analysis process |
-| the reuse evaluation report, the assessment report and the audit report of the reuse program | opportunities qualified, projects sustained, projects redirected or terminated | the knowledge management process |
+| the reuse evaluation report; the assessment report: of the reuse program; the audit report: of the reuse program | opportunities qualified, projects sustained, projects redirected or terminated | the knowledge management process |
 | the stakeholder requirements | opportunities qualified, projects sustained, projects redirected or terminated | the stakeholder needs and requirements definition process |
 | the project plan | resources allocated, authority defined, projects sustained, projects redirected or terminated | the project planning process |
 | the risk management plan | resources allocated, projects sustained, projects redirected or terminated | the risk management process |
@@ -26,6 +26,7 @@ party whose accountability and authority this process defines.
 | the review record | projects sustained, projects redirected or terminated | the project assessment and control process, from the management and technical reviews of the project |
 | the record of closure of the agreement | projects closed | the acquisition process; the supply process |
 | the decision declaring the project complete | projects closed | the project assessment and control process |
+| the evaluation of the process: of knowledge management, its competitive advantages and innovations | opportunities qualified | the knowledge management process |
 
 ## Outputs
 
@@ -33,7 +34,7 @@ party whose accountability and authority this process defines.
 |---|---|---|
 | the business goals | opportunities qualified, resources allocated | the supply process; the acquisition process; the business or mission analysis process; the knowledge management process |
 | the market analysis report | opportunities qualified | the supply process |
-| the analysis question: the problem, the goals, the fidelity required | opportunities qualified | the system analysis process |
+| the analysis question: the problem, its goals and the fidelity required | opportunities qualified | the system analysis process |
 | the stakeholder requirements | opportunities qualified, projects sustained, projects redirected or terminated | the project planning process |
 | the commitment / agreement | opportunities qualified | the project planning process, for the project's authority |
 | the project plan, authorized | resources allocated, authority defined, projects sustained, projects redirected or terminated | the project planning process |
@@ -47,5 +48,5 @@ party whose accountability and authority this process defines.
 | the change request of the portfolio | projects redirected or terminated | organization management, for decision |
 | the process repository | projects redirected or terminated | the life cycle model management process |
 | the review record | projects sustained, projects redirected or terminated | the project assessment and control process, for a redirection |
-| the change request for an agreement that a redirection, a suspension or a cancellation requires | projects redirected or terminated | the acquisition process; the supply process |
+| the change request: for an agreement that a redirection, a suspension or a cancellation requires | projects redirected or terminated | the acquisition process; the supply process |
 | the record of the portfolio decision: an authorization, a continuation, a redirection, a suspension, a cancellation, a change of the portfolio, a closure or a removal | projects defined, projects sustained, projects redirected or terminated, projects closed | the project planning process; the project assessment and control process |

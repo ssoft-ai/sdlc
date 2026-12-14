@@ -14,13 +14,13 @@ Outcomes served: response given.
 
 | Step | What the agent does |
 |---|---|
-| Acquirer | shall name the acquirer of the product or the service, its main characteristics and its need; for a product made for many acquirers, the market and its need |
-| Options | shall define the supply strategy, where the project has recorded none or the request falls outside the one recorded, before the request is evaluated, by comparing by risk the options - in-house, under contract, buying off-the-shelf, a combination of these |
-| Strategy | shall set in a supply strategy it defines how the risks of the supply are reduced, its milestones and its dates |
-| Recommendation | shall recommend an option and leave the choice to the user |
-| Named option | shall name the risks of the option the user's explicit request names, instead of the comparison |
-| Provisional | shall mark the recommendation provisional where information the comparison needs is missing, and name what would change it |
-| Review on risk | shall review a provisional recommendation on a risk analysis once the agreement and the requirements for the plans are known |
+| Acquirer | Name the acquirer of the product or the service, its main characteristics and its need; for a product made for many acquirers, the market and its need |
+| Options | Define the supply strategy, where the project has recorded none or the request falls outside the one recorded, before the request is evaluated, by comparing by risk the options - in-house, under contract, buying off-the-shelf, a combination of these |
+| Strategy | Set in a supply strategy you define how the risks of the supply are reduced, its milestones and its dates |
+| Recommendation | Recommend an option and leave the choice to the user |
+| Named option | Name the risks of the option the user's explicit request names, instead of the comparison |
+| Provisional | Mark the recommendation provisional where information the comparison needs is missing, and name what would change it |
+| Review on risk | Review a provisional recommendation on a risk analysis once the agreement and the requirements for the plans are known |
 
 ## Responding to a request
 
@@ -28,24 +28,24 @@ Outcomes served: response given, obligations satisfied.
 
 | Step | What the agent does |
 |---|---|
-| Channel | shall maintain a channel for the acquirer's requests from the first request on, recording the communication with the acquirer in it |
-| Review | shall review the request, before any commitment, under the organization's policies: its source is genuine, the kind of product is clear, each requirement is defined and feasible under the chosen or recommended strategy |
-| Published information | shall also review, for a published product, its published documentation, licence and terms of support against the request |
-| Handler | shall name, as soon as the request arrives, who in the project handles it - a role is enough - in the response, or in the report to the user where no response goes out |
-| Feasibility study | shall name the need for a preliminary survey or a feasibility study where a firm price or date cannot be given |
-| Feasibility results | shall base what the response offers, its price and its date on the initial results of the feasibility study, where one is held, and name those results among the assumptions of the response |
-| Earlier requirements | should resolve each difference between a requirement of the request and an earlier one |
-| Review results | should record the results of the review |
-| Unclear requirement | shall confirm with the acquirer, and record as confirmed, each requirement that is unwritten or unclear: one admitting readings that differ in cost, date or acceptance |
-| Asking in the response | may ask for that confirmation in the response itself, carrying the project's own reading as "Own reading" states |
-| Own reading | shall place the project's own reading of an unwritten or unclear requirement, where the response answers with it, among the assumptions to be confirmed, not in the agreed scope of work |
-| Criteria | shall establish criteria for evaluating a request from the organization's business goals; for a published product, from the supply strategy the project has recorded |
-| Evaluation | shall evaluate the request against the criteria of "Criteria" - whether to respond, whether to accept a contract the acquirer proposed, its content checked by `references/agreement.md`, or for a published product whether to take the request on -, record the evaluation and leave the decision to the user |
-| Estimates | shall estimate the cost, the resources and the delivery date before a response offering work; for a published product, only for a request the project takes on |
-| Performers | shall identify the performers with the competence each part offered needs, an option included, by their roles, and have them assigned through the human resource management process |
-| Uncovered part | shall name how a part no one in the project can do is provided for: a subcontractor, a hire |
-| Answers | shall answer each requirement of the request in the response: a defined one by what is offered for it, an unclear one as "Unclear requirement" and "Own reading" state |
-| Price and date | shall give in the response a price and a date with the assumptions they rest on |
-| Unmet requirement | shall name in the response each requirement the project cannot meet |
-| Published product | shall give in the response of a published product, in place of the price and the date, a date only where the project binds itself to one |
-| Regulations | shall cover in the response the regulatory and legal requirements that apply to what it offers |
+| Channel | Maintain a channel for the acquirer's requests from the first request on, recording the communication with the acquirer in it |
+| Review | Review the request, before any commitment, under the organization's policies: its source is genuine, the kind of product is clear, each requirement is defined and feasible under the chosen or recommended strategy |
+| Published information | Also review, for a published product, its published documentation, licence and terms of support against the request |
+| Handler | Name, as soon as the request arrives, who in the project handles it - a role is enough - in the response, or in the report to the user where no response goes out |
+| Feasibility study | Name the need for a preliminary survey or a feasibility study where a firm price or date cannot be given |
+| Feasibility results | Base what the response offers, its price and its date on the initial results of the feasibility study, where one is held, and name those results among the assumptions of the response |
+| Earlier requirements | You should resolve each difference between a requirement of the request and an earlier one |
+| Review results | You should record the results of the review |
+| Unclear requirement | Confirm with the acquirer, and record as confirmed, each requirement that is unwritten or unclear: one admitting readings that differ in cost, date or acceptance |
+| Asking in the response | You may ask for that confirmation in the response itself, carrying the project's own reading as "Own reading" states |
+| Own reading | Place the project's own reading of an unwritten or unclear requirement, where the response answers with it, among the assumptions to be confirmed, not in the agreed scope of work |
+| Criteria | Establish criteria for evaluating a request from the organization's business goals; for a published product, from the supply strategy the project has recorded |
+| Evaluation | Evaluate the request against the criteria of "Criteria" - whether to respond, whether to accept a contract the acquirer proposed, its content checked by `references/agreement.md`, or for a published product whether to take the request on -, record the evaluation and leave the decision to the user |
+| Estimates | Estimate the cost, the resources and the delivery date before a response offering work; for a published product, only for a request the project takes on |
+| Performers | Identify the performers with the competence each part offered needs, an option included, by their roles, and have them assigned through the human resource management process |
+| Uncovered part | Name how a part no one in the project can do is provided for: a subcontractor, a hire |
+| Answers | Answer each requirement of the request in the response: a defined one by what is offered for it, an unclear one as "Unclear requirement" and "Own reading" state |
+| Price and date | Give in the response a price and a date with the assumptions they rest on |
+| Unmet requirement | Name in the response each requirement the project cannot meet |
+| Published product | Give in the response of a published product, in place of the price and the date, a date only where the project binds itself to one |
+| Regulations | Cover in the response the regulatory and legal requirements that apply to what it offers |

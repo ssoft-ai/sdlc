@@ -16,13 +16,13 @@ Outcomes served: elements available, needs reported.
 
 | Step | What the agent does |
 |---|---|
-| Products of a migration | shall produce each product and all data produced or modified during a migration to a new operational environment by the software life cycle processes |
-| Migration plan | shall develop, record and carry out a migration plan, the users taking part, covering the analysis of the requirements and the definition of the migration, the migration tools, the conversion of the product and the data, the execution and the verification of the migration, and the support of the old environment in the future |
-| Notification | shall notify the users and all concerned of the migration plans and activities: why the old environment is no longer supported, a description of the new environment with the date it becomes available, and the other support options once the support of the old environment ends, recording each notification |
-| Parallel operation | may run the old and the new environment in parallel for a smooth transition |
-| Training | shall provide the training the contract requires during the parallel operation |
-| Migration done | shall notify all concerned once the scheduled migration is carried out, recording each notification |
-| Archive | shall place the documentation, the logs and the code of the old environment in archives |
-| Later review | shall review, after a period of observing the operation, the impact of the changes on the new environment |
-| Its results | shall send the results of that review to the appropriate authorities for information, guidance and action |
-| Old data | shall keep the data used by the old environment or associated with it accessible as the contract requires for data protection and audit |
+| Products of a migration | Produce each product and all data produced or modified during a migration to a new operational environment by the software life cycle processes |
+| Migration plan | Develop, record and carry out a migration plan, the users taking part, covering the analysis of the requirements and the definition of the migration, the migration tools, the conversion of the product and the data, the execution and the verification of the migration, and the support of the old environment in the future |
+| Notification | Notify the users and all concerned of the migration plans and activities: why the old environment is no longer supported, a description of the new environment with the date it becomes available, and the other support options once the support of the old environment ends, recording each notification |
+| Parallel operation | You may run the old and the new environment in parallel for a smooth transition |
+| Training | Provide the training the contract requires during the parallel operation |
+| Migration done | Notify all concerned once the scheduled migration is carried out, recording each notification |
+| Archive | Place the documentation, the logs and the code of the old environment in archives |
+| Later review | Review, after a period of observing the operation, the impact of the changes on the new environment |
+| Its results | Send the results of that review to the appropriate authorities for information, guidance and action |
+| Old data | Keep the data used by the old environment or associated with it accessible as the contract requires for data protection and audit |

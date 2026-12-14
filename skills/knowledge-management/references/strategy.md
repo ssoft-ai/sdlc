@@ -13,16 +13,16 @@ Outcomes served: strategy defined.
 
 | Subject | What the agent does |
 |---|---|
-| Strategy | shall define and record the knowledge management strategy on the basis of the needs of the organization for knowledge, its people, its domains and its projects |
-| Requirements for assets | shall plan in the strategy the requirements for managing knowledge assets: the infrastructure, the training of their contributors and users - given by human resource management -, the classification scheme and the asset criteria |
-| Content | shall include in the strategy the plans for obtaining and keeping knowledge, skills and assets for their useful life; the mechanisms and procedures for generating new knowledge; the plans, mechanisms and procedures for protecting, controlling and accessing information and knowledge, classified and important information included; the storage and retrieval mechanisms |
-| Further content | should include in the strategy the types of knowledge, skills and assets gathered and kept, the criteria for accepting, qualifying and removing them, and the procedures for managing their change |
-| Outside the organization | shall cover in the strategy the knowledge shared with stakeholders, acquirers and business partners |
-| Asset management strategy | shall define and record an asset management strategy for reuse |
-| Asset management plan | shall have the asset manager draw up and record an asset management plan defining the resources and procedures of asset management |
-| Carrying it out | shall carry out the asset management plan |
-| Review of the plan | shall have the plan reviewed with domain engineers and program administrators taking part |
-| Asset criteria | shall define and record the criteria for the acceptance, certification and retirement of assets |
+| Strategy | Define and record the knowledge management strategy on the basis of the needs of the organization for knowledge, its people, its domains and its projects |
+| Requirements for assets | Plan in the strategy the requirements for managing knowledge assets: the infrastructure, the training of their contributors and users - given by human resource management -, the classification scheme and the asset criteria |
+| Content | Include in the strategy the plans for obtaining and keeping knowledge, skills and assets for their useful life; the mechanisms and procedures for generating new knowledge; the plans, mechanisms and procedures for protecting, controlling and accessing information and knowledge, classified and important information included; the storage and retrieval mechanisms |
+| Further content | You should include in the strategy the types of knowledge, skills and assets gathered and kept, the criteria for accepting, qualifying and removing them, and the procedures for managing their change |
+| Outside the organization | Cover in the strategy the knowledge shared with stakeholders, acquirers and business partners |
+| Asset management strategy | Define and record an asset management strategy for reuse |
+| Asset management plan | Have the asset manager draw up and record an asset management plan defining the resources and procedures of asset management |
+| Carrying it out | Carry out the asset management plan |
+| Review of the plan | Have the plan reviewed with domain engineers and program administrators taking part |
+| Asset criteria | Define and record the criteria for the acceptance, certification and retirement of assets |
 
 ## Distributing knowledge and skills
 
@@ -30,12 +30,12 @@ Outcomes served: taxonomy defined, knowledge developed, knowledge available.
 
 | Subject | What the agent does |
 |---|---|
-| Classification | shall establish, record and maintain a classification for obtaining and sharing knowledge and skills across the organization |
-| Its scope | should cover in it the knowledge of experts, common knowledge, knowledge in special areas, and skills |
-| Experts | shall set up and keep current a network of experts - who they are, their areas, the information available in the classification scheme - and establish their interaction |
-| Knowledge management system | shall create and maintain the knowledge repository, for gathering and sharing common and domain information, experience and best practices, with a mechanism for identifying, classifying, sharing and using knowledge between experts and projects, with access, storage and retrieval; the tools this repository and the asset repository run on are infrastructure elements, which infrastructure management obtains and maintains |
-| Information | shall gather, while the knowledge management strategy is in force, the information that it gives the organization access to, and maintain that information |
-| Organizational learning | shall create and manage the mechanisms of organizational learning, so that the common knowledge stays current and useful for future projects |
+| Classification | Establish, record and maintain a classification for obtaining and sharing knowledge and skills across the organization |
+| Its scope | You should cover in it the knowledge of experts, common knowledge, knowledge in special areas, and skills |
+| Experts | Set up and keep current a network of experts - who they are, their areas, the information available in the classification scheme - and establish their interaction |
+| Knowledge management system | Create and maintain the knowledge repository, for gathering and sharing common and domain information, experience and best practices, with a mechanism for identifying, classifying, sharing and using knowledge between experts and projects, with access, storage and retrieval; the tools this repository and the asset repository run on are infrastructure elements, which infrastructure management obtains and maintains |
+| Information | Gather, while the knowledge management strategy is in force, the information that it gives the organization access to, and maintain that information |
+| Organizational learning | Create and manage the mechanisms of organizational learning, so that the common knowledge stays current and useful for future projects |
 
 ## Distributing knowledge assets
 
@@ -43,10 +43,10 @@ Outcomes served: taxonomy defined, knowledge available.
 
 | Subject | What the agent does |
 |---|---|
-| Taxonomy | shall establish and record a taxonomy organizing the knowledge assets |
-| Its content | should define in it the boundaries of areas and their relationships, the models of areas with their significant common and varying properties, capabilities, concepts and functions, and the architecture of a family of systems within an area, with their commonality and variability |
-| Asset classification scheme | shall develop, record and maintain it |
-| Its classes | may distinguish in it, where the organization has them, commercially available and custom software, commercially available hardware, and reusable software elements |
-| Storage and retrieval | shall implement and maintain the storage and retrieval mechanism of the asset repository and the reuse library, available for storing and retrieving assets and information on their reusability |
-| Operation | shall ensure and monitor the work of the asset repository, of retrieval and of distribution |
-| Review of the mechanism | shall have the mechanism reviewed with program administrators and domain engineers taking part |
+| Taxonomy | Establish and record a taxonomy organizing the knowledge assets |
+| Its content | You should define in it the boundaries of areas and their relationships, the models of areas with their significant common and varying properties, capabilities, concepts and functions, and the architecture of a family of systems within an area, with their commonality and variability |
+| Asset classification scheme | Develop, record and maintain it |
+| Its classes | You may distinguish in it, where the organization has them, commercially available and custom software, commercially available hardware, and reusable software elements |
+| Storage and retrieval | Implement and maintain the storage and retrieval mechanism of the asset repository and the reuse library, available for storing and retrieving assets and information on their reusability |
+| Operation | Ensure and monitor the work of the asset repository, of retrieval and of distribution |
+| Review of the mechanism | Have the mechanism reviewed with program administrators and domain engineers taking part |

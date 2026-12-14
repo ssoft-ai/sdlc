@@ -36,6 +36,7 @@ under which the software is maintained, and the users are parties, not processes
 | the installation and servicing plan | elements available | the transition process |
 | the maintenance constraints | constraints identified | the system/software requirements definition process; the architecture definition process; the design definition process |
 | the infrastructure requirements, for the enabling systems of the process | enabling systems available | the infrastructure management process |
+| the number and proficiency of the operators | elements available | the human resource management process |
 | the problem record | needs reported, data recorded | the quality assurance process, for problem resolution; the project assessment and control process; the decision management process |
 | the change request | elements available, needs reported | the configuration management process; the knowledge management process, for a change to an asset |
 | the analysis report | needs reported | the decision management process |

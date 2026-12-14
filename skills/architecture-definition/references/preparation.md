@@ -19,13 +19,13 @@ Outcomes served: candidates evaluated, enabling systems available.
 
 | Subject | What the agent does |
 |---|---|
-| Strategy | shall define the roadmap, the approach and the strategy of architecture definition, the modernization and evolution of the architecture included |
-| Its content | should include in the strategy the contractual capabilities of the stakeholders, the actions on the architecture views, the evaluation approach and criteria, and the measurement approach and methods, which the measurement process provides |
-| What is missing | should propose the architecture definition strategy, or what the recorded one lacks, and present it with the output of the work for a decision |
-| Enabling systems | shall identify and plan the enabling systems and services architecture definition needs |
-| Their requirements | shall define the requirements for the enabling systems and the interactions with them, covering the tools for developing and evolving the architecture and the stores of information for its reuse: architecture patterns, artifacts, reference architectures |
-| Access | shall obtain or acquire access to the enabling systems and services to be used |
-| Validation | should have the validation process confirm objectively that an enabling system achieves its intended use |
+| Strategy | Define the roadmap, the approach and the strategy of architecture definition, the modernization and evolution of the architecture included |
+| Its content | You should include in the strategy the contractual capabilities of the stakeholders, the actions on the architecture views, the evaluation approach and criteria, and the measurement approach and methods, which the measurement process provides |
+| What is missing | You should propose the architecture definition strategy, or what the recorded one lacks, and present it with the output of the work for a decision |
+| Enabling systems | Identify and plan the enabling systems and services architecture definition needs |
+| Their requirements | Define the requirements for the enabling systems and the interactions with them, covering the tools for developing and evolving the architecture and the stores of information for its reuse: architecture patterns, artifacts, reference architectures |
+| Access | Obtain or acquire access to the enabling systems and services to be used |
+| Validation | You should have the validation process confirm objectively that an enabling system achieves its intended use |
 
 ## Managing the selected architecture
 
@@ -33,4 +33,4 @@ Outcomes served: candidates evaluated.
 
 | Subject | What the agent does |
 |---|---|
-| Maintenance | shall maintain the recorded architecture definition and evaluation strategy |
+| Maintenance | Maintain the recorded architecture definition and evaluation strategy |

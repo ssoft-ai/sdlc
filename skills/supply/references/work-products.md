@@ -17,8 +17,8 @@ The outcomes are those `references/process.md` names.
 | the proposal review record | response given | the decision management process, for the decision on the proposal |
 | the risk management plan | agreement established | the risk management process |
 | the risk analysis report | response given, agreement established, obligations satisfied | the risk management process |
-| the record of meeting the licence conditions of the third-party components the product includes | agreement established, product provided | the acquisition process |
-| the change request | agreement established | the acquirer; the project assessment and control process |
+| the record of meeting the licence conditions: of the third-party components the product includes | agreement established, product provided | the acquisition process |
+| the change request | agreement established | the acquirer; the project assessment and control process; the portfolio management process, for a redirection, a suspension or a cancellation |
 | the meeting support record: the meeting agenda and minutes | obligations satisfied | the acquirer |
 | the tracking system | product provided, obligations satisfied | the infrastructure management process |
 | the data and the open items of the acquirer | obligations satisfied | the acquirer |
@@ -29,6 +29,7 @@ The outcomes are those `references/process.md` names.
 | the configuration item | product provided | the configuration management process |
 | the product | product provided | the implementation process; the integration process |
 | the product release criteria | product provided | the quality assurance process |
+| the product release approval record | product provided | the configuration management process, for the delivery |
 | the customer support procedure | product provided, obligations satisfied | the operation process |
 | the acceptance test plan | product provided | the acquirer |
 | the problem record | product provided | the acquirer |
@@ -45,7 +46,7 @@ The outcomes are those `references/process.md` names.
 | the risk analysis report | response given, agreement established, obligations satisfied | the risk management process |
 | the contract review record: of the review of the contract and of each joint review | agreement established | the project assessment and control process |
 | the contract | agreement established | the acquirer; the project assessment and control process; the project planning process; the quality management process; the transition process; the operation process |
-| the commitment / agreement: a commitment, the licence and the published terms of support | agreement established | the acquirer; the project assessment and control process; the stakeholder needs and requirements definition process; the implementation process |
+| the commitment / agreement: a commitment or the licence and the published terms of support | agreement established | the acquirer; the project assessment and control process; the stakeholder needs and requirements definition process; the implementation process |
 | the change request | agreement established | the acquirer; the project assessment and control process; the configuration management process |
 | the meeting support record: the meeting agenda and minutes | obligations satisfied | the acquirer |
 | the progress status record | obligations satisfied | the acquirer |

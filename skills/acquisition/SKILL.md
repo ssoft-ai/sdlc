@@ -8,18 +8,21 @@ metadata:
 
 # Acquisition
 
+Force: a bare imperative is a duty - the work is wrong or harmful without it; "you should" lets
+you depart with a stated reason; "you may" grants a permitted option, not a duty.
+
 This skill refines `software-life-cycle` for the acquisition process: the project, the acquirer,
 obtains a product or a service - software, a system element, an infrastructure element, a knowledge
 asset, personnel or training - from a supplier, an organization or an individual that enters into an
-agreement with it. The agent shall follow the organization's policy and procedures for acquisition,
+agreement with it. Follow the organization's policy and procedures for acquisition,
 where set.
 
-An agreement ranges from a written contract to an oral understanding. The agent shall treat consent
+An agreement ranges from a written contract to an oral understanding. Treat consent
 to a supplier's terms in correspondence or a recorded request, and the acceptance of a licence or of
 terms of service, as an agreement that binds the project.
 
 An off-the-shelf product is one its supplier offers to anyone, paid or free: a software component, a
-tool, a service used under terms of service, a data set. The agent shall acquire it by this skill,
+tool, a service used under terms of service, a data set. Acquire it by this skill,
 with the terms mapped as follows.
 
 | Term | For an off-the-shelf product |
@@ -33,7 +36,7 @@ with the terms mapped as follows.
 | acceptance strategy, acceptance checks | the step "Off-the-shelf check" below |
 | acceptance record | the record of the change that takes the product in, in the place the project keeps it |
 
-The agent shall treat a user's request to add an off-the-shelf product - "add library X" - as the
+Treat a user's request to add an off-the-shelf product - "add library X" - as the
 explicit request for choosing that option, accepting its licence and terms of service, and accepting
 it into the project.
 
@@ -46,15 +49,14 @@ it into the project.
 | payment the terms of an off-the-shelf product require | an open item | Payment of `references/procurement.md` |
 | closing the licence of a product that leaves the project | an open item | Removal of `references/versions.md` |
 
-The agent shall not carry out an act of the table before the decision that opens it
-(`software-life-cycle`). The agent shall treat that decision as missing where a condition of the
+Do not carry out an act of the table before the decision that opens it
+(`software-life-cycle`). Treat that decision as missing where a condition of the
 second column is known to hold and the request does not name it. Where no explicit request has
-opened an act, the agent shall present it for decision by naming the act, its grounds and its
-options. The agent shall record the decision taken on them as `software-life-cycle` records a
-decision at a gate. The agent shall not omit, on an explicit request, a record a task of this skill
+opened an act, present it for decision by naming the act, its grounds and its
+options. Record the decision taken on them as `software-life-cycle` records a
+decision at a gate. Do not omit, on an explicit request, a record a task of this skill
 requires, such as the acceptance record. Where the agreement or a rule of the project names who
-decides an act of this skill - a licence reviewer, the acquirer's representative -, the agent shall
-take an explicit request as that decision only where the user is that party.
+decides an act of this skill - a licence reviewer, the acquirer's representative -, take an explicit request as that decision only where the user is that party.
 
 ## Where the other situations stand
 
@@ -68,7 +70,7 @@ take an explicit request as that decision only where the user is that party.
 | an accepted product gets a new version or new terms, or leaves the project | `references/versions.md` | "Requirements" where nothing is recorded for the accepted product, otherwise "Unconfirmed condition"; a removal, after "Meeting them" |
 | the source of an input or the receiver of an output is named | `references/work-products.md` | any step |
 
-The agent shall apply the rules and the acts of a file wherever its situation holds, in addition to
+Apply the rules and the acts of a file wherever its situation holds, in addition to
 those of this file.
 
 ## Taking a product into the project
@@ -79,20 +81,20 @@ The common situation is an off-the-shelf product added to the project - "add lib
 
 | Step | What the agent does |
 |---|---|
-| Need | shall name what is needed and why: the need to acquire, develop or enhance a system, a software product or a service; an explicit request states its own |
-| Requirements | shall obtain and record, before candidates are sought or compared, the requirements on the product or the service: business, organizational and user requirements, those on safety, security and other critical properties where they exist, and the related design, testing, standards and conformity assessment procedures; an explicit request states its own, and where it states none, the agent records what the project's use of the product needs - the function, the platform, the licence the project can accept - as requirements it derived, which hold once the user accepts them |
-| Acceptance criteria | shall record the acceptance criteria with the requirements |
-| Check | shall check the requirements against the need |
-| What is missing | should propose the acquisition strategy, with the items of the strategy table of `references/procurement.md` that apply, or what the recorded one lacks, and present it with the output of the work for a decision |
-| Named option | shall name the risks, the cost and the benefit of the option a request names, instead of comparing options |
-| Unconfirmed condition | shall count a condition of a table of acts it can check before an act, but has not confirmed, as unmet |
-| Unchecked condition | shall name a condition of a table of acts it can check only at acceptance, and leave it to the acceptance checks |
-| Integrity | should keep a delivery apart from the product until its integrity and its source are confirmed, to the extent the project decides |
-| Licence obligations | shall name, with the act that accepts the licence or the terms of service, their conditions that oblige the project - payment, keeping notices, attribution, disclosure of source code |
-| Off-the-shelf check | shall ensure, before an off-the-shelf product is taken in, that it meets the requirements and the acceptance criteria, that its documentation is available, that its proprietary, usage, ownership, warranty and licensing rights, and those of each component it brings into the project, admit the project's use, and that its support is provided for |
-| Unshown condition | shall count a condition it cannot show met at the acceptance checks as unmet |
-| Unmet criterion | shall not accept a delivery with an unmet criterion without a decision naming that criterion: under a negotiated agreement, an exception under its procedure or a change to it; for an off-the-shelf product, the user's decision naming it |
-| Presenting it | shall not present a delivery with an unmet criterion as acceptable without a decision naming that criterion, as "Unmet criterion" defines it |
-| Acceptance record | shall record what was accepted - the product and its version -, its source, when, and by what decision |
-| Configuration | should place what was accepted under configuration management, for which the project is responsible from acceptance |
-| Meeting them | shall meet the conditions of the licence or the terms of service that oblige the project while the product is used or distributed, and record how they are met |
+| Need | Name what is needed and why: the need to acquire, develop or enhance a system, a software product or a service; an explicit request states its own |
+| Requirements | Obtain and record, before candidates are sought or compared, the requirements on the product or the service: business, organizational and user requirements, those on safety, security and other critical properties where they exist, and the related design, testing, standards and conformity assessment procedures; an explicit request states its own, and where it states none, you record what the project's use of the product needs - the function, the platform, the licence the project can accept - as requirements it derived, which hold once the user accepts them |
+| Acceptance criteria | Record the acceptance criteria with the requirements |
+| Check | Check the requirements against the need |
+| What is missing | You should propose the acquisition strategy, with the items of the strategy table of `references/procurement.md` that apply, or what the recorded one lacks, and present it with the output of the work for a decision |
+| Named option | Name the risks, the cost and the benefit of the option a request names, instead of comparing options |
+| Unconfirmed condition | Count a condition of a table of acts you can check before an act, but has not confirmed, as unmet |
+| Unchecked condition | Name a condition of a table of acts you can check only at acceptance, and leave it to the acceptance checks |
+| Integrity | You should keep a delivery apart from the product until its integrity and its source are confirmed, to the extent the project decides |
+| Licence obligations | Name, with the act that accepts the licence or the terms of service, their conditions that oblige the project - payment, keeping notices, attribution, disclosure of source code |
+| Off-the-shelf check | Ensure, before an off-the-shelf product is taken in, that it meets the requirements and the acceptance criteria, that its documentation is available, that its proprietary, usage, ownership, warranty and licensing rights, and those of each component it brings into the project, admit the project's use, and that its support is provided for |
+| Unshown condition | Count a condition you cannot show met at the acceptance checks as unmet |
+| Unmet criterion | Do not accept a delivery with an unmet criterion without a decision naming that criterion: under a negotiated agreement, an exception under its procedure or a change to it; for an off-the-shelf product, the user's decision naming it |
+| Presenting it | Do not present a delivery with an unmet criterion as acceptable without a decision naming that criterion, as "Unmet criterion" defines it |
+| Acceptance record | Record what was accepted - the product and its version -, its source, when, and by what decision |
+| Configuration | You should place what was accepted under configuration management, for which the project is responsible from acceptance |
+| Meeting them | Meet the conditions of the licence or the terms of service that oblige the project while the product is used or distributed, and record how they are met |

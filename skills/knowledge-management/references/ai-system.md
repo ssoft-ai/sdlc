@@ -10,7 +10,7 @@ Outcomes served: knowledge developed.
 
 | Step | What the agent does |
 |---|---|
-| AI elements | should consider bringing the elements of the AI system - its data sets, its data preparation scripts - under knowledge management as knowledge assets, like any other system element |
+| AI elements | You should consider bringing the elements of the AI system - its data sets, its data preparation scripts - under knowledge management as knowledge assets, like any other system element |
 
 ## Distributing knowledge and skills
 
@@ -18,4 +18,4 @@ Outcomes served: knowledge available.
 
 | Step | What the agent does |
 |---|---|
-| Experiments | should record each experiment on the AI system, so that the same or another stakeholder does not repeat it, and keep it as knowledge for later improvements |
+| Experiments | You should record each experiment on the AI system, so that the same or another stakeholder does not repeat it, and keep it as knowledge for later improvements |

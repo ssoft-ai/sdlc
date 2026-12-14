@@ -8,9 +8,12 @@ metadata:
 
 # Quality assurance
 
+Force: a bare imperative is a duty - the work is wrong or harmful without it; "you should" lets
+you depart with a stated reason; "you may" grants a permitted option, not a duty.
+
 This skill refines `software-life-cycle` for the quality assurance process: the project gains
 confidence that its quality requirements will be met - its products, services and processes are
-evaluated for conformance, and each problem found is resolved. The agent shall follow the
+evaluated for conformance, and each problem found is resolved. Follow the
 organization's policy and procedures for quality assurance, where the organization has set them.
 
 | Term | For a product evaluated in the work |
@@ -31,12 +34,12 @@ organization's policy and procedures for quality assurance, where the organizati
 |---|---|---|
 | accepting a product, a service or a process with a known nonconformity - a departure, a deviation permit | the problem resolution has not been checked; an evaluation has found a nonconformity to a criterion; an evaluation that the strategy requires has not been performed or has been performed without the required independence | Problems found; Problem recorded, Analysis, Options and Closure of `references/problems.md` |
 
-The agent shall not carry out an act of the table before the decision that opens it
-(`software-life-cycle`). The agent shall treat that decision as missing where a condition of the
-second column is known to hold and the request does not name it. The agent shall not omit, on an
+Do not carry out an act of the table before the decision that opens it
+(`software-life-cycle`). Treat that decision as missing where a condition of the
+second column is known to hold and the request does not name it. Do not omit, on an
 explicit request, a record a task of this skill requires, such as the quality record of an
 evaluation. Where the agreement, the strategy or a rule of the project names who decides an act of
-this skill - a maintainer, a release manager -, the agent shall take an explicit request as that
+this skill - a maintainer, a release manager -, take an explicit request as that
 decision only where the user is that party.
 
 ## Where the other situations stand
@@ -52,7 +55,7 @@ decision only where the user is that party.
 | the process is assessed or reported on | `references/process.md` | none: the file is consulted |
 | the source of an input or the receiver of an output is named | `references/work-products.md` | any step |
 
-The agent shall apply the rules and the acts of a file wherever its situation holds, in addition to
+Apply the rules and the acts of a file wherever its situation holds, in addition to
 those of this file.
 
 ## Evaluating a product
@@ -64,18 +67,18 @@ is delivered - "check this change before it goes into the main branch".
 
 | Step | What the agent does |
 |---|---|
-| Planned activities | shall carry out the quality assurance activities the strategy or the plan sets for the product or the process |
-| Criteria and methods | shall define, before an evaluation, its criteria and methods: the criteria from the organization's quality criteria, the agreement's acceptance criteria and the project's rules; the methods among review, inspection, testing, audit and analysis, recording them as the quality criteria and, for a release, the product release criteria |
-| Evaluation | shall evaluate quantitatively the system itself and the products and services supplied or produced for it, within it and for stakeholders outside it, with their documentation, for conformance to the criteria, the agreement, the standards and the instructions, and for having been carried out under the plans, to the confidence the quality requirements need, forecasting the risks and analysing the process as a system |
-| Verification and validation | shall check that the verification and the validation of the life cycle processes' outputs are performed to determine their conformance to the specified requirements |
-| Own work | shall call its evaluation of a product it created or changed its own, never an independent one |
-| Independent evaluation | shall leave the independent evaluation the strategy requires - another participant's review, an audit - to the party the strategy names |
-| Quality record | shall create and maintain the evidence of each evaluation as a quality record in the form the project defines, and record the assessment data and the process performance data it yields, and a review as a review record |
-| Records and reports | shall create and maintain records and reports on the quality assurance activities, their performance, the problems and their resolutions, as the organization, the regulatory bodies and the project require |
-| Information management | should keep those records and reports through the information management process |
-| Results | shall keep the records and reports safe and distribute them only to those authorized, and provide the evaluation results, consistent with the quality policy, procedures and requirements, to the relevant stakeholders, the owners of what was evaluated and quality management included |
-| Alignment | should align the results of quality assurance with those of quality management and with the general requirements for a quality management system |
-| Problems found | shall identify, record and report to the stakeholders, for information and action, the incidents and problems an evaluation meets, and pass the problems and the nonconformities with the agreement to problem resolution |
+| Planned activities | Carry out the quality assurance activities the strategy or the plan sets for the product or the process |
+| Criteria and methods | Define, before an evaluation, its criteria and methods: the criteria from the organization's quality criteria, the agreement's acceptance criteria and the project's rules; the methods among review, inspection, testing, audit and analysis, recording them as the quality criteria and, for a release, the product release criteria |
+| Evaluation | Evaluate quantitatively the system itself and the products and services supplied or produced for it, within it and for stakeholders outside it, with their documentation, for conformance to the criteria, the agreement, the standards and the instructions, and for having been carried out under the plans, to the confidence the quality requirements need, forecasting the risks and analysing the process as a system |
+| Verification and validation | Check that the verification and the validation of the life cycle processes' outputs are performed to determine their conformance to the specified requirements |
+| Own work | Call your evaluation of a product you created or changed your own, never an independent one |
+| Independent evaluation | Leave the independent evaluation the strategy requires - another participant's review, an audit - to the party the strategy names |
+| Quality record | Create and maintain the evidence of each evaluation as a quality record in the form the project defines, and record the assessment data and the process performance data it yields, and a review as a review record |
+| Records and reports | Create and maintain records and reports on the quality assurance activities, their performance, the problems and their resolutions, as the organization, the regulatory bodies and the project require |
+| Information management | You should keep those records and reports through the information management process |
+| Results | Keep the records and reports safe and distribute them only to those authorized, and provide the evaluation results, consistent with the quality policy, procedures and requirements, to the relevant stakeholders, the owners of what was evaluated and quality management included |
+| Alignment | You should align the results of quality assurance with those of quality management and with the general requirements for a quality management system |
+| Problems found | Identify, record and report to the stakeholders, for information and action, the incidents and problems an evaluation meets, and pass the problems and the nonconformities with the agreement to problem resolution |
 
 Taking criteria from the recorded rules for an evaluation is no act of `references/planning.md`.
 Passing information outside the project to receivers the strategy does not designate is an act of

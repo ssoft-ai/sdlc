@@ -14,7 +14,13 @@ the analysed requirements are fed back and who agree them; neither is a process.
 | the stakeholder requirements | requirements defined, traceability established | the stakeholder needs and requirements definition process |
 | the domain model | requirements defined | the knowledge management process |
 | the system architectural design | system described, requirements defined | the architecture definition process |
-| the verification, implementation, integration, transition, operation, maintenance and disposal constraints | requirements defined | the verification, implementation, integration, transition, operation, maintenance and disposal processes, each for its own constraints |
+| the verification constraints | requirements defined | the verification process |
+| the implementation constraints | requirements defined | the implementation process |
+| the integration constraints | requirements defined | the integration process |
+| the transition constraints | requirements defined | the transition process |
+| the operation constraints | requirements defined | the operation process |
+| the maintenance constraints | requirements defined | the maintenance process |
+| the disposal constraints | requirements defined | the disposal process |
 | the system requirements | system described, requirements defined, traceability established | this process, at the system level |
 | the analysis report: feasibility, affordability and balance | requirements analysed | the system analysis process |
 | the customer request | requirements defined, requirements analysed | the acquirer; the stakeholders |
@@ -32,11 +38,11 @@ the analysed requirements are fed back and who agree them; neither is a process.
 | the interface requirements | system described, requirements defined, requirements analysed | the architecture definition process; the design definition process; the implementation process; the integration process |
 | the requirement specification: the system requirements in the role of the specification the validation process takes | requirements analysed | the validation process |
 | the acceptance criteria for testing the software product | requirements analysed | the verification process |
-| the analysis question: the problem, the goals, the fidelity required | requirements analysed | the system analysis process |
+| the analysis question: the problem, its goals and the fidelity required | requirements analysed | the system analysis process |
 | the analysis report | requirements analysed | the architecture definition process |
 | the communication record | requirements defined | the stakeholders |
 | the change control record | requirements analysed | the configuration management process |
 | the traceability record | traceability established | the quality assurance process; the architecture definition process; the design definition process; the verification process; the validation process |
 | the infrastructure requirements: for the enabling systems of the process | enabling inputs defined | the infrastructure management process |
 | the configuration item: the baseline of the requirements | requirements defined | the configuration management process |
-| the terms of reference: the work the implementation of the system requirements needs | requirements defined | the implementation process; the acquisition process |
+| the change request: a change of an accepted output that the resolution of a problem calls for | requirements analysed | the stakeholder needs and requirements definition process; the architecture definition process |

@@ -8,10 +8,13 @@ metadata:
 
 # Quality management
 
+Force: a bare imperative is a duty - the work is wrong or harmful without it; "you should" lets
+you depart with a stated reason; "you may" grants a permitted option, not a duty.
+
 This skill refines `software-life-cycle` for the quality management process: products, services and
 the implementation of quality management meet the quality goals of the organization and of the
 project, meet the requirements of the customer and the users of the system, and satisfy the
-customer. The agent shall follow the organization's policy and procedures, where the organization
+customer. Follow the organization's policy and procedures, where the organization
 has set them.
 
 The organization is whoever sets the project's rules on quality: the owner, the maintainers; where
@@ -36,13 +39,13 @@ that the project does not collect joins its set by an act of that process.
 |---|---|---|
 | establishing, changing or cancelling a quality policy, goal, procedure, evaluation criterion or evaluation method | the new rule is known to contradict the quality requirements of the agreement with the acquirer | Satisfaction strategy; Goal; Criteria; Consistency; Information |
 
-The agent shall not carry out an act of the table before the decision that opens it
-(`software-life-cycle`). The agent shall treat that decision as missing where a condition of the
-second column is known to hold and the request does not name it. The agent shall not omit, on an
+Do not carry out an act of the table before the decision that opens it
+(`software-life-cycle`). Treat that decision as missing where a condition of the
+second column is known to hold and the request does not name it. Do not omit, on an
 explicit request, a record a task of this skill requires, such as the record of a rule's criterion
 and method. Where a rule of the project names who decides an act of this skill - the owner, the
-maintainers -, the agent shall take an explicit request as that decision only where the user is that
-party. Until that decision, the agent shall apply the rule on quality in force.
+maintainers -, take an explicit request as that decision only where the user is that
+party. Until that decision, apply the rule on quality in force.
 
 ## Where the other situations stand
 
@@ -55,7 +58,7 @@ party. Until that decision, the agent shall apply the rule on quality in force.
 | the process is assessed or reported on | `references/process.md` | none: the file is consulted |
 | the source of an input or the receiver of an output is named | `references/work-products.md` | any step |
 
-The agent shall apply the rules and the acts of a file wherever its situation holds, in addition to
+Apply the rules and the acts of a file wherever its situation holds, in addition to
 those of this file.
 
 ## A rule on quality set or changed
@@ -67,13 +70,13 @@ review by a maintainer for every change".
 
 | Step | What the agent does |
 |---|---|
-| Customer's requirements | shall base the rules on quality on the quality requirements the customer states and on the implicit ones of the customer's environment; an explicit request states its own |
-| Customer's environment | may count all stakeholders, society as a whole, and the applicable legislation and regulations as part of the customer's environment |
-| Business strategy | should base the quality policy and procedures on the business strategy for customer satisfaction |
-| Satisfaction strategy | shall base the quality goals on the strategy for customer satisfaction |
-| Goal | shall establish, on the basis of the business goals, ultimate and current quality goals for the processes and the projects whose achievement can be checked |
-| Project goals | should establish quality goals for each project from the requirements of its stakeholders |
-| Criteria | shall establish and record the quality evaluation criteria and methods - the standards, references and measures by which the achievement of the quality goals is measured and checked -, an agreement's acceptance criteria included |
-| Consistency | shall check the new rule against the other rules of the project, the decisions taken and the agreement with the acquirer, and name each contradiction found for a decision |
-| Into effect | shall put the rules on quality into effect, so that the project's processes are performed under them |
-| Information | shall make the rules on quality available where they are applied, as the project's quality manual |
+| Customer's requirements | Base the rules on quality on the quality requirements the customer states and on the implicit ones of the customer's environment; an explicit request states its own |
+| Customer's environment | You may count all stakeholders, society as a whole, and the applicable legislation and regulations as part of the customer's environment |
+| Business strategy | You should base the quality policy and procedures on the business strategy for customer satisfaction |
+| Satisfaction strategy | Base the quality goals on the strategy for customer satisfaction |
+| Goal | Establish, on the basis of the business goals, ultimate and current quality goals for the processes and the projects whose achievement can be checked |
+| Project goals | You should establish quality goals for each project from the requirements of its stakeholders |
+| Criteria | Establish and record the quality evaluation criteria and methods - the standards, references and measures by which the achievement of the quality goals is measured and checked -, an agreement's acceptance criteria included |
+| Consistency | Check the new rule against the other rules of the project, the decisions taken and the agreement with the acquirer, and name each contradiction found for a decision |
+| Into effect | Put the rules on quality into effect, so that the project's processes are performed under them |
+| Information | Make the rules on quality available where they are applied, as the project's quality manual |

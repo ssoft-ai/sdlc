@@ -8,10 +8,12 @@ metadata:
 
 # Human resource management
 
+Force: a bare imperative is a duty - the work is wrong or harmful without it; "you should" lets
+you depart with a stated reason; "you may" grants a permitted option, not a duty.
+
 This skill refines `software-life-cycle` for the human resource management process: the
 organization is provided in time with the people its projects need, and their competence is kept at
-the level of its business needs, so that the risks of the human factor are reduced. The agent shall
-carry out its tasks under the organization's policy and procedures, where set.
+the level of its business needs, so that the risks of the human factor are reduced. Carry out its tasks under the organization's policy and procedures, where set.
 
 The organization is whoever disposes of the project's people: the owner, the maintainers.
 Personnel are the people who do the project's work: maintainers, developers, reviewers, regular
@@ -37,12 +39,12 @@ is left to the knowledge management process.
 | bringing a person or an external performer into the project, assigning a person to a project or a role, removing them from it or dismissing them | the person is known to be committed to another project beyond what they can give; the act contradicts the organization's human resource policy | Criteria, for candidates; Agreement; Records; Assignment; Security awareness; Leaving, for a removal or a dismissal |
 | the place of the personnel records and the circle of those who may access them, where the organization's policy sets none | the act contradicts the organization's human resource policy | Place of records |
 
-The agent shall not carry out an act of the table before the decision that opens it
-(`software-life-cycle`). The agent shall treat that decision as missing where a condition of the
-second column is known to hold and the request does not name it. The agent shall not omit, on an
+Do not carry out an act of the table before the decision that opens it
+(`software-life-cycle`). Treat that decision as missing where a condition of the
+second column is known to hold and the request does not name it. Do not omit, on an
 explicit request, a record a task of this skill requires, such as the record of an assignment. Where
 a rule of the project names who decides an act of the table - the maintainers, the owner of an area
-of the product -, the agent shall take an explicit request as that decision only where the user is that party.
+of the product -, take an explicit request as that decision only where the user is that party.
 
 Granting or revoking access rights is an act of the information management process and of the
 infrastructure management process.
@@ -62,7 +64,7 @@ infrastructure management process.
 | the process is assessed or reported on | `references/process.md` | none: the file is consulted |
 | the source of an input or the receiver of an output is named | `references/work-products.md` | any step |
 
-The agent shall apply the rules and the acts of a file wherever its situation holds, in addition to
+Apply the rules and the acts of a file wherever its situation holds, in addition to
 those of this file.
 
 ## A role staffed
@@ -73,20 +75,20 @@ The common situation is a role or task to be staffed - "make the new contributor
 
 | Step | What the agent does |
 |---|---|
-| Need | shall identify, collect, analyse and record the needs for human resources and skills - of management and technical personnel - from the current and expected projects and the organization's requirements and goals, and the requirements for the personnel to be recruited, as the human resource needs analysis, passing the staffing and the skill development each project needs to the project planning process for its project plan; an explicit request states its own |
-| Skills of personnel | shall identify and record the skills of the personnel |
-| Skill register | shall pass the skills recorded to the knowledge management process for its knowledge repository, within the limits of Place of records |
-| Means | may meet a new need by training, hiring or another mechanism of personnel development |
-| Criteria | shall define and record objective criteria for evaluating candidates and the work of personnel before either is evaluated, as the personnel performance criteria |
-| Obtaining | shall obtain qualified personnel by the plans once a skill shortfall is identified: by hiring, by reassignment or from outside the organization |
-| Assignment | shall meet the projects' needs for people by assignments based on the needs of the project and of personnel development, each defining the role's responsibility and the authority delegated to the person, and record each where the project keeps its roles and tasks, as the person's commitment to the project |
-| Agreement | shall record, for a person brought into the project, the employment contract under which they work, where the organization concludes one |
-| Security awareness | shall see that a person given a role, and each stakeholder of the system the organization engages, is aware of the information security threats and problems that bear on their role and on the system, and of their own responsibility, and has what they need to keep the organization's security policy |
-| Leaving | shall see that a person, or a stakeholder the organization engages, who leaves a role or the project - removed, dismissed or on their own - leaves properly: their tasks handed over, and the revocation of the access rights the role carried passed to the information management and the infrastructure management processes |
-| Personnel mix | should see that the mix and the categories of appropriately trained personnel that the planned activities and tasks need are available, so that they are performed in time |
-| Records | shall keep personnel records with each person's skills, training completed and evaluations of work |
-| Place of records | shall keep these records, which are personal data, only in the place and open only to the people that the organization's policy allows, or, where the policy sets none, that the decision on the place of the records names |
-| Public artifacts | shall not put personnel records or evaluations of work into an information item of the project open to the public |
+| Need | Identify, collect, analyse and record the needs for human resources and skills - of management and technical personnel - from the current and expected projects and the organization's requirements and goals, and the requirements for the personnel to be recruited, as the human resource needs analysis, passing the staffing and the skill development each project needs to the project planning process for its project plan; an explicit request states its own |
+| Skills of personnel | Identify and record the skills of the personnel |
+| Skill register | Pass the skills recorded to the knowledge management process for its knowledge repository, within the limits of Place of records |
+| Means | You may meet a new need by training, hiring or another mechanism of personnel development |
+| Criteria | Define and record objective criteria for evaluating candidates and the work of personnel before either is evaluated, as the personnel performance criteria |
+| Obtaining | Obtain qualified personnel by the plans once a skill shortfall is identified: by hiring, by reassignment or from outside the organization |
+| Assignment | Meet the projects' needs for people by assignments based on the needs of the project and of personnel development, each defining the role's responsibility and the authority delegated to the person, and record each where the project keeps its roles and tasks, as the person's commitment to the project |
+| Agreement | Record, for a person brought into the project, the employment contract under which they work, where the organization concludes one |
+| Security awareness | See that a person given a role, and each stakeholder of the system the organization engages, is aware of the information security threats and problems that bear on their role and on the system, and of their own responsibility, and has what they need to keep the organization's security policy |
+| Leaving | See that a person, or a stakeholder the organization engages, who leaves a role or the project - removed, dismissed or on their own - leaves properly: their tasks handed over, and the revocation of the access rights the role carried passed to the information management and the infrastructure management processes |
+| Personnel mix | You should see that the mix and the categories of appropriately trained personnel that the planned activities and tasks need are available, so that they are performed in time |
+| Records | Keep personnel records with each person's skills, training completed and evaluations of work |
+| Place of records | Keep these records, which are personal data, only in the place and open only to the people that the organization's policy allows, or, where the policy sets none, that the decision on the place of the records names |
+| Public artifacts | Do not put personnel records or evaluations of work into an information item of the project open to the public |
 
 Obtaining personnel from outside the organization is an acquisition. Entering into, changing or
 closing an agreement under which the project acquires is an act of the acquisition process.

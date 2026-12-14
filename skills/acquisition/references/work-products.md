@@ -27,7 +27,7 @@ later one.
 | the audit report: of an audit held at the supplier | supplier selected | the supplier |
 | the proposal review record | supplier selected | the decision management process |
 | the contract, the commitment / agreement: a draft, the licence, the terms of service | agreement established | the supplier |
-| the change request | agreement established | the supplier; the project assessment and control process |
+| the change request | agreement established | the supplier; the project assessment and control process; the portfolio management process, for a redirection, a suspension or a cancellation |
 | the customer request: a new or changed requirement | agreement established | the stakeholders |
 | the meeting support record: the meeting agenda and minutes | product accepted | the supplier |
 | the progress status record | product accepted, obligations satisfied | the supplier |
@@ -36,6 +36,7 @@ later one.
 | the acceptance test plan | product accepted | the supplier |
 | the product: delivered | product accepted | the supplier |
 | the reusable object: a knowledge asset delivered | product accepted | the supplier |
+| the assignment for creating or changing the infrastructure: for an element acquired | request prepared | the infrastructure management process |
 
 ## Outputs
 
@@ -44,7 +45,7 @@ later one.
 | the product needs assessment | request prepared | the decision management process |
 | the stakeholder requirements, the product and service requirements, the infrastructure requirements, the asset specification | request prepared, agreement established | the supplier, in the request for supply and in the agreement |
 | the acceptance criteria | request prepared, agreement established, product accepted | the supplier, in the request for supply and in the agreement; the quality management process |
-| the analysis report: the options compared, the analysis of the supplier's progress | request prepared, product accepted | the decision management process; the project assessment and control process |
+| the analysis report: the options compared and the analysis of the supplier's progress | request prepared, product accepted | the decision management process; the project assessment and control process |
 | the acquisition plan, with the acquisition strategy | request prepared | the project planning process; the infrastructure management process |
 | the supplier selection policy | request prepared, supplier selected | this process, for the selection criteria; the infrastructure management process, for the selection of the supplier of an infrastructure element |
 | the supplier selection criteria | request prepared, supplier selected | the potential suppliers, in the request for supply; the decision management process |
@@ -54,7 +55,7 @@ later one.
 | the preferred suppliers register | supplier selected | this process, for later supplier selection |
 | the contract review record: of each joint review with the supplier | agreement established | the project assessment and control process |
 | the contract | agreement established | the supplier; the project assessment and control process; the project planning process; the quality management process; the transition process; the operation process |
-| the commitment / agreement: a commitment, the accepted licence and terms of service | agreement established | the supplier; the project assessment and control process; the stakeholder needs and requirements definition process; the implementation process |
+| the commitment / agreement: a commitment or the accepted licence and terms of service | agreement established | the supplier; the project assessment and control process; the stakeholder needs and requirements definition process; the implementation process |
 | the change request | agreement established | the supplier; the configuration management process; the project planning process |
 | the communication record: with the supplier | supplier selected, product accepted, obligations satisfied | the supplier |
 | the meeting support record: the meeting agenda and minutes | product accepted | the supplier |
@@ -63,6 +64,8 @@ later one.
 | the data and the open items for the supplier | obligations satisfied | the supplier |
 | the product: accepted | product accepted | the configuration management process; the integration process |
 | the reusable object: a knowledge asset accepted | product accepted | the knowledge management process |
+| the training material: for training from an external supplier | product accepted | the human resource management process |
+| the risks of an acquisition: those to meeting the agreement and those the data acquired raise | product accepted, obligations satisfied | the risk management process |
 | the problem record | product accepted | the supplier; the quality assurance process; the decision management process; the project assessment and control process |
 | the test incident report | product accepted | the supplier; the quality assurance process |
 | the acceptance record | supplier selected, product accepted | the supplier; the configuration management process |

@@ -15,9 +15,9 @@ Outcomes served: site prepared, installed and capable.
 
 | Subject | What the agent does |
 |---|---|
-| Site changes | shall identify and record the changes of the facilities or the site needed for the installation and for the use of the release |
-| Installation criteria | shall develop from the installation requirements, and record, the criteria for the environment in which the software will be installed |
-| Adaptation | shall specify the requirements for adapting the system to its environment: its configuration, its parameters, its connections with the other systems of the environment |
+| Site changes | Identify and record the changes of the facilities or the site needed for the installation and for the use of the release |
+| Installation criteria | Develop from the installation requirements, and record, the criteria for the environment in which the software will be installed |
+| Adaptation | Specify the requirements for adapting the system to its environment: its configuration, its parameters, its connections with the other systems of the environment |
 
 ## Performing transition
 
@@ -25,6 +25,6 @@ Outcomes served: site prepared, installed and capable.
 
 | Subject | What the agent does |
 |---|---|
-| Site | shall prepare the site for operation under the installation requirements and the criteria for the environment |
-| Its conduct | should prepare it in compliance with the health, safety and security requirements and the environmental instructions |
-| Representative example | should demonstrate the installation on a representative example where the exact location or environment is not available |
+| Site | Prepare the site for operation under the installation requirements and the criteria for the environment |
+| Its conduct | You should prepare it in compliance with the health, safety and security requirements and the environmental instructions |
+| Representative example | You should demonstrate the installation on a representative example where the exact location or environment is not available |

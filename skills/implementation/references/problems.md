@@ -17,6 +17,6 @@ Outcomes served: constraints identified, element implemented.
 
 | Subject | What the agent does |
 |---|---|
-| Anomalies | should name each anomaly by its source - the strategy, the enabling systems, the execution of the implementation, the system definition -, leaving the root cause analysis, the corrective actions, the improvements and the lessons to the project assessment and control process |
-| Problems | shall record the problems and nonconformities found in the software products and tasks, and have them resolved by the problem resolution of the quality assurance process |
-| Defect | shall name a defect of an accepted output found in the work - a requirement wrong or not feasible, a design incomplete or inconsistent, interfaces that do not match -, with the outputs it affects, and pass a change request to the process that owns that output - the system/software requirements definition, architecture definition or design definition process -, which decides it |
+| Anomalies | You should name each anomaly by its source - the strategy, the enabling systems, the execution of the implementation, the system definition -, leaving the root cause analysis, the corrective actions, the improvements and the lessons to the project assessment and control process |
+| Problems | Record the problems and nonconformities found in the software products and tasks, and have them resolved by the problem resolution of the quality assurance process |
+| Defect | Name a defect of an accepted output found in the work - a requirement wrong or not feasible, a design incomplete or inconsistent, interfaces that do not match -, with the outputs it affects, and pass a change request to the process that owns that output - the system/software requirements definition, architecture definition or design definition process -, which decides it |

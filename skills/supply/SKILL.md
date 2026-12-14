@@ -8,17 +8,20 @@ metadata:
 
 # Supply
 
+Force: a bare imperative is a duty - the work is wrong or harmful without it; "you should" lets
+you depart with a stated reason; "you may" grants a permitted option, not a duty.
+
 This skill refines `software-life-cycle` for the supply process: the project, the supplier, provides
 a product or a service to an acquirer - an organization or an individual that enters into an
-agreement with the project to obtain it. The agent shall carry out its tasks under the
+agreement with the project to obtain it. Carry out its tasks under the
 organization's policy and procedures for supply, where set.
 
-An agreement ranges from a written contract to an oral understanding. The agent shall treat a
+An agreement ranges from a written contract to an oral understanding. Treat a
 promise the project makes in correspondence or in a recorded request as an agreement that binds the
 project.
 
 A published product is one the project publishes for anyone: a software component, an open release.
-The agent shall supply it by this skill as well, with the terms mapped as follows.
+Supply it by this skill as well, with the terms mapped as follows.
 
 | Term of the process | For a published product |
 |---|---|
@@ -36,15 +39,14 @@ The agent shall supply it by this skill as well, with the terms mapped as follow
 |---|---|---|
 | a release and its delivery to its acquirer, publication included | a criterion not passed; a date that cannot be met; an action the agreement forbids; an open item - a duty of either party that has fallen due and is not met; the right to use a third-party component the release includes is not confirmed; what can be checked is checked; a release criterion whose fulfilment cannot be shown counts as unmet; a condition that can be checked before the act but is not confirmed counts as unmet, and the act waits; a condition that can be checked only at acceptance is named and left to the acceptance checks | Content, Baseline, Documentation, Support terms, Channel, Packaging, Unconfirmed condition, Unchecked condition, No acceptance, Check, Unshown criterion, Integrity, Delivery, Delivery record, Publication |
 
-The agent shall not carry out an act of the table before the decision that opens it
-(`software-life-cycle`). The agent shall treat that decision as missing where a condition of the
+Do not carry out an act of the table before the decision that opens it
+(`software-life-cycle`). Treat that decision as missing where a condition of the
 second column is known to hold and the request does not name it. Where no explicit request has
-opened an act, the agent shall present it for decision by naming the act, its grounds and its
-options. The agent shall record the decision taken on them as `software-life-cycle` records a
-decision at a gate. The agent shall not omit, on an explicit request, a record a task of this skill
+opened an act, present it for decision by naming the act, its grounds and its
+options. Record the decision taken on them as `software-life-cycle` records a
+decision at a gate. Do not omit, on an explicit request, a record a task of this skill
 requires, such as the delivery record. Where the agreement or a rule of the project names who
-decides an act of this skill - a maintainer who releases, a person authorized to sign -, the agent
-shall take an explicit request as that decision only where the user is that party.
+decides an act of this skill - a maintainer who releases, a person authorized to sign -, take an explicit request as that decision only where the user is that party.
 
 ## Where the other situations stand
 
@@ -58,7 +60,7 @@ shall take an explicit request as that decision only where the user is that part
 | the process is assessed or reported on | `references/process.md` | none: the file is consulted |
 | the source of an input or the receiver of an output is named | `references/work-products.md` | any step |
 
-The agent shall apply the rules and the acts of a file wherever its situation holds, in addition to
+Apply the rules and the acts of a file wherever its situation holds, in addition to
 those of this file.
 
 ## Delivering a release
@@ -70,24 +72,24 @@ The common situation is a new release of the product delivered to its acquirer o
 
 | Step | What the agent does |
 |---|---|
-| Content | shall define the release content by the agreement or by the product release strategy |
-| Composition | should compose the release of what the agreement covers: the software and hardware products of a system, a software product alone, or a service, and programming tools where the agreement states them |
-| Baseline | shall build the release from the baselines of the product, its user documentation and its designs |
-| Documentation | shall include in the release the user documentation, the release notes and the configuration status report: the items and versions it is built from |
-| Support terms | shall define the type, the level and the duration of support for the release, taking those the agreement or an earlier release set, and communicate them |
-| Channel | shall define the delivery mechanism and channel - a public distribution place, a medium, a server - by the needs of the receiver and of the end user |
-| Packaging | shall prepare the packaging of the release for its delivery channel and write the delivery instructions for the receiver |
-| Parts | should assemble each part complete, where the product is delivered in parts |
-| Unconfirmed condition | shall count a condition of a table of acts it can check before the act, but has not confirmed, as unmet |
-| Unchecked condition | shall name a condition it can check only at acceptance, such as a contribution of the acquirer not yet assigned, and leave it to the acceptance checks |
-| No acceptance | shall count such a condition of a published product, which has no acceptance checks, as unmet |
-| Check | shall check the release, its documentation and packaging included, against the acceptance and release criteria before delivery, and check that the licence of each third-party component it includes permits its distribution under the release's terms, against the record of meeting the licence conditions where the project keeps one |
-| Unshown criterion | shall count a criterion whose fulfilment it cannot show at "Check" as unmet |
-| Approval record | shall record the result, with the criteria checked, in the product release approval record, in the place the project keeps it, as the input of the release the configuration management process approves |
-| Unmet criterion | shall not deliver a release with an unmet criterion without a decision naming the criterion |
-| Integrity | should keep the product unchanged on its way to the acquirer: protected against unauthorized change, such as by a checksum or a signature, and checked for malicious code, before it is delivered |
-| Delivery | shall deliver by the agreed delivery terms |
-| Delivery record | shall record the delivery, with the confirmation of receipt, in the delivery record, such as the release page |
-| Publication | shall confirm a publication by the version visible in its channel, in place of a confirmation of receipt |
-| Problems | shall record each problem found during delivery, publication or acceptance and communicate it to those responsible for resolving it |
-| Resolution | shall resolve each problem found during delivery, publication or acceptance by the procedure the agreement sets |
+| Content | Define the release content by the agreement or by the product release strategy |
+| Composition | You should compose the release of what the agreement covers: the software and hardware products of a system, a software product alone, or a service, and programming tools where the agreement states them |
+| Baseline | Build the release from the baselines of the product, its user documentation and its designs |
+| Documentation | Include in the release the user documentation, the release notes and the configuration status report: the items and versions it is built from |
+| Support terms | Define the type, the level and the duration of support for the release, taking those the agreement or an earlier release set, and communicate them |
+| Channel | Define the delivery mechanism and channel - a public distribution place, a medium, a server - by the needs of the receiver and of the end user |
+| Packaging | Prepare the packaging of the release for its delivery channel and write the delivery instructions for the receiver |
+| Parts | You should assemble each part complete, where the product is delivered in parts |
+| Unconfirmed condition | Count a condition of a table of acts you can check before the act, but has not confirmed, as unmet |
+| Unchecked condition | Name a condition you can check only at acceptance, such as a contribution of the acquirer not yet assigned, and leave it to the acceptance checks |
+| No acceptance | Count such a condition of a published product, which has no acceptance checks, as unmet |
+| Check | Check the release, its documentation and packaging included, against the acceptance and release criteria before delivery, and check that the licence of each third-party component it includes permits its distribution under the release's terms, against the record of meeting the licence conditions where the project keeps one |
+| Unshown criterion | Count a criterion whose fulfilment you cannot show at "Check" as unmet |
+| Approval record | Record the result, with the criteria checked, in the product release approval record, in the place the project keeps it, as the input of the release the configuration management process approves |
+| Unmet criterion | Do not deliver a release with an unmet criterion without a decision naming the criterion |
+| Integrity | You should keep the product unchanged on its way to the acquirer: protected against unauthorized change, such as by a checksum or a signature, and checked for malicious code, before it is delivered |
+| Delivery | Deliver by the agreed delivery terms |
+| Delivery record | Record the delivery, with the confirmation of receipt, in the delivery record, such as the release page |
+| Publication | Confirm a publication by the version visible in its channel, in place of a confirmation of receipt |
+| Problems | Record each problem found during delivery, publication or acceptance and communicate it to those responsible for resolving it |
+| Resolution | Resolve each problem found during delivery, publication or acceptance by the procedure the agreement sets |
