@@ -29,12 +29,12 @@ later one.
 
 | Work product | Outcomes it serves | Receiver |
 |---|---|---|
-| the risk management plan | every outcome | the project planning process; the portfolio management process; the acquisition process; the supply process; the project assessment and control process, for the management review |
+| the risk management plan | every outcome | the project planning process; the portfolio management process; the acquisition process; the supply process; the project assessment and control process, for the management review; the verification process, for the technical reviews |
 | the risk analysis report | risks identified, risks analysed, risk state measured | the supply process |
 | the risk category report: the risk profile | risks identified, risks analysed, risk state measured | the stakeholders; the system/software requirements definition process, for an AI system |
 | the risk measure | risk state measured | the measurement process; the operation process, for the analysis of operation risks |
 | the risk action request | risks identified, risks analysed, responses selected, responses implemented | the stakeholders who decide on risks, for the decision on the response |
-| the risk mitigation plan | risks identified, risks analysed, responses selected, responses implemented | the project planning process; the project assessment and control process |
+| the risk mitigation plan | risks identified, risks analysed, responses selected, responses implemented | the project planning process; the project assessment and control process; the verification process, for the technical reviews |
 | the recovery plan | risks analysed, responses selected, responses implemented | the operation process; the maintenance process |
 | the corrective action register | responses selected, responses implemented | the project assessment and control process |
 | the tracking system | every outcome | the project assessment and control process |

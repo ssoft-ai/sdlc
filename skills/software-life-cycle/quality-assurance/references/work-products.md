@@ -56,7 +56,7 @@ external sources are the bodies that publish standards.
 | the process performance data | evaluations performed | the measurement process |
 | the assessment data | evaluations performed | the quality management process; the measurement process |
 | the review record | evaluations performed | every process whose products and processes were evaluated |
-| the problem record | evaluations performed, results provided | the quality management process; the project assessment and control process; the decision management process; the knowledge management process |
+| the problem record | evaluations performed, results provided | the quality management process; the project assessment and control process; the decision management process; the knowledge management process; the verification process, for the technical reviews |
 | the change request | evaluations performed | the configuration management process |
 | the corrective action register | evaluations performed, results provided | the project assessment and control process; the quality management process; the verification process; the validation process |
 | the analysis report | evaluations performed, results provided | the audited party; those responsible for resolving the problem |
