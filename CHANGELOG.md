@@ -47,7 +47,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
-- [software-life-cycle] Proposed a life cycle model once before work in a project with none
+- [software-life-cycle] Proposed a life cycle model fitted to a project with none, before its work
 - [software-life-cycle] Covered the life cycle of an AI system
 - [software-life-cycle] Pointed the agent to the project's rules for policy and procedures
 - [software-life-cycle] Judged a stage at its decision gate by exit criteria taken from its outputs
