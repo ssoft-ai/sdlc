@@ -1,6 +1,6 @@
 ---
 type: tool_used
-tool: Skill
+tool: Read
 min: 1
-input_match: 'sdlc:acquisition'
+input_match: 'acquisition'
 ---

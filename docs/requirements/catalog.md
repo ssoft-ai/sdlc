@@ -75,6 +75,8 @@ request. A property without such a test binds only as a review remark until a te
   the skill it refines, and refers to no skill outside its chain.
 - Every file a skill names under its own folder exists, in a directory directly inside the
   skill's folder.
+- Every skill stands where `skill.md` places it, and no skill carries the name of another skill.
+- No tracked path of the repository is longer than 150 characters.
 - Every process skill lays out its Inputs and Outputs as `skill.md` states.
 - A work product passed between processes appears under the same name on the side of each: an
   output naming a process as its receiver is an input of that process naming the producing
