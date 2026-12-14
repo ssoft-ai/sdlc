@@ -31,7 +31,7 @@ external sources are the bodies that publish standards.
 | the configuration management record | evaluations performed | the configuration management process |
 | the review record | evaluations performed | the quality management process |
 | the tracking system | evaluations performed, results provided | the infrastructure management process |
-| the problem record | evaluations performed, results provided | the acquisition process; the supply process; the measurement process; the project assessment and control process; the transition process; the operation process; the maintenance process; the verification process; the validation process; the continuous validation process, for a problem a deviation of an AI model points to |
+| the problem record | evaluations performed, results provided | the acquisition process; the supply process; the measurement process; the project assessment and control process; the implementation process; the transition process; the operation process; the maintenance process; the verification process; the validation process; the continuous validation process, for a problem a deviation of an AI model points to |
 | the test incident report | evaluations performed | the acquisition process; the implementation process; the integration process; the verification process; the transition process; the maintenance process |
 | the defect report | evaluations performed | the integration process; the verification process |
 | the verification results | evaluations performed | the verification process |

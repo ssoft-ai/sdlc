@@ -1,19 +1,29 @@
 # An element acquired, reused or adapted
 
+These rules add to `SKILL.md` where an element is acquired, reused or adapted rather than
+developed, or where an implemented element is fit for reuse.
+
 ## Preparing for implementation
 
 Outcomes served: element implemented.
 
-| Subject | What the agent does |
+| Step | What the agent does |
 |---|---|
-| Reuse | You should determine, for an element reused, the level of reuse, its source and its suitability |
-| Proposal | You should propose an implemented element fit for reuse to the knowledge management process, as a reusable object with its reuse proposal |
+| Reuse | Where the strategy reuses an element, you should determine the level, the source and the suitability of its reuse |
+| Reuse rules | Where the knowledge management process provides a reuse policy or an asset specification for the element reused, reuse it under them |
 
 ## Performing implementation
 
 Outcomes served: element implemented.
 
-| Subject | What the agent does |
+| Step | What the agent does |
 |---|---|
-| Acquisition or adaptation | Acquire a software element, or adapt a reused or modified one, under the step "Procedures" of `SKILL.md` |
-| Adaptation | You should carry out the adaptation of a reused or modified element as its configuration |
+| Purchase | Where the strategy acquires an element from a supplier, have it acquired through the acquisition process, passing it the element specification |
+
+## Managing implementation results
+
+Outcomes served: element implemented.
+
+| Step | What the agent does |
+|---|---|
+| Proposal | Where an implemented element is fit for reuse, you should propose it to the knowledge management process as a reusable object, with a reuse proposal |
