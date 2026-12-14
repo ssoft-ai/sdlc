@@ -9,7 +9,10 @@ const { check } = require('../../scripts/tools/frontmatter');
 function withSkills(names, run) {
   const root = fs.mkdtempSync(path.join(os.tmpdir(), 'frontmatter-'));
   try {
-    for (const name of names) fs.mkdirSync(path.join(root, 'skills', name), { recursive: true });
+    for (const name of names) {
+      fs.mkdirSync(path.join(root, 'skills', name), { recursive: true });
+      fs.writeFileSync(path.join(root, 'skills', name, 'SKILL.md'), `---\nname: ${path.basename(name)}\n---\n`);
+    }
     fs.writeFileSync(path.join(root, 'skills', 'README.md'), 'Not a skill.\n');
     return run(root);
   } finally {
@@ -54,5 +57,13 @@ test('reports once a validator that cannot run, with how to install it', () => {
     const reports = check(root, () => ({ error: 'ENOENT' }));
     assert.strictEqual(reports.length, 1);
     assert.match(reports[0], /^frontmatter: cannot run skills-ref \(ENOENT\); install .*pip install --no-deps --build-constraint \S+build-constraints\.txt -r \S+requirements\.txt$/);
+  });
+});
+
+test('validates each skill stored inside the folder of another skill, and no folder without SKILL.md', () => {
+  withSkills(['software-life-cycle', 'software-life-cycle/verification'], (root) => {
+    fs.mkdirSync(path.join(root, 'skills', 'software-life-cycle', 'references'));
+    const reports = check(root, () => ({ status: 1, output: 'Validation failed' }));
+    assert.deepStrictEqual(reports, ['software-life-cycle: Validation failed', 'verification: Validation failed']);
   });
 });

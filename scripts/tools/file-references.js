@@ -1,24 +1,10 @@
 'use strict';
 const fs = require('node:fs');
 const path = require('node:path');
+const { readSkills } = require('../lib/skills');
 
 // A path under references/ is a file of the skill even where the directory is missing.
 const OWN_DIR = 'references';
-const BYTE_ORDER_MARK = 0xfeff;
-
-function readSkills(skillsDir) {
-  return fs
-    .readdirSync(skillsDir, { withFileTypes: true })
-    .filter((entry) => entry.isDirectory() && fs.existsSync(path.join(skillsDir, entry.name, 'SKILL.md')))
-    .map((entry) => entry.name)
-    .sort()
-    .map((name) => {
-      const raw = fs.readFileSync(path.join(skillsDir, name, 'SKILL.md'), 'utf8');
-      const text = raw.charCodeAt(0) === BYTE_ORDER_MARK ? raw.slice(1) : raw;
-      const body = text.replace(/^---\r?\n[\s\S]*?\r?\n---(?:\r?\n|$)/, '');
-      return { name, dir: path.join(skillsDir, name), body };
-    });
-}
 
 function existsWithLetterCase(root, segments) {
   let dir = root;

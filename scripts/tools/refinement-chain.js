@@ -1,22 +1,11 @@
 'use strict';
-const fs = require('node:fs');
 const path = require('node:path');
+const { readSkills } = require('../lib/skills');
 
 const LEVELS = ['life-cycle', 'process', 'practice', 'language-or-tool'];
 
 function readCatalog(skillsDir) {
-  return fs
-    .readdirSync(skillsDir, { withFileTypes: true })
-    .filter((entry) => entry.isDirectory() && fs.existsSync(path.join(skillsDir, entry.name, 'SKILL.md')))
-    .map((entry) => entry.name)
-    .sort()
-    .map((name) => {
-      const text = fs.readFileSync(path.join(skillsDir, name, 'SKILL.md'), 'utf8');
-      const frontmatter = /^---\r?\n([\s\S]*?)\r?\n---/.exec(text)?.[1] ?? '';
-      const refines = /^[ \t]+sdlc-refines:[ \t]*(\S+)/m.exec(frontmatter);
-      const level = /^[ \t]+sdlc-level:[ \t]*(\S+)/m.exec(frontmatter);
-      return { name, refines: refines ? refines[1] : null, level: level ? level[1] : null, text };
-    });
+  return readSkills(skillsDir).map((skill) => ({ name: skill.name, refines: skill.frontmatter.refines, level: skill.frontmatter.level, text: skill.text }));
 }
 
 function checkCatalog(skills) {
