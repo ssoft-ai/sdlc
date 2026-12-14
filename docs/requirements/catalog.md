@@ -1,4 +1,4 @@
-# Specification: the catalog
+# Requirements: the catalog
 
 The requirements the catalog as a whole meets. The requirements of each skill stand in
 `skill.md`, the decisions behind them in `docs/adr/`. A statement below is a requirement, except

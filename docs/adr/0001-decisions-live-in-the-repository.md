@@ -19,7 +19,7 @@ A decision binds the work on the catalog only once it stands in the repository:
 | What | Where |
 |---|---|
 | a decision with alternatives worth keeping | a record in `docs/adr/` |
-| a requirement a skill or the catalog as a whole meets | the specification in `docs/spec/` |
+| a requirement a skill or the catalog as a whole meets | the requirements in `docs/requirements/` |
 | a rule every contribution meets | `CONTRIBUTING.md` |
 
 A record is named `NNNN-<subject>.md` and holds the sections Context, Decision, Alternatives
@@ -31,9 +31,9 @@ Working material, such as source lists, case tables, translations and run result
 outside the repository as evidence and states no rule. An agent's notes keep how that agent
 works and are no source of a project decision.
 
-An accepted record stands above the specification and `CONTRIBUTING.md`, and the
-specification above `CONTRIBUTING.md`, wherever they disagree. A rule applied in the work
-before these records that neither they, the specification nor `CONTRIBUTING.md` carry is
+An accepted record stands above the requirements and `CONTRIBUTING.md`, and the
+requirements above `CONTRIBUTING.md`, wherever they disagree. A rule applied in the work
+before these records that neither they, the requirements nor `CONTRIBUTING.md` carry is
 dropped: it is work procedure, the content of a skill, a particular case under ADR-0008, or
 it contradicts an accepted record.
 
@@ -42,14 +42,14 @@ it contradicts an accepted record.
 - **Everything in `CONTRIBUTING.md`, no records.** Shorter, but the reasons and the
   alternatives weighed are lost, so every decision gets reopened, and the file grows past
   what a contributor reads for a change.
-- **Records in the repository, the specification in the working folder.** Keeps the
-  specification beside its sources, but leaves the requirements out of sight of anyone
+- **Records in the repository, the requirements in the working folder.** Keeps the
+  requirements beside their sources, but leaves them out of sight of anyone
   outside the workspace and lets them drift from the records again.
 - **The wiki.** The project keeps its wiki for knowledge, outside its tasks and its review.
 
 ## Consequences
 
-- A reviewer and an agent read the same rules, and a check can cite the specification.
+- A reviewer and an agent read the same rules, and a check can cite the requirements.
 - A decision is disputed by a new record citing the old one, not by a remark in a review.
 - A decision costs a written record and a review before it binds, and stays proposed while
   it is under discussion.
