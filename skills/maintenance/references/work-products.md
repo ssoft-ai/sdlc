@@ -12,15 +12,16 @@ under which the software is maintained, and the users are parties, not processes
 | the product release strategy | elements available | the project planning process |
 | the release plan | elements available | the project planning process |
 | the installation and servicing plan | elements available | the transition process |
-| the problem record | needs reported, data recorded | the operation process; the acquirer and the users |
+| the problem record | needs reported, data recorded | the operation process; the acquirer and the users; the continuous validation process, for a problem a deviation of an AI model points to |
 | the customer request | needs reported | the acquirer and the users; the operation process |
-| the change request | elements available, needs reported | the acquirer and the users |
+| the change request | elements available, needs reported | the acquirer and the users; the continuous validation process, for an update of an AI model that a significant deviation calls for |
 | the stakeholder requirements | needs reported | the stakeholder needs and requirements definition process |
 | the system requirements | needs reported | the system/software requirements definition process |
 | the software requirements | elements available, needs reported | the system/software requirements definition process |
 | the acquired knowledge | elements available | the knowledge acquisition process, for updating a heuristic model |
 | the training data | elements available | the AI data engineering process, for retraining the model |
 | the test data | elements available | the AI data engineering process, for testing a retrained model |
+| the validation log | needs reported | the continuous validation process, for the deviations of an AI model in use |
 | the product operation guide | elements available | the operation process |
 | the recovery plan | elements available | the risk management process |
 | the system: installed and in operation | elements available | the transition process |
@@ -55,3 +56,4 @@ under which the software is maintained, and the users are parties, not processes
 | the communication record | needs reported | the users and the other affected parties |
 | the change history | needs reported | the configuration management process; the information management process |
 | the customer satisfaction data | data recorded | the quality management process |
+| the monitoring metrics: the measures of an AI model in use | needs reported | the continuous validation process |
