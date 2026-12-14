@@ -19,6 +19,8 @@ under which the software is maintained, and the users are parties, not processes
 | the system requirements | needs reported | the system/software requirements definition process |
 | the software requirements | elements available, needs reported | the system/software requirements definition process |
 | the acquired knowledge | elements available | the knowledge acquisition process, for updating a heuristic model |
+| the training data | elements available | the AI data engineering process, for retraining the model |
+| the test data | elements available | the AI data engineering process, for testing a retrained model |
 | the product operation guide | elements available | the operation process |
 | the recovery plan | elements available | the risk management process |
 | the system: installed and in operation | elements available | the transition process |
@@ -39,7 +41,7 @@ under which the software is maintained, and the users are parties, not processes
 | the infrastructure requirements, for the enabling systems of the process | enabling systems available | the infrastructure management process |
 | the number and proficiency of the operators | elements available | the human resource management process |
 | the problem record | needs reported, data recorded | the quality assurance process, for problem resolution; the project assessment and control process; the decision management process |
-| the change request | elements available, needs reported | the configuration management process; the knowledge management process, for a change to an asset |
+| the change request | elements available, needs reported | the configuration management process; the knowledge management process, for a change to an asset; the AI data engineering process, for new training data or a changed data preparation |
 | the analysis report | needs reported | the decision management process |
 | the change control record | needs reported | the configuration management process |
 | the system: modified | elements available | the transition process; the verification process |

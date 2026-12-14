@@ -28,7 +28,7 @@ across the organization reaches each of them.
 | the acquisition plan | knowledge developed | the project planning process |
 | the project plan | knowledge developed | the project planning process |
 | the training material in force | knowledge developed | this process |
-| the reusable object | knowledge developed, knowledge available | the implementation process; the acquisition process, for an asset obtained; this process |
+| the reusable object | knowledge developed, knowledge available | the implementation process; the acquisition process, for an asset obtained; this process; the AI data engineering process, for the data sets and the data preparation scripts |
 | the hardware resources register | strategy defined, knowledge developed, knowledge available, use analysed | the infrastructure management process |
 | the software assets register | strategy defined, knowledge developed, knowledge available, use analysed | the infrastructure management process |
 | the asset repository in force | taxonomy defined, knowledge available, use analysed | this process |

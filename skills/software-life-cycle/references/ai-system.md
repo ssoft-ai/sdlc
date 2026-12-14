@@ -74,9 +74,9 @@ knowledge; the knowledge acquired is encoded in a heuristic model and determines
 you should give knowledge acquisition particular attention, usually with a knowledge engineer
 taking part.
 
-You should see that the data for training, testing, verification and validation of a machine
-learning model are sufficient and representative, and you should give the data, their quality among
-others, particular attention: the behaviour of the model is learnt from them, not programmed.
+See that the data for training, testing, verification and validation of a machine learning model
+are sufficient and representative. You should give the data, their quality among others,
+particular attention: the behaviour of the model is learnt from them, not programmed.
 
 Before a trained or retrained model is verified, set the criteria it has to meet,
 and do not deploy the model before it meets them. You should repeat training until the

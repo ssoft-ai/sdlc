@@ -27,6 +27,7 @@ sources are the bodies that publish documentation standards.
 | the assessment results repository | information handled | the life cycle model management process |
 | the revocation of a leaving person's access rights | information available | the human resource management process |
 | the project documentation | information defined, information handled | the project planning process |
+| the data set: the data sets for training and testing, with the results of preparing them | information defined, information handled | the AI data engineering process |
 
 ## Outputs
 
