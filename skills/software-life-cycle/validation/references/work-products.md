@@ -14,7 +14,7 @@ directs the reports to them, the results are made available to them, and they ac
 | the quality policy | validation performed | the quality management process |
 | the quality plan | validation performed | the quality assurance process |
 | the quality criteria | criteria defined | the quality management process; the quality assurance process |
-| the system | validation performed, evidence provided | the verification process; the transition process, for the installed system in its operational environment |
+| the system | validation performed, evidence provided | the verification process; the transition process, for the installed system in its operational environment; the integration process, for an enabling system of integration |
 | the traceability record | validation performed, evidence provided | the stakeholder needs and requirements definition process; the system/software requirements definition process |
 | the corrective action register | validation performed, results recorded, evidence provided | the quality assurance process |
 | the tracking system | validation performed, results recorded, evidence provided | the infrastructure management process |
