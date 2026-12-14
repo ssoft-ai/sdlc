@@ -3,7 +3,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const FILE = path.join('references', 'work-products.md');
-const PROCESS = /\bthe ([a-z/ -]+?) process\b/g;
+const PROCESS = /\bthe ([A-Za-z/ -]+?) process\b/g;
 const QUALIFIER = /^[a-z]+\/[a-z]+$/;
 
 function findSkills(dir, found = []) {
@@ -47,7 +47,7 @@ function sectionRows(text, heading, peerColumn) {
 function processesIn(cell, names) {
   const found = new Set();
   for (const match of cell.matchAll(PROCESS)) {
-    const phrase = match[1].trim();
+    const phrase = match[1].trim().toLowerCase();
     const name = names.find((candidate) => {
       const title = candidate.replace(/-/g, ' ');
       return phrase === title || (phrase.endsWith(` ${title}`) && QUALIFIER.test(phrase.slice(0, -title.length - 1)));

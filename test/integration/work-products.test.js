@@ -77,6 +77,17 @@ test('reads a process named by a longer title ending in the name of its skill', 
   );
 });
 
+test('reads a process whose title carries capital letters', () => {
+  assert.deepStrictEqual(
+    checkCatalog({
+      ...skill('ai-data-engineering', { outputs: [['the test data', 'the verification process']] }),
+      ...skill('verification', { inputs: [['the test data', 'the AI data engineering process']] }),
+      ...skill('knowledge-acquisition', { inputs: [['the data set', 'the AI data engineering process']] }),
+    }),
+    ['knowledge-acquisition: receives "the data set" from ai-data-engineering, whose outputs do not pass it to knowledge-acquisition'],
+  );
+});
+
 test('reads the skills stored inside the folder of the skill they refine', () => {
   assert.deepStrictEqual(
     checkCatalog({ ...skill('supply', { dir: 'software-life-cycle/supply', outputs: [['the proposal', 'the acquisition process']] }), ...skill('acquisition') }),
