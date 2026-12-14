@@ -28,6 +28,7 @@ the previous version the process updates.
 | the asset specification | element implemented | the knowledge management process |
 | the reuse policy | element implemented | the knowledge management process |
 | the reuse proposal: the decision on it | element implemented | the knowledge management process |
+| the acquired knowledge | element implemented | the knowledge acquisition process, for formalising it in a heuristic model and for developing a machine learning model |
 | the change request: an agreed change | constraints identified, element implemented | the configuration management process |
 | the defect report | element implemented | the integration process; the verification process |
 | the disposal constraints: on the implementation methods | element implemented | the disposal process |

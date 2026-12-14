@@ -18,6 +18,7 @@ across the organization reaches each of them.
 | the process assessment plan | strategy defined | the life cycle model management process |
 | the reuse plan in force | knowledge developed, knowledge available | this process |
 | the knowledge repository | strategy defined, knowledge available | this process; the human resource management process, for the skills it records |
+| the acquired knowledge | knowledge developed | the knowledge acquisition process, for the knowledge an AI model is built from, to be shared among project teams |
 | the communication record | knowledge available, use analysed | the experts and users of knowledge, for feedback |
 | the domain representation standard in force | taxonomy defined | this process |
 | the domain model in force | strategy defined, taxonomy defined | this process |
@@ -53,7 +54,7 @@ across the organization reaches each of them.
 | the assessment report | strategy defined | the portfolio management process, for the decision on the program |
 | the audit report | strategy defined | the portfolio management process |
 | the reuse plan | knowledge developed, knowledge available | the project planning process, for the assets the project applies |
-| the knowledge repository | strategy defined, knowledge available | the human resource management process; all life cycle processes, which apply knowledge |
+| the knowledge repository | strategy defined, knowledge available | the human resource management process; all life cycle processes, which apply knowledge; the knowledge acquisition process, for the knowledge earlier projects collected and the knowledge of proven typical solutions |
 | the knowledge item | knowledge available | all life cycle processes, which apply knowledge |
 | the communication record | knowledge available, use analysed | the users of an asset, for notifications; the participants of the reuse program |
 | the domain representation standard | taxonomy defined | this process, for the domain models and the domain architecture |
