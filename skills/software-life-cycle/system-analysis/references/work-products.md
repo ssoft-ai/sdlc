@@ -23,6 +23,7 @@ the process that poses it.
 
 | Work product | Outcomes it serves | Receiver |
 |---|---|---|
+| the system: an enabling system of the analysis | enabling systems available | the validation process, for the enabling system to be confirmed fit for its intended use |
 | the system analysis strategy | studies identified | this process, for the analyses carried out under it |
 | the infrastructure requirements, for the enabling systems the analysis needs | inputs identified | the infrastructure management process |
 | the assumptions of the analysis, agreed | assumptions agreed | the stakeholders of the analysis |
