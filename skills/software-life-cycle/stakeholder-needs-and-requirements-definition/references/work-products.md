@@ -23,6 +23,7 @@ are elicited and with whom requirements are agreed; neither is a process.
 
 | Work product | Outcomes it serves | Receiver |
 |---|---|---|
+| the system: an enabling system of the definition | enabling systems available | the validation process, for the enabling system to be confirmed fit for its intended use |
 | the product needs assessment | needs defined | the acquisition process |
 | the context of use, the operational scenarios and the operational concept | context defined | the system/software requirements definition process |
 | the life cycle concepts: the operational concept and others | context defined | the architecture definition process |

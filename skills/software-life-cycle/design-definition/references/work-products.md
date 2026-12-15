@@ -34,6 +34,7 @@ The outcomes are those `references/process.md` names.
 
 | Work product | Outcomes it serves | Receiver |
 |---|---|---|
+| the system: an enabling system of the definition | enabling systems available | the validation process, for the enabling system to be confirmed fit for its intended use |
 | the analysis question | characteristics defined | the system analysis process |
 | the alternative solution: the design alternatives and the non-developmental items | characteristics defined | the system analysis process; the decision management process |
 | the infrastructure requirements, for the enabling systems of the process | enabling systems available | the infrastructure management process |

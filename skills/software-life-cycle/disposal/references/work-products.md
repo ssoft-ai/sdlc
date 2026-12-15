@@ -20,6 +20,7 @@ agreement, and the users are parties, not processes.
 
 | Work product | Outcomes it serves | Receiver |
 |---|---|---|
+| the system: an enabling system of disposal | enabling systems available | the validation process, for the enabling system to be confirmed fit for its intended use |
 | the software retirement plan | constraints provided, elements disposed | the operation process, for the transition to the new product and the parallel operation |
 | the disposal constraints | constraints provided | the system/software requirements definition process; the architecture definition process; the design definition process; the implementation process |
 | the infrastructure requirements, for the enabling systems of the process | enabling systems available | the infrastructure management process |

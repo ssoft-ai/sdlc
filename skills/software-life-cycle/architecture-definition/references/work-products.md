@@ -37,6 +37,7 @@ design.
 
 | Work product | Outcomes it serves | Receiver |
 |---|---|---|
+| the system: an enabling system of the definition | enabling systems available | the validation process, for the enabling system to be confirmed fit for its intended use |
 | the alternative solution: the architecture candidates | candidates evaluated | the system analysis process; the decision management process |
 | the analysis question: the problem, its goals and the fidelity required | candidates evaluated | the system analysis process |
 | the analysis report | candidates evaluated | the decision management process |

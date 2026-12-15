@@ -18,6 +18,7 @@ the organization that sets its strategy, not a process.
 
 | Work product | Outcomes it serves | Receiver |
 |---|---|---|
+| the system: an enabling system of the analysis | enabling systems available | the validation process, for the enabling system to be confirmed fit for its intended use |
 | the organization's strategy: the feedback on the selection | class selected | organization management |
 | the market analysis report | problem space defined | the supply process; the acquisition process; the portfolio management process |
 | the problem and opportunity space | problem space defined | the portfolio management process |
