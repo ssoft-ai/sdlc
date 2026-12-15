@@ -1,0 +1,118 @@
+# Requirements: a skill
+
+The requirements a skill of the catalog meets once it is reworked under the accepted records
+(ADR-0009). The requirements of the catalog as a whole stand in `catalog.md`, the decisions
+behind them in `docs/adr/`. A statement below is a requirement; a statement saying "should" is a
+recommendation, and a statement saying "may" a permission. Where they disagree, the accepted
+records stand above this file.
+
+## Form
+
+- A skill follows the [Agent Skills specification](https://agentskills.io/specification), each
+  of its rules at the force the specification gives it.
+- A skill is a folder named after the skill, holding `SKILL.md`. The folder of the root stands
+  directly in `skills/`; the folder of any other skill stands inside the folder of the skill it
+  refines.
+- The name of a skill uses the ASCII letters `a-z`, the digits `0-9` and the hyphen only, and no
+  other skill of the catalog carries it.
+- The `description` says what the skill does and when an agent applies it, in the words a
+  request for that work carries. Where another skill's description shares its words, the
+  description names the feature that tells them apart, never the neighbour.
+- The metadata of `SKILL.md` carries the keys `catalog.md` states for the refinement chain.
+
+```
+---
+name: testing
+description: ...
+metadata:
+  sdlc-refines: verification
+  sdlc-level: practice
+---
+```
+
+## Rules and their force
+
+- A rule is an imperative sentence carrying no other rule, its condition first.
+- A bare imperative binds; a weaker rule names its force:
+
+| Form | Force | Chosen where |
+|---|---|---|
+| "Where X, do Y." | binding | the work is wrong or harmful without the rule |
+| "Where X, you should Y." | recommended | the agent may depart from the rule, stating the reason |
+| "Where X, you may Y." | permitted | the rule permits an option and imposes no duty |
+
+- A skill states this convention before its rules, even where a skill above it states it, and
+  nowhere else.
+- A binding rule carries no force word, and no heading, column or marker states the force of a
+  rule.
+- The force follows what the rule protects. The verbal form of the standard a rule comes from is
+  a hint, never the deciding ground, and a rule is never weaker than a clear requirement it
+  carries.
+- Where rules of a skill could apply to the same case and disagree, the skill says which
+  governs.
+
+## What a skill holds
+
+- A line stands in a skill because the work of that skill needs it; where it came from is no
+  reason for it to stand there. Need is never judged by reading the skill: until the skeleton of
+  the catalog is complete (`catalog.md`), a process skill holds every item of its process.
+- A statement stands in the most general skill whose work it belongs to. A statement that holds
+  only for a particular practice, language or tool stands in the skill of that practice,
+  language or tool. The `description` may still use any word a request for the skill's work
+  carries.
+- A narrower skill builds on the statements of the skills above it without restating them, the
+  convention of force excepted.
+- A skill holds no item bound to the regulation of a particular jurisdiction.
+- An item stands in a skill where every element of it can be restored from the skill's lines:
+  who acts, what is done, to what, under which condition, with which criterion or result, each
+  member of an enumeration, each limit and each exception. A line may carry items where each can
+  be restored from it whole.
+- A line meeting every other requirement of this file is removed only on a trace of a real task
+  showing it unused, misleading or in conflict with another line, and the change removing it
+  cites that trace. No such line is removed before the skeleton is complete. The size of a skill
+  is never capped.
+- A skill states general provisions and holds no rule written for a particular situation that a
+  provision can be generalized to cover.
+- A skill may hold what no standard states, such as a convention, a practice of the field or the
+  command of a tool, where its work needs it. It contradicts none of the life cycle standards
+  and none of the standards refining its process.
+- A skill holds in any project of any user. It names no source of its rules - no standard,
+  clause or document - and no remark on a rule's source or its verification. It names no file,
+  branch or path of this repository outside its own folder, and no rule of it relies on a part
+  read by a particular agent.
+
+## Terms
+
+- A skill uses the terms of ISO/IEC/IEEE 12207 and ISO/IEC/IEEE 24765. Where neither has a term,
+  it uses the term of the standard refining the process, then the term of the documentation of
+  the language or the tool, then the term agreed in the issue of the skill.
+- A process is named as ISO/IEC/IEEE 12207 names it, and a work product as the process
+  assessment model names it, or where they have none, as ISO/IEC 5338 names it, alike in every
+  skill.
+
+## Parts of a process skill
+
+| Part | Holds |
+|---|---|
+| Purpose | the goal of performing the process, stated in a sentence |
+| Outcomes | the outcomes the life cycle standards give the process; each named and observable as an artifact produced, a change of state or a constraint met |
+| Activities and tasks | how the outcomes are reached, the base practices of the process among the tasks; each task tied to the outcomes it contributes to |
+| Inputs | the work products the process uses, each with the outcomes it serves and its source: the process or the party outside the life cycle it comes from |
+| Outputs | the work products the process produces, each with the outcomes it serves and its receiver: the process or the party outside the life cycle it passes to |
+
+Inputs and Outputs stand in the skill's `references/work-products.md`, under the headings
+`## Inputs` and `## Outputs`, each a table whose first column, headed "Work product", names
+the work product and whose last column, headed "Source" or "Receiver", names where it comes
+from or goes to.
+
+## Files and references
+
+- `SKILL.md` holds what applies whenever the skill is active. Material that applies only under a
+  condition, and data consulted rather than followed, stand in reference files that `SKILL.md`
+  names together with the condition under which the agent reads each.
+- A file of the skill, outside the folders of the skills it holds, is reached through
+  `SKILL.md`, which names it by its path from the skill's folder, `<directory>/<file>`, alone in
+  backticks, the directory standing directly inside the skill's folder.
+- Nothing is repeated across the files of a skill.
+- A skill refers in backticks to no skill outside its chain of `sdlc-refines`: it names neither
+  a skill below it nor a skill beside it.

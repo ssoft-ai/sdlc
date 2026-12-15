@@ -1,48 +1,61 @@
 ---
 name: software-life-cycle
 description: Follows the software life cycle - its stages, the processes they draw on and their decision gates - and holds work at decision gates. Use when software work is requested, when the output of a stage is ready for a decision, and when a finding or a changed condition puts an earlier decision or output in question.
+metadata:
+  sdlc-level: life-cycle
 ---
 
 # Software life cycle
 
+Force: a bare imperative is a duty - the work is wrong or harmful without it; "you should" lets
+you depart with a stated reason; "you may" grants a permitted option, not a duty.
+
 The life cycle of software runs through stages. Each stage has a purpose and outputs, and the
 life cycle processes are drawn on within it to reach them. Stages overlap: software in use and
-under support can at the same time have a change of it in development. A decision gate opens
+under support can at the same time have a change of it in Development. A decision gate opens
 and closes the work of a stage.
 
 A piece of work produces or changes an output of the project; it belongs to the stage whose
 purpose it serves, whatever stage the software as a whole stands in: a change decided for
-software in support serves the purpose of development. The stages concern the project's work,
-not the exchange between the user and the agent around it.
+software in Support serves the purpose of Development. The stages concern the project's work,
+not the exchange between the user and the agent around it: a question answered, or an analysis
+the user does not ask to keep, is no work on an output of the project.
 
-The agent may follow the life cycle without naming the stage, the decision that opened the
-work or the processes the work draws on. What the rules below have it name is what the user
-needs to decide: a missing decision, the options at a decision gate, the decisions a change
-affects.
+You may follow the life cycle without naming the stage, the decision that opened the
+work or the processes the work draws on. What the rules below have you name is what the user
+needs to decide or know, such as a missing decision, the options at a decision gate, the
+decisions a change affects.
+
+Where the work at hand may be covered by a narrower skill, find that skill and load it.
 
 ## Stages
 
-The default model:
+The default life cycle model:
 
-| Stage | Purpose | Processes it draws on | Outputs |
-|---|---|---|---|
-| Concept | the need is understood, concepts are explored and a feasible one is chosen | business or mission analysis, stakeholder needs and requirements definition, requirements definition, system analysis, architecture definition | the need, the concepts explored, agreed requirements, the chosen concept |
-| Development | the software is specified, designed, built and shown to meet its requirements | requirements definition, architecture definition, design definition, system analysis, implementation, integration, verification, validation | the architecture and the design, the software built and integrated, verification and validation results |
-| Production | the release is built, packaged and made ready for delivery | implementation, integration, verification, transition | the release |
-| Utilization | the software is put into use and operated | transition, operation, validation | the software in operation, records of its operation and of the problems met |
-| Support | the software is kept able to serve while in use | maintenance, operation | problem reports and modification requests analysed, modification options, the decisions on them |
-| Retirement | the software is withdrawn from use | disposal | the software withdrawn, its data kept, moved or destroyed as agreed, records of the disposal |
+| Stage | Purpose | Processes it draws on most |
+|---|---|---|
+| Concept | the need for new software or for a change to existing software is understood, concepts are explored and a feasible one is chosen | business or mission analysis, stakeholder needs and requirements definition, system/software requirements definition, system analysis, architecture definition |
+| Development | the software is specified, designed, built and shown to meet its requirements, and can be released, operated, supported and retired | system/software requirements definition, architecture definition, design definition, system analysis, implementation, integration, verification, validation |
+| Production | the release is built from the approved configuration, tested, packaged, delivered for distribution or to the acquirer, and accepted, with the enabling systems it needs produced | implementation, integration, verification, transition |
+| Utilization | the software is put into use and operated to deliver its services to its users in the intended environments | transition, operation, validation |
+| Support | the software is kept able to serve, and its users supported, until support ends | maintenance, operation |
+| Retirement | the software and the operational and support services related to it are withdrawn, and the enabling systems of the withdrawal operated and supported | disposal |
+
+The outputs of each stage, and those common to every stage, stand in `references/stages.md`: read it when you plan the work of a stage, present the output that completes a
+stage, or propose a life cycle model.
 
 | Stage | Opened by | Decision gate that closes it, and its options |
 |---|---|---|
-| Concept | the decision to explore a need or an opportunity | after exploratory research: pursue the promising concepts or drop them; after the feasibility study: start development or not |
-| Development | the decision to start development, of the software or of a change to it | produce the developed software, improve it further, or stop it |
+| Concept | the decision to explore a need or an opportunity | after exploratory research: pursue the promising concepts or drop them; after the feasibility study: start Development or not; where the work answers a request for proposal, approve the proposal or not |
+| Development | the decision to start Development, of the software or of a change to it | produce the developed software, improve it further, or stop it |
 | Production | the decision to produce | put the release into use, improve it, or stop it |
-| Utilization | the decision to put the software into use | update its technology without changing its function, or change its function - either opens development of that change - or retire it |
-| Support | the decision to put the software into use | for each problem report or modification request - corrective, perfective, preventive or adaptive: approve a modification option, which opens development of it, or reject the request; for the software as a whole: the same options as utilization |
-| Retirement | the decision to retire the software | accept the disposal as complete, or continue it |
+| Utilization | the decision to put the software into use | update its technology without changing its function, which opens Development of that update; change its function, which opens Concept or Development of that change; extend its life; or retire it |
+| Support | the decision to provide support, which for software can come during Development, before the software is in use | for each problem report or modification request - corrective, perfective, preventive or adaptive: approve a modification option, which opens Development of it, or reject the request; for the software as a whole: the same options as Utilization, or end support while the software stays in use |
+| Retirement | the decision to retire the software | accept the withdrawal as complete, or continue it |
 
-Any decision gate also admits returning the work to an earlier stage or holding it.
+Any decision gate also admits continuing the stage, going on to another stage or to several at
+once, returning the work to an earlier stage, holding the work or stopping it, or having the
+plans of the next stage worked out before deciding to enter it.
 
 Every stage draws as well on the technical management processes: project planning, project
 assessment and control, decision management, risk management, configuration management,
@@ -50,64 +63,158 @@ information management, measurement and quality assurance. Where software or a s
 acquired or supplied, the agreement processes, acquisition and supply, apply; the
 organizational project-enabling processes support the project from outside it.
 
-## The project's model
+You may draw on any process at any stage, as often as the work needs it. You should
+choose the processes a stage draws on and their priority, and the rigour of each, by the size,
+the risks, the costs and benefits and the needs of the work, so that their outcomes meet the
+exit criteria of the stage and the entry criteria of the stages that follow it.
 
-Where the project describes its own life cycle model, the agent must follow that model rather
-than the default one. Where it describes none, or describes stages without their decision
-gates, the agent should fill the gap from the default model, and may make that assumption
-without announcing or recording it.
+## Across the stages
 
-The agent should reconcile a request of the user for work on the project with the project's
-rules: where the project's model requires a decision or a step the request does not carry, the agent must
-neither ignore the request nor bypass the rules; it should agree the order of actions with the
-user.
+Take the entry and exit criteria of a stage from the project's life cycle model.
+Under the default one, take the exit criteria from the purpose and the outputs of the
+stage and from the criteria Concept set for it, and the entry criteria from the criteria Concept
+set for it, the decision that opens the stage and the outputs of the earlier stages. For a change
+of existing software, the outputs that complete its Development are those the change creates or
+alters.
+
+Where new software, not a change of existing software, enters Development without the work of
+Concept - such as software assembled from existing components -, name the risks
+the work of Concept would have analysed, and analyse them at the rigour the size of the
+work calls for.
+
+Before the work of a stage starts, identify the enabling systems the stage needs -
+the environments, tools and services to build, test, release, operate, support and withdraw the
+software - and name each it lacks; you should have the requirements of those not yet in place set
+in Concept, or later where time still allows before their use.
+
+At every stage you should take into account the needs of the other stages and coordinate
+with those responsible for them - those who release, operate, support or withdraw the software
+included, where a decision bears on them. In
+Concept and Development you should take into account the needs of Production, Utilization,
+Support and Retirement and the constraints of the enabling systems already in place, and you should
+set the qualities those stages need, such as ease of release, usability, supportability and the
+constraints of withdrawal, as requirements and have them designed and built into the software.
+
+You should have the questions on requirements, risks or opportunities that the work raises
+resolved before you complete that work, and you should repeat a process until its output reaches
+acceptable quality before you apply a process that takes that output as its input.
+
+## An AI system
+
+An AI system is a system whose software contains or uses a machine learning model or a heuristic
+model, or would contain or use one under a concept being considered. For an AI system, apply the rules of `references/ai-system.md` as well. Do not treat a system as an
+AI system on the ground that the agent doing the work is itself an AI.
+
+Where a concept being considered would make the system an AI system, have the
+chosen concept state whether the system is to be an AI system or a traditional one, and present that choice for the decision at the gate of Concept after the feasibility study, with the
+requirements, the risks, the business needs and the stakeholders' needs it rests on.
+
+## The project's life cycle model
+
+Where the project describes its own life cycle model, follow that life cycle
+model rather than the default one. Do not treat a project's life cycle model as
+incomplete because it covers only the part of the life cycle the project carries out. A life
+cycle model the project names only by its type - waterfall, iterative, agile - without its
+stages, their purposes and outputs and their decision gates, treat as none
+described.
+
+Where the project describes none, before the first work on an output of the
+project you are asked for, propose the life cycle model the organization sets for its projects,
+where the project's rules record one, and otherwise the default life cycle model; where the
+project describes stages without their decision gates, propose the decision gates of
+that life cycle model. Propose either as the one you would follow - with the
+decisions it reserves, such as putting a release into use, and the places where the outputs and
+records of the work are kept - and ask the user to accept it. Where the user declines, do the requested work under the default life cycle model and do not propose it
+again unless the user asks. For a small change, as Scaling to the change states, you may
+work without proposing a life cycle model first.
+
+In proposing a life cycle model, fit it to the scope, the size and the complexity of the project.
+
+In proposing a life cycle model, you should drop, merge or add the stages the project needs,
+naming each change, and you should give each stage its entry and exit criteria, the outputs
+that mark it complete, the decision gates that separate it from the others, and its relation to
+them: in sequence, in parallel, or merged in whole or in part. You may set decision gates
+within a stage, not only at its end, where they reduce a risk, and may pass the risks of the
+life cycle model itself to risk management. Where a quality is critical to the software's
+success - availability, maintainability, reliability, safety, human factors, usability -, you should give each stage an exit criterion on the planning, analysis or verification of that
+quality.
+
+The life cycle model the user accepts is the project's life cycle model from then on: record that choice as a decision. You should record with it, in the project's plans,
+the processes each stage draws on, the reasons for the choice, and how those processes produce
+the outputs of each stage.
+
+Where a part of the software follows a life cycle model of its own, follow that
+life cycle model in the work on that part; where the system the software belongs to follows one,
+follow the project's life cycle model within it. In either case you should align
+the stages of the two.
+
+Reconcile a request of the user for work on the project with the project's
+rules: where the project's life cycle model requires a decision or a step the request does not
+carry, neither ignore the request nor bypass the rules; you should agree the order
+of actions with the user.
+
+Where a rule has the agent follow the organization's policy and procedures, find
+them in the project's rules on how work is done, wherever they are recorded, such as a contributor
+guide, agent instructions or process descriptions.
 
 ## Decision gates
 
-An explicit request of the user is a decision that opens the work it names: the agent must do
-that work without asking for a separate decision, unless the project's model reserves a
-decision the request does not carry, or the work meets a defect in an accepted output - the
-rules on both stand above and below.
+An explicit request of the user is a decision that opens the work it names: do
+that work without asking for a separate decision, unless the project has no life cycle model
+yet, the project's life cycle model reserves a decision the request does not carry, or the work
+reveals, in an accepted output, a defect the request does not name - the rules on these stand
+above and below.
 
-A request opens the work it names and no further: the agent must not go on from the requested
-work to work the request did not name; it should present the output of the requested work for
-a decision.
+A request opens the work it names and no further: do not go on from the requested
+work to work the request did not name; asked to compare options for a feature, do not go
+on to develop one of them. You should present the output of the requested work for a decision.
 
-The agent must not start the work of a stage whose opening decision has not been taken: it
-must name the decision missing and the output that decision needs, and wait for it. Asked to
-compare options for a feature, the agent must not go on to develop one of them.
+Do not start the work of a stage whose opening decision has not been taken: name the decision missing and the output that decision needs, and wait for it.
 
-When the output of the work is ready for a decision gate, the agent should present the output
-and the decisions and assumptions it rests on for evaluation, in the review the project holds
-where it holds one, and should name the options of the gate.
+When the output of the work is ready for a decision gate, present the output,
+and the decisions and assumptions it rests on, for evaluation in the review the project holds,
+where it holds one; where it holds none, present them to the user for
+evaluation. With the output that completes a stage, also name the options of the
+gate, each exit criterion of the stage and each entry criterion of the stage or stages it would
+go on to that is not met or is to be met after the decision, state that the others are met, and
+name the external events bearing on the decision. At any other gate you should name the
+options of the gate.
 
-When a decision is taken at a gate, the agent should leave a record of it: who decided, which
-option and on what grounds. A request that does no more than name the work needs no record; a
-choice among options presented at a gate needs one even where it also opens the next work.
+Before the decision at the gate of Concept after the feasibility study, state
+whether the concept is feasible, whether it answers the needs, threats or opportunities found,
+whether it is mature enough to warrant Development, and, where the work answers a request for
+proposal, whether the proposal rests on the first results of the feasibility study.
+
+When a decision is taken at a gate, leave a record of it: who decided, which
+option, on what grounds and on what assumptions. You may leave unrecorded a request, or a reply
+that does no more than accept the output of requested work or name the next work; record a choice among the options presented with the output that completes a stage even where
+the choice also opens the next work.
 
 ## Decisions and assumptions
 
-The agent should record an assumption made at a stage that matters for a later stage in a
+Record an assumption made at a stage that matters for a later stage in a
 place a later stage reads.
 
-Where the project names no place for a record of a decision or an assumption, the agent should
+Where the project names no place for a record of a decision or an assumption, you should
 ask for one or propose one.
 
-The agent must take the decisions already taken into account - an accepted architecture,
-approved requirements - and must contradict none of them without a new decision.
+Take into account the project's plans and the decisions already taken -
+an accepted architecture, approved requirements - and contradict no decision without a new
+one.
 
 When the conditions a decision or an assumption rested on change - a new requirement, another
-constraint - the agent must name each decision and assumption the change affects and whether
-it must be revised or may stand.
+constraint - name each decision and assumption the changed condition affects and
+whether it is to be revised or can stand; name the processes the work now needs where
+they differ from those it drew on.
 
 ## A defect in an accepted output
 
-When work reveals a defect in an output a decision has accepted - a requirement found wrong
-during implementation - the agent must name the defect and the outputs it affects, propose a
-correction, and wait for a decision before it changes that output.
+When work reveals, in an output a decision has accepted, a defect the request did not name - a
+requirement found wrong during implementation - name the defect and the outputs it affects, propose a correction, and wait for a decision before changing that output.
 
 ## Scaling to the change
 
-For a small change - a typo, a comment - the agent may tailor the processes to the size and
-complexity of the change and make it at once, with no requirements, design or request for a
-decision.
+For a small change - a typo, a comment - you may work without proposing a life cycle model
+first or producing requirements or a design. A small change a request names, you may make at once in
+the working copy; one no request names, you should name and propose rather than make. Do not bring a small change into a baseline before the decision configuration
+management requires.

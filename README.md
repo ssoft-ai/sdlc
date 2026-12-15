@@ -8,7 +8,7 @@ catalog is ordered from the general to the specific: the software life cycle, it
 after ISO/IEC/IEEE 12207, the practices that carry out a process, and what a language or a
 tool adds to a practice.
 Every skill follows the open [Agent Skills](https://agentskills.io) format; for Claude Code
-the catalog ships as a plugin. Licensed under [The Unlicense](LICENSE.md).
+the catalog ships as a plugin. Licensed under the [MIT licence](LICENSE.md).
 
 ## Requirements
 
@@ -20,12 +20,14 @@ the catalog ships as a plugin. Licensed under [The Unlicense](LICENSE.md).
 ### Claude Code
 
 ```sh
-claude plugin marketplace add ssoft-hub/sdlc
-claude plugin install sdlc@ssoft-hub
+claude plugin marketplace add ssoft-ai/marketplace
+claude plugin install sdlc@ssoft-ai
+claude plugin install skill-router@ssoft-ai
 ```
 
-Skills are then called with the plugin prefix, such as `/sdlc:verification`. The plugin is
-installed from `main`, which carries released versions only.
+Claude Code lists the root of the catalog, called as `/sdlc:software-life-cycle`; the skill
+router finds the skills below it. The plugin is installed from `main`, which carries released
+versions only.
 
 | Action | Command |
 |---|---|
@@ -34,8 +36,37 @@ installed from `main`, which carries released versions only.
 
 ### Other agents
 
-Every skill is a directory of `skills/` holding its `SKILL.md`. The directory goes where the
-agent reads skills from, as the agent's own documentation states.
+The catalog is a tree of folders, each skill a folder holding its `SKILL.md`: the root stands
+directly in `skills/`, every other skill inside the folder of the skill it refines.
+
+```
+skills/
+  software-life-cycle/
+    SKILL.md
+    verification/
+      SKILL.md
+```
+
+The folder of the root goes where the agent reads skills from, as the agent's own
+documentation states. Some agents, Codex among them, list every skill of the tree; an agent
+listing the root alone reaches the skills below through the
+[skill router](https://github.com/ssoft-ai/skill-router).
+
+### Windows
+
+Git for Windows writes no path longer than the Windows limit by default, so an installation
+into a configuration folder with a long path fails. Lift the limit before installing:
+
+```sh
+git config --global core.longpaths true
+```
+
+## Working with a project
+
+The agent follows the life cycle model the project describes: its stages, the decisions
+that open and close them, and where their outputs and records are kept. In a project that
+describes none, the agent proposes the default life cycle model of the catalog before the first
+work and asks; the life cycle model accepted is recorded as a decision and followed from then on.
 
 ## See also
 
