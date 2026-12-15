@@ -26,7 +26,7 @@ The outcomes are those `references/process.md` names.
 | the disposal constraints | characteristics defined | the disposal process |
 | the analysis report | characteristics defined | the system analysis process |
 | the change request: an agreed change | characteristics defined, artifacts developed | the configuration management process |
-| the change request: a defect of an accepted output | characteristics defined, artifacts developed | the implementation process; the integration process |
+| the change request: a defect of an accepted output | characteristics defined, artifacts developed | the implementation process; the integration process; the transition process |
 | the change request | characteristics defined, artifacts developed | the verification process |
 | the traceability record | traceability established | the architecture definition process; the system/software requirements definition process |
 

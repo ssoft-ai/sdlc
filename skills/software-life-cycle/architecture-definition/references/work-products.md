@@ -29,7 +29,7 @@ design.
 | the domain interface specification | context defined, elements defined | the knowledge management process |
 | the reuse policy | candidates evaluated | the knowledge management process |
 | the reuse proposal | candidates evaluated | the knowledge management process, for its decision on the proposal |
-| the change request | concerns addressed, concepts allocated | the system/software requirements definition process; the infrastructure management process, for the interfaces of the infrastructure with the system; the design definition process; the implementation process; the integration process; the verification process |
+| the change request | concerns addressed, concepts allocated | the system/software requirements definition process; the infrastructure management process, for the interfaces of the infrastructure with the system; the design definition process; the implementation process; the integration process; the verification process; the transition process |
 | the design of the infrastructure: its subsystems, their functions, boundaries and interfaces with the system | context defined, elements defined | the infrastructure management process, for the interfaces with the system |
 | the traceability record | aligned with the requirements, traceability developed | the system/software requirements definition process |
 
