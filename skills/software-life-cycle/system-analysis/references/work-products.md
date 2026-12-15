@@ -11,7 +11,7 @@ the process that poses it.
 
 | Work product | Outcomes it serves | Source |
 |---|---|---|
-| the analysis question: the problem, its goals, the fidelity required | studies identified, results provided | the business or mission analysis process; the stakeholder needs and requirements definition process; the system/software requirements definition process; the architecture definition process; the design definition process; the portfolio management process; the decision management process |
+| the analysis question: the problem, its goals, the fidelity required | studies identified, results provided | the business or mission analysis process; the stakeholder needs and requirements definition process; the system/software requirements definition process; the architecture definition process; the design definition process; the portfolio management process; the decision management process; the maintenance process, for the trade-offs of maintenance and logistics |
 | the alternative solution | results provided | the business or mission analysis process; the architecture definition process; the design definition process |
 | the system analysis strategy in force | studies identified | this process |
 | the data and models for analysis | results provided | this process, for the data on the object the question names; the measurement process; the stakeholders of the analysis, for the data they provide |
