@@ -32,7 +32,7 @@ review record are left to the processes that hold the management and joint revie
 | the quality plan | element verified | the quality assurance process |
 | the quality criteria | element verified | the quality management process; the quality assurance process |
 | the quality measure | element verified | the quality management process; the measurement process |
-| the software element | element verified | the implementation process |
+| the software element | element verified | the implementation process; the integration process, for an element received without a check |
 | the software unit | element verified | the implementation process |
 | the software item | element verified | the implementation process; the integration process |
 | the software product | element verified, evidence provided | the integration process |

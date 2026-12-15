@@ -45,6 +45,7 @@ product is the previous version the process updates.
 
 | Work product | Outcomes it serves | Receiver |
 |---|---|---|
+| the system: an enabling system of the implementation | enabling systems available | the validation process, for the enabling system to be confirmed fit for its intended use |
 | the problem record: the anomalies met in the implementation, with their source, and the problems and nonconformities found in its products and tasks | element implemented | the project assessment and control process; the quality assurance process, for problem resolution |
 | the element specification, for an element the implementation strategy acquires | element implemented | the acquisition process |
 | the implementation constraints | constraints identified | the system/software requirements definition process; the architecture definition process; the design definition process |
