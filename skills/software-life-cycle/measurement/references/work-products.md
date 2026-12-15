@@ -12,7 +12,7 @@ benchmarking data come from.
 | the quality policy | needs defined | the quality management process |
 | the customer request | needs defined, measures defined | the acquirer |
 | the process description | needs defined, data collected, information provided | the life cycle model management process |
-| the field measure | measures defined, data collected, data analysed | the operation process |
+| the field measure | measures defined, data collected, data analysed | the operation process; the maintenance process, for the failure data, the other operational data, the costs and the trends of maintenance |
 | the process measure | data collected, data analysed | the life cycle model management process |
 | the project measure | data collected, data analysed | this process, for the measure in force |
 | the quality measure | data collected, data analysed | the quality management process |

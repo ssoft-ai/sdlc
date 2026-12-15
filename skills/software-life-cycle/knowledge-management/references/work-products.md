@@ -35,6 +35,7 @@ across the organization reaches each of them.
 | the reuse library in force | strategy defined, knowledge available | this process |
 | the reuse proposal | strategy defined, knowledge available | the architecture definition process; the implementation process, each proposing an asset |
 | the change request | taxonomy defined, knowledge developed | the users of an asset; the maintenance process |
+| the field measure: the failure data, the other operational data, the costs and the trends | knowledge available | the maintenance process, for the trends to share with the other projects that create or use similar systems |
 | the problem record | knowledge available | the users of an asset; the quality assurance process |
 | the change control record | taxonomy defined, knowledge developed, knowledge available | the configuration management process |
 | the configuration status report | knowledge available | the configuration management process |
