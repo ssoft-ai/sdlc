@@ -128,8 +128,10 @@ records of the work are kept - and ask the user to accept it. Where the user dec
 again unless the user asks. For a small change, as Scaling to the change states, you may
 work without proposing a life cycle model first.
 
-In proposing a life cycle model, you should drop, merge or add the stages the project
-needs, naming each change, and you should give each stage its entry and exit criteria, the outputs
+In proposing a life cycle model, fit it to the scope, the size and the complexity of the project.
+
+In proposing a life cycle model, you should drop, merge or add the stages the project needs,
+naming each change, and you should give each stage its entry and exit criteria, the outputs
 that mark it complete, the decision gates that separate it from the others, and its relation to
 them: in sequence, in parallel, or merged in whole or in part. You may set decision gates
 within a stage, not only at its end, where they reduce a risk, and may pass the risks of the
