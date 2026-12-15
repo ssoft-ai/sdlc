@@ -22,11 +22,11 @@ records stand above this file.
 
 ```
 ---
-name: testing
+name: test-report
 description: ...
 metadata:
   sdlc-refines: verification
-  sdlc-level: practice
+  sdlc-level: work-product
 ---
 ```
 
@@ -54,10 +54,11 @@ metadata:
 ## What a skill holds
 
 - A line stands in a skill because the work of that skill needs it; where it came from is no
-  reason for it to stand there. Need is never judged by reading the skill: until the skeleton of
-  the catalog is complete (`catalog.md`), a process skill holds every item of its process.
+  reason for it to stand there. Need is never judged by reading the skill: a process skill holds
+  every item of its process, and a work-product skill every element of its work product
+  (`catalog.md`).
 - A statement stands in the most general skill whose work it belongs to. A statement that holds
-  only for a particular practice, language or tool stands in the skill of that practice,
+  only for a particular work product, language or tool stands in the skill of that work product,
   language or tool. The `description` may still use any word a request for the skill's work
   carries.
 - A narrower skill builds on the statements of the skills above it without restating them, the
@@ -71,11 +72,15 @@ metadata:
   showing it unused, misleading or in conflict with another line, and the change removing it
   cites that trace. No such line is removed before the skeleton is complete. The size of a skill
   is never capped.
+- A statement holding alike for the work products of several processes, such as how a review or
+  debugging is done, stands in the skill of the process whose purpose it serves.
+- A rule a development method sets holds where the project has chosen the method; a method takes
+  no skill of its own.
 - A skill states general provisions and holds no rule written for a particular situation that a
   provision can be generalized to cover.
 - A skill may hold what no standard states, such as a convention, a practice of the field or the
-  command of a tool, where its work needs it. It contradicts none of the life cycle standards
-  and none of the standards refining its process.
+  command of a tool, where its work needs it. It contradicts none of the life cycle standards,
+  ISO/IEC/IEEE 15289 and the standards refining its process.
 - A skill holds in any project of any user. It names no source of its rules - no standard,
   clause or document - and no remark on a rule's source or its verification. It names no file,
   branch or path of this repository outside its own folder, and no rule of it relies on a part
@@ -86,9 +91,9 @@ metadata:
 - A skill uses the terms of ISO/IEC/IEEE 12207 and ISO/IEC/IEEE 24765. Where neither has a term,
   it uses the term of the standard refining the process, then the term of the documentation of
   the language or the tool, then the term agreed in the issue of the skill.
-- A process is named as ISO/IEC/IEEE 12207 names it, and a work product as the process
-  assessment model names it, or where they have none, as ISO/IEC 5338 names it, alike in every
-  skill.
+- A process is named as ISO/IEC/IEEE 12207 names it, and a work product as ISO/IEC/IEEE 15289
+  names it, or where it has none, as the process assessment model names it, or where that has
+  none, as ISO/IEC 5338 names it, alike in every skill.
 
 ## Parts of a process skill
 
@@ -104,6 +109,18 @@ Inputs and Outputs stand in the skill's `references/work-products.md`, under the
 `## Inputs` and `## Outputs`, each a table whose first column, headed "Work product", names
 the work product and whose last column, headed "Source" or "Receiver", names where it comes
 from or goes to.
+
+## Parts of a work-product skill
+
+| Part | Holds |
+|---|---|
+| Purpose | what the work product is for, the outcomes it serves and who reads it |
+| Content | the elements the work product holds, each with the condition under which it is required and what makes it complete |
+| States | the states the work product passes through from its creation to its disposal |
+| Transitions | each transition between the states: the condition that starts it, who performs it and the result that completes it |
+| Work | how the work on the work product is done, its forming first: the steps and the decisions taken on the way |
+| Checks | the criteria a check or a review of the work product applies to it |
+| Relations | the work products it relates to, with the relation to each |
 
 ## Files and references
 

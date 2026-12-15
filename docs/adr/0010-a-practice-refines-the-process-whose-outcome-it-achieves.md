@@ -1,6 +1,6 @@
 # ADR-0010: A practice refines the process whose outcome it achieves
 
-Status: accepted
+Status: superseded by ADR-0011
 
 ## Context
 

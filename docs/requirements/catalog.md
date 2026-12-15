@@ -23,6 +23,8 @@ the accepted records stand above this file.
   never because the agent doing the work is an AI.
 - The items of a process are its purpose, outcomes, activities, tasks, base practices and work
   products in the life cycle standards.
+- The elements of a work product are those ISO/IEC/IEEE 15289, the life cycle standards and the
+  standards refining its process give it.
 - The skeleton of the catalog is the root and the process skills; it is complete once every
   process of the life cycle standards, ISO/IEC 5338 included, has its skill and every such skill
   holds the items of its process.
@@ -33,8 +35,8 @@ the accepted records stand above this file.
 |---|---|---|---|---|
 | Life cycle | the life cycle model, its stages, the processes each stage draws on, and the decision gates that open and close the work of each stage | - | `software-life-cycle` | `life-cycle` |
 | Process | a life cycle process, in the parts `skill.md` states | the life cycle | the name of the process in ISO/IEC/IEEE 12207, or where it has none, in ISO/IEC 5338, without the word "process" and the qualifier "System/Software" | `process` |
-| Practice | a way of working with the work products of a process, with no particular language or tool, after the standard refining the process where such a standard exists: the outcomes of the process it achieves, named, and what it does with those work products, when and how | the process whose outcome it achieves: where several processes do work of the same kind, the outcome the practice achieves decides, and where that leaves the choice open, the issue of the skill; it may read the work products of any process | the name of the practice in ISO/IEC/IEEE 24765, or where it has none, in the standard refining the process, or where neither names it, the name agreed in the issue of the skill; except that a practice whose work is to produce and keep a work product of its process is named after that work product, as `skill.md` names it | `practice` |
-| Language or tool | what a language or a tool changes in how a practice achieves its outcomes: a command, a construct, a limit | a practice | `<language-or-tool>-<practice>`, the name of the language or the tool in `a-z` and `0-9` | `language-or-tool` |
+| Work product | a work product of a process, with no particular language or tool, after the standard refining the process where such a standard exists, in the parts `skill.md` states | the process whose purpose the work product serves | the name of the work product as `skill.md` names it | `work-product` |
+| Language or tool | what a language or a tool changes in the work on a work product: a command, a construct, a limit | a work product | `<language-or-tool>-<work-product>`, the name of the language or the tool in `a-z` and `0-9` | `language-or-tool` |
 
 - A concern an existing skill covers should become a rule of that skill, not a new skill.
 
