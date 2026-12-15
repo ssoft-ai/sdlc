@@ -21,7 +21,7 @@ data. The process extends the quality assurance process to a model in use. Monit
 differs from monitoring the system in operation, which the operation process does; the model is
 tested before its deployment by the verification process, and updated by the maintenance process;
 the monitoring metrics this skill measures by are developed by the transition process, the
-validation process and the maintenance process.
+validation process, the operation process and the maintenance process.
 
 | Term | For a model in use |
 |---|---|
