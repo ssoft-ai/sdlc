@@ -148,8 +148,8 @@ capable, people trained.
 | Constraints | Identify the constraints transition places on the system that are to enter the system requirements, the architecture or the design |
 | Constraints passed | Pass the transition constraints to the system/software requirements definition, architecture definition and design definition processes |
 | Enabling systems | Identify and plan the enabling systems and services needed to support transition |
-| Their requirements | You should define the requirements for the enabling systems and for the interfaces with them |
-| Infrastructure requirements | Pass the inputs for the requirements of the enabling systems as infrastructure requirements to the infrastructure management process |
+| Their requirements | Define the requirements for the enabling systems and for the interfaces with them |
+| Infrastructure requirements | Pass the requirements of the enabling systems as infrastructure requirements to the infrastructure management process |
 | Access | Obtain or acquire access to the enabling systems and services to be used |
 | Validation | You should have the validation process confirm, by objective evidence, that an enabling system achieves its intended use in providing its functional capabilities |
 | Shipping and receiving | Define and arrange the shipping and the receiving of the system elements and the enabling systems: the delivery channel, such as a place of publication, a medium or a server, and who receives them |
