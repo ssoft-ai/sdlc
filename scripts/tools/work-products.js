@@ -1,24 +1,11 @@
 'use strict';
 const fs = require('node:fs');
 const path = require('node:path');
+const { readSkills } = require('../lib/skills');
 
 const FILE = path.join('references', 'work-products.md');
 const PROCESS = /\bthe ([A-Za-z/ -]+?) process\b/g;
 const QUALIFIER = /^[a-z]+\/[a-z]+$/;
-
-function findSkills(dir, found = []) {
-  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
-    if (!entry.isDirectory()) continue;
-    const skillDir = path.join(dir, entry.name);
-    const skillFile = path.join(skillDir, 'SKILL.md');
-    if (fs.existsSync(skillFile)) {
-      const frontmatter = /^---\r?\n([\s\S]*?)\r?\n---/.exec(fs.readFileSync(skillFile, 'utf8'))?.[1] ?? '';
-      found.push({ name: entry.name, dir: skillDir, level: /^[ \t]+sdlc-level:[ \t]*(\S+)/m.exec(frontmatter)?.[1] });
-    }
-    findSkills(skillDir, found);
-  }
-  return found;
-}
 
 function cellsOf(line) {
   return line.trim().replace(/^\||\|$/g, '').split('|').map((cell) => cell.trim());
@@ -60,7 +47,7 @@ function processesIn(cell, names) {
 const SIDES = [['Inputs', 'Source', 'receives'], ['Outputs', 'Receiver', 'passes']];
 
 function readCatalog(skillsDir) {
-  const skills = findSkills(skillsDir).filter((skill) => skill.level === 'process');
+  const skills = readSkills(skillsDir).filter((skill) => skill.frontmatter.level === 'process');
   const names = skills.map((skill) => skill.name);
   const flows = new Map(skills.map((skill) => [skill.name, { receives: [], passes: [], layout: [] }]));
   for (const skill of skills) {

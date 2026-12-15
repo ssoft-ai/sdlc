@@ -30,5 +30,6 @@ that skill and load it, naming no tool and no child. No parent names its childre
 ## Consequences
 
 - Adding a skill changes no other skill.
-- An agent without a providing tool sees the root alone; it can still reach a narrower skill
+- Agents differ in the skills of the tree they list: some list every skill, others the root
+  alone. An agent listing the root alone reaches a narrower skill through a providing tool, or
   by reading the folders, since the root asks it to look for one.

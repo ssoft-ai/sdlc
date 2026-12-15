@@ -118,3 +118,14 @@ test('reads a directory without SKILL.md as no skill', () => {
 test('reads the body of a SKILL.md that ends at its closing frontmatter line', () => {
   assert.deepStrictEqual(check({ 'verification/SKILL.md': '---\nname: verification\ndescription: See `references/x.md`.\n---' }), []);
 });
+
+test('reads the skills stored inside the folder of another skill', () => {
+  assert.deepStrictEqual(
+    check({
+      'software-life-cycle/SKILL.md': '---\nname: software-life-cycle\ndescription: The root.\n---\n\nThe root.\n',
+      'software-life-cycle/verification/SKILL.md': skillMd('See `references/proces.md`.\n'),
+      'software-life-cycle/verification/references/process.md': 'Process.\n',
+    }),
+    ['verification: refers to references/proces.md, which does not exist'],
+  );
+});

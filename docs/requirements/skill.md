@@ -11,7 +11,8 @@ records stand above this file.
 - A skill follows the [Agent Skills specification](https://agentskills.io/specification), each
   of its rules at the force the specification gives it.
 - A skill is a folder named after the skill, holding `SKILL.md`. The folder of the root stands
-  in `skills/`; the folder of any other skill stands inside the folder of the skill it refines.
+  directly in `skills/`; the folder of any other skill stands inside the folder of the skill it
+  refines.
 - The name of a skill uses the ASCII letters `a-z`, the digits `0-9` and the hyphen only, and no
   other skill of the catalog carries it.
 - The `description` says what the skill does and when an agent applies it, in the words a

@@ -105,3 +105,14 @@ test('reads sdlc-refines and sdlc-level from the frontmatter alone, with either 
     [],
   );
 });
+
+test('reads the skills stored inside the folder of the skill they refine', () => {
+  assert.deepStrictEqual(
+    checkCatalog({
+      ...root,
+      'software-life-cycle/verification/SKILL.md':
+        '---\nname: verification\ndescription: A skill.\nmetadata:\n  sdlc-refines: software-life-cycle\n  sdlc-level: practice\n---\n\nRefines `software-life-cycle`.\n',
+    }),
+    ['verification: sdlc-level is "practice", but its chain of sdlc-refines places it at "process"'],
+  );
+});

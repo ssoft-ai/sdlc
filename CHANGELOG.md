@@ -8,6 +8,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
+- [catalog] Stored each skill inside the folder of the skill it refines
+- [catalog] Added `skills/INDEX.md`, listing each skill's path, name, description and level
 - [continuous-validation] Added `continuous-validation`: monitoring an AI model in use for drift
 - [ai-data-engineering] Added `ai-data-engineering`: the data an AI model is trained and tested on
 - [knowledge-acquisition] Added `knowledge-acquisition`: the knowledge an AI model is built from

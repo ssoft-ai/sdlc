@@ -1,7 +1,7 @@
 'use strict';
 const { spawnSync } = require('node:child_process');
-const fs = require('node:fs');
 const path = require('node:path');
+const { readSkills } = require('../lib/skills');
 
 function validateWithSkillsRef(dir) {
   const result = spawnSync('skills-ref', ['validate', dir], { encoding: 'utf8' });
@@ -15,14 +15,11 @@ const INSTALL =
   'pip install --no-deps --build-constraint scripts/ci/build-constraints.txt -r scripts/ci/requirements.txt';
 
 function check(root, validate = validateWithSkillsRef) {
-  const skillsDir = path.join(root, 'skills');
   const problems = [];
-  const entries = fs.readdirSync(skillsDir, { withFileTypes: true }).sort((a, b) => a.name.localeCompare(b.name));
-  for (const entry of entries) {
-    if (!entry.isDirectory()) continue;
-    const result = validate(path.join(skillsDir, entry.name));
+  for (const skill of readSkills(path.join(root, 'skills'))) {
+    const result = validate(skill.dir);
     if (result.error) return [`frontmatter: cannot run skills-ref (${result.error}); ${INSTALL}`];
-    if (result.status !== 0) problems.push(`${entry.name}: ${result.output.split('\n').map((line) => line.trim()).filter(Boolean).join(' ')}`);
+    if (result.status !== 0) problems.push(`${skill.name}: ${result.output.split('\n').map((line) => line.trim()).filter(Boolean).join(' ')}`);
   }
   return problems;
 }
