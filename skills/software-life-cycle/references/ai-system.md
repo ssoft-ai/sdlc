@@ -40,8 +40,8 @@ options include a return to Concept.
 Retraining or updating a model in use is a change of the software: do not start it
 before the decision that opens its Development. You may proceed without a new decision for
 retraining that the decision putting the model into use already set, together with the criterion
-for replacing the model, nor for learning that is part of the system's design, which is operation
-watched by continuous validation.
+for replacing the model, nor for learning that is part of the system's design, which is continuous
+learning in the maintenance process, watched by continuous validation.
 
 Where the domain of the system has a life cycle of its own, such as that of a medical device, apply these rules together with that life cycle.
 
