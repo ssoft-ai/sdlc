@@ -19,4 +19,4 @@ Outcomes served: results provided.
 | Step | What the agent does |
 |---|---|
 | Consequences | Where a method would load or change a system in operation or a resource others share, name, before applying it, the known consequences of applying it for their services and their data |
-| Decision | Where a method would do so, apply it only once it has been decided, with those consequences named, unless the request already names them |
+| Decision | Where you choose such a method yourself, rather than a request or an accepted decision naming it, apply it only once it has been decided, with those consequences named |
