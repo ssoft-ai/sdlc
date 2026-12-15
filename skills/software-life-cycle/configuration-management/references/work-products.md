@@ -22,6 +22,7 @@ stakeholders are those the items and their status are made available to.
 | the transition strategy: an item for a baseline | items managed, baselines established | the transition process |
 | the integration strategy: an item for a baseline | items managed, baselines established | the integration process |
 | the verification results | baselines established, changes managed | the verification process, for the baseline |
+| the validation results | baselines established, changes managed | the validation process, for the baseline |
 | the change request | changes managed | the project assessment and control process; the quality management process, for a corrective action; the infrastructure management process; the knowledge management process; the information management process; the acquisition process; the supply process; the maintenance process; the verification process; the validation process; the quality assurance process |
 | the change control record | changes managed | this process, for the record in force; the knowledge management process; the stakeholder needs and requirements definition process; the system/software requirements definition process; the maintenance process |
 | the tracking system | changes managed, status maintained, audits performed, releases approved | the infrastructure management process |

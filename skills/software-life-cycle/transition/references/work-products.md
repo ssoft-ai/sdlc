@@ -50,7 +50,7 @@ defines it, is a party outside the life cycle.
 | the installation record | installed and capable | the acquirer; the configuration management process; the operation process |
 | the acceptance test plan | installed and capable | the acquirer |
 | the review record: of the acceptance reviews, joint reviews of the parties to the agreement | installed and capable, ready for operation | the acquirer; the acquisition process; the supply process; the project assessment and control process |
-| the acceptance record | installed and capable, ready for operation | the acquirer; the configuration management process |
+| the acceptance record | installed and capable, ready for operation | the acquirer; the configuration management process; the validation process, for the results of the acceptance tests taken as evidence of validation |
 | the customer support procedure | people trained, ready for operation | the acquirer |
 | the problem record | ready for operation | the quality assurance process, for problem resolution |
 | the problem record: the anomalies met in transition, with their source | ready for operation | the project assessment and control process, for the analysis of their root cause, corrective actions, improvements and lessons learned |

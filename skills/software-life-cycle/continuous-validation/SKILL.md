@@ -20,8 +20,8 @@ data the model meets; data drift and concept drift are therefore measured and mo
 data. The process extends the quality assurance process to a model in use. Monitoring a model
 differs from monitoring the system in operation, which the operation process does; the model is
 tested before its deployment by the verification process, and updated by the maintenance process;
-the monitoring metrics this skill measures by are developed by the transition process and the
-maintenance process.
+the monitoring metrics this skill measures by are developed by the transition process, the
+validation process and the maintenance process.
 
 | Term | For a model in use |
 |---|---|

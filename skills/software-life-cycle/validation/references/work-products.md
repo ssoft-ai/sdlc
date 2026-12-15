@@ -1,8 +1,10 @@
 # Work products of validation
 
-The outcomes are those `references/process.md` names. "This process" as a source is validation at
-another of its steps. The acquirer and the other stakeholders are parties, not processes: the plan
-directs the reports to them, the results are made available to them, and they accept the validation.
+The outcomes are those `references/process.md` names. Where this process is the source, the work
+product is a record validation made at an earlier step, such as the problem records it follows to
+their resolution. The acquirer and the other stakeholders are parties outside the life cycle: the
+validation plan directs the reports to them, the results are made available to them, and they
+accept the validation.
 
 ## Inputs
 
@@ -11,28 +13,33 @@ directs the reports to them, the results are made available to them, and they ac
 | the requirement specification | evidence provided | the stakeholder needs and requirements definition process; the system/software requirements definition process |
 | the stakeholder requirements | criteria defined, evidence provided | the stakeholder needs and requirements definition process |
 | the acceptance criteria | criteria defined | the stakeholder needs and requirements definition process |
+| the contract | validation performed | the acquisition process; the supply process, for who performs the validation and the duties the agreement sets |
 | the quality policy | validation performed | the quality management process |
 | the quality plan | validation performed | the quality assurance process |
 | the quality criteria | criteria defined | the quality management process; the quality assurance process |
 | the system | validation performed, evidence provided | the verification process, for the verified system and for an enabling system of verification; the transition process, for the installed system in its operational environment and for an enabling system of transition; the integration process, for an enabling system of integration; the implementation process, for an enabling system of the implementation; the system analysis process, for an enabling system of the analysis |
+| the verification results: the results of qualification testing | evidence provided | the verification process, for evidence of validation where their conditions represent the intended use |
+| the acceptance record: the results of the acceptance tests supported | evidence provided | the transition process, for evidence of validation where their conditions represent the intended use |
 | the traceability record | validation performed, evidence provided | the stakeholder needs and requirements definition process; the system/software requirements definition process |
 | the corrective action register | validation performed, results recorded, evidence provided | the quality assurance process |
 | the tracking system | validation performed, results recorded, evidence provided | the infrastructure management process |
-| the problem record | results recorded | this process |
-| the test data | validation performed, evidence provided | the AI data engineering process, for validating a system that contains a model |
+| the problem record | results recorded | this process, for the problems it follows to their resolution |
+| the test data | validation performed, evidence provided | the AI data engineering process, for validating the system a model is part of |
 
 ## Outputs
 
 | Work product | Outcomes it serves | Receiver |
 |---|---|---|
-| the quality criteria | criteria defined | the quality assurance process |
+| the quality criteria: the criteria of the quality characteristics validated | criteria defined | the quality assurance process |
 | the validation strategy: the validation methods, techniques and tools | validation performed | the configuration management process, for the baseline |
-| the validation test plan: the approach to performing the tests | validation performed | the project planning process, which integrates the tasks of the process into the project plans |
+| the validation test plan: the validation plan, with the approach to performing the tests | validation performed | the project planning process, which integrates the tasks of the process into the project plans |
 | the validation constraints | constraints identified | the stakeholder needs and requirements definition process |
-| the infrastructure requirements, for the enabling systems of the process | enabling systems available | the infrastructure management process |
+| the infrastructure requirements: for the enabling systems of the process | enabling systems available | the infrastructure management process |
 | the quality record | criteria defined, validation performed | the quality assurance process |
-| the validation results: the validation checklist | validation performed, results recorded, evidence provided | the acquirer and the other stakeholders; the quality assurance process; the transition process, for the readiness review |
+| the validation results: the validation checklist | validation performed, results recorded, evidence provided | the acquirer and the other stakeholders; the quality assurance process; the transition process, for the readiness review; the configuration management process, for the baseline |
 | the problem record | results recorded | the quality assurance process, for problem resolution |
-| the change request | validation performed, results recorded | the configuration management process; the stakeholder needs and requirements definition process; the system/software requirements definition process |
+| the problem record: the anomalies met in validation, with their source | results recorded | the project assessment and control process, for the analysis of their root cause, corrective actions, improvements and lessons learned |
+| the change request: the correction proposed for a nonconformity of an accepted output | validation performed, results recorded | the configuration management process; the stakeholder needs and requirements definition process; the system/software requirements definition process; the architecture definition process; the design definition process |
 | the communication record | results recorded, evidence provided | the acquirer and the other stakeholders |
+| the monitoring metrics: the measures of an AI model in use, developed from the factors found to affect its performance in operation | validation performed | the continuous validation process |
 | the configuration item: the baseline, the validation strategy | evidence provided | the configuration management process |

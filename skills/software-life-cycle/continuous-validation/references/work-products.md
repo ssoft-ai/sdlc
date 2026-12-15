@@ -8,7 +8,7 @@ The outcomes are those `references/process.md` names.
 |---|---|---|
 | the system requirements: the requirements for continuous validation, the indicators and characteristics of the model expected to change over time, the response to unexpected behaviour, such as guardrails or a safe alternative model, where defined | results logged, maintenance decision enabled | the system/software requirements definition process |
 | the project plan: the setting up of continuous validation | results logged | the project planning process |
-| the monitoring metrics: the measures of the model in use, developed from the factors found to affect its performance in operation | results logged, maintenance decision enabled | the transition process; the maintenance process |
+| the monitoring metrics: the measures of the model in use, developed from the factors found to affect its performance in operation | results logged, maintenance decision enabled | the transition process; the validation process; the maintenance process |
 | the operational data: the input data the model receives and the outputs it gives in operation | results logged | the operation process |
 | the configuration item: the model, its earlier versions and the data it was trained on | results logged | the configuration management process |
 | the test data: the new and updated test data | results logged | the AI data engineering process |

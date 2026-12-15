@@ -73,7 +73,7 @@ outside the life cycle.
 | the software product | element verified | the transition process, for installation and acceptance support of the product prepared after qualification; the integration process, for system integration |
 | the system | element verified, readiness confirmed, enabling systems available | the transition process; the validation process, for the verified system and for an enabling system of verification to be confirmed fit for its intended use |
 | the customer manual | element verified | the transition process, as part of the deliverable product; the maintenance process; the disposal process |
-| the verification results | element verified, report made, evidence provided | the acquirer and the other stakeholders; the quality assurance process; the integration process, at receipt; the configuration management process, for the baseline |
+| the verification results | element verified, report made, evidence provided | the acquirer and the other stakeholders; the quality assurance process; the integration process, at receipt; the configuration management process, for the baseline; the validation process, for the results of qualification testing taken as evidence of validation |
 | the test log | element verified, evidence provided | this process, for the records of the results |
 | the quality record | element verified, report made, evidence provided | the quality assurance process |
 | the test incident report | element verified, report made | the quality assurance process, for problem resolution |
