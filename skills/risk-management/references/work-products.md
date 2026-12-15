@@ -23,6 +23,7 @@ later one.
 | the risk mitigation plan in force | risks identified, risks analysed, responses selected, responses implemented | this process |
 | the tracking system | every outcome | the infrastructure management process |
 | the risks a technical review finds | risks identified, risks analysed | the verification process |
+| the risks the data raise: bias, data poisoning, security and personal data | risks identified, risks analysed | the AI data engineering process |
 
 ## Outputs
 

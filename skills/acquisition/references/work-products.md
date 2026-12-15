@@ -15,6 +15,7 @@ later one.
 | the product requirements and the service requirements | request prepared, agreement established | the system/software requirements definition process; the supplier, for the requirements it developed |
 | the infrastructure requirements, for an infrastructure element acquired | request prepared | the infrastructure management process |
 | the asset specification, for a knowledge asset acquired | request prepared | the knowledge management process |
+| the data requirements: the data the AI data engineering process requires that the project does not hold | request prepared | the AI data engineering process |
 | the acceptance criteria | request prepared, agreement established, product accepted | the stakeholder needs and requirements definition process |
 | the risk management plan | request prepared | the risk management process |
 | the acquisition plan | request prepared | the project planning process; the human resource management process, for training from an external supplier |
@@ -64,6 +65,7 @@ later one.
 | the data and the open items for the supplier | obligations satisfied | the supplier |
 | the product: accepted | product accepted | the configuration management process; the integration process |
 | the reusable object: a knowledge asset accepted | product accepted | the knowledge management process |
+| the data set: the data acquired for AI data engineering, accepted | product accepted | the AI data engineering process |
 | the training material: for training from an external supplier | product accepted | the human resource management process |
 | the risks of an acquisition: those to meeting the agreement and those the data acquired raise | product accepted, obligations satisfied | the risk management process |
 | the problem record | product accepted | the supplier; the quality assurance process; the decision management process; the project assessment and control process |

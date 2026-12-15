@@ -29,11 +29,14 @@ the previous version the process updates.
 | the reuse policy | element implemented | the knowledge management process |
 | the reuse proposal: the decision on it | element implemented | the knowledge management process |
 | the acquired knowledge | element implemented | the knowledge acquisition process, for formalising it in a heuristic model and for developing a machine learning model |
+| the training data | element implemented | the AI data engineering process, for training a machine learning model |
+| the validation data | element implemented | the AI data engineering process, for tuning the hyperparameters of a machine learning model |
+| the data analysis results | element implemented | the AI data engineering process, for understanding the data the model is built on |
 | the change request: an agreed change | constraints identified, element implemented | the configuration management process |
 | the defect report | element implemented | the integration process; the verification process |
 | the disposal constraints: on the implementation methods | element implemented | the disposal process |
 | the software unit | constraints identified, element implemented, element packaged or stored, traceability established | this process |
-| the test data | element implemented | this process |
+| the test data | element implemented | this process; the AI data engineering process, for testing a model |
 | the test case specification | element implemented | this process |
 | the build list | element implemented, element packaged or stored | this process; the integration process |
 

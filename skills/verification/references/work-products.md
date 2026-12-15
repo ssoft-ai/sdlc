@@ -19,7 +19,8 @@ review record are left to the processes that hold the management and joint revie
 | the traceability record | element verified, evidence provided | the system/software requirements definition process; the architecture definition process; the design definition process; the implementation process; the integration process; the maintenance process |
 | the test design specification | element verified | the design definition process; the integration process |
 | the test case specification | element verified, evidence provided | the implementation process; the integration process |
-| the test data | element verified, evidence provided | the implementation process; the integration process |
+| the test data | element verified, evidence provided | the implementation process; the integration process; the AI data engineering process, for establishing that the chosen model works and generalises |
+| the validation data | element verified | the AI data engineering process, for choosing among the candidate models |
 | the test procedure | element verified, evidence provided | the implementation process; the integration process |
 | the unit test plan | element verified | the implementation process |
 | the software test plan | element verified, evidence provided | the implementation process |

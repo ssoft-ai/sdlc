@@ -8,6 +8,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
+- [ai-data-engineering] Added `ai-data-engineering`: the data an AI model is trained and tested on
 - [knowledge-acquisition] Added `knowledge-acquisition`: the knowledge an AI model is built from
 - [acquisition] Added `acquisition`: obtaining a product, a service or data from a supplier
 - [supply] Added `supply`: providing a product or a service to an acquirer, an AI system included

@@ -17,7 +17,7 @@ external sources are the bodies that publish standards.
 | the quality plan | procedures implemented | this process, for the plan in force; the quality management process, for the plan after its analysis |
 | the review plan | procedures implemented | the quality management process |
 | the process description | procedures implemented, evaluations performed | the life cycle model management process |
-| the quality record | evaluations performed | this process, for the record in force; the life cycle model management process; the verification process; the validation process |
+| the quality record | evaluations performed | this process, for the record in force; the life cycle model management process; the verification process; the validation process; the AI data engineering process, for the analysis of the data quality |
 | the quality criteria | criteria defined, evaluations performed | the quality management process; the verification process; the validation process; the operation process |
 | the acceptance criteria | criteria defined | the quality management process |
 | the standard | evaluations performed | the external sources |

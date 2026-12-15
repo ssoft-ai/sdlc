@@ -19,6 +19,7 @@ directs the reports to them, the results are made available to them, and they ac
 | the corrective action register | validation performed, results recorded, evidence provided | the quality assurance process |
 | the tracking system | validation performed, results recorded, evidence provided | the infrastructure management process |
 | the problem record | results recorded | this process |
+| the test data | validation performed, evidence provided | the AI data engineering process, for validating a system that contains a model |
 
 ## Outputs
 
