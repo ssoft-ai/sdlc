@@ -48,7 +48,7 @@ supplier organization, which supplied the product.
 | the risk category report | performance monitored | the risk management process |
 | the field measure | services delivered, performance monitored | the measurement process |
 | the service level measure | services delivered, performance monitored, customer supported | the measurement process |
-| the operational data: the data the system meets in operation | performance monitored | the AI data engineering process, for collecting data and checking their consistency with the training and test data |
+| the operational data: the data the system meets in operation, and the outputs an AI model gives on them | performance monitored | the AI data engineering process, for collecting data and checking their consistency with the training and test data; the continuous validation process, for monitoring data drift and concept drift |
 | the customer support procedure | services delivered, customer supported | the supply process; the transition process |
 | the customer request: the user requests | customer supported | the maintenance process |
 | the problem record | performance monitored, customer supported | the quality assurance process, for problem resolution; the maintenance process |

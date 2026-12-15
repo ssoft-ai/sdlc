@@ -41,7 +41,7 @@ stakeholders are those the items and their status are made available to.
 | the configuration management plan | items managed, baselines established, requirements distributed | every process whose outputs are configuration items; the suppliers, for the configuration management requirements |
 | the handling and storage guide | items managed, releases approved | the transition process |
 | the product configuration | items managed, baselines established | the architecture definition process; every other process whose outputs are configuration items |
-| the configuration item | items managed, baselines established, changes managed, status maintained, audits performed, releases approved | every process whose outputs are configuration items; the supply process |
+| the configuration item | items managed, baselines established, changes managed, status maintained, audits performed, releases approved | every process whose outputs are configuration items; the supply process; the continuous validation process, for the model, its earlier versions and the data it was trained on |
 | the change request: an agreed change | changes managed | the implementation process; the design definition process |
 | the change control record | changes managed | the knowledge management process |
 | the change history | changes managed, status maintained, releases approved | every process whose outputs are configuration items |

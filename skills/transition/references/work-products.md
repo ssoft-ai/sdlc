@@ -51,3 +51,4 @@ transition at another of its steps. The acquirer is the party `references/accept
 | the customer support procedure | installed and capable, people trained, ready for operation | the acquirer |
 | the problem record | ready for operation | the quality assurance process, for problem resolution |
 | the test incident report | ready for operation | the quality assurance process, for problem resolution |
+| the monitoring metrics: the measures of an AI model in use, developed from the factors found to affect its performance in operation | ready for operation | the continuous validation process |
