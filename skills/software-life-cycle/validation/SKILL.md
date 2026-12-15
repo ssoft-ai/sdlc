@@ -159,7 +159,7 @@ available.
 | Enabling systems | Identify and plan the enabling systems and services validation needs |
 | Their requirements | You should define the requirements for the enabling systems and for the interfaces with them |
 | Enabling kinds | You should count among them validation equipment, simulators, test tools and facilities |
-| Infrastructure requirements | Pass the requirements of the enabling systems as infrastructure requirements to the infrastructure management process |
+| Infrastructure requirements | Pass the inputs for the requirements of the enabling systems as infrastructure requirements to the infrastructure management process |
 | Access | Obtain or acquire access to the enabling systems and services to be used |
 | Access ways | You may lease, buy, develop, reuse or subcontract an enabling system or a service, or obtain it by a combination of these |
 | Their fitness | You should confirm by the tasks of this skill, by objective evidence, that an enabling system of validation achieves its intended use |
