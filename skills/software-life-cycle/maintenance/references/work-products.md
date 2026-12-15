@@ -34,6 +34,7 @@ under which the software is maintained, and the users are parties, not processes
 
 | Work product | Outcomes it serves | Receiver |
 |---|---|---|
+| the system: an enabling system of maintenance | enabling systems available | the validation process, for the enabling system to be confirmed fit for its intended use |
 | the maintenance strategy | elements available, needs reported | the disposal process |
 | the product release strategy | elements available | the supply process; the disposal process |
 | the release plan | elements available | the configuration management process |

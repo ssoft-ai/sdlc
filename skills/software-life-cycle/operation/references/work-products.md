@@ -34,6 +34,7 @@ supplier organization, which supplied the product.
 
 | Work product | Outcomes it serves | Receiver |
 |---|---|---|
+| the system: an enabling system of operation | enabling systems available | the validation process, for the enabling system to be confirmed fit for its intended use |
 | the operation constraints | constraints identified | the system/software requirements definition process; the architecture definition process; the design definition process |
 | the infrastructure requirements, for the enabling systems of the process | enabling systems available | the infrastructure management process |
 | the qualification and training requirements of the operators, with their number | operators available | the human resource management process |

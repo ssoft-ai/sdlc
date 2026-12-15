@@ -27,13 +27,14 @@ The outcomes are those `references/process.md` names.
 | the analysis report | characteristics defined | the system analysis process |
 | the change request: an agreed change | characteristics defined, artifacts developed | the configuration management process |
 | the change request: a defect of an accepted output | characteristics defined, artifacts developed | the implementation process; the integration process; the transition process |
-| the change request | characteristics defined, artifacts developed | the verification process |
+| the change request | characteristics defined, artifacts developed | the verification process; the validation process |
 | the traceability record | traceability established | the architecture definition process; the system/software requirements definition process |
 
 ## Outputs
 
 | Work product | Outcomes it serves | Receiver |
 |---|---|---|
+| the system: an enabling system of the definition | enabling systems available | the validation process, for the enabling system to be confirmed fit for its intended use |
 | the analysis question | characteristics defined | the system analysis process |
 | the alternative solution: the design alternatives and the non-developmental items | characteristics defined | the system analysis process; the decision management process |
 | the infrastructure requirements, for the enabling systems of the process | enabling systems available | the infrastructure management process |

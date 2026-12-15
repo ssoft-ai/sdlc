@@ -157,7 +157,7 @@ traceability established.
 | Problem resolution | Have those problems and nonconformities resolved through the problem resolution of the quality assurance process |
 | Evaluation | Evaluate the code and the test results for traceability to the requirements and the design of the software item, external consistency with them, internal consistency between the requirements of the software units, test coverage of the software units, appropriateness of the coding methods and standards used, feasibility of software integration and testing, and feasibility of operation and maintenance |
 | Evaluation record | Record the results of the evaluation |
-| Traceability | Maintain the traceability of the implemented elements, establishing consistency and traceability between the software units, the requirements and the design |
+| Traceability | Maintain and record the traceability of the implemented elements, establishing consistency and traceability between the software units, the requirements and the design |
 | Traceability extent | You should keep it bidirectional throughout the life cycle, between the implemented elements and the architecture, the design, the system requirements, the interface requirements and the definitions the implementation needs |
 | Baseline | Maintain the key information items selected for baselines |
 | Baseline candidates | You should offer the implemented elements to the configuration management process as candidates for the baseline, which that process identifies, establishes and maintains |

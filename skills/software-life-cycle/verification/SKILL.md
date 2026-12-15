@@ -121,7 +121,7 @@ systems available.
 | Step | What the agent does |
 |---|---|
 | Strategy | Where the project has recorded a verification strategy that covers the work products verified, follow it |
-| New strategy | Where no recorded strategy covers them, define the verification strategy by the steps from Scope to Updates, and implement it |
+| New strategy | Where no recorded strategy covers them, define and record the verification strategy by the steps from Scope to Updates, and implement it |
 | Balance | You should have the strategy minimise the cost, the time or the risks, or several of them, in a balanced approach to confirming that the element is built right |
 | Scope | In defining the strategy, define the scope of verification and its actions: the work products or processes that require verification; the requirements, those an agreement sets included, the architectural characteristics and the design properties verified; and the goals of the actions over the life cycle, by the scope, the size, the complexity and the criticality of the work products |
 | Scope content | You should include among the design properties verified the safety of the design in the planned operational environment and the achievement of the important quality characteristics, and name for each action its object - the actual system, or a model of it, a mock-up or a prototype - and its expected results, so that verification gives objective evidence that the outputs of each stage satisfy all the requirements set for that stage |
@@ -185,7 +185,7 @@ Outcomes served: report made, evidence provided, traceability established.
 | Problems | Record the incidents and problems met, and pass them and the nonconformities found to the problem resolution of the quality assurance process, so that each problem is resolved and each nonconformity eliminated, and follow each to its resolution before concluding that the work product has passed verification |
 | Resolution | You should leave the resolution of the problems to the quality assurance and project assessment and control processes, and the changes of the requirements, the architecture, the design or the elements to the other technical processes |
 | Report | Make the verification results available to the acquirer and the other stakeholders, customers included, by the procedure for forwarding reports the verification plan sets, and record what was made available, to whom and when |
-| Traceability | Maintain the traceability of the verified elements |
+| Traceability | Maintain and record the traceability of the verified elements |
 | Traceability extent | You should keep it bidirectional throughout the life cycle, between the verified elements and the verification strategy, the architecture, the design and the system requirements |
 | Baseline | Maintain the key information items selected for baselines |
 | Baseline candidates | You should offer the verification strategy, the typical baseline item of this process, and the other information items of verification to the configuration management process as candidates for the baseline, which that process identifies, establishes and maintains |

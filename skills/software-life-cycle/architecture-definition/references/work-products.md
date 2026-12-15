@@ -29,7 +29,7 @@ design.
 | the domain interface specification | context defined, elements defined | the knowledge management process |
 | the reuse policy | candidates evaluated | the knowledge management process |
 | the reuse proposal | candidates evaluated | the knowledge management process, for its decision on the proposal |
-| the change request | concerns addressed, concepts allocated | the system/software requirements definition process; the infrastructure management process, for the interfaces of the infrastructure with the system; the design definition process; the implementation process; the integration process; the verification process; the transition process |
+| the change request | concerns addressed, concepts allocated | the system/software requirements definition process; the infrastructure management process, for the interfaces of the infrastructure with the system; the design definition process; the implementation process; the integration process; the verification process; the transition process; the validation process |
 | the design of the infrastructure: its subsystems, their functions, boundaries and interfaces with the system | context defined, elements defined | the infrastructure management process, for the interfaces with the system |
 | the traceability record | aligned with the requirements, traceability developed | the system/software requirements definition process |
 
@@ -37,6 +37,7 @@ design.
 
 | Work product | Outcomes it serves | Receiver |
 |---|---|---|
+| the system: an enabling system of the definition | enabling systems available | the validation process, for the enabling system to be confirmed fit for its intended use |
 | the alternative solution: the architecture candidates | candidates evaluated | the system analysis process; the decision management process |
 | the analysis question: the problem, its goals and the fidelity required | candidates evaluated | the system analysis process |
 | the analysis report | candidates evaluated | the decision management process |

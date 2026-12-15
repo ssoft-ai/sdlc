@@ -24,7 +24,7 @@ external sources are the bodies that publish standards.
 | the work product | evaluations performed | every process whose work is evaluated |
 | the audit strategy | procedures implemented, criteria defined | this process, for the strategy in force |
 | the record | evaluations performed | every process whose work is evaluated |
-| the traceability record | evaluations performed | the business or mission analysis process; the stakeholder needs and requirements definition process; the system/software requirements definition process; the architecture definition process; the design definition process; the system analysis process; the implementation process; the integration process; the maintenance process |
+| the traceability record | evaluations performed | the business or mission analysis process; the stakeholder needs and requirements definition process; the system/software requirements definition process; the architecture definition process; the design definition process; the system analysis process; the implementation process; the integration process; the verification process; the transition process; the validation process; the maintenance process |
 | the process measure | evaluations performed | the measurement process |
 | the quality measure | evaluations performed | the quality management process; the measurement process |
 | the process performance data | evaluations performed | the measurement process |

@@ -56,7 +56,7 @@ later one.
 | the supplier evaluation report | supplier selected, product accepted | the decision management process; the project assessment and control process; the risk management process |
 | the preferred suppliers register | supplier selected | this process, for later supplier selection |
 | the contract review record: of each joint review with the supplier | agreement established | the project assessment and control process |
-| the contract | agreement established | the supplier; the project assessment and control process; the project planning process; the quality management process; the transition process; the operation process; the verification process, for the technical reviews |
+| the contract | agreement established | the supplier; the project assessment and control process; the project planning process; the quality management process; the transition process; the operation process; the verification process, for the technical reviews; the validation process, for who performs the validation and the duties the agreement sets |
 | the commitment / agreement: a commitment or the accepted licence and terms of service | agreement established | the supplier; the project assessment and control process; the stakeholder needs and requirements definition process; the implementation process |
 | the change request | agreement established | the supplier; the configuration management process; the project planning process |
 | the communication record: with the supplier | supplier selected, product accepted, obligations satisfied | the supplier |

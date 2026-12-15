@@ -45,7 +45,7 @@ The outcomes are those `references/process.md` names.
 | the supplier proposal response: the response to the request | response given | the acquirer |
 | the risk analysis report | response given, agreement established, obligations satisfied | the risk management process |
 | the contract review record: of the review of the contract and of each joint review | agreement established | the project assessment and control process |
-| the contract | agreement established | the acquirer; the project assessment and control process; the project planning process; the quality management process; the transition process; the operation process; the verification process, for the technical reviews |
+| the contract | agreement established | the acquirer; the project assessment and control process; the project planning process; the quality management process; the transition process; the operation process; the verification process, for the technical reviews; the validation process, for who performs the validation and the duties the agreement sets |
 | the commitment / agreement: a commitment or the licence and the published terms of support | agreement established | the acquirer; the project assessment and control process; the stakeholder needs and requirements definition process; the implementation process |
 | the change request | agreement established | the acquirer; the project assessment and control process; the configuration management process |
 | the meeting support record: the meeting agenda and minutes | obligations satisfied | the acquirer |
