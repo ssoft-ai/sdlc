@@ -204,7 +204,7 @@ Outcomes served: ready for operation, traceability established.
 | Problems | Record the operational incidents and the problems met, pass them to the problem resolution of the quality assurance process, and follow each to its resolution |
 | Resolution | You should leave the resolution of the problems to the quality assurance and project assessment and control processes, and the changes of the requirements, the architecture, the design or the system elements to the other technical processes |
 | Repetition | After a correction, repeat the steps of transition it affects |
-| Traceability | Maintain the traceability of the transitioned elements: which version of which element is installed in which environment, and when |
+| Traceability | Maintain and record the traceability of the transitioned elements: which version of which element is installed in which environment, and when |
 | Traceability extent | You should keep it bidirectional throughout the life cycle, between the transitioned elements and the transition strategy, the architecture, the design and the system requirements |
 | Baseline | Maintain the key information items selected for baselines |
 | Baseline candidates | You should offer the transition strategy, the typical baseline item of this process, and the other information items of transition to the configuration management process as candidates for the baseline, which that process identifies, establishes and maintains |

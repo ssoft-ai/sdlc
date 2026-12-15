@@ -59,6 +59,7 @@ outside the life cycle.
 
 | Work product | Outcomes it serves | Receiver |
 |---|---|---|
+| the traceability record | traceability established | the quality assurance process |
 | the verification constraints | constraints identified | the system/software requirements definition process; the architecture definition process; the design definition process |
 | the infrastructure requirements: for the enabling systems of the process | enabling inputs identified | the infrastructure management process |
 | the verification strategy | approach defined | the project planning process; the configuration management process, for the baseline |

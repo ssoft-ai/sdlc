@@ -185,7 +185,7 @@ Outcomes served: report made, evidence provided, traceability established.
 | Problems | Record the incidents and problems met, and pass them and the nonconformities found to the problem resolution of the quality assurance process, so that each problem is resolved and each nonconformity eliminated, and follow each to its resolution before concluding that the work product has passed verification |
 | Resolution | You should leave the resolution of the problems to the quality assurance and project assessment and control processes, and the changes of the requirements, the architecture, the design or the elements to the other technical processes |
 | Report | Make the verification results available to the acquirer and the other stakeholders, customers included, by the procedure for forwarding reports the verification plan sets, and record what was made available, to whom and when |
-| Traceability | Maintain the traceability of the verified elements |
+| Traceability | Maintain and record the traceability of the verified elements |
 | Traceability extent | You should keep it bidirectional throughout the life cycle, between the verified elements and the verification strategy, the architecture, the design and the system requirements |
 | Baseline | Maintain the key information items selected for baselines |
 | Baseline candidates | You should offer the verification strategy, the typical baseline item of this process, and the other information items of verification to the configuration management process as candidates for the baseline, which that process identifies, establishes and maintains |

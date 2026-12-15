@@ -20,7 +20,7 @@ accept the validation.
 | the system | validation performed, evidence provided | the verification process, for the verified system and for an enabling system of verification; the transition process, for the installed system in its operational environment and for an enabling system of transition; the integration process, for an enabling system of integration; the implementation process, for an enabling system of the implementation; the system analysis process, for an enabling system of the analysis; the business or mission analysis process, for an enabling system of its analysis; the stakeholder needs and requirements definition process, for an enabling system of its definition; the system/software requirements definition process, for an enabling system of its definition; the architecture definition process, for an enabling system of its definition; the design definition process, for an enabling system of its definition; the operation process, for an enabling system of operation; the maintenance process, for an enabling system of maintenance; the disposal process, for an enabling system of disposal |
 | the verification results: the results of qualification testing | evidence provided | the verification process, for evidence of validation where their conditions represent the intended use |
 | the acceptance record: the results of the acceptance tests supported | evidence provided | the transition process, for evidence of validation where their conditions represent the intended use |
-| the traceability record | validation performed, evidence provided | the stakeholder needs and requirements definition process; the system/software requirements definition process |
+| the traceability record | validation performed, evidence provided, traceability established | the stakeholder needs and requirements definition process; the system/software requirements definition process |
 | the corrective action register | validation performed, results recorded, evidence provided | the quality assurance process |
 | the tracking system | validation performed, results recorded, evidence provided | the infrastructure management process |
 | the problem record | results recorded | this process, for the problems it follows to their resolution |
@@ -30,6 +30,7 @@ accept the validation.
 
 | Work product | Outcomes it serves | Receiver |
 |---|---|---|
+| the traceability record | traceability established | the quality assurance process |
 | the quality criteria: the criteria of the quality characteristics validated | criteria defined | the quality assurance process |
 | the validation strategy: the validation methods, techniques and tools | validation performed | the configuration management process, for the baseline |
 | the validation test plan: the validation plan, with the approach to performing the tests | validation performed | the project planning process, which integrates the tasks of the process into the project plans |

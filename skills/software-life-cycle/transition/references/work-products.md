@@ -37,6 +37,7 @@ defines it, is a party outside the life cycle.
 
 | Work product | Outcomes it serves | Receiver |
 |---|---|---|
+| the traceability record | traceability established | the quality assurance process |
 | the transition constraints | constraints identified | the system/software requirements definition process; the architecture definition process; the design definition process |
 | the infrastructure requirements: for the enabling systems of the process | enabling systems available | the infrastructure management process |
 | the transition strategy | installed and capable | the configuration management process, for the baseline; the project planning process, for the order and the dates it sets in the project plan |
