@@ -24,7 +24,7 @@ the analysed requirements are fed back and who agree them; neither is a process.
 | the system requirements | system described, requirements defined, traceability established | this process, at the system level |
 | the analysis report: feasibility, affordability and balance | requirements analysed | the system analysis process |
 | the customer request | requirements defined, requirements analysed | the acquirer; the stakeholders |
-| the change request | requirements defined, requirements analysed | the stakeholders; the acquirer; the infrastructure management process, for the constraints the infrastructure places on the system, and the requirements on their interaction; the architecture definition process; the design definition process; the implementation process; the integration process; the verification process; the validation process |
+| the change request | requirements defined, requirements analysed | the stakeholders; the acquirer; the infrastructure management process, for the constraints the infrastructure places on the system, and the requirements on their interaction; the architecture definition process; the design definition process; the implementation process; the integration process; the verification process; the transition process; the validation process |
 | the traceability record | traceability established | the stakeholder needs and requirements definition process |
 | the risk category report: the risk profile | requirements defined | the risk management process, for an AI system |
 

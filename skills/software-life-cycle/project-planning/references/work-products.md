@@ -47,6 +47,7 @@ organization, not processes.
 | the reuse plan | plans defined | the knowledge management process |
 | the verification strategy | plans defined | the verification process |
 | the integration strategy | plans defined | the integration process |
+| the transition strategy | plans defined | the transition process |
 | the verification plan | plans defined | the verification process |
 | the validation test plan | plans defined | the validation process |
 | the project plan | plans defined, roles defined, resources requested, plans activated | this process; the project assessment and control process, for replanning; the portfolio management process, for the plan it authorized; the implementation process, for the implementation plans |
@@ -72,6 +73,6 @@ organization, not processes.
 | the acquisition plan | plans defined, resources requested | the acquisition process; the infrastructure management process; the knowledge management process |
 | the product release strategy | plans defined | the supply process; the maintenance process; the disposal process |
 | the release plan | plans defined | the configuration management process; the maintenance process |
-| the project plan | plans defined, roles defined, resources requested, plans activated | the portfolio management process, for the authorization; the project assessment and control process; the quality management process; the decision management process; the risk management process; the knowledge management process; the implementation process; the integration process, for the order and the dates of integration; the continuous validation process, for setting up continuous validation; every other process that carries out the project's work under its plans |
+| the project plan | plans defined, roles defined, resources requested, plans activated | the portfolio management process, for the authorization; the project assessment and control process; the quality management process; the decision management process; the risk management process; the knowledge management process; the implementation process; the integration process, for the order and the dates of integration; the transition process, for the order and the dates of transition; the continuous validation process, for setting up continuous validation; every other process that carries out the project's work under its plans |
 | the communication record | plans defined, plans activated | every process that carries out the project's work under its plans; the project's stakeholders, for the plans communicated |
 | the change request | plans defined, plans activated | the project assessment and control process, for a change of a plan |

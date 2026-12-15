@@ -36,7 +36,7 @@ management process.
 | the human resource needs analysis | skills identified, people provided, skills developed | the project planning process |
 | the knowledge repository | skills identified, people provided, skills developed | the knowledge management process, for the skills recorded |
 | the training strategy | skills developed | this process, for obtaining and providing training |
-| the training plan | people provided, skills developed | the project planning process, for the skill development of the staff; the transition process, for training the acquirer's personnel |
+| the training plan | people provided, skills developed | the project planning process, for the skill development of the staff; the transition process, for training the operators, the users and the other parties who use and support the system |
 | the training material | skills developed | the personnel trained |
 | the acquisition plan | people provided, skills developed | the acquisition process, for training from an external supplier |
 | the training record | people provided, skills developed | the project assessment and control process, for the competence of personnel |
