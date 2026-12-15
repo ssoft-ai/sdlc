@@ -40,7 +40,7 @@ the participating parties of a review are those who agreed on it. None of them i
 | the corrective actions for the deviations of a project's indicators from the planned ones | deviations analysed, actions defined | the portfolio management process |
 | the review record | assessment results available, progress analysed, deviations analysed, status communicated, actions defined, goals achieved | the acquisition process; the portfolio management process; the integration process; the transition process; the verification process, for the technical reviews |
 | the audit report | progress analysed, actions defined | the quality assurance process, for the audits this process assigns |
-| the problem record | assessment results available, progress analysed, deviations analysed, status communicated, actions defined | the quality assurance process; the maintenance process; the acquisition process; the implementation process; the integration process |
+| the problem record | assessment results available, progress analysed, deviations analysed, status communicated, actions defined | the quality assurance process; the maintenance process; the acquisition process; the implementation process; the verification process; the integration process |
 | the corrective action register | deviations analysed, status communicated, actions defined | the quality management process, for actions at the level of the organization; the quality assurance process, for actions on problems; the risk management process, for the risk response selected; the verification process, for actions on technical reviews |
 | the change request | actions defined | the project planning process; every process that carries out the project's work under its plans; the supply process, for a change the supplier needs |
 | the record of the portfolio decision | deviations analysed, actions defined, progress agreed | the portfolio management process: the redirection, suspension or cancellation of the project |
@@ -50,7 +50,7 @@ the participating parties of a review are those who agreed on it. None of them i
 | Work product | Outcomes it serves | Receiver |
 |---|---|---|
 | the project plan | actions defined, goals achieved | the project planning process, for replanning |
-| the progress status record | assessment results available, progress analysed, deviations analysed, status communicated | the quality management process; the supply process, for the status reported to the acquirer |
+| the progress status record | assessment results available, progress analysed, deviations analysed, status communicated | the quality management process; the supply process, for the status reported to the acquirer; the verification process, for the technical reviews |
 | the project status report | assessment results available, deviations analysed, status communicated, goals achieved | the portfolio management process; organization management; the acquirer, under the contract |
 | the unacceptable risks found, with the information to respond to them | deviations analysed, actions defined | the risk management process |
 | the recommendations for improving the system | assessment results available | organization management |
