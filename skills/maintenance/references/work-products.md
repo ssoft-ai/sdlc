@@ -18,6 +18,7 @@ under which the software is maintained, and the users are parties, not processes
 | the stakeholder requirements | needs reported | the stakeholder needs and requirements definition process |
 | the system requirements | needs reported | the system/software requirements definition process |
 | the software requirements | elements available, needs reported | the system/software requirements definition process |
+| the acquired knowledge | elements available | the knowledge acquisition process, for updating a heuristic model |
 | the product operation guide | elements available | the operation process |
 | the recovery plan | elements available | the risk management process |
 | the system: installed and in operation | elements available | the transition process |

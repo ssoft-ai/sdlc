@@ -32,7 +32,7 @@ the analysed requirements are fed back and who agree them; neither is a process.
 
 | Work product | Outcomes it serves | Receiver |
 |---|---|---|
-| the system requirements | system described, requirements defined, traceability established | the infrastructure management process, for those on the interaction of the system with the infrastructure; the architecture definition process; the design definition process; the implementation process; the integration process; the verification process; the transition process; the maintenance process; the disposal process |
+| the system requirements | system described, requirements defined, traceability established | the infrastructure management process, for those on the interaction of the system with the infrastructure; the architecture definition process; the design definition process; the implementation process; the integration process; the verification process; the transition process; the maintenance process; the disposal process; the knowledge acquisition process, for the requirements of the model |
 | the product requirements and the service requirements | requirements defined | the acquisition process; the supply process |
 | the software requirements | system described, requirements defined, requirements analysed, traceability established | the architecture definition process; the design definition process; the implementation process; the integration process; the verification process; the transition process; the maintenance process |
 | the interface requirements | system described, requirements defined, requirements analysed | the architecture definition process; the design definition process; the implementation process; the integration process |
