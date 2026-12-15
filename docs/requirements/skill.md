@@ -1,4 +1,4 @@
-# Specification: a skill
+# Requirements: a skill
 
 The requirements a skill of the catalog meets once it is reworked under the accepted records
 (ADR-0009). The requirements of the catalog as a whole stand in `catalog.md`, the decisions

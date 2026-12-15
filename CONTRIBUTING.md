@@ -1,7 +1,7 @@
 # Contributing to SDLC
 
-The requirements a skill and the catalog meet stand in the specification, `docs/spec/skill.md`
-and `docs/spec/catalog.md`; the decisions behind them stand in the records of `docs/adr/`. This
+The requirements a skill and the catalog meet stand in `docs/requirements/skill.md` and
+`docs/requirements/catalog.md`; the decisions behind them stand in the records of `docs/adr/`. This
 file holds the rules every contribution meets.
 
 ## Taking part
