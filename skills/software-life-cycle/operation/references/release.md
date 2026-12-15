@@ -1,29 +1,19 @@
 # A release taken into operational use
 
-## Acts of this situation
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| releasing a version for operational use | a condition that can be checked before the act but is not confirmed counts as unmet; a condition that can be checked only at acceptance is named and left to the acceptance checks | Operational testing; Admission; Initialization; Activation |
-| ending the parallel operation of the system being replaced | the release has not passed the acceptance test the agreement requires | Replacement; Consequences of `SKILL.md` |
-
-## Preparing for operation
-
-Outcomes served: performance monitored.
-
-| Subject | What the agent does |
-|---|---|
-| Criteria | Develop and record the criteria for operational use, by which conformance to the agreed requirements can be shown and each release evaluated in its operational testing, and pass them to the transition process as an input of its commissioning |
+These rules add to `SKILL.md` where a release of the system, a modification included, is to be
+taken into operational use, or where the system replaces a system being retired.
 
 ## Performing operation
 
 Outcomes served: services delivered.
 
-| Subject | What the agent does |
+| Step | What the agent does |
 |---|---|
-| Operational testing | Test each release, configured in the operational environment, operationally, by an acceptance test plan you record, for conformance to the functional requirements, evaluating it by the criteria for operational use |
-| Admission | Admit the release to operational use only when the criteria for operational use are met, recording the result in the acceptance record |
-| Release record | Record the acceptance, the delivery and the installation of the release, where the transition process has not recorded them for this release |
-| Initialization | Ensure that the code and the database initialize, execute and terminate as the plan specifies |
-| Activation | Activate the system in its environment to present samples of its services or to show the continuity of their delivery |
-| Replacement | Where the system replaces an existing one being retired and this is agreed, you should maintain the quality and the continuity of the services, managing the changeover or the parallel operation during the agreed period so that the continuing needs of the stakeholders are satisfied |
+| Acceptance test plan | Record the acceptance test plan each release is tested by |
+| Operational testing | Test each release operationally, configured in the operational environment by the product configuration the transition process provides, for conformance to the functional requirements, evaluating it by the criteria for operational use and taking from the product release information what the release changes |
+| Admission | Admit the release to operational use only when the criteria for operational use are met |
+| Acceptance record | Record the result of the operational testing and the admission in the acceptance record, and pass it to the transition process, for its readiness review, and to the configuration management process |
+| Release records | Where the transition process has not recorded the delivery and the installation of the release, record them in the delivery record and the installation record, and pass them to the configuration management process |
+| Initialization | Ensure that the code and the database initialize, execute and terminate as the plan of operation and the installation guide specify |
+| Activation | Activate the system in its operational environment, under the installation and servicing plan, to present samples of its services or to show the continuity of their delivery |
+| Replacement | Where the system replaces an existing one being retired and this is agreed, you should maintain the quality and the continuity of the services, managing the changeover or the parallel operation during the agreed period, under the software retirement plan the disposal process provides, so that the continuing needs of the stakeholders are satisfied |
