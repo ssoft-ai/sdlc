@@ -1,7 +1,6 @@
 # An AI system
 
-These rules add to `SKILL.md` where the system is an AI system or includes one, as
-`software-life-cycle` defines one.
+These rules add to `SKILL.md` where the system is an AI system or includes one, as `software-life-cycle` defines one.
 
 ## Preparing for decisions
 

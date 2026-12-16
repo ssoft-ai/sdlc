@@ -14,6 +14,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 - [software-life-cycle] Held each act committing the project for its decision, in every process
 - [requirements-definition] Applied the rules for every requirement to a feature's requirement too
+- [decision-management] Applied weighted criteria, system analysis and tracking to every decision
 
 ## [0.2.0] - 2026-12-15
 
