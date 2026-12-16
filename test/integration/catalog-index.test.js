@@ -26,11 +26,11 @@ function skill(dir, { description = `What ${path.basename(dir)} does.`, refines,
 }
 
 const CATALOG = {
-  ...skill('software-life-cycle', { level: 'life-cycle' }),
-  ...skill('software-life-cycle/verification', { refines: 'software-life-cycle', level: 'process' }),
-  ...skill('software-life-cycle/verification/testing', { refines: 'verification', level: 'practice' }),
-  ...skill('software-life-cycle/acquisition', { refines: 'software-life-cycle', level: 'process' }),
-  'software-life-cycle/references/stages.md': 'Stages.\n',
+  ...skill('stem', { level: 'level-a' }),
+  ...skill('stem/vega', { refines: 'stem', level: 'level-b' }),
+  ...skill('stem/vega/tau', { refines: 'vega', level: 'level-c' }),
+  ...skill('stem/beta', { refines: 'stem', level: 'level-b' }),
+  'stem/references/stages.md': 'Stages.\n',
 };
 
 const INDEX = [
@@ -40,10 +40,10 @@ const INDEX = [
   '',
   '| Path | Name | Description | Level |',
   '|---|---|---|---|',
-  '| [software-life-cycle](software-life-cycle/SKILL.md) | software-life-cycle | What software-life-cycle does. | life-cycle |',
-  '| [software-life-cycle/acquisition](software-life-cycle/acquisition/SKILL.md) | acquisition | What acquisition does. | process |',
-  '| [software-life-cycle/verification](software-life-cycle/verification/SKILL.md) | verification | What verification does. | process |',
-  '| [software-life-cycle/verification/testing](software-life-cycle/verification/testing/SKILL.md) | testing | What testing does. | practice |',
+  '| [stem](stem/SKILL.md) | stem | What stem does. | level-a |',
+  '| [stem/beta](stem/beta/SKILL.md) | beta | What beta does. | level-b |',
+  '| [stem/vega](stem/vega/SKILL.md) | vega | What vega does. | level-b |',
+  '| [stem/vega/tau](stem/vega/tau/SKILL.md) | tau | What tau does. | level-c |',
   '',
 ].join('\n');
 
@@ -52,13 +52,13 @@ test('generates a row of each skill in the order of the tree, with its path, nam
 });
 
 test('escapes a vertical bar of a description, so the row keeps its cells', () => {
-  const index = withCatalog(skill('software-life-cycle', { description: 'Reads `a | b` as a pipe.', level: 'life-cycle' }), generate);
-  assert.match(index, /^\| \[software-life-cycle\]\(software-life-cycle\/SKILL\.md\) \| software-life-cycle \| Reads `a \\\| b` as a pipe\. \| life-cycle \|$/m);
+  const index = withCatalog(skill('stem', { description: 'Reads `a | b` as a pipe.', level: 'level-a' }), generate);
+  assert.match(index, /^\| \[stem\]\(stem\/SKILL\.md\) \| stem \| Reads `a \\\| b` as a pipe\. \| level-a \|$/m);
 });
 
 test('leaves the cell of a key the frontmatter does not carry empty', () => {
-  const index = withCatalog({ 'software-life-cycle/SKILL.md': '---\nname: software-life-cycle\n---\n' }, generate);
-  assert.match(index, /^\| \[software-life-cycle\]\(software-life-cycle\/SKILL\.md\) \| software-life-cycle \|  \|  \|$/m);
+  const index = withCatalog({ 'stem/SKILL.md': '---\nname: stem\n---\n' }, generate);
+  assert.match(index, /^\| \[stem\]\(stem\/SKILL\.md\) \| stem \|  \|  \|$/m);
 });
 
 const REGENERATE = 'regenerate it with node scripts/tools/catalog-index.js --write';
@@ -68,21 +68,21 @@ test('reports nothing where skills/INDEX.md is what the skills generate', () => 
 });
 
 test('names each skill missing from skills/INDEX.md, and the command that regenerates it', () => {
-  const withoutRows = INDEX.split('\n').filter((line) => !/\]\(software-life-cycle\/(acquisition|verification\/testing)\//.test(line)).join('\n');
+  const withoutRows = INDEX.split('\n').filter((line) => !/\]\(stem\/(beta|vega\/tau)\//.test(line)).join('\n');
   assert.deepStrictEqual(withCatalog({ ...CATALOG, 'INDEX.md': withoutRows }, check), [
-    `software-life-cycle/acquisition: missing from skills/INDEX.md; ${REGENERATE}`,
-    `software-life-cycle/verification/testing: missing from skills/INDEX.md; ${REGENERATE}`,
+    `stem/beta: missing from skills/INDEX.md; ${REGENERATE}`,
+    `stem/vega/tau: missing from skills/INDEX.md; ${REGENERATE}`,
   ]);
 });
 
 for (const [difference, edit] of [
-  ['a description the skill no longer carries', (index) => index.replace('What acquisition does.', 'What acquisition did.')],
+  ['a description the skill no longer carries', (index) => index.replace('What beta does.', 'What beta did.')],
   ['its rows out of the order of the tree', (index) => {
     const lines = index.split('\n');
     [lines[7], lines[8]] = [lines[8], lines[7]];
     return lines.join('\n');
   }],
-  ['a row of a skill the catalog no longer holds', (index) => `${index.trimEnd()}\n| [retired](retired/SKILL.md) | retired | Gone. | process |\n`],
+  ['a row of a skill the catalog no longer holds', (index) => `${index.trimEnd()}\n| [retired](retired/SKILL.md) | retired | Gone. | level-b |\n`],
 ]) {
   test(`reports skills/INDEX.md holding ${difference}, and the command that regenerates it`, () => {
     assert.deepStrictEqual(withCatalog({ ...CATALOG, 'INDEX.md': edit(INDEX) }, check), [
@@ -114,10 +114,10 @@ test('writes with --write the index of the skills as they stand, and exits 0', (
 });
 
 test('checks without --write, naming a stale index and exiting 1, and leaves the index as it is', () => {
-  withCatalog({ ...CATALOG, 'INDEX.md': INDEX.replace('What acquisition does.', 'What acquisition did.') }, (root) => {
+  withCatalog({ ...CATALOG, 'INDEX.md': INDEX.replace('What beta does.', 'What beta did.') }, (root) => {
     const result = runScript(root, []);
     assert.strictEqual(result.status, 1);
     assert.strictEqual(result.stderr, `skills/INDEX.md differs from what the skills generate; ${REGENERATE}\n`);
-    assert.match(fs.readFileSync(path.join(root, 'skills', 'INDEX.md'), 'utf8'), /What acquisition did\./);
+    assert.match(fs.readFileSync(path.join(root, 'skills', 'INDEX.md'), 'utf8'), /What beta did\./);
   });
 });

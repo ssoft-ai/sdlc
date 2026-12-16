@@ -24,29 +24,29 @@ function checkCatalog(skills) {
 test('reports nothing where the root stands in skills/ and each skill inside the folder of the skill it refines', () => {
   assert.deepStrictEqual(
     checkCatalog({
-      'software-life-cycle': null,
-      'software-life-cycle/verification': 'software-life-cycle',
-      'software-life-cycle/verification/testing': 'verification',
+      stem: null,
+      'stem/vega': 'stem',
+      'stem/vega/tau': 'vega',
     }),
     [],
   );
 });
 
-for (const [place, testingDir] of [
-  ['beside the skill it refines', 'software-life-cycle/testing'],
-  ['directly in skills/', 'testing'],
-  ['inside a folder that holds no skill', 'software-life-cycle/verification/references/testing'],
-  ['inside a skill below the one it refines', 'software-life-cycle/verification/review/testing'],
+for (const [place, misplacedDir] of [
+  ['beside the skill it refines', 'stem/tau'],
+  ['directly in skills/', 'tau'],
+  ['inside a folder that holds no skill', 'stem/vega/references/tau'],
+  ['inside a skill below the one it refines', 'stem/vega/rho/tau'],
 ]) {
   test(`reports a skill standing ${place}`, () => {
     assert.deepStrictEqual(
       checkCatalog({
-        'software-life-cycle': null,
-        'software-life-cycle/verification': 'software-life-cycle',
-        'software-life-cycle/verification/review': 'verification',
-        [testingDir]: 'verification',
+        stem: null,
+        'stem/vega': 'stem',
+        'stem/vega/rho': 'vega',
+        [misplacedDir]: 'vega',
       }),
-      [`testing: stands at skills/${testingDir}, but its sdlc-refines places it at skills/software-life-cycle/verification/testing`],
+      [`tau: stands at skills/${misplacedDir}, but its sdlc-refines places it at skills/stem/vega/tau`],
     );
   });
 }
@@ -54,38 +54,38 @@ for (const [place, testingDir] of [
 test('reports a name carried by skills in different folders, and places neither of them nor their children', () => {
   assert.deepStrictEqual(
     checkCatalog({
-      'software-life-cycle': null,
-      'software-life-cycle/verification': 'software-life-cycle',
-      'software-life-cycle/validation': 'software-life-cycle',
-      'software-life-cycle/verification/testing': 'verification',
-      'software-life-cycle/validation/testing': 'validation',
-      'software-life-cycle/validation/testing/node-testing': 'testing',
+      stem: null,
+      'stem/vega': 'stem',
+      'stem/upsilon': 'stem',
+      'stem/vega/tau': 'vega',
+      'stem/upsilon/tau': 'upsilon',
+      'stem/upsilon/tau/node-tau': 'tau',
     }),
-    ['testing: names the skills at skills/software-life-cycle/validation/testing and at skills/software-life-cycle/verification/testing'],
+    ['tau: names the skills at skills/stem/upsilon/tau and at skills/stem/vega/tau'],
   );
 });
 
 test('reports the root standing inside another skill, not directly in skills/', () => {
-  assert.deepStrictEqual(checkCatalog({ verification: 'software-life-cycle', 'verification/software-life-cycle': null }), [
-    'verification: stands at skills/verification, but its sdlc-refines places it at skills/verification/software-life-cycle/verification',
-    'software-life-cycle: stands at skills/verification/software-life-cycle, but a root stands at skills/software-life-cycle',
+  assert.deepStrictEqual(checkCatalog({ vega: 'stem', 'vega/stem': null }), [
+    'vega: stands at skills/vega, but its sdlc-refines places it at skills/vega/stem/vega',
+    'stem: stands at skills/vega/stem, but a root stands at skills/stem',
   ]);
 });
 
 test('reports a folder of skills/ that holds no skill, and the root standing inside it', () => {
-  assert.deepStrictEqual(checkCatalog({ 'roots/software-life-cycle': null }), [
+  assert.deepStrictEqual(checkCatalog({ 'roots/stem': null }), [
     'roots: stands in skills/ but holds no SKILL.md',
-    'software-life-cycle: stands at skills/roots/software-life-cycle, but a root stands at skills/software-life-cycle',
+    'stem: stands at skills/roots/stem, but a root stands at skills/stem',
   ]);
 });
 
 test('reports a misplaced skill alone, placing the skills inside it by where it stands', () => {
   assert.deepStrictEqual(
-    checkCatalog({ 'software-life-cycle': null, verification: 'software-life-cycle', 'verification/testing': 'verification' }),
-    ['verification: stands at skills/verification, but its sdlc-refines places it at skills/software-life-cycle/verification'],
+    checkCatalog({ stem: null, vega: 'stem', 'vega/tau': 'vega' }),
+    ['vega: stands at skills/vega, but its sdlc-refines places it at skills/stem/vega'],
   );
 });
 
 test('leaves a skill refining no skill of the catalog to the check of the refinement chain', () => {
-  assert.deepStrictEqual(checkCatalog({ 'software-life-cycle': null, verification: 'verificaton' }), []);
+  assert.deepStrictEqual(checkCatalog({ stem: null, vega: 'vgea' }), []);
 });

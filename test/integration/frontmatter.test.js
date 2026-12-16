@@ -21,15 +21,15 @@ function withSkills(names, run) {
 }
 
 test('reports nothing where the validator accepts every skill', () => {
-  withSkills(['acquisition', 'supply'], (root) => {
+  withSkills(['beta', 'sun'], (root) => {
     assert.deepStrictEqual(check(root, () => ({ status: 0, output: 'Valid skill' })), []);
   });
 });
 
 test('reports each skill directory the validator rejects, and no other file', () => {
-  withSkills(['supply', 'acquisition'], (root) => {
+  withSkills(['sun', 'beta'], (root) => {
     const reports = check(root, () => ({ status: 1, output: 'Validation failed' }));
-    assert.deepStrictEqual(reports, ['acquisition: Validation failed', 'supply: Validation failed']);
+    assert.deepStrictEqual(reports, ['beta: Validation failed', 'sun: Validation failed']);
   });
 });
 
@@ -38,22 +38,22 @@ for (const [label, ending] of [
   ['killed by a signal', { status: null, output: '' }],
 ]) {
   test(`reports a skill whose validation ends ${label}`, () => {
-    withSkills(['acquisition'], (root) => {
+    withSkills(['beta'], (root) => {
       assert.strictEqual(check(root, () => ending).length, 1);
     });
   });
 }
 
 test('reports a skill the validator rejects, with what the validator says', () => {
-  withSkills(['acquisition', 'supply'], (root) => {
+  withSkills(['beta', 'sun'], (root) => {
     const validate = (dir) =>
-      path.basename(dir) === 'supply' ? { status: 1, output: 'Validation failed:\n  - name must be lowercase\n' } : { status: 0, output: '' };
-    assert.deepStrictEqual(check(root, validate), ['supply: Validation failed: - name must be lowercase']);
+      path.basename(dir) === 'sun' ? { status: 1, output: 'Validation failed:\n  - name must be lowercase\n' } : { status: 0, output: '' };
+    assert.deepStrictEqual(check(root, validate), ['sun: Validation failed: - name must be lowercase']);
   });
 });
 
 test('reports once a validator that cannot run, with how to install it', () => {
-  withSkills(['acquisition', 'supply'], (root) => {
+  withSkills(['beta', 'sun'], (root) => {
     const reports = check(root, () => ({ error: 'ENOENT' }));
     assert.strictEqual(reports.length, 1);
     assert.match(reports[0], /^frontmatter: cannot run skills-ref \(ENOENT\); install .*pip install --no-deps --build-constraint \S+build-constraints\.txt -r \S+requirements\.txt$/);
@@ -61,9 +61,9 @@ test('reports once a validator that cannot run, with how to install it', () => {
 });
 
 test('validates each skill stored inside the folder of another skill, and no folder without SKILL.md', () => {
-  withSkills(['software-life-cycle', 'software-life-cycle/verification'], (root) => {
-    fs.mkdirSync(path.join(root, 'skills', 'software-life-cycle', 'references'));
+  withSkills(['stem', 'stem/vega'], (root) => {
+    fs.mkdirSync(path.join(root, 'skills', 'stem', 'references'));
     const reports = check(root, () => ({ status: 1, output: 'Validation failed' }));
-    assert.deepStrictEqual(reports, ['software-life-cycle: Validation failed', 'verification: Validation failed']);
+    assert.deepStrictEqual(reports, ['stem: Validation failed', 'vega: Validation failed']);
   });
 });
