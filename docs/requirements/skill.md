@@ -88,12 +88,13 @@ metadata:
 
 ## Terms
 
-- A skill uses the terms of ISO/IEC/IEEE 12207 and ISO/IEC/IEEE 24765. Where neither has a term,
-  it uses the term of the standard refining the process, then the term of the documentation of
-  the language or the tool, then the term agreed in the issue of the skill.
-- A process is named as ISO/IEC/IEEE 12207 names it, and a work product as ISO/IEC/IEEE 15289
-  names it, or where it has none, as the process assessment model names it, or where that has
-  none, as ISO/IEC 5338 names it, alike in every skill.
+- Apart from the names below, a skill uses the terms of ISO/IEC/IEEE 12207 and ISO/IEC/IEEE
+  24765. Where neither has a term, it uses the term of the standard refining the process, then
+  the term of the documentation of the language or the tool, then the term agreed in the issue of
+  the skill.
+- A process is named as the row of its level in `catalog.md` states, and a work product by the
+  name that suits its work, chosen with ISO/IEC/IEEE 15289, the process assessment model and
+  ISO/IEC 5338 as references, alike in every skill.
 
 ## Parts of a process skill
 
