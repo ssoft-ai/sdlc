@@ -9,7 +9,6 @@ The processes of a supplier take the rules of `references/agreement.md`.
 | Subject | What the agent does |
 |---|---|
 | Life cycle processes | Evaluate quantitatively, forecasting the risks and analysing the process as a system, the life cycle processes of the project - the agreement processes, the organizational project-enabling processes, the technical management processes and the technical processes, quality assurance itself included - for conformance: that they meet the agreement and the standards and are carried out under the plans |
-| Tools and environment | Evaluate quantitatively the tools and the environments that support or automate the processes - the development practices, the development, test and operational environment, the reused components, the automated build - for conformance to the agreement and the requirements |
-| Product and measurement | Ensure that the software product and the measurement process conform to the established standards and procedures |
+| Tools and environment | Evaluate quantitatively, for conformance to the agreement and the requirements, the development practices, and the tools and the environments that support or automate the processes, the development, test and operational environments and the reused components among them, such as the automated build |
+| Measurement | Ensure that the measurement process conforms to the established standards and procedures |
 | Personnel | Ensure that the assigned personnel have the skills and the knowledge the project requires and receive the training needed, which the human resource management process provides |
-| Quality management | You may carry out additional quality management activities by the general requirements for a quality management system |
