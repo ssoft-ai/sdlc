@@ -31,7 +31,7 @@ defines it, is a party outside the life cycle.
 | the customer support procedure | people trained, ready for operation | the operation process |
 | the product operation guide: the criteria for operational use | ready for operation | the operation process |
 | the acceptance record: the result of the operational testing | ready for operation | the operation process |
-| the problem record | ready for operation | the acquirer |
+| the problem report | ready for operation | the acquirer |
 
 ## Outputs
 
@@ -53,8 +53,8 @@ defines it, is a party outside the life cycle.
 | the review record: of the acceptance reviews, joint reviews of the parties to the agreement | installed and capable, ready for operation | the acquirer; the acquisition process; the supply process; the project assessment and control process |
 | the acceptance record | installed and capable, ready for operation | the acquirer; the configuration management process; the validation process, for the results of the acceptance tests taken as evidence of validation |
 | the customer support procedure | people trained, ready for operation | the acquirer |
-| the problem record | ready for operation | the quality assurance process, for problem resolution |
-| the problem record: the anomalies met in transition, with their source | ready for operation | the project assessment and control process, for the analysis of their root cause, corrective actions, improvements and lessons learned |
+| the problem report | ready for operation | the quality assurance process, for problem resolution |
+| the problem report: the anomalies met in transition, with their source | ready for operation | the project assessment and control process, for the analysis of their root cause, corrective actions, improvements and lessons learned |
 | the test incident report | ready for operation | the quality assurance process, for problem resolution |
 | the change request: a defect of an accepted output, or a change of the requirements the divergence of the system from its environment calls for | ready for operation | the system/software requirements definition process; the architecture definition process; the design definition process |
 | the monitoring metrics: the measures of an AI model in use, developed from the factors found to affect its performance in operation | ready for operation | the continuous validation process |

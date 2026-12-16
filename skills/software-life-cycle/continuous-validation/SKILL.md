@@ -74,7 +74,7 @@ retraining or updating a model in use.
 
 | Step | What the agent does |
 |---|---|
-| Other problems | Where a deviation points to a problem other than drift, such as a problem of the data quality or a failure of the system, pass a problem record of it to the quality assurance process, for problem resolution, and to the maintenance process |
+| Other problems | Where a deviation points to a problem other than drift, such as a problem of the data quality or a failure of the system, pass a problem report of it to the quality assurance process, for problem resolution, and to the maintenance process |
 | Decision | Where a validation finds a deviation, decide, by the monitoring metrics, whether the deviation is significant and whether to carry out maintenance of the model |
 | Timing | In deciding on maintaining the model, you should weigh the changes of the operational processes the model serves, the data drift and the loss of accuracy detected, and the time since the model was last updated or, where it never was, created |
 | Significant deviation | Where the decision finds a deviation significant, pass to the maintenance process a change request for updating the model - retraining it or having it learn continuously, for a machine learning model; updating it by knowledge engineering, for a heuristic model -, with the validation log it rests on |

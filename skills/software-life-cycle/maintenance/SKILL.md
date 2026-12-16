@@ -23,7 +23,6 @@ desk. Carry out its tasks under the organization's policy and procedures, where 
 |---|---|
 | maintenance | sustaining the capability of the system in use to provide its services: analysing its incidents, problem reports and modification requests, modifying it, restoring it after a failure, servicing it before one, migrating it to a new operational environment, and the logistics its support needs |
 | modification | a change of the system in use: corrective, removing a defect found; adaptive, to a changed environment; perfective, improving it; preventive, removing the cause of a failure before the failure occurs |
-| problem report | a report of a problem met in the system, such as a bug report, an incident ticket or a security advisory |
 | modification request | a request to modify the system, from the acquirer, a user or a process, such as a feature request or a request to update a dependency |
 | modification option | a way of making a modification, such as a correction of the code, an update of an off-the-shelf product the software uses or a workaround, delivered as a correction of the released version or in the next release |
 | maintenance strategy | the approach to maintenance the project records, also called the maintenance concept: how the modifications and the migration of products are managed by the maintenance requirements, the release strategy and the warranty obligations, such as which versions receive corrections and how |
@@ -136,11 +135,11 @@ Outcomes served: elements available, needs reported, data recorded.
 
 | Step | What the agent does |
 |---|---|
-| Record | Record each incident and problem of maintenance, and each operational incident and problem that reaches maintenance, in a problem record, pass it to the problem resolution of the quality assurance process, and ensure that it is resolved |
-| Record passed | You should pass the problem record to the project assessment and control process as well |
+| Record | Record each incident and problem of maintenance, and each operational incident and problem that reaches maintenance, each problem in a problem report, pass them to the problem resolution of the quality assurance process, and ensure that they are resolved |
+| Record passed | You should pass the problem report to the project assessment and control process as well |
 | Incident | Where an incident arises during maintenance, you should take the actions the approved maintenance procedures prescribe for it |
 | Resolution | You should leave the identification and the resolution of the problems to the quality assurance and project assessment and control processes |
-| Problem status | You should keep the record and the status of the problem a report concerns in the problem resolution of the quality assurance process, linking the analysis of the report to it |
+| Problem status | You should keep the problem report and its status in the problem resolution of the quality assurance process, linking its analysis to it |
 | Future needs | Analyse the incidents and the problems, those the operation process passes included, to identify the future needs for corrective, adaptive, perfective and preventive actions |
 | Adaptation | Determine when adaptive or perfective maintenance is required |
 | Its reach | You should expect such maintenance to change the system requirements, the architecture or the design |
@@ -149,7 +148,7 @@ Outcomes served: elements available, needs reported, data recorded.
 | Replication | Before developing options, replicate or verify the problem, on the system in operation or in the enabling systems of maintenance, set up as the installation guide sets up the system in use |
 | Options | Develop from the analysis the modification options, within the maintenance strategy, and evaluate the impact of each on the system, the software, the interfaces and the requirements |
 | Record of analysis | Record the request, the results of its analysis, the options and the chosen solution in the analysis report |
-| Need | Report the need for each corrective, perfective or adaptive change to those who decide on it, passing its problem record and its analysis report to the decision management process |
+| Need | Report the need for each corrective, perfective or adaptive change to those who decide on it, passing its problem report and its analysis report to the decision management process |
 | Approval | Before the modification starts, obtain the approval of the chosen option as the agreement under which the system is maintained defines it, or, where there is none, from the party a rule of the project names or else from the user: approving the option opens its development, rejecting it closes the request |
 | Decision record | Record the decision on the option in the change control record, and pass it to the configuration management process |
 | What changes | Analyse and record, in the change request, which documents, software units and versions need modification, and pass it to the configuration management process and, where the modification changes a reusable asset, to the knowledge management process |
@@ -192,9 +191,9 @@ Outcomes served: data recorded, elements available.
 
 | Step | What the agent does |
 |---|---|
-| Results | Record the results of maintenance and logistics, and record in a problem record each anomaly met |
+| Results | Record the results of maintenance and logistics, and record in a problem report each anomaly met |
 | Anomalies | You should look for anomalies in the maintenance strategy, the enabling systems of maintenance, the execution of maintenance and logistics and the definition of the system, and name the source of each |
-| Anomaly analysis | You should have the project assessment and control process analyse the data of the anomalies, passed in a problem record, for their root cause, corrective actions, improvements and lessons learned |
+| Anomaly analysis | You should have the project assessment and control process analyse the data of the anomalies, passed in a problem report, for their root cause, corrective actions, improvements and lessons learned |
 | Trends | Identify and record the trends in the incidents, the problems and the maintenance and logistics actions, at the period the maintenance strategy sets, or, where it sets none, at a period you propose with the output of the work |
 | Data | Record the failure data and the other operational data, the costs included, with the trends, as field measures, and pass them to the measurement process |
 | Their audience | You should communicate the trends to the operation and maintenance personnel and, through the knowledge management process, to the other projects that create or use similar systems |

@@ -46,7 +46,7 @@ outside the life cycle.
 | the test incident report | element verified, report made | the implementation process; the integration process |
 | the quality record | element verified, report made | the quality assurance process |
 | the corrective action register | report made | the quality assurance process |
-| the problem record | technical reviews held | the quality assurance process |
+| the problem report | technical reviews held | the quality assurance process |
 | the tracking system | report made, technical reviews held | the infrastructure management process |
 | the review plan | technical reviews held | the project assessment and control process, for the technical reviews it assigns |
 | the progress status record | technical reviews held | the project assessment and control process, for the status the technical reviews evaluate |
@@ -79,8 +79,8 @@ outside the life cycle.
 | the quality record | element verified, report made, evidence provided | the quality assurance process |
 | the test incident report | element verified, report made | the quality assurance process, for problem resolution |
 | the defect report | report made | the quality assurance process, for problem resolution; the implementation process |
-| the problem record | report made, technical reviews held | the quality assurance process, for problem resolution |
-| the problem record: the anomalies met in verification, with their source | report made | the project assessment and control process, for the analysis of their root cause, corrective actions, improvements and lessons learned |
+| the problem report | report made, technical reviews held | the quality assurance process, for problem resolution |
+| the problem report: the anomalies met in verification, with their source | report made | the project assessment and control process, for the analysis of their root cause, corrective actions, improvements and lessons learned |
 | the change request | report made | the configuration management process; the system/software requirements definition process; the architecture definition process; the design definition process |
 | the corrective action register | report made, technical reviews held | the quality assurance process; the project assessment and control process |
 | the communication record | report made, readiness confirmed, technical reviews held | the acquirer and the other stakeholders; the participating parties of the review |

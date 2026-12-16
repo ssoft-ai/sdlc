@@ -1,7 +1,7 @@
 # Work products of validation
 
 The outcomes are those `references/process.md` names. Where this process is the source, the work
-product is a record validation made at an earlier step, such as the problem records it follows to
+product is a record validation made at an earlier step, such as the problem reports it follows to
 their resolution. The acquirer and the other stakeholders are parties outside the life cycle: the
 validation plan directs the reports to them, the results are made available to them, and they
 accept the validation.
@@ -23,7 +23,7 @@ accept the validation.
 | the traceability record | validation performed, evidence provided, traceability established | the stakeholder needs and requirements definition process; the system/software requirements definition process |
 | the corrective action register | validation performed, results recorded, evidence provided | the quality assurance process |
 | the tracking system | validation performed, results recorded, evidence provided | the infrastructure management process |
-| the problem record | results recorded | this process, for the problems it follows to their resolution |
+| the problem report | results recorded | this process, for the problems it follows to their resolution |
 | the test data | validation performed, evidence provided | the AI data engineering process, for validating the system a model is part of |
 
 ## Outputs
@@ -38,8 +38,8 @@ accept the validation.
 | the infrastructure requirements: for the enabling systems of the process | enabling systems available | the infrastructure management process |
 | the quality record | criteria defined, validation performed | the quality assurance process |
 | the validation results: the validation checklist | validation performed, results recorded, evidence provided | the acquirer and the other stakeholders; the quality assurance process; the transition process, for the readiness review; the configuration management process, for the baseline |
-| the problem record | results recorded | the quality assurance process, for problem resolution |
-| the problem record: the anomalies met in validation, with their source | results recorded | the project assessment and control process, for the analysis of their root cause, corrective actions, improvements and lessons learned |
+| the problem report | results recorded | the quality assurance process, for problem resolution |
+| the problem report: the anomalies met in validation, with their source | results recorded | the project assessment and control process, for the analysis of their root cause, corrective actions, improvements and lessons learned |
 | the change request: the correction proposed for a nonconformity of an accepted output | validation performed, results recorded | the configuration management process; the stakeholder needs and requirements definition process; the system/software requirements definition process; the architecture definition process; the design definition process |
 | the communication record | results recorded, evidence provided | the acquirer and the other stakeholders |
 | the monitoring metrics: the measures of an AI model in use, developed from the factors found to affect its performance in operation | validation performed | the continuous validation process |
