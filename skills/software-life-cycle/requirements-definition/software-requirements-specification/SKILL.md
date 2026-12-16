@@ -122,7 +122,7 @@ Check the specification by the criteria below, in addition to the steps Analysis
 | the system architectural design | identifies the software elements and allocates to each the requirements its specification takes |
 | the interface requirements | it holds the requirements of the interfaces of the software, or refers to them where they are recorded apart |
 | the acceptance criteria for testing the software product | are defined from it |
-| the high level software design; the low level software design; the database design | are built to it, and their elements trace to its requirements |
+| the high level software design; the software design description; the database design | are built to it, and their elements trace to its requirements |
 | the traceability record | records the traces of its requirements |
 | the analysis report | records the results of analysing and evaluating it |
 | the customer request; the change request | raise the changes the transition Revise takes into it |
