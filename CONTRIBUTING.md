@@ -79,7 +79,7 @@ No commit shall land on `main` or `dev` directly.
 |---|---|---|
 | Clone | shall | a member clones the project: `git clone https://github.com/ssoft-ai/sdlc.git`; a person who is not a member forks it on GitHub, clones the fork and adds the project as the remote `upstream`: `git remote add upstream https://github.com/ssoft-ai/sdlc.git` |
 | Branch | shall | from the current branch `dev` of the project: `git fetch origin` and `git switch -c <branch> --no-track origin/dev` in a clone of the project, `git fetch upstream` and `git switch -c <branch> --no-track upstream/dev` in a clone of a fork |
-| Check | shall | the checks of the Checks section pass |
+| Check | shall | the commands of the Checks section pass |
 | Commits | shall | as the Commits and branches section states |
 | Push | shall | `git push -u origin HEAD` |
 | Pull request | shall | into `dev` of [ssoft-ai/sdlc](https://github.com/ssoft-ai/sdlc), also from a fork |
@@ -108,11 +108,13 @@ request and contributes it under the terms of `LICENSE.md`.
 ## Checks
 
 ```sh
+node --test
 node scripts/ci/check.js
 ```
 
-- A test holds the behaviour of code or a relation between artifacts; a test comparing a text
-  with another text shall not be written.
+- The tests, run by `node --test`, hold the behaviour of the checks over catalogs of their own;
+  the checks, run by `node scripts/ci/check.js`, hold the properties of the catalog. A test
+  comparing a text with another text shall not be written.
 - A change that breaks a check shall fix, in the same pull request, every skill the check
   reports.
 
@@ -136,7 +138,7 @@ feat(verification): add the verification process skill
 ```
 
 A contributor shall name a branch `<user>/<type>/SDLC-<n>/<subject>`, without `SDLC-<n>` where no
-issue is linked. Every commit of the branch shall pass the checks of the Checks section.
+issue is linked. Every commit of the branch shall pass the commands of the Checks section.
 
 ## Changelog
 

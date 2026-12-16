@@ -12,7 +12,7 @@ const DESCRIPTION = 'description: A skill of the catalog the checks are run over
 // Without the validator, the frontmatter check names it.
 const NEEDS_VALIDATOR = { skip: spawnSync('skills-ref', ['--help'], { stdio: 'ignore' }).error ? 'skills-ref is not on PATH' : false };
 
-function makeCatalog(skills, testBody, files = {}) {
+function makeCatalog(skills, { testBody, files = {} } = {}) {
   const base = fs.mkdtempSync(path.join(os.tmpdir(), 'check-catalog-'));
   const root = path.join(base, 'repo');
   fs.cpSync(path.join(REPO, 'scripts'), path.join(root, 'scripts'), { recursive: true });
@@ -24,8 +24,10 @@ function makeCatalog(skills, testBody, files = {}) {
       fs.writeFileSync(path.join(root, 'skills', dir, file), text);
     }
   }
-  fs.mkdirSync(path.join(root, 'test'));
-  fs.writeFileSync(path.join(root, 'test', 'catalog.test.js'), `require('node:test')${testBody};\n`);
+  if (testBody) {
+    fs.mkdirSync(path.join(root, 'test'));
+    fs.writeFileSync(path.join(root, 'test', 'catalog.test.js'), `require('node:test')${testBody};\n`);
+  }
   for (const [file, text] of Object.entries(files)) fs.writeFileSync(path.join(root, file), text);
   assert.strictEqual(spawnSync('git', ['init', '--quiet'], { cwd: root }).status, 0);
   assert.strictEqual(spawnSync('git', ['-c', 'core.longpaths=true', 'add', '--all'], { cwd: root }).status, 0);
@@ -54,7 +56,7 @@ describe('over a catalog breaking each check once, with a failing test', () => {
     'catalog-index': /skills\/INDEX\.md does not exist; regenerate it with node scripts\/tools\/catalog-index\.js --write/,
   };
   const FAILING_TEST = /a test of the catalog that fails/;
-  const FAILED = ['tests', ...Object.keys(BREACHES)].map((name) => new RegExp(`check: ${name} failed`));
+  const FAILED = Object.keys(BREACHES).map((name) => new RegExp(`check: ${name} failed`));
   let catalog;
 
   before(() => {
@@ -64,7 +66,7 @@ describe('over a catalog breaking each check once, with a failing test', () => {
         ['misnamed', ['name: other-name', DESCRIPTION, 'metadata:', '  sdlc-refines: top', '  sdlc-level: process'], 'Refines `top`.'],
         ['orphan', ['name: orphan', DESCRIPTION, 'metadata:', '  sdlc-refines: nowhere', '  sdlc-level: process'], 'Refines a skill that is not there.'],
       ],
-      "('a test of the catalog that fails', () => { throw new Error('fails'); })",
+      { testBody: "('a test of the catalog that fails', () => { throw new Error('fails'); })" },
     );
   });
 
@@ -74,12 +76,12 @@ describe('over a catalog breaking each check once, with a failing test', () => {
     ['from the root of the repository', () => undefined],
     ['from another directory', () => catalog.elsewhere],
   ]) {
-    test(`reports the breach of every check and the failing test, names each failed check, and exits 1, run ${label}`, NEEDS_VALIDATOR, () => {
+    test(`reports the breach of every check, names each failed check, runs no test, and exits 1, run ${label}`, NEEDS_VALIDATOR, () => {
       const result = run(catalog, CHECK, { cwd: cwd() });
       assert.strictEqual(result.status, 1);
       for (const breach of Object.values(BREACHES)) assert.match(result.stderr, breach);
       for (const failed of FAILED) assert.match(result.stderr, failed);
-      assert.match(result.stdout + result.stderr, FAILING_TEST);
+      assert.doesNotMatch(result.stdout + result.stderr, FAILING_TEST);
     });
   }
 
@@ -93,7 +95,7 @@ describe('over a catalog breaking each check once, with a failing test', () => {
     assert.match(result.stderr, BREACHES['catalog-index']);
     assert.match(result.stderr, /path-length: cannot run git \(ENOENT\)/);
     for (const failed of FAILED) assert.match(result.stderr, failed);
-    assert.match(result.stdout + result.stderr, FAILING_TEST);
+    assert.doesNotMatch(result.stdout + result.stderr, FAILING_TEST);
   });
 
   function withTool(file, source, act) {
@@ -132,7 +134,7 @@ describe('over a catalog breaking each check once, with a failing test', () => {
   }
 });
 
-describe('over a catalog breaking no check, with a passing test', () => {
+describe('over a catalog breaking no check', () => {
   const TOOLS = ['refinement-chain', 'file-references', 'frontmatter', 'work-products', 'placement', 'path-length', 'catalog-index'];
   const WORK_PRODUCTS = [
     '## Inputs', '', '| Work product | Outcomes it serves | Source |', '|---|---|---|', '',
@@ -153,8 +155,7 @@ describe('over a catalog breaking no check, with a passing test', () => {
         ['top', ['name: top', DESCRIPTION, 'metadata:', '  sdlc-level: life-cycle'], 'The root of the catalog.'],
         ['top/child', ['name: child', DESCRIPTION, 'metadata:', '  sdlc-refines: top', '  sdlc-level: process'], 'Refines `top`.', { 'references/work-products.md': WORK_PRODUCTS }],
       ],
-      "('a test of the catalog that passes', () => {})",
-      { [path.join('skills', 'INDEX.md')]: INDEX },
+      { files: { [path.join('skills', 'INDEX.md')]: INDEX } },
     );
   });
 
