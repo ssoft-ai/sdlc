@@ -14,7 +14,7 @@ design.
 | the selected solution class: the decision record | concerns addressed | the business or mission analysis process |
 | the stakeholder requirements | concerns addressed, traceability developed | the stakeholder needs and requirements definition process |
 | the system requirements | concerns addressed, views developed, concepts allocated, elements defined, candidates evaluated, aligned with the requirements, traceability developed | the system/software requirements definition process |
-| the software requirements | views developed, elements defined, baseline achieved, traceability developed | the system/software requirements definition process |
+| the software requirements specification | views developed, elements defined, baseline achieved, traceability developed | the system/software requirements definition process |
 | the interface requirements | context defined, elements defined, traceability developed | the system/software requirements definition process |
 | the implementation constraints | candidates evaluated | the implementation process |
 | the integration constraints | candidates evaluated | the integration process |

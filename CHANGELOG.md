@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+
+- [software-requirements-specification] Added the skill of the software requirements specification
+
 ### Changed
 
 - [software-life-cycle] Held each act committing the project for its decision, in every process

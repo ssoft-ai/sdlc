@@ -14,7 +14,7 @@ The outcomes are those `references/process.md` names.
 | the customer manual: the preliminary user documentation | artifacts developed | the architecture definition process |
 | the software integration test plan: the preliminary test requirements and the software integration schedule | artifacts developed | the architecture definition process |
 | the system requirements | requirements allocated | the system/software requirements definition process |
-| the software requirements | characteristics defined, artifacts developed, traceability established | the system/software requirements definition process |
+| the software requirements specification | characteristics defined, artifacts developed, traceability established | the system/software requirements definition process |
 | the interface requirements | interfaces defined | the system/software requirements definition process |
 | the reusable object | characteristics defined, enablers selected | the knowledge management process |
 | the implementation constraints | characteristics defined | the implementation process |

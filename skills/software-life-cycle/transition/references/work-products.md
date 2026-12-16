@@ -13,7 +13,7 @@ defines it, is a party outside the life cycle.
 | the project plan: the order and the dates of transition | installed and capable | the project planning process |
 | the stakeholder requirements | installed and capable, ready for operation | the stakeholder needs and requirements definition process |
 | the system requirements | constraints identified, installed and capable, ready for operation, traceability established | the system/software requirements definition process |
-| the software requirements | installed and capable | the system/software requirements definition process |
+| the software requirements specification | installed and capable | the system/software requirements definition process |
 | the system architectural design | installed and capable, traceability established | the architecture definition process |
 | the retirement notification | installed and capable | the disposal process |
 | the installation and servicing plan | installed and capable | this process; the maintenance process, for the installation of a modification |
