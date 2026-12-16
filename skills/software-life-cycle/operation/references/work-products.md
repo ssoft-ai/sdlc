@@ -55,7 +55,7 @@ and the supplier organization are parties outside the life cycle.
 | the monitoring metrics: the measures of an AI model in use, developed from the factors found to affect its performance in operation | performance monitored | the continuous validation process |
 | the operational data: the data the system meets in operation, and the outputs an AI model gives on them | performance monitored | the AI data engineering process, for collecting data and checking their consistency with the training and test data; the continuous validation process, for monitoring data drift and concept drift |
 | the customer support procedure | services delivered, customer supported | the supply process; the transition process |
-| the customer request: the user requests | customer supported | the maintenance process |
+| the modification request: a user request whose resolution needs a modification of the system | customer supported | the maintenance process |
 | the problem report | performance monitored, customer supported | the quality assurance process, for problem resolution; the maintenance process |
 | the problem report: the anomalies met in operation, with their source | performance monitored | the project assessment and control process, for the analysis of their root cause, corrective actions, improvements and lessons learned |
 | the customer satisfaction survey | customer supported | the quality management process |
