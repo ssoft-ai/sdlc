@@ -4,7 +4,7 @@ Status: accepted
 
 ## Context
 
-The catalog is a tree: the life cycle at its root, processes below it, practices and tools
+The catalog is a tree: the life cycle at its root, processes below it, work products and tools
 further down. A parent names none of its children, so a child is reached only where the
 agent looks for it. The root said nothing about looking, and an agent that loaded the root
 did the work from the root alone.

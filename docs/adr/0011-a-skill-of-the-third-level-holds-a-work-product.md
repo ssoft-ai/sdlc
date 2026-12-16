@@ -48,8 +48,7 @@ has chosen the method, and stands where its subject places it; the method takes 
 A skill of the level below refines a work product: it holds what a language or a tool changes in the
 work on that work product.
 
-This record supersedes ADR-0010. Where an earlier record speaks of a practice as a level of the
-catalog, it means a skill of the third level.
+This record supersedes ADR-0010.
 
 ## Alternatives
 
