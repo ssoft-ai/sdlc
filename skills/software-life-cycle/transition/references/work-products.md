@@ -18,7 +18,7 @@ defines it, is a party outside the life cycle.
 | the retirement notification | installed and capable | the disposal process |
 | the installation and servicing plan | installed and capable | this process; the maintenance process, for the installation of a modification |
 | the installation guide | installed and capable | this process |
-| the test procedure | installed and capable, ready for operation | this process |
+| the test procedure: of the installation | installed and capable, ready for operation | this process |
 | the training plan | people trained, ready for operation | the human resource management process |
 | the handling and storage guide | installed and capable | the configuration management process |
 | the software product: the product prepared after qualification | installed and capable, ready for operation | the verification process |
@@ -43,7 +43,7 @@ defines it, is a party outside the life cycle.
 | the transition strategy | installed and capable | the configuration management process, for the baseline; the project planning process, for the order and the dates it sets in the project plan |
 | the installation and servicing plan | installed and capable | the operation process; the maintenance process |
 | the installation guide | installed and capable | the acquirer; the operation process; the maintenance process |
-| the test procedure | installed and capable, ready for operation | this process, for the demonstration of the installation |
+| the test procedure: of the installation | installed and capable, ready for operation | this process, for the demonstration of the installation |
 | the system: the installed system | installed and capable, enabling systems available | the operation process; the maintenance process; the disposal process; the validation process, for the installed system in its operational environment and for an enabling system of transition to be confirmed fit for its intended use |
 | the customer manual | installed and capable, people trained | the acquirer; the operation process |
 | the product configuration | installed and capable | the acquirer; the operation process |

@@ -109,7 +109,7 @@ Check the code by the criteria below as part of the step Evaluation of `implemen
 | the software design description | holds the design of each unit, which the code reflects |
 | the database design | is realized by the database definitions of the code |
 | the coding standard | sets the conventions the code conforms to, such as its organization, its layout, its naming and its comments, by its language and its application |
-| the unit test plan; the test case specification; the test procedure; the test data | hold the unit tests and the code review that check the code |
+| the unit test plan; the test case specification; the software test procedure; the test data | hold the unit tests and the code review that check the code |
 | the test log | records the results of the unit tests that complete the transition Check |
 | the test incident report | records an incident a unit test meets in the code |
 | the review record | records the code review whose passing completes the transition Review |
