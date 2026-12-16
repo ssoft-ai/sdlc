@@ -23,9 +23,9 @@ A decision binds the work on the catalog only once it stands in the repository:
 | a rule every contribution meets | `CONTRIBUTING.md` |
 
 A record is named `NNNN-<subject>.md` and holds the sections Context, Decision, Alternatives
-and Consequences, under a status: proposed, accepted, or superseded by a later record. A
-proposed record binds nothing. An accepted record changes in substance only through a later
-record superseding it.
+and Consequences, under a status: proposed, accepted, or superseded by a later record that takes
+over its subject. A proposed record binds nothing. An accepted record is changed in place when its
+decision changes.
 
 Working material, such as source lists, case tables, translations and run results, stays
 outside the repository as evidence and states no rule. An agent's notes keep how that agent
@@ -46,11 +46,13 @@ it contradicts an accepted record.
   requirements beside their sources, but leaves them out of sight of anyone
   outside the workspace and lets them drift from the records again.
 - **The wiki.** The project keeps its wiki for knowledge, outside its tasks and its review.
+- **A later record superseding the old one for each change.** Leaves a reader to follow a chain
+  of records to the decision in force.
 
 ## Consequences
 
 - A reviewer and an agent read the same rules, and a check can cite the requirements.
-- A decision is disputed by a new record citing the old one, not by a remark in a review.
+- A decision is disputed by a change to its record, not by a remark in a review.
 - A decision costs a written record and a review before it binds, and stays proposed while
   it is under discussion.
 - The decisions applied before this record are recorded or dropped before the work on the

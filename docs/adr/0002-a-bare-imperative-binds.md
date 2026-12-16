@@ -52,4 +52,4 @@ The choice falls to size and to how the force travels with the rule.
   pressure from the user, and which rule yielded depended on the scenario, not the form. The
   wording of the force does not cure that weakness.
 - A run on other vendors' models that shows a form followed more correctly reopens the
-  decision through a superseding record.
+  decision.

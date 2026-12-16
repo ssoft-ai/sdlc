@@ -30,9 +30,9 @@ A skill of the level refines the process whose purpose its work product serves: 
 serves configuration management, though implementation produces the change and verification reviews
 it.
 
-A work product is named as ISO/IEC/IEEE 15289 names it, or where it has none, as the process
-assessment model names it, or where that has none, as ISO/IEC 5338 names it, alike in every skill; a
-skill of the level carries the name of its work product.
+A work product takes the name that suits its work, chosen with ISO/IEC/IEEE 15289, the process
+assessment model and ISO/IEC 5338 as references, and carries it alike in every skill; a skill of the
+level carries the name of its work product.
 
 A skill of the level is complete as ADR-0004 has every skill: it holds every element
 ISO/IEC/IEEE 15289, the life cycle standards and the standards refining its process give its work
@@ -48,8 +48,7 @@ has chosen the method, and stands where its subject places it; the method takes 
 A skill of the level below refines a work product: it holds what a language or a tool changes in the
 work on that work product.
 
-This record supersedes ADR-0010. Where an earlier record speaks of a practice as a level of the
-catalog, it means a skill of the third level.
+This record supersedes ADR-0010.
 
 ## Alternatives
 
@@ -68,9 +67,8 @@ catalog, it means a skill of the third level.
   applies.
 - **The level named "artifact".** "Work product" is the term ISO/IEC/IEEE 24765 gives what a
   process produces, and the term the requirements already use.
-- **Names from the process assessment model first.** ISO/IEC/IEEE 15289 describes the work product
-  a skill of the level holds; a name from another source would part the name from that
-  description.
+- **Names as a standard gives them.** Binds a skill to wording made for another reader, and leaves
+  a work product no standard names without a rule.
 - **Names of the level apart from the names in the process skills.** A work product would carry
   different names in a skill and in the skill it refines, and a rule would be needed for each
   place a name stands.
@@ -81,8 +79,7 @@ catalog, it means a skill of the third level.
   products it shapes.
 - Each skill of the level is filed against `docs/requirements/skill.md` under its work product, and
   built once the process skill it refines is reworked under ADR-0009.
-- A process skill, reworked under ADR-0009, takes the names of its work products from
-  ISO/IEC/IEEE 15289 and gives up to the skill of another process a statement that serves the
-  purpose of that process.
+- A process skill, reworked under ADR-0009, gives up to the skill of another process a statement
+  that serves the purpose of that process.
 - The value of `sdlc-level` for the level changes from `practice` to `work-product`; no skill of the
   catalog carries the old value.

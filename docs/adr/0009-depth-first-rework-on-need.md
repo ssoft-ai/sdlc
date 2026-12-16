@@ -5,7 +5,7 @@ Status: accepted
 ## Context
 
 Every process skill has a draft, and the checked ones waited in a chain of pull requests for
-a review that grew with each skill. Checking the rest of the level before any practice kept
+a review that grew with each skill. Checking the rest of the level before any narrower skill kept
 the catalog from reaching the work agents do every day, and the rules for writing a skill
 changed while the chain waited.
 
@@ -20,8 +20,8 @@ sending the agent to a narrower skill under ADR-0005. The level of processes is 
 released.
 
 The work then goes down the tree, a branch at a time: it starts by reworking the process
-skill of that branch under the accepted records, then builds the practices and tools beneath
-it. Any other rework of a process skill, generalizing its lists of situations under ADR-0008
+skill of that branch under the accepted records, then builds the skills of work products and tools
+beneath it. Any other rework of a process skill, generalizing its lists of situations under ADR-0008
 included, is done when the work beneath it needs it. A register of the skills, kept beside
 the repository as working material, marks each skill reworked under the accepted records.
 
@@ -29,7 +29,7 @@ the repository as working material, marks each skill reworked under the accepted
 
 - **Rework every waiting skill before it enters.** Delays the whole catalog for changes most
   of it may never need, and rebases the whole chain for each.
-- **Check every process skill before the first practice.** Keeps the catalog away from the
+- **Check every process skill before the first narrower skill.** Keeps the catalog away from the
   daily work of agents, where its value shows.
 - **Merge and build in depth with no change across the catalog.** Leaves the main line and
   the release with mixed force forms and with items the accepted records exclude, though
@@ -41,4 +41,4 @@ the repository as working material, marks each skill reworked under the accepted
   which follow the accepted records.
 - A pull request goes from the main line of development on its own, with no chain beneath
   it.
-- A practice always refines a process skill already reworked.
+- A skill of a work product always refines a process skill already reworked.

@@ -24,8 +24,8 @@ where it decides a concrete result and a run can show whether it does.
 - **A pass threshold per skill as a release condition.** The share of runs a case and a
   skill must pass held a release until every skill was measured, while a process skill
   rarely decides an answer a case can check.
-- **No check before practices.** Leaves the skeleton's defects to surface inside the
-  practices built on it.
+- **No check before the skills of work products.** Leaves the skeleton's defects to surface
+  inside the skills built on it.
 
 ## Consequences
 
