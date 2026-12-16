@@ -19,7 +19,8 @@ The acquirer, the other stakeholders and the participating parties of a technica
 | the test case specification | element verified, evidence provided | the implementation process; the integration process |
 | the test data | element verified, evidence provided | the implementation process; the integration process; the AI data engineering process, for establishing that the chosen model works and generalises |
 | the validation data | element verified | the AI data engineering process, for choosing among the candidate models |
-| the test procedure | element verified, evidence provided | the implementation process; the integration process |
+| the software test procedure | element verified, evidence provided | the implementation process; the integration process |
+| the test procedure: of the system | element verified, evidence provided | the integration process |
 | the unit test plan | element verified | the implementation process |
 | the software test plan | element verified, evidence provided | the implementation process |
 | the system integration test plan | element verified | the integration process |
@@ -68,7 +69,7 @@ The acquirer, the other stakeholders and the participating parties of a technica
 | the regression test plan | approach defined, element verified | this process |
 | the test case specification | approach defined | this process, for regression |
 | the test data | approach defined | this process, for regression |
-| the test procedure | approach defined | this process, for regression |
+| the software test procedure; the test procedure: of the system | approach defined | this process, for regression |
 | the software product | element verified | the transition process, for installation and acceptance support of the product prepared after qualification; the integration process, for system integration |
 | the system | element verified, readiness confirmed, enabling systems available | the transition process; the validation process, for the verified system and for an enabling system of verification to be confirmed fit for its intended use |
 | the customer manual | element verified | the transition process, as part of the deliverable product; the maintenance process; the disposal process |

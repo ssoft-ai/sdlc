@@ -65,7 +65,7 @@ Where this process is the source, the work product is the previous version the p
 | the software integration test plan: the revised test requirements and software integration schedule | element implemented | the integration process; the verification process |
 | the test data | element implemented | the integration process; the verification process |
 | the test case specification | element implemented | the integration process; the verification process |
-| the test procedure | element implemented | the integration process; the verification process |
+| the software test procedure | element implemented | the integration process; the verification process |
 | the unit test plan | element implemented | the verification process |
 | the software test plan | element implemented | the verification process |
 | the test log | element implemented | the verification process |
