@@ -17,7 +17,7 @@ The acquirer, the users, the personnel of operation and maintenance, and the oth
 | the product operation guide | elements available | the operation process, for the instructions for operating the system |
 | the recovery plan | elements available | the risk management process |
 | the problem report | needs reported, data recorded | the operation process; the acquirer and the users; the continuous validation process, for a problem a deviation of an AI model points to |
-| the customer request: the user requests | needs reported | the acquirer and the users; the operation process |
+| the modification request | needs reported | the acquirer and the users; the operation process |
 | the change request | elements available, needs reported | the acquirer and the users; the continuous validation process, for an update of an AI model that a significant deviation calls for |
 | the validation log | needs reported | the continuous validation process, for the deviations of an AI model in use |
 | the stakeholder requirements | needs reported | the stakeholder needs and requirements definition process |
