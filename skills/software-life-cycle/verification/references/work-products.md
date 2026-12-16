@@ -1,10 +1,8 @@
 # Work products of verification
 
-The outcomes are those `references/process.md` names. Where this process is the source or the
-receiver, the work product is one an earlier verification produced, such as the record of a
-previous technical review, or one kept for repeating the checks under the regression strategy. The
-acquirer, the other stakeholders and the participating parties of a technical review are parties
-outside the life cycle.
+The outcomes are those `references/process.md` names.
+Where this process is the source or the receiver, the work product is one an earlier verification produced, such as the record of a previous technical review, or one kept for repeating the checks under the regression strategy.
+The acquirer, the other stakeholders and the participating parties of a technical review are parties outside the life cycle.
 
 ## Inputs
 
@@ -81,7 +79,7 @@ outside the life cycle.
 | the defect report | report made | the quality assurance process, for problem resolution; the implementation process |
 | the problem report | report made, technical reviews held | the quality assurance process, for problem resolution |
 | the problem report: the anomalies met in verification, with their source | report made | the project assessment and control process, for the analysis of their root cause, corrective actions, improvements and lessons learned |
-| the change request | report made | the configuration management process; the system/software requirements definition process; the architecture definition process; the design definition process |
+| the change request: a change the work needs in an accepted output of another process, a defect found in it included | report made | the configuration management process; the system/software requirements definition process; the architecture definition process; the design definition process; the process whose accepted output the work changes |
 | the corrective action register | report made, technical reviews held | the quality assurance process; the project assessment and control process |
 | the communication record | report made, readiness confirmed, technical reviews held | the acquirer and the other stakeholders; the participating parties of the review |
 | the review record | technical reviews held | the project assessment and control process, for the results of the technical reviews; the participating parties of the review |
