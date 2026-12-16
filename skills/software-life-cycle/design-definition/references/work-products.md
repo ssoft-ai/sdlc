@@ -29,6 +29,7 @@ The outcomes are those `references/process.md` names.
 | the change request: a defect of an accepted output | characteristics defined, artifacts developed | the implementation process; the integration process; the transition process |
 | the change request | characteristics defined, artifacts developed | the verification process; the validation process |
 | the traceability record | traceability established | the architecture definition process; the system/software requirements definition process |
+| the decision: the decision record | characteristics defined | the decision management process, for a selection among design alternatives |
 
 ## Outputs
 
@@ -38,7 +39,7 @@ The outcomes are those `references/process.md` names.
 | the analysis question | characteristics defined | the system analysis process |
 | the alternative solution: the design alternatives and the non-developmental items | characteristics defined | the system analysis process; the decision management process |
 | the infrastructure requirements, for the enabling systems of the process | enabling systems available | the infrastructure management process |
-| the change request | characteristics defined, artifacts developed | the architecture definition process; the system/software requirements definition process |
+| the change request: a change of an accepted output the design needs | characteristics defined, artifacts developed | the architecture definition process; the system/software requirements definition process |
 | the low level software design | characteristics defined, interfaces defined, artifacts developed | the implementation process; the verification process |
 | the database design | characteristics defined, artifacts developed | the implementation process |
 | the customer manual: the user documentation | artifacts developed | the implementation process |
