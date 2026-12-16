@@ -31,7 +31,7 @@ under the organization's policy and procedures, where set.
 | performance parameter | a measure of the system or of its services with the permissible limits the operation strategy sets, such as an error rate, a response time or an availability |
 | criteria for operational use | the criteria by which the conformance of the system to the agreed requirements is shown and each release is evaluated in its operational testing |
 | contingency operation | an operation for special conditions, such as a backup mode while the normal mode is restored, a shutdown of the system or of its elements, or a recovery procedure |
-| enabling system | a system or a service that supports operation without becoming part of the system, such as the hosting, the monitoring service or the place the project keeps its problem records |
+| enabling system | a system or a service that supports operation without becoming part of the system, such as the hosting, the monitoring service or the place the project keeps its problem reports |
 | operated element | a system element in operation, with its version and its configuration |
 | anomaly | a condition the work meets that departs from what was expected |
 | operational incident | an event in operation that disrupts or can disrupt the services, such as a failure of the system or an error in its data |
@@ -153,7 +153,7 @@ Outcomes served: services delivered, performance monitored, customer supported.
 | Anomaly analysis | You should have the project assessment and control process analyse the data of the anomalies for their root cause, corrective actions, improvements and lessons learned |
 | Problems | Record each operational incident and problem, pass it to the problem resolution of the quality assurance process, and ensure that it is resolved |
 | Resolution | You should leave the resolution of the problems to the quality assurance and project assessment and control processes, and the changes of the requirements, the architecture, the design or the system elements to the other technical processes |
-| Changes | Pass to the maintenance process each problem record that calls for a correction, a function or a feature omitted before, or an improvement of the system |
+| Changes | Pass to the maintenance process each problem report that calls for a correction, a function or a feature omitted before, or an improvement of the system |
 | Temporary solution | Where a reported problem has a temporary solution until its permanent correction is released, make that solution available to whoever reported the problem, with the conditions of its use |
 | Traceability | Maintain and record the traceability of the operated elements |
 | Traceability extent | You should keep it bidirectional throughout the life cycle, between the operated elements and the business or mission needs, the operational concept, the concept of operations of the system and the stakeholder requirements |

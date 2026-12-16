@@ -17,12 +17,12 @@ Carry out its tasks under the organization's policy and procedures for quality a
 |---|---|
 | quality assurance evaluation | a check of a product, a service or a process of the project against criteria that leaves evidence |
 | criteria | the requirements, the agreement, the standards, the project's rules and plans, such as tests, readiness criteria, review requirements and automated checks |
-| quality record | the evidence an evaluation leaves, in the form the project defines, such as the results of the checks run, a review record or an entry in a problem record |
+| quality record | the evidence an evaluation leaves, in the form the project defines, such as the results of the checks run, a review record or a problem report |
 | quality assurance strategy | what the project has recorded on how its evaluations run, such as which checks run on which product, by whom and the record they leave |
 | nonconformity | a criterion not met, such as a failing check or an unmet review requirement |
 | incident | a deviation or an unexpected event, condition or situation in the life cycle, such as a failed run of the automated checks, a user's report or an error in operation |
 | problem | a difficulty, an uncertainty, or an undesired event or condition requiring investigation and corrective action, such as a defect, a recurring failure or a nonconformity |
-| problem resolution process | the means the project handles problems with, such as the place it keeps its problem records |
+| problem resolution process | the means the project handles problems with, such as the place it keeps its problem reports |
 | quality management, as a receiver | whoever sets the project's rules on quality, such as the owner or the maintainers |
 
 ## Where the other situations stand

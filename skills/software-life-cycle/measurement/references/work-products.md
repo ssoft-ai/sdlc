@@ -45,5 +45,5 @@ benchmarking data come from.
 | the analysis report | data collected, data analysed, information provided | every process that decides on the results |
 | the evaluation report | data collected, data analysed, information provided | every process that decides on the results |
 | the process performance report | data collected, data analysed | every process that decides on the results |
-| the problem record | information provided | the quality assurance process |
+| the problem report | information provided | the quality assurance process |
 | the infrastructure requirements: for the enabling systems of the process | data collected | the infrastructure management process |

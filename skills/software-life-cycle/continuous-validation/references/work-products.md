@@ -19,4 +19,4 @@ The outcomes are those `references/process.md` names.
 |---|---|---|
 | the validation log | results logged, maintenance decision enabled | the maintenance process, for updating the model; the quality assurance process, for evaluating the quality of a model in use; the AI data engineering process, for refreshing the data where drift is found |
 | the change request: an update of the model that a significant deviation calls for | maintenance decision enabled | the maintenance process |
-| the problem record: a problem other than drift that a deviation points to, such as of the data quality or a failure of the system | maintenance decision enabled | the quality assurance process, for problem resolution; the maintenance process |
+| the problem report: a problem other than drift that a deviation points to, such as of the data quality or a failure of the system | maintenance decision enabled | the quality assurance process, for problem resolution; the maintenance process |
