@@ -1,4 +1,4 @@
-# Feasibility and alternative solutions
+# Alternative solutions and their feasibility
 
 ## Analysing system requirements
 
@@ -6,9 +6,7 @@ Outcomes served: requirements analysed.
 
 | Subject | What the agent does |
 |---|---|
-| Feasibility | Consider the feasibility of the solution by suitable techniques |
 | Alternatives | Consider and analyse alternative solutions and optimize the preferred one |
-| Techniques | You may use feasibility analysis, case studies, prototyping, formal languages and workshops among the techniques of solution analysis |
 | Question | You should state to the system analysis process the analysis question: the problem, the goals, the fidelity required |
 | Support of the analysis | You should have the system analysis process evaluate feasibility, affordability and balance |
 

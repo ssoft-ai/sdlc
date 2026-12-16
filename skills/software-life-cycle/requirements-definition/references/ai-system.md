@@ -1,7 +1,6 @@
 # An AI system
 
-These rules add to `SKILL.md` where the system is an AI system or includes one, as
-`software-life-cycle` defines one.
+These rules add to `SKILL.md` where the system is an AI system or includes one, as `software-life-cycle` defines one.
 
 ## Defining system requirements
 
@@ -19,5 +18,5 @@ Outcomes served: requirements defined.
 | Continuous validation | You should define the requirements for continuous validation |
 | Fairness | You should define the requirements for the fairness and the inclusiveness of the algorithm and the data towards the groups of society, with fairness measures |
 | Clear features | Have the decisions of the AI system rest on clear and understandable features, so that their fairness can be checked |
-| Privacy | You should define, where personal data are processed, the protection of privacy - informing the persons, their control, the protection of the data -, which can bear on the choice of the algorithm |
-| Security | You should define, where AI adds attack surface, the protection of the training and test data, against data poisoning included, against the manipulation of input data, against model inversion that extracts sensitive training data, and against model theft that copies the behaviour of the model |
+| Privacy | Where personal data are processed, you should define the protection of privacy - informing the persons, their control, the protection of the data -, which can bear on the choice of the algorithm |
+| Security | Where AI adds attack surface, you should define the protection of the training and test data, against data poisoning included, against the manipulation of input data, against model inversion that extracts sensitive training data, and against model theft that copies the behaviour of the model |
