@@ -1,7 +1,6 @@
 # Failures and preventive servicing
 
-These rules add to `SKILL.md` where an element of the system in operation fails or a nonconformity
-is found in it, or where an element is to be serviced or replaced before it fails.
+These rules add to `SKILL.md` where an element of the system in operation fails or a nonconformity is found in it, or where an element is to be serviced or replaced before it fails.
 
 ## Performing maintenance
 

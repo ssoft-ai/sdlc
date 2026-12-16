@@ -1,10 +1,8 @@
 # Work products of maintenance
 
-The outcomes are those `references/process.md` names. Where this process is the source, the work
-product is one maintenance produced at an earlier step, such as the maintenance strategy the
-modification options are developed within. The acquirer, the users, the personnel of operation and
-maintenance, and the other projects that create or use similar systems are parties outside the
-life cycle.
+The outcomes are those `references/process.md` names.
+Where this process is the source, the work product is one maintenance produced at an earlier step, such as the maintenance strategy the modification options are developed within.
+The acquirer, the users, the personnel of operation and maintenance, and the other projects that create or use similar systems are parties outside the life cycle.
 
 ## Inputs
 
@@ -47,7 +45,7 @@ life cycle.
 | the infrastructure requirements: for the enabling systems of the process | enabling systems available | the infrastructure management process |
 | the number and proficiency of the operators | enabling systems available, elements available | the human resource management process |
 | the problem report | needs reported, data recorded | the quality assurance process, for problem resolution; the project assessment and control process, for the problems and for the analysis of the anomalies; the decision management process, for the decision on a modification option |
-| the change request | elements available, needs reported | the configuration management process; the knowledge management process, for a change to a reusable asset; the AI data engineering process, for new training data or a changed data preparation |
+| the change request | elements available, needs reported | the configuration management process; the knowledge management process, for a change to a reusable asset; the AI data engineering process, for new training data or a changed data preparation; the process whose accepted output the work changes |
 | the change control record | needs reported | the configuration management process |
 | the system: modified, or repaired after a failure | elements available | the transition process, for the modified system; the verification process |
 | the system test plan | elements available | the verification process |
