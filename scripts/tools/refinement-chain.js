@@ -2,7 +2,7 @@
 const path = require('node:path');
 const { readSkills } = require('../lib/skills');
 
-const LEVELS = ['life-cycle', 'process', 'practice', 'language-or-tool'];
+const LEVELS = ['life-cycle', 'process', 'work-product', 'language-or-tool'];
 
 function readCatalog(skillsDir) {
   return readSkills(skillsDir).map((skill) => ({ name: skill.name, refines: skill.frontmatter.refines, level: skill.frontmatter.level, text: skill.text }));

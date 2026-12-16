@@ -157,7 +157,7 @@ rules below bind every entry a change adds or corrects.
 
 ```
 - [verification] Added `verification`, the skill of the verification process
-- [testing] Added `testing`, the practice refining `verification`
+- [test-report] Added `test-report`, the skill of the test report refining `verification`
 ```
 
 ## Release

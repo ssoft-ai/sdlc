@@ -5,8 +5,8 @@ Software development life cycle skills for AI agents.
 SDLC is a catalog of skills that carries an AI agent - Claude Code, Codex, Cursor and
 others - through software development the way the industry standards describe it. The
 catalog is ordered from the general to the specific: the software life cycle, its processes
-after ISO/IEC/IEEE 12207, the practices that carry out a process, and what a language or a
-tool adds to a practice.
+after ISO/IEC/IEEE 12207, the work products of each process, and what a language or a tool
+adds to a work product.
 Every skill follows the open [Agent Skills](https://agentskills.io) format; for Claude Code
 the catalog ships as a plugin. Licensed under the [MIT licence](LICENSE.md).
 

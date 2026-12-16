@@ -32,7 +32,7 @@ test('reports nothing where every chain reaches the root at the levels it places
     checkCatalog({
       ...root,
       ...skill('vega', { refines: 'stem', level: 'process', body: 'Refines `stem`.' }),
-      ...skill('tau', { refines: 'vega', level: 'practice', body: 'Refines `vega` of `stem`.' }),
+      ...skill('tau', { refines: 'vega', level: 'work-product', body: 'Refines `vega` of `stem`.' }),
     }),
     [],
   );
@@ -62,7 +62,7 @@ test('reports a reference in backticks to a skill outside the chain of refinemen
       ...skill('delta', { refines: 'stem', level: 'process', body: 'Refines `stem`.' }),
       ...skill('tau', {
         refines: 'vega',
-        level: 'practice',
+        level: 'work-product',
         body: '`tau` refines `vega` of `stem`; units come from `delta`.',
       }),
     }),
@@ -89,7 +89,7 @@ test('reports an sdlc-level its chain of refinement contradicts', () => {
       ...skill('vega', { refines: 'stem', level: 'process', body: 'Refines `stem`.' }),
       ...skill('tau', { refines: 'vega', level: 'process', body: 'Refines `vega`.' }),
     }),
-    ['tau: sdlc-level is "process", but its chain of sdlc-refines places it at "practice"'],
+    ['tau: sdlc-level is "process", but its chain of sdlc-refines places it at "work-product"'],
   );
 });
 
@@ -111,8 +111,8 @@ test('reads the skills stored inside the folder of the skill they refine', () =>
     checkCatalog({
       ...root,
       'stem/vega/SKILL.md':
-        '---\nname: vega\ndescription: A skill.\nmetadata:\n  sdlc-refines: stem\n  sdlc-level: practice\n---\n\nRefines `stem`.\n',
+        '---\nname: vega\ndescription: A skill.\nmetadata:\n  sdlc-refines: stem\n  sdlc-level: work-product\n---\n\nRefines `stem`.\n',
     }),
-    ['vega: sdlc-level is "practice", but its chain of sdlc-refines places it at "process"'],
+    ['vega: sdlc-level is "work-product", but its chain of sdlc-refines places it at "process"'],
   );
 });
