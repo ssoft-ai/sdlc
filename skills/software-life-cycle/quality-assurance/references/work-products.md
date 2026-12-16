@@ -1,11 +1,8 @@
 # Work products of quality assurance
 
-"This process" as a source or a receiver is a task of quality assurance passing the work product to
-a later one. The stakeholders are those informed of the results of the evaluations and of the status
-of incidents and problems, within the project and outside it; the audited party is whoever owns the
-products or the processes an audit checks, a project process or a supplier; those responsible for
-resolving a problem are those a corrective action is assigned to, in any technical process; the
-external sources are the bodies that publish standards.
+The outcomes are those `references/process.md` names.
+"This process" as a source or a receiver is a task of quality assurance passing the work product to a later one.
+The stakeholders are those informed of the results of the evaluations and of the status of incidents and problems, within the project and outside it; the audited party is whoever owns the products or the processes an audit checks, a project process or a supplier; those responsible for resolving a problem are those a corrective action is assigned to, in any technical process; the external sources are the bodies that publish standards.
 
 ## Inputs
 
@@ -57,7 +54,7 @@ external sources are the bodies that publish standards.
 | the assessment data | evaluations performed | the quality management process; the measurement process |
 | the review record | evaluations performed | every process whose products and processes were evaluated |
 | the problem record | evaluations performed, results provided | the quality management process; the project assessment and control process; the decision management process; the knowledge management process; the verification process, for the technical reviews |
-| the change request | evaluations performed | the configuration management process |
+| the change request: a change the response to a problem needs | evaluations performed | the configuration management process, for the record and control of the fix of a diagnosed error; the project planning process, for a change of the project plan; the process whose accepted output the response changes |
 | the corrective action register | evaluations performed, results provided | the project assessment and control process; the quality management process; the verification process; the validation process |
 | the analysis report | evaluations performed, results provided | the audited party; those responsible for resolving the problem |
 | the evaluation report | evaluations performed | the quality management process; the life cycle model management process |
