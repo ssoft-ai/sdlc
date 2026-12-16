@@ -22,9 +22,7 @@ source code among its examples.
 ## Decision
 
 The third level is the level of work products. A skill of the level holds a work product of a
-process, in the parts `docs/requirements/skill.md` states: what it is for, what it holds, its states
-and transitions, how the work on it is done, the criteria of its check and the work products it
-relates to.
+process, in the parts `docs/requirements/skill.md` states.
 
 A skill of the level refines the process whose purpose its work product serves: the change request
 serves configuration management, though implementation produces the change and verification reviews
