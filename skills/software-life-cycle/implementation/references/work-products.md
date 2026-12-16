@@ -36,7 +36,7 @@ Where this process is the source, the work product is the previous version the p
 | the change request: an agreed change | constraints identified, element implemented | the configuration management process |
 | the defect report | element implemented | the integration process; the verification process |
 | the disposal constraints: on the implementation methods | element implemented | the disposal process |
-| the software unit | constraints identified, element implemented, element packaged or stored, traceability established | this process |
+| the source code: the software units and databases | constraints identified, element implemented, element packaged or stored, traceability established | this process |
 | the test data | element implemented, model working | this process; the AI data engineering process, for testing a model |
 | the test case specification | element implemented | this process |
 | the build list | element implemented, element packaged or stored | this process; the integration process |
@@ -57,7 +57,7 @@ Where this process is the source, the work product is the previous version the p
 | the reuse proposal | element implemented | the knowledge management process |
 | the system element: the implemented element | element implemented | the integration process |
 | the software element: an implemented element, a working model of an AI system included | element implemented, model working | the integration process; the verification process |
-| the software unit | constraints identified, element implemented, element packaged or stored, traceability established | the integration process; the verification process |
+| the source code: the software units and databases | constraints identified, element implemented, element packaged or stored, traceability established | the integration process; the verification process |
 | the software item | element implemented, element packaged or stored | the integration process; the verification process |
 | the product | element implemented, element packaged or stored | the supply process; the integration process, for the implemented elements |
 | the build list | element implemented, element packaged or stored | the integration process; the verification process |

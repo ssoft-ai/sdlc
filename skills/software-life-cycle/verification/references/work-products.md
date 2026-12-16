@@ -33,7 +33,7 @@ outside the life cycle.
 | the quality criteria | approach defined | the quality management process; the quality assurance process |
 | the quality measure | approach defined, technical reviews held | the quality management process; the measurement process |
 | the software element | element verified | the implementation process; the integration process, for an element received without a check |
-| the software unit | element verified | the implementation process |
+| the source code: the software units | element verified | the implementation process |
 | the software item | element verified | the implementation process; the integration process, for the integrated software item, with its test item transmittal report |
 | the software product | element verified, readiness confirmed | the integration process |
 | the system | element verified, readiness confirmed, evidence provided | the integration process, for the integrated system, with its test item transmittal report; the maintenance process, for the modified system and the system repaired after a failure |
