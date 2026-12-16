@@ -14,7 +14,7 @@ changed while the chain waited.
 The checked process skills enter the main line as they stand. A change across the whole
 catalog then brings every skill in line with the accepted records wherever that needs no
 rework of its substance, such as the force form of ADR-0002, the items of a particular
-jurisdiction removed under ADR-0004, no source named under ADR-0003, the test of work
+jurisdiction removed under ADR-0004, no source named under ADR-0003, the check of work
 products passed between processes under ADR-0006 with the fixes it requires, and the root
 sending the agent to a narrower skill under ADR-0005. The level of processes is then
 released.

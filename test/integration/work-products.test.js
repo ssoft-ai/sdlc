@@ -33,8 +33,8 @@ function skill(name, { inputs = [], outputs = [], dir = name, level = 'process',
 test('reports nothing where each work product passed between processes stands on both sides', () => {
   assert.deepStrictEqual(
     checkCatalog({
-      ...skill('supply', { outputs: [['the proposal: as submitted', 'the acquirer; the acquisition process']] }),
-      ...skill('acquisition', { inputs: [['the proposal, with its annexes', 'the supply process']] }),
+      ...skill('sun', { outputs: [['the proposal: as submitted', 'the acquirer; the beta process']] }),
+      ...skill('beta', { inputs: [['the proposal, with its annexes', 'the sun process']] }),
     }),
     [],
   );
@@ -42,27 +42,27 @@ test('reports nothing where each work product passed between processes stands on
 
 test('reports a work product received from a process whose skill does not pass it', () => {
   assert.deepStrictEqual(
-    checkCatalog({ ...skill('supply'), ...skill('acquisition', { inputs: [['the proposal', 'the supply process']] }) }),
-    ['acquisition: receives "the proposal" from supply, whose outputs do not pass it to acquisition'],
+    checkCatalog({ ...skill('sun'), ...skill('beta', { inputs: [['the proposal', 'the sun process']] }) }),
+    ['beta: receives "the proposal" from sun, whose outputs do not pass it to beta'],
   );
 });
 
 test('reports a work product passed to a process whose skill does not receive it', () => {
   assert.deepStrictEqual(
-    checkCatalog({ ...skill('supply', { outputs: [['the proposal', 'the acquisition process']] }), ...skill('acquisition') }),
-    ['supply: passes "the proposal" to acquisition, whose inputs do not receive it from supply'],
+    checkCatalog({ ...skill('sun', { outputs: [['the proposal', 'the beta process']] }), ...skill('beta') }),
+    ['sun: passes "the proposal" to beta, whose inputs do not receive it from sun'],
   );
 });
 
 test('reports a work product the other side names differently', () => {
   assert.deepStrictEqual(
     checkCatalog({
-      ...skill('supply', { outputs: [['the proposal', 'the acquisition process']] }),
-      ...skill('acquisition', { inputs: [['the supplier proposal', 'the supply process']] }),
+      ...skill('sun', { outputs: [['the proposal', 'the beta process']] }),
+      ...skill('beta', { inputs: [['the supplier proposal', 'the sun process']] }),
     }),
     [
-      'acquisition: receives "the supplier proposal" from supply, whose outputs do not pass it to acquisition',
-      'supply: passes "the proposal" to acquisition, whose inputs do not receive it from supply',
+      'beta: receives "the supplier proposal" from sun, whose outputs do not pass it to beta',
+      'sun: passes "the proposal" to beta, whose inputs do not receive it from sun',
     ],
   );
 });
@@ -70,8 +70,8 @@ test('reports a work product the other side names differently', () => {
 test('reads a process named by a longer title ending in the name of its skill', () => {
   assert.deepStrictEqual(
     checkCatalog({
-      ...skill('requirements-definition', { outputs: [['the system requirements', 'the architecture definition process']] }),
-      ...skill('architecture-definition', { inputs: [['the system requirements', 'the system/software requirements definition process']] }),
+      ...skill('needs-shaping', { outputs: [['the system requirements', 'the carbon shaping process']] }),
+      ...skill('carbon-shaping', { inputs: [['the system requirements', 'the system/software needs shaping process']] }),
     }),
     [],
   );
@@ -80,24 +80,24 @@ test('reads a process named by a longer title ending in the name of its skill', 
 test('reads a process whose title carries capital letters', () => {
   assert.deepStrictEqual(
     checkCatalog({
-      ...skill('ai-data-engineering', { outputs: [['the test data', 'the verification process']] }),
-      ...skill('verification', { inputs: [['the test data', 'the AI data engineering process']] }),
-      ...skill('knowledge-acquisition', { inputs: [['the data set', 'the AI data engineering process']] }),
+      ...skill('bx-data-shaping', { outputs: [['the test data', 'the vega process']] }),
+      ...skill('vega', { inputs: [['the test data', 'the BX data shaping process']] }),
+      ...skill('knowledge-beta', { inputs: [['the data set', 'the BX data shaping process']] }),
     }),
-    ['knowledge-acquisition: receives "the data set" from ai-data-engineering, whose outputs do not pass it to knowledge-acquisition'],
+    ['knowledge-beta: receives "the data set" from bx-data-shaping, whose outputs do not pass it to knowledge-beta'],
   );
 });
 
 test('reads the skills stored inside the folder of the skill they refine', () => {
   assert.deepStrictEqual(
-    checkCatalog({ ...skill('supply', { dir: 'software-life-cycle/supply', outputs: [['the proposal', 'the acquisition process']] }), ...skill('acquisition') }),
-    ['supply: passes "the proposal" to acquisition, whose inputs do not receive it from supply'],
+    checkCatalog({ ...skill('sun', { dir: 'stem/sun', outputs: [['the proposal', 'the beta process']] }), ...skill('beta') }),
+    ['sun: passes "the proposal" to beta, whose inputs do not receive it from sun'],
   );
 });
 
 test('ignores a party that is no process of the catalog, though its title ends in the name of a skill', () => {
   assert.deepStrictEqual(
-    checkCatalog({ ...skill('supply', { inputs: [['the request for proposal', 'the acquirer; the knowledge acquisition process']] }), ...skill('acquisition') }),
+    checkCatalog({ ...skill('sun', { inputs: [['the request for proposal', 'the acquirer; the knowledge beta process']] }), ...skill('beta') }),
     [],
   );
 });
@@ -105,13 +105,13 @@ test('ignores a party that is no process of the catalog, though its title ends i
 test('reads each work product a cell lists, apart from what a colon qualifies', () => {
   assert.deepStrictEqual(
     checkCatalog({
-      ...skill('supply', { outputs: [['the proposal; the price, the payment terms', 'the acquisition process'], ['the configuration item: the baseline, the integration strategy', 'the acquisition process']] }),
-      ...skill('acquisition', { inputs: [['the proposal', 'the supply process'], ['the price', 'the supply process'], ['the integration strategy', 'the supply process']] }),
+      ...skill('sun', { outputs: [['the proposal; the price, the payment terms', 'the beta process'], ['the configuration item: the baseline, the merge strategy', 'the beta process']] }),
+      ...skill('beta', { inputs: [['the proposal', 'the sun process'], ['the price', 'the sun process'], ['the merge strategy', 'the sun process']] }),
     }),
     [
-      'acquisition: receives "the integration strategy" from supply, whose outputs do not pass it to acquisition',
-      'supply: passes "the payment terms" to acquisition, whose inputs do not receive it from supply',
-      'supply: passes "the configuration item" to acquisition, whose inputs do not receive it from supply',
+      'beta: receives "the merge strategy" from sun, whose outputs do not pass it to beta',
+      'sun: passes "the payment terms" to beta, whose inputs do not receive it from sun',
+      'sun: passes "the configuration item" to beta, whose inputs do not receive it from sun',
     ],
   );
 });
@@ -119,33 +119,33 @@ test('reads each work product a cell lists, apart from what a colon qualifies', 
 test('reads a comma before a word beginning with "the" as part of the name', () => {
   assert.deepStrictEqual(
     checkCatalog({
-      ...skill('supply', { outputs: [['the plan, their approval', 'the acquisition process']] }),
-      ...skill('acquisition', { inputs: [['the plan', 'the supply process']] }),
+      ...skill('sun', { outputs: [['the plan, their approval', 'the beta process']] }),
+      ...skill('beta', { inputs: [['the plan', 'the sun process']] }),
     }),
     [],
   );
 });
 
 test('reports nothing where a table names its own process', () => {
-  assert.deepStrictEqual(checkCatalog(skill('supply', { outputs: [['the plan', 'the supply process']] })), []);
+  assert.deepStrictEqual(checkCatalog(skill('sun', { outputs: [['the plan', 'the sun process']] })), []);
 });
 
 test('reports a work product missing on the other side once, however many rows name it', () => {
   assert.deepStrictEqual(
     checkCatalog({
-      ...skill('supply', { outputs: [['the plan', 'the acquisition process'], ['the plan: revised', 'the acquisition process']] }),
-      ...skill('acquisition'),
+      ...skill('sun', { outputs: [['the plan', 'the beta process'], ['the plan: revised', 'the beta process']] }),
+      ...skill('beta'),
     }),
-    ['supply: passes "the plan" to acquisition, whose inputs do not receive it from supply'],
+    ['sun: passes "the plan" to beta, whose inputs do not receive it from sun'],
   );
 });
 
 test('reports a process skill carrying no table of its work products, and the work products passed to it', () => {
   assert.deepStrictEqual(
-    checkCatalog({ ...skill('supply', { outputs: [['the proposal', 'the acquisition process']] }), ...skill('acquisition', { products: null }) }),
+    checkCatalog({ ...skill('sun', { outputs: [['the proposal', 'the beta process']] }), ...skill('beta', { products: null }) }),
     [
-      'acquisition: carries no references/work-products.md',
-      'supply: passes "the proposal" to acquisition, whose inputs do not receive it from supply',
+      'beta: carries no references/work-products.md',
+      'sun: passes "the proposal" to beta, whose inputs do not receive it from sun',
     ],
   );
 });
@@ -159,8 +159,8 @@ for (const [layout, outputs] of [
   test(`reports a table of outputs ${layout}`, () => {
     const products = ['# Work products', '', '## Inputs', '', ...table('Source', []), '', ...outputs, ''].join('\n');
     assert.deepStrictEqual(
-      checkCatalog(skill('acquisition', { products })),
-      ['acquisition: references/work-products.md has no table under "## Outputs" whose columns run from "Work product" to "Receiver"'],
+      checkCatalog(skill('beta', { products })),
+      ['beta: references/work-products.md has no table under "## Outputs" whose columns run from "Work product" to "Receiver"'],
     );
   });
 }
@@ -168,11 +168,11 @@ for (const [layout, outputs] of [
 test('reports a table of inputs whose last column is not the source', () => {
   const products = ['# Work products', '', '## Inputs', '', ...table('Receiver', []), '', '## Outputs', '', ...table('Receiver', []), ''].join('\n');
   assert.deepStrictEqual(
-    checkCatalog(skill('acquisition', { products })),
-    ['acquisition: references/work-products.md has no table under "## Inputs" whose columns run from "Work product" to "Source"'],
+    checkCatalog(skill('beta', { products })),
+    ['beta: references/work-products.md has no table under "## Inputs" whose columns run from "Work product" to "Source"'],
   );
 });
 
 test('requires no table of work products from a skill at another level', () => {
-  assert.deepStrictEqual(checkCatalog(skill('software-life-cycle', { level: 'life-cycle', products: null })), []);
+  assert.deepStrictEqual(checkCatalog(skill('stem', { level: 'level-a', products: null })), []);
 });

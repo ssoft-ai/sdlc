@@ -1,6 +1,6 @@
 # ADR-0006: Catalog invariants run in the pipeline
 
-Status: accepted
+Status: superseded by ADR-0012
 
 ## Context
 

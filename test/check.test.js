@@ -16,12 +16,12 @@ function checkWith(outcomes) {
 }
 
 test('exits 0 and reports nothing where every check passes', () => {
-  assert.deepStrictEqual(checkWith({ tests: PASSES, a: PASSES, b: PASSES }), { status: 0, report: '' });
+  assert.deepStrictEqual(checkWith({ a: PASSES, b: PASSES, c: PASSES }), { status: 0, report: '' });
 });
 
 for (const [place, outcomes] of [
-  ['first', { tests: FAILS, a: PASSES, b: PASSES }],
-  ['last', { tests: PASSES, a: PASSES, b: FAILS }],
+  ['first', { a: FAILS, b: PASSES, c: PASSES }],
+  ['last', { a: PASSES, b: PASSES, c: FAILS }],
 ]) {
   test(`names a failing check and exits 1 where it runs ${place}`, () => {
     const failing = Object.keys(outcomes).find((name) => outcomes[name] === FAILS);
@@ -32,17 +32,17 @@ for (const [place, outcomes] of [
 }
 
 test('names every failing check, the later ones after an earlier one failed', () => {
-  const { status, report } = checkWith({ tests: FAILS, a: PASSES, b: FAILS });
+  const { status, report } = checkWith({ a: FAILS, b: PASSES, c: FAILS });
   assert.strictEqual(status, 1);
-  assert.strictEqual(report, 'check: tests failed\ncheck: b failed');
+  assert.strictEqual(report, 'check: a failed\ncheck: c failed');
 });
 
 test('names a check that cannot start, with the reason, and still names a later failing check', () => {
-  const { status, report } = checkWith({ tests: PASSES, a: CANNOT_START, b: FAILS });
+  const { status, report } = checkWith({ a: PASSES, b: CANNOT_START, c: FAILS });
   assert.strictEqual(status, 1);
-  assert.strictEqual(report, 'check: a did not run - ENOENT\ncheck: b failed');
+  assert.strictEqual(report, 'check: b did not run - ENOENT\ncheck: c failed');
 });
 
 test('names a check killed before it ended, and exits 1', () => {
-  assert.deepStrictEqual(checkWith({ tests: PASSES, a: KILLED, b: PASSES }), { status: 1, report: 'check: a failed' });
+  assert.deepStrictEqual(checkWith({ a: PASSES, b: KILLED, c: PASSES }), { status: 1, report: 'check: b failed' });
 });

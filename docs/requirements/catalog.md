@@ -66,8 +66,9 @@ the accepted records stand above this file.
 
 ## Invariants
 
-A property below is checked by a test in the repository that the pipeline runs on every pull
-request. A property without such a test binds only as a review remark until a test checks it.
+A property below is held by a check of `scripts/tools/` that the pipeline runs over the catalog on
+every pull request, and tests cover the code of the check. A property without such a check binds
+only as a review remark until a check holds it.
 
 - Every skill meets the Agent Skills specification.
 - The refinement chain meets the requirements of its section: `sdlc-refines` names a skill of
