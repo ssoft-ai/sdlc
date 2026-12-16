@@ -6,7 +6,7 @@ Outcomes served: system described, requirements defined.
 
 | Subject | What the agent does |
 |---|---|
-| Software requirements | Establish, prioritize and record in the software requirements specification, for each software element or configuration item, its functional and non-functional requirements and its interfaces, the specifications of quality characteristics included, and define the derived requirements |
+| Software requirements | Establish, prioritize and record in the software requirements specification, for each software element or configuration item, its functional and non-functional requirements and its interfaces, the specifications of quality characteristics included |
 | Quality model | You should specify the quality characteristics of the software under a quality model |
 
 Make the requirements for a software element cover the content of the table below.

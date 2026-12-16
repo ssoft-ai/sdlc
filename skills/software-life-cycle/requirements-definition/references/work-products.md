@@ -1,10 +1,8 @@
 # Work products of system/software requirements definition
 
-The outcomes are those `references/process.md` names. "This process" as a source is the work product
-of the system level, which the same process takes at the level of the software elements. The
-acquirer is the other party to the agreement, from which the customer's requests and change requests
-come; the stakeholders are the individuals and organizations with an interest in the system, to whom
-the analysed requirements are fed back and who agree them; neither is a process.
+The outcomes are those `references/process.md` names.
+"This process" as a source is the work product of the system level, which the same process takes at the level of the software elements.
+The acquirer is the other party to the agreement, from which the customer's requests and change requests come; the stakeholders are the individuals and organizations with an interest in the system, to whom the analysed requirements are fed back and who agree them; organization management sets the organization's strategy; none of them is a process.
 
 ## Inputs
 
@@ -27,6 +25,7 @@ the analysed requirements are fed back and who agree them; neither is a process.
 | the change request | requirements defined, requirements analysed | the stakeholders; the acquirer; the infrastructure management process, for the constraints the infrastructure places on the system, and the requirements on their interaction; the architecture definition process; the design definition process; the implementation process; the integration process; the verification process; the transition process; the validation process |
 | the traceability record | traceability established | the stakeholder needs and requirements definition process |
 | the risk category report: the risk profile | requirements defined | the risk management process, for an AI system |
+| the organization's strategy | requirements defined | organization management, for an AI system |
 
 ## Outputs
 
