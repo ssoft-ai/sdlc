@@ -17,8 +17,7 @@ None of them is a process.
 | the project measure | assessment results available, status communicated, goals achieved | the measurement process |
 | the process performance data | assessment results available, status communicated, goals achieved | the measurement process |
 | the tracking system | assessment results available, deviations analysed, status communicated, actions defined, goals achieved | the infrastructure management process; the risk management process, for the actions on risks |
-| the progress status record | assessment results available, progress analysed, deviations analysed, status communicated | the acquisition process, for the supplier's status; this process |
-| the project status report | assessment results available, deviations analysed, status communicated, goals achieved | this process, the previous one |
+| the progress report | assessment results available, progress analysed, deviations analysed, status communicated, goals achieved | the acquisition process, for the supplier's status; this process, the previous one |
 | the analysis report | assessment results available, deviations analysed, status communicated, actions defined | the acquisition process |
 | the supplier evaluation report | assessment results available, progress analysed, deviations analysed, actions defined | the acquisition process |
 | the contract review record | assessment results available, deviations analysed, actions defined | the acquisition process; the supply process |
@@ -49,8 +48,7 @@ None of them is a process.
 | Work product | Outcomes it serves | Receiver |
 |---|---|---|
 | the project plan | actions defined, goals achieved | the project planning process, for replanning |
-| the progress status record | assessment results available, progress analysed, deviations analysed, status communicated | the quality management process; the supply process, for the status reported to the acquirer; the verification process, for the technical reviews |
-| the project status report | assessment results available, deviations analysed, status communicated, goals achieved | the portfolio management process; organization management; the acquirer, under the contract |
+| the progress report | assessment results available, progress analysed, deviations analysed, status communicated, goals achieved | the quality management process; the supply process, for the status reported to the acquirer; the verification process, for the technical reviews; the portfolio management process; organization management; the acquirer, under the contract |
 | the unacceptable risks found, with the information to respond to them | deviations analysed, actions defined | the risk management process |
 | the recommendations for improving the system | assessment results available | organization management |
 | the decision declaring the project complete | goals achieved | the portfolio management process |

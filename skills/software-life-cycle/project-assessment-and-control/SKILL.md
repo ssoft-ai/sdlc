@@ -24,7 +24,7 @@ Carry out its tasks, the management reviews included, under the organization's p
 | analysis | a management or technical examination of the progress of the project or of its product, formal, such as a review or a meeting, or informal |
 | strategy for assessment and control | what the project records on how it is assessed and controlled, such as in the project plan, the review plan, the reporting requirements of the agreement and the procedures |
 | agreement | the contract or the order the project delivers under; for a self-run project, the goals and the expected outputs recorded at its definition |
-| progress status record, project status report, communication record, analysis report | the status note or report the project keeps, such as a note at a milestone, a status page or the reply; the same note may serve as all of them |
+| communication record, analysis report | the note or report the project keeps of a communication or of an analysis, such as a note at a milestone, a status page or the reply; the same note may serve as the communication record and the analysis report |
 | corrective action register | the records of the actions on the problems, where the project keeps them |
 | accepted | of an output of a process, such as the project plan or the agreement: accepted by a decision, as the project records it |
 
@@ -61,8 +61,7 @@ The tasks apply whenever the status of the project's work is assessed against it
 | Deviations | Record, investigate and analyse each significant deviation in the analysis report |
 | Progress | Assess progress by the achievements analysed and milestones passed, analysing as a system how the goals are achieved and the plans carried out |
 | Evaluation results | Determine the results of evaluating the completed products, activities and tasks: the degree to which the goals are achieved and the plans completed, and how far the plans match the actual state of the project |
-| Their content | You should set the content and the order of the records and reports by the agreement, policy and procedures |
-| Record | Record the status and the assessment results in the progress status record and keep them available |
+| Record | Record the status and the assessment results in the progress report and keep them available |
 | Status communicated | Communicate the status to the stakeholders, recording the communication |
 | Passed problems | Handle as a problem of the assessment each problem, deviation, anomaly, corrective or preventive action or risk response another process passes to this process, such as a corrective action within the project that quality management or portfolio management assigns, a risk response risk management selects, or the anomalies a technical process meets, passed in a problem report |
 | Investigation | Investigate and analyse each problem of the assessment, its root cause included, and have its solution decided |

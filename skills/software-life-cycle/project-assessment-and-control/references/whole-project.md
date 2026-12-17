@@ -10,7 +10,7 @@ Outcomes served: assessment results available, roles assessed, resources assesse
 | Requirements | Have the plans and the software products evaluated for meeting the established requirements |
 | Interfaces | Track continuously the status and changes of the interfaces between the project's elements and with other projects and organizational units |
 | Monitoring | Monitor the project's performance as a whole |
-| Reports | Present at the agreed dates, in the project status report, progress reports against the plan - internal, and those the contract requires for the acquirer -, showing adherence to the plans and the solutions where work stopped |
+| Reports | Present the progress reports at the agreed dates |
 | Roles | Assess the adequacy of roles, responsibility, accountability and authority, the sufficiency of the managers' authority included, and record the assessment with its findings |
 | Competence | You should cover in that assessment the adequacy of the personnel's competence for the project's roles and tasks, and base it, where possible, on objective measures, such as of resource use or of project achievements |
 | Resources | Assess the adequacy and suitability of resources - infrastructure, personnel, funding, time and whatever else is needed -, and record the assessment with its findings |
