@@ -7,7 +7,7 @@ Outcomes served: results analysed, policy improved.
 | Step | What the agent does |
 |---|---|
 | Quality assurance results | Gather the results of the quality assurance evaluations, analyse them against the quality evaluation criteria and record the analysis as the analysis report |
-| Management review | Present regularly to the top management - whoever sets the rules on quality - the achievement of the quality goals against the quality evaluation criteria for its review, and record each review as the review record |
+| Management review | Present regularly to the top management - whoever sets the rules on quality - the achievement of the quality goals against the quality evaluation criteria for its review, and record each review in the review minutes |
 | Customer satisfaction | Assess the satisfaction of the customer and the users: gather data on it, to check the continual improvement of quality at the level of the organization and of the project, and draw up a report |
 | Project quality assurance | Analyse periodically, by a review plan you record, the projects' quality assurance activities and plans for consistency with the organization's quality goals, policy and procedures, and pass each plan analysed, with its findings, to the quality assurance process |
 | Improvements | Monitor the status of improvements to the quality of processes, products and services |

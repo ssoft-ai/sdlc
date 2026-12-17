@@ -6,7 +6,7 @@
 | assessment results available | performance measures or assessment results are available | the status of the project, the quality indicators of the system's performance where measured, and the results of its assessments recorded where the project names, with the execution of their recommendations followed |
 | roles assessed | the adequacy of roles, responsibility, accountability and authority is assessed | the assessment of roles and authority recorded with its findings |
 | resources assessed | the adequacy of resources is assessed | the assessment of the adequacy and suitability of resources recorded with its findings |
-| progress analysed | technical analyses of the project's progress are performed | the record of each management review and of each analysis the project requires |
+| progress analysed | technical analyses of the project's progress are performed | the review minutes of each management review, and the record of each analysis the project requires |
 | deviations analysed | deviations of the work from the plans are investigated and analysed | each significant deviation recorded with its investigation and analysis |
 | status communicated | the project's status is communicated to the stakeholders | each status report and progress report communicated to the stakeholders the agreement and the procedures name |
 | actions defined | corrective actions are defined and directed, or replanning is performed | each problem recorded with its solution in its problem report and the corrective action register, and each action on a problem a review found tracked to closure |

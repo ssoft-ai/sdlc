@@ -21,7 +21,7 @@ cycle processes" means every process of the life cycle takes or gives the work p
 | the quality measure | processes maintained | the measurement process; the quality management process |
 | the process performance data | processes maintained, improvements implemented | the measurement process |
 | the quality record | processes maintained | the quality assurance process |
-| the review record | processes maintained | this process, for earlier reviews; the quality management process, for the quality management reviews |
+| the review minutes | processes maintained | this process, for earlier reviews; the quality management process, for the quality management reviews |
 | the assessment goals | processes maintained | the assessment sponsor |
 | the process assessment plan in force | processes maintained | this process |
 | the assessment method | rules established, processes maintained | the process assessment method the organization adopts |
@@ -54,7 +54,7 @@ cycle processes" means every process of the life cycle takes or gives the work p
 | the process performance data | processes maintained, improvements implemented | the project planning process |
 | the quality record | processes maintained | the quality assurance process |
 | the analysis report | processes maintained | the project planning process |
-| the review record | processes maintained | this process, for improvement |
+| the review minutes | processes maintained | this process, for improvement |
 | the assessment goals | processes maintained | the assessment sponsor |
 | the process assessment plan | processes maintained | the assessment sponsor; those assessed; the knowledge management process, for the assessment of the reuse program |
 | the assessment method | rules established, processes maintained | this process, for the assessment procedure |

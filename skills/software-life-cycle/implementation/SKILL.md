@@ -72,7 +72,7 @@ The tasks apply whenever a system element is implemented or an implemented eleme
 | Units | For each software item, or each configuration item where the project defines them, develop each software unit and database as an executable representation that properly reflects the software design, and record it in the source code |
 | Unit tests | Develop and record, for each software unit and database, the verification criteria against its requirements and the procedures that check it satisfies its design requirements - the unit test cases, the unit test data and the code review -, in the unit test plan, the test case specification, the software test procedure and the test data |
 | Testing | Test each software unit and database by those procedures, so that it satisfies its requirements and its design |
-| Test results | Record the results of testing each software unit and database in the test log, the code review in a review record, and each test incident in a test incident report passed to the problem resolution of the quality assurance process |
+| Test results | Record the results of testing each software unit and database in the test log, the code review in the review minutes, and each test incident in a test incident report passed to the problem resolution of the quality assurance process |
 | User documentation | Update the user documentation as necessary |
 | Documentation content | You should include in the user documentation the preliminary versions of the installation, operation and maintenance documentation |
 | Integration tests | Update the test requirements and the software integration schedule, in the software test plan and the software integration test plan |
