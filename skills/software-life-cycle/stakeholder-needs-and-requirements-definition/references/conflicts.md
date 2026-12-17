@@ -1,12 +1,5 @@
 # Conflicting and problematic requirements
 
-## Acts of this situation
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| resolving a conflict between the requirements of different stakeholders in favour of a stakeholder | - | Conflicting classes, Problems; Agreement and Not on their behalf of `SKILL.md` |
-| rejecting a need as unrealizable or contrary to a constraint | - | Problems; Agreement and Not on their behalf of `SKILL.md` |
-
 ## Preparing for needs and requirements definition
 
 Outcomes served: requirements defined, agreement achieved.

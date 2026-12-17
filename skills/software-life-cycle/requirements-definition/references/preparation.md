@@ -1,11 +1,5 @@
 # Preparing the definition
 
-## Acts of this situation
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| acquiring access to an enabling system that costs money or binds the project by conditions | - | Access of `SKILL.md` |
-
 ## Preparing for system requirements definition
 
 Outcomes served: requirements defined, enabling systems available.

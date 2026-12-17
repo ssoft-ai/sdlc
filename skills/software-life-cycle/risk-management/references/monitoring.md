@@ -21,7 +21,7 @@ Outcomes served: responses implemented, risk state measured.
 | Preventive measures | Take preventive measures that reduce or avoid the impact of a risk whose expected reduction is not achieved |
 | Recovery plan | Plan, where mitigation cannot reduce or avoid the impact of a risk whose expected reduction is not achieved, corrective actions that eliminate the problem the risk results in, recorded as the recovery plan |
 | New strategy | You may take as a preventive measure a new response strategy or a change to an existing one |
-| Changed response | Treat a measure that changes the response the stakeholders who decide on risks selected as the selection of a response, an act of `SKILL.md` |
+| Changed response | Treat a measure that changes the response the stakeholders who decide on risks selected as the selection of a response |
 | System changes | Analyse how the responses change the operation, the improvement and the development of the system |
 
 ## Managing the risk profile

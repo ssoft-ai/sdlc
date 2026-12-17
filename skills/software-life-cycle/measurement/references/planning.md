@@ -1,13 +1,5 @@
 # Planning measurement
 
-## Acts of this situation
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| adopting or changing the measurement strategy | - | Strategy |
-| approving the resources of measurement | - | Resources |
-| acquiring and putting into service supporting tools and services | - | Supporting tools |
-
 ## Preparing for measurement
 
 Outcomes served: needs defined, measures defined, data collected, data analysed, information

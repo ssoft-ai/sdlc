@@ -28,23 +28,7 @@ for configuration management, where the organization has set them.
 For a small change, you may leave out the step "Impact", scaling the process to the change
 (`software-life-cycle`).
 
-## Acts that bind the project
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| establishing or changing a baseline - a change entering the approved line of development, an identifier that marks a baseline | the change is not approved; the verification of the change is not known to have passed; an audit has found a discrepancy; an identifier that marks a baseline takes the conditions of the baseline; a condition that can be checked before the act but is not confirmed counts as unmet; a condition that can be checked only at acceptance is named and left to the acceptance checks | Approval; Reason and authority; Tracking; Verified; History; Baselines of `references/identification.md` |
-| approving or rejecting a change request or a request for variance | - | Request; Evaluation; Impact; Performer; Approval |
-| deleting or rewriting the recorded history of an item - rewriting a published line of development, deleting the identifier of a version | the act destroys history needed to restore a baseline; the history falls under a retention period the organization's policy, an agreement or the legislation sets | Reason and authority; History; Status information of `references/status-accounting.md` |
-
-Do not carry out an act of the table before the decision that opens it
-(`software-life-cycle`). Treat that decision as missing where a condition of the
-second column is known to hold and the request does not name it. Do not omit, on an
-explicit request, a record a task of this skill requires, such as a change's reason and authority.
-Where a rule of the project's life cycle model or the configuration management strategy names who
-decides an act of this skill - a configuration control board, the reviewer the project's rules
-require -, take an explicit request as that decision only where the user is that
-party. Do not ignore such a request. Do not bypass the rule. You should agree the order of actions with the user. You may change the working copy, and a line
-of development that is no baseline, as part of the requested work.
+You may change the working copy, and a line of development that is no baseline, as part of the requested work.
 
 ## Where the other situations stand
 
@@ -61,8 +45,7 @@ of development that is no baseline, as part of the requested work.
 | the process is assessed or reported on | `references/process.md` | none: the file is consulted |
 | the source of an input or the receiver of an output is named | `references/work-products.md` | any step |
 
-Apply the rules and the acts of a file wherever its situation holds, in addition to
-those of this file.
+Apply the rules of a file wherever its situation holds, in addition to those of this file.
 
 ## Changing an item under configuration management
 

@@ -3,12 +3,6 @@
 The assessment sponsor is whoever in the organization commissions the assessment; those assessed
 are the projects and the parts of the organization whose processes it covers.
 
-## Acts of this situation
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| adopting an assessment plan | - | Commitment |
-
 ## Assessing the processes
 
 Outcomes served: processes maintained.

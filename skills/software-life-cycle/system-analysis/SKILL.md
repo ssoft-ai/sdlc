@@ -32,25 +32,10 @@ where set.
 An analysis answers a question another process or the user poses and takes no decision. Do not
 carry out a recommendation of the analysis as your own choice.
 
-Where a request names a method, a depth or another choice of the analysis, take that choice as
-decided, except where another rule of this skill has you wait for a decision first. On such a
-request, carry out every other task of this skill, the record of the results included.
-
-Where a choice of the analysis, made by the request or by you, is known not to give the
-fidelity the question or the criticality of the decision requires, or the data the method needs
-are known to be lacking, name the shortfall before performing the analysis and wait for a
-decision, unless the request already names it.
-
-Where a rule of the project names who decides a step of this skill, such as the owner of a system
-in operation or a change board, take a request as that decision only where the user is that
-party. This rule governs every rule of this skill that lets a request decide an act or waive a
-decision.
-
 ## Where the other situations stand
 
 | Situation | File | Enters at |
 |---|---|---|
-| the analysis needs an enabling system, a system element, data or access the project does not have, or would load or change a system in operation or a resource others share | `references/resources.md` | Enabling systems; Inputs for requirements; Access; Data; Analysis |
 | the process is assessed or reported on | `references/process.md` | none: the file is consulted |
 | the source of an input or the receiver of an output is named | `references/work-products.md` | any step |
 

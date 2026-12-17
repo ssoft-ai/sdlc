@@ -22,11 +22,10 @@ verification system, the stores of code and of off-the-shelf products, the track
 agents doing the work, access rights, backup, services, hardware, methods, techniques and standards.
 The organization is whoever disposes of these means: the owner, the maintainers.
 
-An element of the shared infrastructure is one others use, such as the automated build and
-verification system, the rules that guard a baseline or a shared environment. Setting, changing or
-cancelling a rule on quality is an act of the quality management process. Setting up the check that
-rule needs in the automated build and verification system changes an element of the shared
-infrastructure, an act of the table. Treat an environment you prepare for your own task alone, one that does not outlive the task, as no act of the table of acts.
+An element of the shared infrastructure is one others use, such as the automated build and verification system, the rules that guard a baseline or a shared environment.
+Setting, changing or cancelling a rule on quality is an act of the quality management process.
+Setting up the check that rule needs in the automated build and verification system changes an element of the shared infrastructure.
+Treat an environment you prepare for your own task alone, one that does not outlive the task, as no element of the shared infrastructure.
 
 | Term of the process | For an infrastructure element |
 |---|---|
@@ -39,30 +38,16 @@ infrastructure, an act of the table. Treat an environment you prepare for your o
 | corrective action register | the problem reports or change requests in the tracking system that record the corrective actions taken on the infrastructure |
 | delivery record | the record of the change that puts the element into service, with those who use it, in the place the project keeps its changes |
 
-## Acts that bind the project
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| acquiring an infrastructure element; putting into service or changing an element of the shared infrastructure | the element is known not to meet an infrastructure requirement, or the change is known to deprive a process running on the infrastructure of what it needs | Requirements to Support; Strategy of `references/strategy.md`; Requirements analysis, Assignment, Design, Interfaces, Configuration management library, Infrastructure record and Backup record of `references/planning.md`; Occupational safety and Spares of `references/hardware.md` |
-| withdrawing an element of the shared infrastructure | the withdrawal is known to deprive a process running on the infrastructure of what it needs; the data are not archived or will not be accessible under the contract requirements; the users are not notified; other systems still depend on the one being withdrawn; the retention period of records under the organization's policy, an agreement or the legislation has not expired | Requirements: which processes still use the element and what they need of it; Requirement change; Configuration management; Documentation; Description; Asset register; Strategy of `references/strategy.md` |
-| granting or revoking access rights to a system | the access is known not to meet an infrastructure requirement; the change is known to deprive a process running on the infrastructure of what it needs; the receiver is not authorized for information with a restriction | Requirements: what the process that the access serves needs of it |
-
-Do not carry out an act of the table before the decision that opens it
-(`software-life-cycle`). Treat that decision as missing where a condition of the
-second column is known to hold and the request does not name it. Do not omit, on an
-explicit request, a record a task of this skill requires, such as the delivery record. Where a rule
-of the project names who decides an act of the table - an administrator of the infrastructure, the
-owner of a shared service -, take an explicit request as that decision only where
-the user is that party. Treat granting or revoking a person's access as the act on
-access rights, also where a rule that guards a baseline checks that access. Treat
-changing such a rule as a change of an element of the shared infrastructure. For granting or
-revoking access rights, carry out only the tasks the table names for that act.
-Assigning the person to the role the access serves is an act of the human resource management
-process. Treat servicing that keeps an element within its recorded configuration as
-no change of the element. Treat a new version or a new configuration as a change of
-the element. Deleting or destroying what a withdrawn element leaves - its data, accounts and
-credentials - is an act of the disposal process. Archiving them is a task of the disposal process.
+Assigning a person to the role that access to the infrastructure serves is an act of the human resource management process.
+Treat servicing that keeps an element within its recorded configuration as no change of the element.
+Treat a new version or a new configuration as a change of the element.
+Deleting or destroying what a withdrawn element leaves - its data, accounts and credentials - is an act of the disposal process.
+Archiving them is a task of the disposal process.
 Closing the licence of an element obtained from outside is an act of the acquisition process.
+
+Where an element of the shared infrastructure is withdrawn, carry out the steps Requirements, for which processes still use the element and what they need of it, Requirement change, Configuration management, Documentation, Description and Asset register, and Strategy of `references/strategy.md`.
+Where access rights to a system are granted or revoked, carry out the step Requirements alone, for what the process the access serves needs of it.
+Treat granting or revoking a person's access as a change of access rights, also where a rule that guards a baseline checks that access.
 
 ## Where the other situations stand
 
@@ -76,8 +61,7 @@ Closing the licence of an element obtained from outside is an act of the acquisi
 | the process is assessed or reported on | `references/process.md` | none: the file is consulted |
 | the source of an input or the receiver of an output is named | `references/work-products.md` | any step |
 
-Apply the rules and the acts of a file wherever its situation holds, in addition to
-those of this file.
+Apply the rules of a file wherever its situation holds, in addition to those of this file.
 
 ## Setting up an infrastructure element
 

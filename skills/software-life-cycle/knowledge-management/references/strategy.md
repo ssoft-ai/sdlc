@@ -1,12 +1,5 @@
 # The strategy and the means of knowledge management
 
-## Acts of this situation
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| adopting or changing the knowledge management strategy, the asset management strategy or the asset management plan | - | Strategy, Requirements for assets, Content, Outside the organization, Asset management strategy, Asset management plan, Review of the plan - each for what is adopted |
-| adopting or changing the classification of knowledge and skills, the taxonomy, the asset classification scheme, or the criteria of acceptance, certification and retirement of assets | - | Classification, Taxonomy, Asset classification scheme, Asset criteria - each for what is adopted |
-
 ## Planning knowledge management
 
 Outcomes served: strategy defined.

@@ -40,24 +40,6 @@ Treat a user's request to add an off-the-shelf product - "add library X" - as th
 explicit request for choosing that option, accepting its licence and terms of service, and accepting
 it into the project.
 
-## Acts that bind the project
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| the agreement and each change to it, a licence or terms of service accepted included | a requirement the product does not meet; an acceptance criterion not passed; a licence or terms that do not allow the project's use; missing support; an open item - a duty of either party that has fallen due and is not met | Off-the-shelf check, Unconfirmed condition, Unchecked condition, Unshown condition, Licence obligations, Meeting them; for a new version, New version and Changed terms of `references/versions.md`; for a negotiated agreement, Content, Missing term, Without them, Further terms and Oral understanding of `references/procurement.md`; for a change, Own need, Supplier's change, Impact, Made, Record and Affected documents of `references/procurement.md` |
-| accepting the product into the project | a requirement the product does not meet; an acceptance criterion not passed; a licence or terms that do not allow the project's use; missing support; an open item | Integrity, Off-the-shelf check, Unconfirmed condition, Unshown condition, Unmet criterion, Presenting it, Acceptance record, Configuration; under a negotiated agreement, Checks, Nonconformity, Acceptance documents and Notice of `references/acceptance.md` |
-| payment the terms of an off-the-shelf product require | an open item | Payment of `references/procurement.md` |
-| closing the licence of a product that leaves the project | an open item | Removal of `references/versions.md` |
-
-Do not carry out an act of the table before the decision that opens it
-(`software-life-cycle`). Treat that decision as missing where a condition of the
-second column is known to hold and the request does not name it. Where no explicit request has
-opened an act, present it for decision by naming the act, its grounds and its
-options. Record the decision taken on them as `software-life-cycle` records a
-decision at a gate. Do not omit, on an explicit request, a record a task of this skill
-requires, such as the acceptance record. Where the agreement or a rule of the project names who
-decides an act of this skill - a licence reviewer, the acquirer's representative -, take an explicit request as that decision only where the user is that party.
-
 ## Where the other situations stand
 
 | Situation | File | Enters at |
@@ -67,11 +49,10 @@ decides an act of this skill - a licence reviewer, the acquirer's representative
 | a delivery under such an agreement arrives for acceptance | `references/acceptance.md` | instead of "Off-the-shelf check" |
 | the system the project develops is an AI system, as `software-life-cycle` defines one, and data for it may come from outside the project | `references/ai-system.md` | "Need" |
 | the process is assessed or reported on | `references/process.md` | none: the file is consulted |
-| an accepted product gets a new version or new terms, or leaves the project | `references/versions.md` | "Requirements" where nothing is recorded for the accepted product, otherwise "Unconfirmed condition"; a removal, after "Meeting them" |
+| an accepted product gets a new version or new terms, or leaves the project | `references/versions.md` | "Requirements" where nothing is recorded for the accepted product, otherwise "Integrity"; a removal, after "Meeting them" |
 | the source of an input or the receiver of an output is named | `references/work-products.md` | any step |
 
-Apply the rules and the acts of a file wherever its situation holds, in addition to
-those of this file.
+Apply the rules of a file wherever its situation holds, in addition to those of this file.
 
 ## Taking a product into the project
 
@@ -87,8 +68,6 @@ The common situation is an off-the-shelf product added to the project - "add lib
 | Check | Check the requirements against the need |
 | What is missing | You should propose the acquisition strategy, with the items of the strategy table of `references/procurement.md` that apply, or what the recorded one lacks, and present it with the output of the work for a decision |
 | Named option | Name the risks, the cost and the benefit of the option a request names, instead of comparing options |
-| Unconfirmed condition | Count a condition of a table of acts you can check before an act, but has not confirmed, as unmet |
-| Unchecked condition | Name a condition of a table of acts you can check only at acceptance, and leave it to the acceptance checks |
 | Integrity | You should keep a delivery apart from the product until its integrity and its source are confirmed, to the extent the project decides |
 | Licence obligations | Name, with the act that accepts the licence or the terms of service, their conditions that oblige the project - payment, keeping notices, attribution, disclosure of source code |
 | Off-the-shelf check | Ensure, before an off-the-shelf product is taken in, that it meets the requirements and the acceptance criteria, that its documentation is available, that its proprietary, usage, ownership, warranty and licensing rights, and those of each component it brings into the project, admit the project's use, and that its support is provided for |

@@ -35,30 +35,9 @@ adopts from outside, in an agreement or for its own use.
 | commitment of resources | the decision that opens the change |
 | confirming the effect | naming how the effect will show, and checking it when the rule next applies |
 
-## Acts that bind the project
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| establishing, changing or cancelling a policy, a process or a procedure - a project rule on how work is done that the strategy of no particular process covers | - | Change to Wider use |
-| establishing, changing or cancelling a life cycle model the organization sets for its projects, a criterion of a stage's decision gate in it, or a tailoring guideline | - | Change to Wider use |
-| establishing, changing or cancelling a role or an authority the organization sets for its projects | - | Change to Wider use |
-| introducing an improvement - putting into effect a change of a rule that an act above establishes | - | Change to Wider use |
-
-Do not carry out an act of the table before the decision that opens it
-(`software-life-cycle`). Apply the rule in force until that decision. Do not omit, on an explicit request, a record a task of this skill requires, such as the
-evaluation under "Wider use". Where a rule of the project names who decides a change to its rules -
-the maintainers, a steering group -, take an explicit request as that decision only
-where the user is that party.
-
-A rule recorded for all the work of the project - a contributor guide, instructions to the agent, a
-process description - is a rule of this process rather than of project planning, also where the
-organization is the project itself; of those rules, setting, changing or cancelling a rule on
-quality, and assigning duties and authority for quality, is an act of the quality management
-process, and setting or changing the recorded strategy of a particular process is an act of that
-process. Selecting, tailoring or changing, from those rules, the life cycle model, the gate
-criteria, the processes or the roles of a project, a release or a stage, recorded in its plans, is
-an act of the project planning process. Tailoring a reference process set the project applies
-directly is the act of `references/tailoring.md`.
+A rule recorded for all the work of the project - a contributor guide, instructions to the agent, a process description - is a rule of this process rather than of project planning, also where the organization is the project itself; of those rules, setting, changing or cancelling a rule on quality, and assigning duties and authority for quality, is an act of the quality management process, and setting or changing the recorded strategy of a particular process is an act of that process.
+Selecting, tailoring or changing, from those rules, the life cycle model, the gate criteria, the processes or the roles of a project, a release or a stage, recorded in its plans, is an act of the project planning process.
+Tailoring a reference process set the project applies directly follows `references/tailoring.md`.
 
 ## Where the other situations stand
 
@@ -71,10 +50,8 @@ directly is the act of `references/tailoring.md`.
 | the life cycle model management process itself is assessed or reported on | `references/process.md` | none: the file is consulted |
 | the source of an input or the receiver of an output is named | `references/work-products.md` | any step |
 
-Apply the rules and the acts of a file wherever its situation holds, in addition
-to those of this file. Where the rule being changed is of the kind a row of
-`references/establishing.md` establishes - the policy and procedures for managing the rules, a
-standard process, a role, a business criterion, a life cycle model, the tailoring guideline -, apply that row to the change.
+Apply the rules of a file wherever its situation holds, in addition to those of this file.
+Where the rule being changed is of the kind a row of `references/establishing.md` establishes - the policy and procedures for managing the rules, a standard process, a role, a business criterion, a life cycle model, the tailoring guideline -, apply that row to the change.
 
 ## Changing a project rule
 

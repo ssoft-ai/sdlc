@@ -2,13 +2,6 @@
 
 The domain models and architectures are those of `references/domain-engineering.md`.
 
-## Acts of this situation
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| changing an asset that others use | the change affects a user of the asset, or a system or a product that uses it | Change requests for assets, Options, The change, Notification |
-| retiring an asset | - | Retirement, Notification |
-
 ## Managing knowledge, skills and knowledge assets
 
 Outcomes served: taxonomy defined, knowledge developed, knowledge available, use analysed.

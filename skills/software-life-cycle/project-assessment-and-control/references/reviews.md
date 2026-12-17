@@ -1,10 +1,5 @@
 # Planning assessment and holding reviews
 
-## Acts of this situation
-
-A change of direction, of a plan or of resources that a review brings: the acts table of
-`SKILL.md`.
-
 ## Planning assessment and control
 
 Outcomes served: assessment results available, progress analysed.

@@ -28,20 +28,6 @@ which the stakeholder needs and requirements definition process records with the
 and transforms into the stakeholder requirement the new or changed requirement traces to. Take such a request as the explicit request for approving the new requirement or the change it
 names and for entering it into the baseline.
 
-## Acts that bind the project
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| baselining requirements, their agreement included, and approving or rejecting a change or a new requirement | the requirement contradicts an accepted stakeholder requirement, a system requirement, a constraint or the accepted architecture; is not traceable to any stakeholder requirement; is unrealizable or unverifiable | Change, Change record, Evaluation, Feedback, Agreement, Not on their behalf, Baseline, Communication, Traceability, Key information items; Joint evaluation, Evaluation, Reviews and Software traceability of `references/software-elements.md`, for software requirements |
-
-Do not carry out an act of the table before the decision that opens it
-(`software-life-cycle`). Treat that decision as missing where a condition of the
-second column is known to hold and the request does not name it. Do not omit, on an
-explicit request, a record a task of this skill requires, such as the change record. Where the
-agreement or a rule of the project names who accepts requirements or approves a change - the
-acquirer, a change board, a product owner -, take an explicit request as that
-decision only where the user is that party.
-
 ## Where the other situations stand
 
 | Situation | File | Enters at |
@@ -59,8 +45,7 @@ decision only where the user is that party.
 | the process is assessed or reported on | `references/process.md` | none: the file is consulted |
 | the source of an input or the receiver of an output is named | `references/work-products.md` | any step |
 
-Apply the rules and the acts of a file wherever its situation holds, in addition to
-those of this file.
+Apply the rules of a file wherever its situation holds, in addition to those of this file.
 
 ## A requirement of a feature
 

@@ -1,11 +1,5 @@
 # Completing the project and recording lessons
 
-## Acts of this situation
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| declaring the project complete | a product, an activity or a task is not completed; an item of the agreement on the project's products and services is known not to be met; a condition that can be checked before the act but is not confirmed counts as unmet, and the act waits; a condition that can be checked only at acceptance is named and left to the acceptance checks | Goals, Completeness, Closure |
-
 ## Controlling the project
 
 Outcomes served: goals achieved.

@@ -9,7 +9,7 @@ Outcomes served: people provided.
 | Step | What the agent does |
 |---|---|
 | Number | Obtain the operators in the number that the operation process needs, by the step Obtaining of `SKILL.md` |
-| Release | You should redeploy to other projects, re-employ or dismiss the operators released when a system or an element of it is withdrawn from operation; each such assignment or dismissal is an act of the table of `SKILL.md` |
+| Release | You should redeploy to other projects, re-employ or dismiss the operators released when a system or an element of it is withdrawn from operation |
 
 ## Developing skills
 

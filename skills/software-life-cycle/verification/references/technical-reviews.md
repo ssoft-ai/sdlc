@@ -13,8 +13,7 @@ the other party to an agreement to the acquisition and supply processes.
 | action item | an action a technical review assigns, with the party responsible for it and its criteria for closure |
 
 Where a request names the outcome of a technical review, take it as that outcome only where the
-participating parties have agreed it. This rule governs every rule of this skill that lets a
-request decide an act.
+participating parties have agreed it.
 
 ## Preparing for verification
 
