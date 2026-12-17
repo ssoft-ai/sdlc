@@ -28,6 +28,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [maintenance] Sent a change the work needs in another process's accepted output to that process
 - [implementation] Sent a change the work needs in another process's accepted output to that process
 - [verification] Sent a change the work needs in another process's accepted output to that process
+- [configuration-management] Sent a change the work needs in another process's accepted output to it
 
 ## [0.2.0] - 2026-12-15
 

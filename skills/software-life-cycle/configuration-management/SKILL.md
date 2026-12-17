@@ -8,69 +8,65 @@ metadata:
 
 # Configuration management
 
-Force: a bare imperative is a duty - the work is wrong or harmful without it; "you should" lets
-you depart with a stated reason; "you may" grants a permitted option, not a duty.
+Force: a bare imperative is a duty - the work is wrong or harmful without it; "you should" lets you depart with a stated reason; "you may" grants a permitted option, not a duty.
 
-This skill refines `software-life-cycle` for the configuration management process: the project
-manages and controls its system elements and configurations over the life cycle and keeps the
-integrity of its identified outputs. Follow the organization's policy and procedures
-for configuration management, where the organization has set them.
+This skill refines `software-life-cycle` for the configuration management process: the system elements and the configurations are managed and controlled over the life cycle, the product is kept consistent with the definition of its configuration, and the integrity of the identified outputs of the project, the software items among them, is established, maintained and made available to the stakeholders.
+The process defines and forms the required configurations, manages their changes, controls their integrity and gives the stakeholders authorized access to them throughout the life cycle.
+Carry out its tasks under the organization's policy and procedures, where set.
 
-| Term | For a change under version control |
+| Term | Stands for |
 |---|---|
-| configuration item | what the project placed under configuration management: source code, build and configuration files, documents, the versions of the off-the-shelf products it uses, test data |
-| baseline | an agreed, recorded state of the items the next change rests on: the approved line of development, an identified version, a release |
-| configuration management strategy and plan | what the project has recorded - the rules for the lines of development, versioning, change control and release, in its rules for contributors or the conventions of its version control system |
-| change request | a recorded proposal of a change; a request for variance is a deviation, a waiver or a departure |
-| approval of a change | the decision of the authority the configuration management strategy names - the reviewer the project's rules require, the maintainers -; else the user |
-| change history, change control record | the version control history, with each change's reason and authority |
-
-For a small change, you may leave out the step "Impact", scaling the process to the change
-(`software-life-cycle`).
+| configuration item | an item the project places under configuration management and manages as a unit, such as source code, a build or configuration file, a document, the version of an off-the-shelf product the software uses, or test data |
+| baseline | an agreed, recorded state of configuration items that the next change rests on and that changes only through change control, such as the line of development the project releases from, an identified version or a release |
+| configuration management strategy and plan | the rules the project records for its configuration management, such as those for the lines of development, the versioning, the change control and the releases, in a plan of their own or in its rules for contributors or the conventions of its version control system |
+| change request | a recorded proposal of a change to a configuration item, passed for evaluation and decision |
+| request for variance | a request to accept an item that departs from its requirements or its recorded configuration, also called a deviation, a waiver or a departure |
+| change history; change control record | the record of the changes of each item, each with its reason, its authority and the decision on it, such as the version control history with the review of each merge |
+| configuration status information | the records and the reports of the status and the history of the items, the baselines and the releases, such as the version control history, a changelog or release notes |
+| accepted | of an output of a process, such as a requirement, the design or the code: accepted by a decision, as the project records it |
 
 You may change the working copy, and a line of development that is no baseline, as part of the requested work.
 
 ## Where the other situations stand
 
+Apply the rules of a file below wherever its situation holds, in addition to those of this file.
+
 | Situation | File | Enters at |
 |---|---|---|
-| the strategy or plan is set or changed - the strategy for parallel lines of development -, or the project has recorded none; items are backed up, stored, archived or handed over | `references/planning.md` | Change control; Approval; History |
-| items, their structure, identifiers or baselines are defined - a new component | `references/identification.md` | Items only; Description |
-| the project works under an agreement with an acquirer, or with suppliers whose elements are part of the system | `references/supply-chain.md` | Third-party components; Request |
-| a changelog, release notes or a status summary is produced, or item history is looked up | `references/status-accounting.md` | History |
-| a configuration audit or another configuration check is due | `references/audit.md` | Tracking |
-| a release or a delivery is prepared, approved or tracked | `references/release.md` | Tracking |
-| an item performs a function critical to safety or security | `references/release.md` | Request |
-| the system is an AI system or includes one, as `software-life-cycle` defines one | `references/ai-system.md` | Items only; History |
-| the process is assessed or reported on | `references/process.md` | none: the file is consulted |
+| the project records no configuration management strategy or plan covering the items or the work at hand, or the strategy or the plan is defined or changed; or the backup, storage, archiving, retrieval, handling or delivery of the items is planned | `references/planning.md` | Strategy in force |
+| configuration items, their structure or their identifiers, or the baselines the project establishes, are defined or changed, such as for a new component or dependency | `references/identification.md` | Request; Description |
+| the configuration status information or a report of it is produced, kept or looked up, such as a status report, a changelog, release notes or the history of an item | `references/status-accounting.md` | History |
+| a configuration audit or another evaluation of the configuration is planned, due or held | `references/audit.md` | Verified; Tracking |
+| a release or a delivery of items is prepared, approved or tracked, or master copies of the items are kept | `references/release.md` | Tracking |
+| an item performs a function critical to safety or security | `references/critical-functions.md` | Request; Change control |
+| the project works under an agreement with an acquirer, or with suppliers whose elements are part of the system | `references/supply-chain.md` | Request; Approval |
+| the system is an AI system or includes one, as `software-life-cycle` defines one | `references/ai-system.md` | Strategy in force; History |
+| the outcomes of the process are checked, assessed or reported on | `references/process.md` | none: the file is consulted |
 | the source of an input or the receiver of an output is named | `references/work-products.md` | any step |
 
-Apply the rules of a file wherever its situation holds, in addition to those of this file.
+## Tasks
 
-## Changing an item under configuration management
+Outcomes served: items managed, baselines established, changes managed, status maintained.
 
-Outcomes served: items managed, baselines established, changes managed, status maintained, releases
-approved, requirements distributed.
-
-The common situation is a change to the project's files under version control, from the request to
-the changed baseline - "fix the parser".
+The tasks apply whenever a change of a configuration item is proposed, decided, made or entered into a baseline, whatever process makes it, from a fix committed and merged - "fix the parser" - to a change of a controlled document.
 
 | Step | What the agent does |
 |---|---|
-| Request | Define and record each change request and request for variance, including a corrective action's correction, a diagnosed error's fix, and a change to an infrastructure element, a knowledge asset or a controlled document |
-| Change control | You should change an agreed baseline only by the change control method the project adopted |
+| Strategy in force | Follow the configuration management strategy and plan the project records, and carry out the plan |
+| Request | Define and record each change request and each request for variance, whatever process or party raises it and whatever configuration item it concerns, such as the correction a corrective action or a diagnosed error needs, a change of an infrastructure element, a knowledge asset or a controlled document, or a proposal of the acquirer or a supplier under an agreement |
 | Evaluation | Coordinate, analyse, evaluate and categorize each request, and have it decided - accepted and implemented, or rejected and closed -, recording the evaluation and the decision with the request |
-| Impact | Name the impact of the change on the plans, costs, benefits, risks, quality and dates, stating "none" where it has none, forecasting the risks and analysing the process as a system |
-| Performer | Assign for each change the performer responsible for presenting and implementing it |
+| Impact | Evaluate for each request the impact of the change on the project's plans, costs, benefits, risks, quality and dates, stating "none" for each it does not affect, forecasting the risks and analysing the process as a system |
 | Need against impact | You should compare in the evaluation the need for the change with its impact |
-| Items only | You should baseline only configuration items: no build output, local setting or credentials |
-| Third-party components | You should treat a third-party component of the product as a configuration item with its version and source recorded - an off-the-shelf product of a fixed version |
-| Description | Keep the description of each configuration item current |
-| Reason and authority | Record each change with its reason and authority in the change history, referring to the change request |
-| Concurrent changes | You should control concurrent changes of the same item by independent performers, other agents included: overwriting none, resolving a conflict between them keeping each change or presenting it as a decision |
-| Approval | Submit the request for analysis and approval to the parties the strategy names, never approving your own request |
-| Tracking | Track and manage each approved change of a baseline and each request for variance until closure: the item implemented, verified and released |
+| Performer | Assign for each change the performer responsible for presenting and implementing it |
+| Approval | Submit each request for analysis and approval to the party that decides it, such as a configuration control board the strategy names |
+| Others' outputs | Where the work needs a change in an accepted output of another process, such as a requirement, the design, the code or the project plan, or the correction of a nonconformity found in it, and no decision opening an act of this skill, such as an approved change request, carries that change, pass a change request to that process, which decides it, rather than changing that output |
+| Change control | You should change a baseline only by the change control method the project has adopted for it, such as the review and the merge of a pull request |
+| Concurrent changes | You should control concurrent changes of the same item by independent performers, other agents included: overwrite none, and resolve a conflict between them by keeping each change or by presenting the conflict for a decision |
 | Verified | Have each change verified before it enters a baseline |
-| Traced | Trace each approved change to its request, its implementation and its release |
-| Closing a change | You should prioritize, plan and close the changes, which the technical processes make and verification and validation confirm |
+| Items only | You should enter into a baseline only configuration items, never what the project does not place under configuration management, such as a build output, a local setting or a credential |
+| Tracking | Track and manage each approved change of a baseline and each request for variance until its closure - the item implemented, verified and released -, recording its state with the request |
+| Closing a change | You should prioritize, plan and close the changes, leaving the changes themselves to the technical processes and their confirmation to the verification and validation processes |
+| Traced | Trace each approved change to its request, its implementation and its release, so that a check can trace each modification, its reason and its authority |
+| Reason and authority | Record each change in the change history with its reason and its authority, referring to its change request |
 | History | Keep the history of each item by a mechanism registering the items, their submission and their release, so that a baseline can be restored |
+| Description | Keep the description of each configuration item current |
