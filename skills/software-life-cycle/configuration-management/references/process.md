@@ -2,8 +2,8 @@
 
 | Name | Statement | Observable as |
 |---|---|---|
-| purpose | the system elements and the configurations are managed and controlled over the life cycle, the product is kept consistent with the definition of its configuration, and the integrity of the identified outputs of the project - for software, of the software items - is established, maintained and made available to the stakeholders; the required configurations are defined and formed, changes are managed, integrity is controlled, and the stakeholders have authorized access to the configurations throughout the life cycle | - |
-| items managed | the configuration management strategy is defined, and the items that require configuration management are defined and managed | the strategy and the plan recorded, or the rules of the version control system serving as them; each item identified, with its description current |
+| purpose | the purpose the opening of `SKILL.md` states | - |
+| items managed | the configuration management strategy is defined, and the items that require configuration management are defined and managed | the strategy and the plan recorded, such as in the rules of the version control system serving as them; each item identified, with its description current |
 | baselines established | the baselines of the configuration are established | each baseline recorded with the items and the versions it holds and the decision that established it |
 | changes managed | the changes to the items under configuration management are managed | each change request recorded with its evaluation and its decision, and each change tracked to closure with its reason and its authority |
 | status maintained | the configuration status information is maintained and made available throughout the life cycle | the status records and reports, the history of each item, the changes and the releases available to the stakeholders |

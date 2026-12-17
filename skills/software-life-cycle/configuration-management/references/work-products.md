@@ -1,9 +1,8 @@
 # Work products of configuration management
 
-"This process" as a source or a receiver is a task of configuration management passing the work
-product to a later one. The suppliers are the links of the supply chain the configuration
-management requirements pass to; the acquirer is the other party to the agreement; the
-stakeholders are those the items and their status are made available to.
+The outcomes are those `references/process.md` names.
+"This process" as a source or a receiver is a task of configuration management passing the work product to a later task.
+The suppliers are the links of the supply chain the configuration management requirements pass to; the acquirer is the other party to the agreement; the stakeholders are those the items and their status are made available to.
 
 ## Inputs
 
@@ -45,7 +44,7 @@ stakeholders are those the items and their status are made available to.
 | the handling and storage guide | items managed, releases approved | the transition process |
 | the product configuration | items managed, baselines established | the architecture definition process; every other process whose outputs are configuration items |
 | the configuration item | items managed, baselines established, changes managed, status maintained, audits performed, releases approved | every process whose outputs are configuration items; the supply process; the continuous validation process, for the model, its earlier versions and the data it was trained on |
-| the change request: an agreed change | changes managed | the implementation process; the design definition process |
+| the change request: an agreed change, or a change the work needs in an accepted output of another process | changes managed | the implementation process; the design definition process; the process whose accepted output the change concerns |
 | the change control record | changes managed | the knowledge management process |
 | the change history | changes managed, status maintained, releases approved | every process whose outputs are configuration items |
 | the configuration management record | items managed, baselines established, changes managed, status maintained, audits performed, releases approved | the project assessment and control process; the quality assurance process |
