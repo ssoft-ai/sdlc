@@ -45,7 +45,7 @@ Hold in the request each element below whose condition holds, complete as its la
 | Category | the request is evaluated | the category the step Evaluation of `configuration-management` gives the request, on the scheme the project sets, such as by the kind and the extent of the change |
 | Evaluation | the request is evaluated | the results of the steps Evaluation, Impact and Need against impact of `configuration-management`: the analysis of the change; each item and product it affects and the resources it needs; its impact on the project's plans, costs, benefits, risks, quality and dates, each stated "none" where it has none, with the risks forecast and the analysis of the process as a system; and the comparison of the need for the change with its impact, where it is made |
 | Responsible | a performer is assigned | the performer responsible for presenting and implementing the change, as the step Performer assigns it |
-| Decision | a decision on the request is taken | each decision taken on it, such as its approval, its rejection or its deferral, with who decided, when and why, and, for an approval, the items the change is approved for and each baseline or release it is to enter; or a reference to the change control record or the decision record that holds it |
+| Decision | a decision on the request is taken | each decision taken on it, such as its approval, its rejection or its deferral, with who decided, when and why, and, for an approval, the items the change is approved for and each baseline or release it is to enter; or a reference to the configuration record or the decision record that holds it |
 | Implementation | the change is implemented in an item | each item changed, with the version that holds the change and where it was made, such as a merge request; the verification of the change, with a reference to its results; each baseline or release that carries the change, once it enters it; and each finding that returned the change to its implementation |
 | Closure | the request is closed | the date, and how the request was closed: completed; or rejected, by the decision the Decision records |
 
@@ -123,7 +123,7 @@ Check the request by the criteria below.
 | the service request | carries a standard change that a decision in force approves in advance, in place of a change request |
 | the contract | is changed by a request whose Scope names it, and sets how the parties to it raise and decide such changes |
 | the decision record | holds the decision on the request, where the project records it apart |
-| the change history; the change control record | records the change with its reason, its authority and the decision on it, referring to the request |
+| the configuration record | records the change with its reason, its authority and the decision on it, referring to the request |
 | the verification results; the review minutes; the test log | hold the verification of the change that starts the transition Verify |
 | the product release approval record | records the approval of the release that carries the change, where the Decision places the change in a release |
 | the configuration status report | reports the status of the requests and of the changes they carry |

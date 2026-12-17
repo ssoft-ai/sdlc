@@ -20,8 +20,7 @@ Carry out its tasks under the organization's policy and procedures, where set.
 | baseline | an agreed, recorded state of configuration items that the next change rests on and that changes only through change control, such as the line of development the project releases from, an identified version or a release |
 | configuration management strategy and plan | the rules the project records for its configuration management, such as those for the lines of development, the versioning, the change control and the releases, in a plan of their own or in its rules for contributors or the conventions of its version control system |
 | request for variance | a request to accept an item that departs from its requirements or its recorded configuration, also called a deviation, a waiver or a departure |
-| change history; change control record | the record of the changes of each item, each with its reason, its authority and the decision on it, such as the version control history with the review of each merge |
-| configuration status information | the records and the reports of the status and the history of the items, the baselines and the releases, such as the version control history, a changelog or release notes |
+| configuration status information | the information on the status and the history of the items, the baselines and the releases, which the configuration record holds and its reports give, such as the configuration status report, a changelog or release notes |
 | accepted | of an output of a process, such as a requirement, the design or the code: accepted by a decision, as the project records it |
 
 You may change the working copy, and a line of development that is no baseline, as part of the requested work.
@@ -66,6 +65,6 @@ The tasks apply whenever a change of a configuration item is proposed, decided, 
 | Tracking | Track and manage each approved change of a baseline and each request for variance until its closure - the item implemented, verified and released -, recording its state with the request |
 | Closing a change | You should prioritize, plan and close the changes, leaving the changes themselves to the technical processes and their confirmation to the verification and validation processes |
 | Traced | Trace each approved change to its request, its implementation and its release, so that a check can trace each modification, its reason and its authority |
-| Reason and authority | Record each change in the change history with its reason and its authority, referring to the request that carries it, such as its change request |
+| Reason and authority | Record each change in the configuration record with its reason and its authority, referring to the request that carries it, such as its change request |
 | History | Keep the history of each item by a mechanism registering the items, their submission and their release, so that a baseline can be restored |
 | Description | Keep the description of each configuration item current |

@@ -92,7 +92,7 @@ Move the specification between its states only by the transitions below.
 | Agree | the stakeholders concerned, the user or the acquirer among them; the reviewers `requirements-definition` names for the technical and the management review, where it requires these reviews | the specification is evaluated and fed back to the stakeholders concerned | the record of the agreement and the review minutes of the reviews passed |
 | Rework | the agent | a problem is found in a version not yet baselined, or a work product it takes its requirements from or traces to changes | the problem recorded, and the requirements it concerns open to change |
 | Baseline | the agent, through the configuration management process | the specification is agreed | the baseline identified with its version, and the record of its communication to the parties who work to it |
-| Revise | the agent | a change of a requirement or a new requirement is approved, whatever raised it | the change record, and a new version in Draft holding the change; the baselined version stays in force until the next baseline |
+| Revise | the agent | a change of a requirement or a new requirement is approved, whatever raised it | the change recorded in the configuration record, and a new version in Draft holding the change; the baselined version stays in force until the next baseline |
 | Retire | the agent, on the decision that retires the specification | the software it covers is retired, the work it serves is stopped at a decision gate, or another specification takes over its requirements | the specification marked no longer in force, kept with its baselines where the project keeps its records |
 
 ## Work
@@ -126,7 +126,7 @@ Check the specification by the criteria below, in addition to the steps Analysis
 | the traceability record | records the traces of its requirements |
 | the analysis report | records the results of analysing and evaluating it |
 | the customer request; the change request | raise the changes the transition Revise takes into it |
-| the change control record | records each change of it with its evaluation and decision |
+| the configuration record | records each change of it with its decision |
 | the communication record | records the communication of each baselined version and the feedback on it |
 | the configuration item: the baseline of the requirements | holds each baselined version of it |
 | the requirement specification | where the software is the system, the role in which the validation process takes it |

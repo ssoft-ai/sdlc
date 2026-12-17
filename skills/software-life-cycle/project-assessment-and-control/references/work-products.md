@@ -32,7 +32,7 @@ the participating parties of a review are those who agreed on it. None of them i
 | the risk management plan | assessment results available, progress analysed | the project planning process; the risk management process |
 | the risk mitigation plan | assessment results available, progress analysed | the risk management process |
 | the customer request | assessment results available, progress analysed | the acquirer |
-| the configuration management record | progress analysed, actions defined, progress agreed | the configuration management process, for the baseline the acquirer is to consent to |
+| the configuration record | progress analysed, actions defined, progress agreed | the configuration management process, for the baseline the acquirer is to consent to |
 | the training record | roles assessed | the human resource management process |
 | the personnel performance criteria | roles assessed | the human resource management process |
 | the personnel performance evaluation | roles assessed | the human resource management process |

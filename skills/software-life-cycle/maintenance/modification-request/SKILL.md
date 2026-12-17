@@ -47,7 +47,7 @@ Hold in the request each element below whose condition holds, complete as its la
 | Workaround | the request is a correction | the means of working around the problem until the modification is in use, provided to the operator or the users, or the finding that none exists; or a reference to the problem report that holds it |
 | Analysis | the request is analysed | the results of the steps Analysis and Options of `maintenance`, as the step Record of analysis records them, the options evaluated among them; or a reference to the analysis report where it holds them |
 | Recommendation | the request is analysed | the approval of an option or the rejection of the request recommended, with its grounds |
-| Decision | a decision on the request is taken | each decision taken on it, such as the option approved, the rejection of the request or the stop of its modification, with who decided, when and why; or a reference to the change control record or the decision record that holds it |
+| Decision | a decision on the request is taken | each decision taken on it, such as the option approved, the rejection of the request or the stop of its modification, with who decided, when and why; or a reference to the configuration record or the decision record that holds it |
 | Confirmation | the modification is confirmed | the date of the confirmation, and a reference to the test results it rests on |
 | Closure | the request is closed | the date, and how the request was closed: completed, with a reference to the acceptance record and the release or the version that carries the modification; or by the decision the Decision records |
 
@@ -119,7 +119,7 @@ Check the request by the criteria below.
 | the maintenance procedure | sets how the requests are received, recorded and tracked and how their requesters receive feedback, with the schemes of identifiers, categories and priorities the request takes |
 | the configuration item | holds the release and the version the request concerns, and takes the modification |
 | the analysis report | holds the request with the results of its analysis, its options and the chosen solution, where the project records the analysis apart from the request |
-| the change control record | records the decision on the option, as the step Decision record of `maintenance` requires |
+| the configuration record | records the decision on the option, as the step Decision record of `maintenance` requires |
 | the decision record | holds the decision on the request, where the project records it apart |
 | the change request | passes what the approved modification changes to configuration management, or a change in an accepted output to the process that owns it; its rejection starts the transition Rework |
 | the system requirements; the software requirements specification | hold the requirements an approved enhancement changes, which the request refers to |
