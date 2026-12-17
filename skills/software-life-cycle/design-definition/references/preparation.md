@@ -1,11 +1,5 @@
 # Preparing design definition
 
-## Acts of this situation
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| acquiring access to an enabling system that costs money or binds the project by conditions | - | Access |
-
 ## Preparing for design definition
 
 Outcomes served: characteristics defined, enabling systems available.

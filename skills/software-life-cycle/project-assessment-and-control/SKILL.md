@@ -27,24 +27,7 @@ organization's policy and procedures, where set.
 | problem record, corrective action register | the problem reports and the records of their actions, where the project keeps them |
 | change request | the information item proposing the change, kept where the project keeps change requests |
 
-## Acts that bind the project
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| a corrective or preventive action that changes the plan, the scope, the schedule, the budget, the resources or the assignments; replanning | the action requires a change of the agreement; the plan exceeds the project's authority or resources or the scope of the agreement; the feasibility evaluation of the project planning process found a resource unavailable, insufficient or unallocated, or a goal or a date unachievable; a stakeholder has not consented to a change of the project's requirements; for a delivery under an agreement, a criterion not passed, a date that cannot be met, an action the agreement forbids, or an open item - a duty of either party that has fallen due and is not met; for a person, the person is known to be committed to another project beyond what they can give, or the act contradicts the organization's human resource policy; a resource is known to be already given to another authorized project | Investigation, Impact, Problem record, Replanning; Its passing of `references/agreement.md`, where the agreement changes |
-
-Do not carry out an act of the table before the decision that opens it
-(`software-life-cycle`). Treat that decision as missing where a condition of the
-second column is known to hold and the request does not name it. Do not omit, on an
-explicit request, a record a task of this skill requires, such as the problem record. Where the
-project plan or a rule of the project names who decides an act of the table - whoever manages the
-project, a steering board -, take an explicit request as that decision only where
-the user is that party. Keep to the plan in force until the decision that changes
-it.
-
-Where the work needs a change to an accepted output of another process, name the
-defect and the outputs it affects. Pass a change request to the process that owns
-that output, which decides it. Do not change that output before that decision.
+Where the work needs a change to an accepted output of another process, pass a change request to the process that owns that output, which decides it.
 
 ## Where the other situations stand
 
@@ -60,8 +43,7 @@ that output, which decides it. Do not change that output before that decision.
 | the process is assessed or reported on | `references/process.md` | none: the file is consulted |
 | the source of an input or the receiver of an output is named | `references/work-products.md` | any step |
 
-Apply the rules and the acts of a file wherever its situation holds, in addition to
-those of this file.
+Apply the rules of a file wherever its situation holds, in addition to those of this file.
 
 ## Work assessed against its plan
 

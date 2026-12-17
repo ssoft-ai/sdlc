@@ -1,11 +1,5 @@
 # Keeping stored information
 
-## Acts of this situation
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| disposing of information, deleting a document or rewriting a stored record | the information that the request asks to dispose of has to be retained; a condition that can be checked before the act but is not confirmed counts as unmet, and the act waits; a condition that can be checked only at acceptance is named and left to the acceptance checks | Before disposal; Disposal; Archive; Disposal record |
-
 ## Performing information management
 
 Outcomes served: information handled, status recorded.

@@ -54,60 +54,6 @@ Perform an action on the system in operation, such as a repair, a replacement, a
 preventive servicing or a step of a migration, only where the maintenance functions are assigned
 to you or a request names that action.
 
-Where a request names a choice of the maintenance, such as the problem to correct, the
-modification option - fixing an error, updating a dependency, migrating to a version of the
-platform -, the release it goes into or the time, take that choice as decided.
-
-Where a request names a choice of the maintenance, carry out every other task of this skill that
-the work the request names involves, the records included.
-
-Where an act of this skill would change a system in operation or an environment others use, or
-would engage parties beyond the user - such as a restoration, a repair or a replacement of an
-element, a preventive servicing, a migration, reverting a model, ending the support of an old
-environment or ending a parallel operation -, name before the act its known consequences, such as
-an interruption of the services and its length, data that cannot be restored, and the parties and
-systems affected.
-
-Where you choose such an act yourself, rather than a request or an accepted decision naming it -
-such as an approved maintenance procedure prescribing it for the case that has arisen, the
-accepted maintenance strategy or the agreed migration plan -, do it only once it has been decided,
-with its known consequences named.
-
-Where a modification or a migration would affect what neither the request nor the accepted
-decision naming it names - another system, an interface, the users or the data, such as an
-incompatible change of an interface or a conversion of data with no way back -, name that impact
-before the modification or the migration is carried out, and wait for a decision.
-
-Where an act of this skill rests on a condition not met, or not confirmed though it can be checked
-before the act - such as the modification confirmed and its completion approved before its release
-is put into use, the data kept restorable, or the acceptance test an agreement requires passed
-before a parallel operation ends -, name that condition before the act and wait for a decision,
-unless the request, or an accepted decision such as the agreed migration plan, already names it.
-
-Where a condition of an act can be confirmed only by the checks of acceptance, name it before the
-act and leave it to those checks.
-
-Where the acceptance criteria of a modification, a test or an evaluation criterion of the modified
-or the unmodified parts, a maintenance procedure, or another criterion or limit of maintenance is
-already set, change, narrow, weaken, disable or remove it only on a decision naming that change, a
-request naming it included, never as your choice to make a check pass.
-
-Where such a criterion, limit or procedure is to be changed, narrowed, weakened, disabled or
-removed, name before the change what it leaves unchecked and its risk, and record the change with
-its reason, its decision and what it leaves unchecked where that criterion, limit or procedure is
-kept.
-
-Where a decision on such an act, its consequences, such an impact, such a condition or such a
-change departs from the maintenance strategy, a maintenance procedure or a task of this skill, that
-decision governs every rule of this skill that has you follow that strategy or that procedure or
-carry out that task.
-
-Where the maintenance would commit the project to what neither its rules nor its accepted
-decisions set - a cost, or the conditions of an agreement or of a licence, such as for access to an
-enabling system, a service or a supply of replacement elements -, present that commitment for a
-decision with its grounds and its options, and do not make it before the decision, unless the
-request already names that commitment.
-
 Where a modification would change the requirements, the architecture, the design or a system
 element, make that change only as work of the process of what it changes - the system/software
 requirements definition, the architecture definition, the design definition or the implementation
@@ -139,22 +85,6 @@ Where an agreement covers the maintenance or the support of the system, carry ou
 maintenance it sets, such as the approval of an option, the acceptance of a modification, the
 training and the access to old data it requires. This rule governs every rule of this skill that
 permits another option.
-
-Where a rule of this skill permits or requires an act that another rule of it has you wait for a
-decision on, wait for that decision.
-
-Where this skill, the agreement or a rule of the project names who decides or agrees a step of
-this skill, such as the acquirer for the approval of an option or the acceptance of a modification,
-or a change board, take a request as that decision or that agreement only where the user is that
-party. This rule governs every rule of this skill that lets a request decide an act or waive a
-decision.
-
-Leave out a binding task of this skill that the work involves, such as the analysis of a problem
-report, only on a decision of the user, or of the party the agreement or a rule of the project
-names, recorded with its reason.
-
-Where a request would leave out a record a task of this skill requires, such as the analysis
-report, keep that record. This rule governs the rule on leaving out a binding task.
 
 Where a step of this skill requires a record, keep it as the information management process has
 the project keep its information items, in the place the project names for that record, or, where

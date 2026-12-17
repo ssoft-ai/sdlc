@@ -24,21 +24,6 @@ organization's policy and procedures, where set.
 | change request | the information item proposing the change, kept where the project keeps change requests |
 | agreement | the contract or the order the project delivers under; for a self-run project, the goals and expected outputs recorded at its definition |
 
-## Acts that bind the project
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| adopting a plan or changing it - its scope, schedule, budget or deliveries, the criteria of a stage's decision gate -, by a piece of work included; activating a plan | the plan exceeds the project's authority or resources or the scope of the agreement; the feasibility evaluation found a resource unavailable, insufficient or unallocated, or a goal or a date unachievable; a stakeholder has not consented to a change of the project's requirements; for an activation, authority for the project has not been obtained; the action requires a change of the agreement; for a delivery under an agreement, a criterion not passed, a date that cannot be met, an action the agreement forbids, or an open item - a duty of either party that has fallen due and is not met | Feasibility, Schedule, Plans, Review; Activation and Stage opened, for an activation; Requirements, Scope, Gate criteria, Costs and budget and Interfaces of `references/project-plan.md`, where they change; Content of the plans of `references/project-plan.md`, for a plan adopted whole |
-
-Do not carry out an act of the table before the decision that opens it
-(`software-life-cycle`). Treat that decision as missing where a condition of the
-second column is known to hold and the request does not name it. Do not omit, on an
-explicit request, a record a task of this skill requires, such as the record of a plan. Where the
-project plan or a rule of the project names who decides an act of the table - whoever manages the
-project, a steering board -, take an explicit request as that decision only where
-the user is that party. Keep to the plan in force until the decision that changes
-it.
-
 ## Where the other situations stand
 
 | Situation | File | Enters at |
@@ -52,8 +37,7 @@ it.
 | the process is assessed or reported on | `references/process.md` | none: the file is consulted |
 | the source of an input or the receiver of an output is named | `references/work-products.md` | any step |
 
-Apply the rules and the acts of a file wherever its situation holds, in addition to
-those of this file.
+Apply the rules of a file wherever its situation holds, in addition to those of this file.
 
 ## Work planned
 
@@ -72,7 +56,7 @@ baseline schedule for such a piece of work.
 | Detail | You should describe each architecture element, its processes and activities in detail consistent with its risks, group related tasks into project tasks by organizational duties, and name in each the objects of work it develops or produces and its related tasks |
 | Activities and tasks | Define the activities and tasks according to the project's life cycle, with their interdependencies in the project network diagram |
 | Size and effort | Define the size of the tasks and estimate the effort and resources they need |
-| Schedule | Define and maintain the schedule - sequence, start and end dates of the activities, key events and phases, delivery dates, the major interdependencies with external inputs and outputs, and when the resources are engaged - from the management and technical goals and effort estimates; adopting the baseline schedule as a plan is an act of the table |
+| Schedule | Define and maintain the schedule - sequence, start and end dates of the activities, key events and phases, delivery dates, the major interdependencies with external inputs and outputs, and when the resources are engaged - from the management and technical goals and effort estimates |
 | Its content | You should name in it the activities' duration, relationships, interdependencies and sequence, the milestones, resources used, analyses, and reserves for risk management and timely completion |
 | Feasibility | Evaluate that the resources for performing and managing the project - personnel, materials, technologies, environment - are available, sufficient and allocated, and the dates and goals achievable with them and the constraints, recording the result |
 | Requirements changed | You may change the project's requirements at the feasibility evaluation, as needed and with the consent of all stakeholders, to meet the completion criteria; changing an accepted stakeholder requirement is an act of the stakeholder needs and requirements definition process |

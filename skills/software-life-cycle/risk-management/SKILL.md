@@ -28,21 +28,6 @@ A risk is the effect of uncertainty on objectives: negative, a threat, or positi
 | risk mitigation plan | the actions of a response, in its problem report or the profile entry |
 | managing a response as a problem | a problem report, tracked to closure by the means the project handles problems with |
 
-## Acts that bind the project
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| selecting a response to a risk | - | Estimate; Response options, for the response named only |
-| accepting a risk above its acceptable level, carrying out a request that carries one included | the risk, known to the agent, is not named to the user with its likelihood, consequences and the response options | Estimate; Comparison; Response options; Accepted risk |
-| setting or changing the acceptable levels and the conditions for accepting a risk | - | Acceptable levels, Level record |
-
-Do not carry out an act of the table before the decision that opens it
-(`software-life-cycle`). Treat that decision as missing where a condition of the
-second column is known to hold and the request does not name it. Do not omit, on an
-explicit request, a record a task of this skill requires, such as the risk in the profile. Treat a request as the selection of a response only where the user is among the stakeholders
-who decide on risks. Treat a request the user confirms after the risk is named as
-the acceptance of that risk only where the user is among the stakeholders who decide on risks.
-
 ## Where the other situations stand
 
 | Situation | File | Enters at |
@@ -56,8 +41,7 @@ the acceptance of that risk only where the user is among the stakeholders who de
 | the process is assessed or reported on | `references/process.md` | none: the file is consulted |
 | the source of an input or the receiver of an output is named | `references/work-products.md` | any step |
 
-Apply the rules and the acts of a file wherever its situation holds, in addition to
-those of this file.
+Apply the rules of a file wherever its situation holds, in addition to those of this file.
 
 ## A risk met in the work
 

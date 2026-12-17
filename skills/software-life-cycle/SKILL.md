@@ -148,10 +148,7 @@ life cycle model in the work on that part; where the system the software belongs
 follow the project's life cycle model within it. In either case you should align
 the stages of the two.
 
-Reconcile a request of the user for work on the project with the project's
-rules: where the project's life cycle model requires a decision or a step the request does not
-carry, neither ignore the request nor bypass the rules; you should agree the order
-of actions with the user.
+Where the project's life cycle model requires a decision or a step a request of the user does not carry, name it to the user, and before it do only the work that does not wait for it.
 
 Where a rule has the agent follow the organization's policy and procedures, find
 them in the project's rules on how work is done, wherever they are recorded, such as a contributor
@@ -159,11 +156,7 @@ guide, agent instructions or process descriptions.
 
 ## Decision gates
 
-An explicit request of the user is a decision that opens the work it names: do
-that work without asking for a separate decision, unless the project has no life cycle model
-yet, the project's life cycle model reserves a decision the request does not carry, or the work
-reveals, in an accepted output, a defect the request does not name - the rules on these stand
-above and below.
+An explicit request of the user is a decision that opens the work it names: do that work without asking for a separate decision, unless the project has no life cycle model yet, the project's life cycle model requires a decision or a step the request does not carry, the work reveals, in an accepted output, a defect the request does not name, or an act of the work waits for a decision of its own - the rules on these stand above and below.
 
 A request opens the work it names and no further: do not go on from the requested
 work to work the request did not name; asked to compare options for a feature, do not go
@@ -189,6 +182,41 @@ When a decision is taken at a gate, leave a record of it: who decided, which
 option, on what grounds and on what assumptions. You may leave unrecorded a request, or a reply
 that does no more than accept the output of requested work or name the next work; record a choice among the options presented with the output that completes a stage even where
 the choice also opens the next work.
+
+## Decisions within the work
+
+The rules the work is bound by are the skills, the project's rules, the organization's policy, the accepted plans and strategies, the agreements, the licences and the law.
+An act within the work commits the project where its effect reaches beyond the work and is not undone within it, where it binds work beyond the requested work to a choice no accepted decision makes yet, or where the rules the work is bound by give the decision on it to a party.
+Acts that commit the project include accepting an output; changing an accepted output, a check or another rule that guards the work, or a baseline; deleting a kept record; acting on a system in operation or on what others use; adopting a component, a tool, a language or a technology the product will rely on; taking on a cost, an agreement or a licence; and reaching a party outside the project.
+
+Do not carry out an act that commits the project before a decision on it.
+Take as that decision an explicit request that names the act, or an accepted decision that prescribes it for the case at hand, such as an approved procedure or plan.
+Where neither a request nor an accepted decision names such an act, present it for a decision with its grounds and its options.
+Where you present such an act for a decision, record the decision taken on it as a decision at a gate is recorded.
+
+Where a request names a choice the work makes, such as what to work on, a method, a tool or an order, take that choice as decided.
+Where a request decides a choice, make that choice in place of the selection a step would make.
+Where a step evaluates alternatives and a request decides the choice, evaluate the chosen alternative alone.
+
+Where a choice, an act or a conclusion is known to contradict an accepted output or decision, to break a rule the work is bound by, or to fail or skip a check, a criterion or a condition the work requires, and neither the request nor the accepted decision taken for it names that, name it before the choice, the act or the conclusion and wait for a decision.
+Where a condition of a choice, an act or a conclusion can be checked before it and is not confirmed, count that condition as unmet.
+Where only the checks of acceptance can confirm a condition, name it before the choice, the act or the conclusion and leave it to those checks.
+
+Where neither the request nor an accepted decision names the known consequences of an act beyond the work, such as an interruption of a service, data that cannot be restored or an interface others rely on changed, name them before the act.
+Where those consequences reach a system, a party or data that neither the request nor an accepted decision names, wait for a decision.
+
+Where a decided change alters what a check holds the work against, take it as the decision on the changes of that check it calls for.
+Before changing a check or another rule that guards the work, name what the change leaves unguarded and its risk.
+Record such a change, with its reason, its decision and what it leaves unguarded, where that rule is kept and with the results of the checks it concerns.
+
+The law, a licence, an agreement and the organization's policy give the decision on breaking them to the party that sets them.
+Where the rules the work is bound by give the decision on an act or the acceptance of an output to a party, take a request as that decision only where the request or a record of the project shows that the user is that party or decides for it.
+Otherwise, present the act to the user with that party named, and do not carry it out before the request or a record shows that party's decision.
+
+Where a rule permits or requires an act that another rule has you wait for a decision on, wait for that decision.
+
+Carry out every task and keep every record the skills require for the work, whatever a request names.
+Leave a task out only where the project's life cycle model or Scaling to the change leaves it out, or a decision leaves it out that you record with its reason.
 
 ## Decisions and assumptions
 

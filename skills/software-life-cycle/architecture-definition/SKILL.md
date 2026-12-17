@@ -24,17 +24,6 @@ its elements, their relationships and the principles of its design and evolution
 | architectural entity | an element of an architecture model: a function, a flow, an interaction, a component, a node, a link |
 | accepted architecture | the architecture baseline: the architecture document and the decision records the project keeps under configuration management |
 
-## Acts that bind the project
-
-The common situation binds the project by no act; the acts of the other situations stand in their
-files. Do not carry out an act of a file's table before the decision that opens it
-(`software-life-cycle`). Treat that decision as missing where a condition of the
-second column is known to hold and the request does not name it. Do not omit, on an
-explicit request, a record a task of this skill requires, such as the rationale of a selection.
-Where the approach to managing the architecture or a rule of the project names who decides an act -
-an architect, a review board -, take an explicit request as that decision only where
-the user is that party.
-
 ## Where the other situations stand
 
 | Situation | File | Enters at |
@@ -48,9 +37,8 @@ the user is that party.
 | the process is assessed or reported on | `references/process.md` | none: the file is consulted |
 | the source of an input or the receiver of an output is named | `references/work-products.md` | any step |
 
-Apply the rules and the acts of a file wherever its situation holds, in addition to
-those of this file. Apply a file entered at a step of `references/decision.md` at
-that step, in addition to that file.
+Apply the rules of a file wherever its situation holds, in addition to those of this file.
+Apply a file entered at a step of `references/decision.md` at that step, in addition to that file.
 
 ## A change checked against the accepted architecture
 

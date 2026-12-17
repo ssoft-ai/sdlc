@@ -49,51 +49,6 @@ would destroy data of the system or transfer them to another organization, at an
 out by the tasks of this skill, whatever process found the need for it, such as the operation
 process requesting the retirement or the maintenance process replacing an element.
 
-Where a request names a choice of the disposal, such as the withdrawn element, the disposition of
-an element or of its data, the time, or the disposal strategy or a part of it, take that choice as
-decided.
-
-Where a request names a choice of the disposal, carry out every other task of this skill that the
-work the request names involves, the records included.
-
-Where an act of this skill would change a system in operation or an environment others use, or
-would engage parties beyond the user - such as a shutdown that stops a service, deleting or
-destroying an element or data, ending the support, ending a parallel operation, removing a release
-from its supply chain, or transferring data to another organization -, name before the act its
-known consequences: what cannot be restored, who loses a service or its support, and what records
-and obligations survive it.
-
-Where you choose such an act yourself, rather than a request or an accepted decision naming it -
-such as the accepted disposal strategy or the accepted software retirement plan -, do it only once
-it has been decided, with its known consequences named.
-
-Where an act of this skill rests on a condition not met, or not confirmed though it can be checked
-before the act - such as the data that are to be kept archived and accessible as the agreement
-requires, the users notified as the software retirement plan sets, no other system depending on
-the withdrawn element, the retention period a legal or contractual obligation or the
-organization's policy sets having expired, or the acceptance test an agreement requires passed
-by the replacing system before a parallel operation ends -, name that condition before the act and
-wait for a decision, unless the request, or an accepted decision such as the accepted disposal
-strategy, already names it.
-
-Where what is kept, a retention period, a way of destroying data, an inspection criterion of
-storage, or another criterion or procedure of the disposal is already set, change, narrow, weaken
-or remove it only on a decision naming that change, a request naming it included, never as your
-choice to make a check pass.
-
-Where such a criterion or procedure is to be changed, narrowed, weakened or removed, name before
-the change what it leaves unkept or unchecked and its risk, and record the change with its reason
-and its decision where that criterion or procedure is kept.
-
-Where a decision on such an act, its consequences, such a condition or such a change departs from
-the disposal strategy, the software retirement plan or a task of this skill, that decision governs
-every rule of this skill that has you follow that strategy or that plan or carry out that task.
-
-Where the disposal would commit the project to what neither its rules nor its accepted decisions
-set - a cost, or the conditions of an agreement or of a licence, such as for access to an enabling
-system or a destruction service -, present that commitment for a decision with its grounds and its
-options, and do not make it before the decision, unless the request already names that commitment.
-
 Where the work would move software in use or its data to a new operational environment, or end the
 support of an old environment the software is migrated from, carry it out only as work of the
 maintenance process, not as a task of this skill.
@@ -134,23 +89,6 @@ Where an agreement covers the system, its services, its data or their retirement
 duties of disposal it sets, such as the protection of the data and the access to them for audit,
 the parallel operation, the training and the notice to the users it requires. This rule governs
 every rule of this skill that permits another option.
-
-Where a rule of this skill permits or requires an act that another rule of it has you wait for a
-decision on, wait for that decision.
-
-Where this skill, the agreement or a rule of the project names who decides or agrees a step of
-this skill, such as a retirement board, the acquirer for the acceptance of the completed disposal,
-or the owner of the data, take a request as that decision or that agreement only where the user is
-that party. This rule governs every rule of this skill that lets a request decide an act or waive a
-decision.
-
-Leave out a binding task of this skill that the work involves, such as a parallel operation, only
-on a decision of the user, or of the party the agreement or a rule of the project names, recorded
-with its reason.
-
-Where a request would leave out a record a task of this skill requires, such as the change history
-of the retirement actions, keep that record. This rule governs the rule on leaving out a binding
-task.
 
 Where a step of this skill requires a record, keep it as the information management process has
 the project keep its information items, in the place the project names for that record, or, where

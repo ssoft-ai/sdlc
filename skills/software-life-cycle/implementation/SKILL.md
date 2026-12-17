@@ -37,34 +37,6 @@ procedures, where set.
 Where a change of an implemented element has been decided, implement it by the tasks of this
 skill as a new element, whatever process decided it.
 
-Where a request names a choice of the implementation, such as an algorithm, a component, a
-language construct or the placement of code, take that choice as decided.
-
-Where a request names a choice of the implementation, carry out every other task of this skill,
-the records included.
-
-Where a choice of the implementation, made by a request or by you, is known to contradict an
-accepted requirement, the accepted architecture or design, the coding standard, or the conditions
-of an agreement or of a licence, or rests on such a condition not yet confirmed though it can be
-checked before acting, name that conflict or that unconfirmed condition before acting on the
-choice and wait for a decision, unless the request already names it.
-
-Where a decision on such a conflict departs from an accepted output, the coding standard or a
-condition, that decision governs every rule of this skill that has you follow them.
-
-Where the implementation would commit the project to what neither its rules nor its accepted
-decisions set - a cost, the conditions of an agreement or of a licence, a component the product
-relies on, a standard, a method, a tool or a programming language -, present that commitment for
-a decision with its grounds and its options, and do not make it before the decision, unless the
-request already names that commitment.
-
-Where a rule of this skill permits or requires an act that another rule of it has you wait
-for a decision on, wait for that decision.
-
-Where a rule of the project names who decides a step of this skill, such as a maintainer or a
-review board, take a request as that decision only where the user is that party. This rule
-governs every rule of this skill that lets a request decide an act or waive a decision.
-
 Where a step of this skill requires a record, keep it as the information management process has
 the project keep its information items, in the place the project names for that record, or,
 where the project names none, in a place you propose with the output of the work.
@@ -106,7 +78,6 @@ enabling systems available.
 | Access | Obtain or acquire access to the enabling systems, services and materials to be used |
 | Validation | You should have the validation process confirm, by objective evidence, that an enabling system achieves its intended use |
 | Activities | Select the activities and tasks of this skill, place them in the project's life cycle model - the life cycle model the agreement sets, where it sets one - and plan them by its stages, their goals and their outputs |
-| Tasks left out | Leave out a binding task of this skill only on a decision of the user, or of the party a rule of the project names, recorded with its reason |
 | Activity order | You may have the activities and tasks overlap, interact, and be performed iteratively or recursively |
 | Plans | Develop plans for the work of this process, naming the standards, methods, tools, actions and responsibilities for the development and the qualification of every requirement, safety and security included |
 | Plan record | Record the plans and carry them out |

@@ -1,12 +1,5 @@
 # Support, payment, transfer and closure
 
-## Acts of this situation
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| the transfer of responsibility | a criterion not passed; a date that cannot be met; an action the agreement forbids; an open item - a duty of either party that has fallen due and is not met; what can be checked is checked; a release criterion whose fulfilment cannot be shown counts as unmet; a condition that can be checked before the act but is not confirmed counts as unmet, and the act waits; a condition that can be checked only at acceptance is named and left to the acceptance checks | Acceptance documents, Transfer, Record of transfer |
-| closure | a criterion not passed; a date that cannot be met; an action the agreement forbids; an open item - a duty of either party that has fallen due and is not met; what can be checked is checked; a release criterion whose fulfilment cannot be shown counts as unmet; a condition that can be checked before the act but is not confirmed counts as unmet, and the act waits; a condition that can be checked only at acceptance is named and left to the acceptance checks | Closure, Open items, Record of closure, Portfolio |
-
 ## Delivering and supporting the product or the service
 
 Outcomes served: obligations satisfied, responsibility transferred.

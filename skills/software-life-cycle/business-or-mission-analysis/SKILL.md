@@ -33,18 +33,6 @@ mission analysis, where set.
 Treat a request that names a solution or its class - "make feature X" - as the
 explicit request for the selection of that class.
 
-## Acts that bind the project
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| the selection of the preferred solution class or classes, or the rejection of all of them | the solution does not resolve the named problem; contradicts the organization's strategy | Problem; Evaluation of the class named, with no other class identified or compared; Traceability |
-
-Do not carry out an act of the table before the decision that opens it
-(`software-life-cycle`). Treat that decision as missing where a condition of the
-second column is known to hold and the request does not name it. Do not omit, on an
-explicit request, a record a task of this skill requires, such as the traceability of the selected
-class. Where a rule of the project names who selects the class - a product owner, a board -, take an explicit request as that decision only where the user is that party.
-
 ## Where the other situations stand
 
 | Situation | File | Enters at |
@@ -58,8 +46,7 @@ class. Where a rule of the project names who selects the class - a product owner
 | the process is assessed or reported on | `references/process.md` | none: the file is consulted |
 | the source of an input or the receiver of an output is named | `references/work-products.md` | any step |
 
-Apply the rules and the acts of a file wherever its situation holds, in addition to
-those of this file.
+Apply the rules of a file wherever its situation holds, in addition to those of this file.
 
 ## A problem a request names
 

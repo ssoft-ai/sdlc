@@ -1,11 +1,5 @@
 # Planning quality management
 
-## Acts of this situation
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| assigning duties and authority for quality | the act is known to contradict the quality requirements of the agreement with the acquirer | Duties |
-
 ## Planning quality management
 
 Outcomes served: quality policy implemented, resources provided.
