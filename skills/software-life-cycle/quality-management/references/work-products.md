@@ -29,7 +29,7 @@ organization's policy and procedures.
 | the audit report | policy improved | the quality assurance process; the project assessment and control process, from audits |
 | the assessment report | policy improved | the life cycle model management process, from process assessment |
 | the evaluation report | results analysed, policy improved | the quality assurance process; the life cycle model management process, for the results of process improvements |
-| the review record | policy improved | this process, from earlier reviews; the project assessment and control process, from the reviews of the project |
+| the review minutes | policy improved | this process, from earlier reviews; the project assessment and control process, from the reviews of the project |
 | the benchmarking data | policy improved | other organizations and the industry |
 | the process performance data | policy improved | the measurement process |
 | the progress status record | policy improved | the project assessment and control process |
@@ -49,7 +49,7 @@ organization's policy and procedures.
 | the acceptance criteria | evaluation criteria established, results analysed, policy improved | the quality assurance process |
 | the quality plan | quality policy implemented, policy improved | the quality assurance process |
 | the review plan | policy improved | the quality assurance process |
-| the review record | policy improved | the life cycle model management process; the quality assurance process |
+| the review minutes | policy improved | the life cycle model management process; the quality assurance process |
 | the analysis report | results analysed, policy improved | organization management; this process, for the review of the quality policy and procedures |
 | the corrective action register | results analysed, policy improved | the quality assurance process; the project assessment and control process |
 | the change request: for a corrective action on a controlled item | results analysed | the configuration management process |

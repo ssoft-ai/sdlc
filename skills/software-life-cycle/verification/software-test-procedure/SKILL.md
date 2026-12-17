@@ -124,7 +124,7 @@ Check the procedure by the criteria below, whatever process forms it.
 | the verification results | hold the conclusions drawn from the runs of the procedure |
 | the change request | carries a decided change of the procedure, or of what it tests |
 | the traceability record | records the traces between the test cases and the requirements they test |
-| the review record | records a review of the procedure that completes the transition Check |
+| the review minutes | record a review of the procedure that completes the transition Check |
 | the configuration item | holds each baselined version of the procedure |
 
 ## Example

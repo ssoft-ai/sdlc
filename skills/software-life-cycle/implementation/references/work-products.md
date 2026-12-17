@@ -70,6 +70,6 @@ Where this process is the source, the work product is the previous version the p
 | the software test plan | element implemented | the verification process |
 | the test log | element implemented | the verification process |
 | the test incident report | element implemented | the quality assurance process, for problem resolution; the verification process |
-| the review record: the code reviews of unit testing | element implemented | the verification process |
+| the review minutes: of the code reviews of unit testing | element implemented | the verification process |
 | the traceability record | element implemented, traceability established | the verification process; the quality assurance process |
 | the configuration item: the baseline of the implemented elements, a model of an AI system with the record of how it was built included | element packaged or stored, model building documented | the configuration management process |
