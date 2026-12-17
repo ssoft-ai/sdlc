@@ -10,8 +10,8 @@ Outcomes served: taxonomy defined, knowledge developed, knowledge available, use
 |---|---|
 | Requests of users | Pass the modification requests and problem reports of an asset's users to the domain engineer, for analysis and for adjusting plans and actions |
 | Their tracking | Continuously register and track each such request and report, and take the action that follows on it |
-| Change requests for assets | Analyse and track them in the change control record, and make the changes needed through the processes the row The change names |
-| Change requests for domain models | Analyse and track those for domain models and domain architectures in the change control record, and make the changes needed |
+| Change requests for assets | Analyse them, track them in the configuration record, and make the changes needed through the processes the row The change names |
+| Change requests for domain models | Analyse those for domain models and domain architectures, track them in the configuration record, and make the changes needed |
 | Options | Consider, in analysing a modification request for an asset and selecting an option, the conformance to the domain models and architecture, where the project has them, the impact on the systems and products using the asset, on its future users and on its reusability |
 | The change | Have each changed part of an asset - a requirement, the architecture, the design, a system element - changed by the process that changes it in any product: system/software requirements definition, architecture definition, design definition or implementation, then integration and verification |
 | Support | You may support an asset by the work of maintenance and of problem resolution, which quality assurance carries |

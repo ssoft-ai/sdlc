@@ -27,6 +27,6 @@ the other parties concerned are parties outside the life cycle.
 | the infrastructure requirements: for the enabling systems of the process | enabling systems available | the infrastructure management process |
 | the retirement notification | elements disposed | the customers; the transition process, where a system replacing the withdrawn element is to be installed |
 | the communication record | environment restored, reports available | the users and the other parties concerned |
-| the change history: the actions of the disposal and the confirmations of its completion | elements disposed, reports available | the configuration management process; the information management process |
+| the configuration record: the actions of the disposal and the confirmations of its completion | elements disposed, reports available | the configuration management process; the information management process |
 | the analysis report: the long-term impacts and the operating knowledge | reports available | the knowledge management process |
 | the acceptance record: of the completed disposal | reports available | the configuration management process; the acquirer, where the system is provided under an agreement |

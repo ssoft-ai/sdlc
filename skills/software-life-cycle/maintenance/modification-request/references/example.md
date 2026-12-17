@@ -113,7 +113,7 @@ Approve option 1: it meets the need within 4 person-days and keeps the bound of 
 
 ## Decision
 
-Option 1 approved by Elena Volkova, product owner of the Room booking service, on 2026-12-15, on the grounds the Recommendation gives; recorded in the change control record, entry CC-19.
+Option 1 approved by Elena Volkova, product owner of the Room booking service, on 2026-12-15, on the grounds the Recommendation gives; recorded in the configuration record, entry CC-19.
 
 ## Confirmation
 

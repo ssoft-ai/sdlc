@@ -83,7 +83,7 @@ Recommended: approve.
 ## Decision
 
 Approved by Elena Volkova, product owner of the Room booking service, who decides the changes of its releases, on 2026-12-12, on the grounds the Evaluation gives: the change of C2.1, its unit tests and TP-3 Book a room, to enter the branch the project releases from and release 1.4.1.
-Recorded in the change control record, entry CC-18.
+Recorded in the configuration record, entry CC-18.
 
 ## Implementation
 
