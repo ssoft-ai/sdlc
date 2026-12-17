@@ -32,7 +32,7 @@ later one.
 | the change request | agreement established | the supplier; the project assessment and control process; the portfolio management process, for a redirection, a suspension or a cancellation |
 | the customer request: a new or changed requirement | agreement established | the stakeholders |
 | the meeting support record: the meeting agenda and minutes | product accepted | the supplier |
-| the progress status record | product accepted, obligations satisfied | the supplier |
+| the progress report | product accepted, obligations satisfied | the supplier |
 | the review minutes: of the acceptance reviews the transition process supports | request prepared, product accepted | the transition process |
 | the tracking system | product accepted, obligations satisfied | the infrastructure management process |
 | the acceptance test plan | product accepted | the supplier |
@@ -61,7 +61,7 @@ later one.
 | the change request | agreement established | the supplier; the configuration management process; the project planning process |
 | the communication record: with the supplier | supplier selected, product accepted, obligations satisfied | the supplier |
 | the meeting support record: the meeting agenda and minutes | product accepted | the supplier |
-| the progress status record | product accepted, obligations satisfied | the project assessment and control process |
+| the progress report | product accepted, obligations satisfied | the project assessment and control process |
 | the review minutes | request prepared, product accepted | the project assessment and control process |
 | the data and the open items for the supplier | obligations satisfied | the supplier |
 | the product: accepted | product accepted | the configuration management process; the integration process |

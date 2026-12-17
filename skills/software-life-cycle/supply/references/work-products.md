@@ -22,7 +22,7 @@ The outcomes are those `references/process.md` names.
 | the meeting support record: the meeting agenda and minutes | obligations satisfied | the acquirer |
 | the tracking system | product provided, obligations satisfied | the infrastructure management process |
 | the data and the open items of the acquirer | obligations satisfied | the acquirer |
-| the progress status record | obligations satisfied | the project assessment and control process |
+| the progress report | obligations satisfied | the project assessment and control process |
 | the customer satisfaction data: feedback and complaints | obligations satisfied | the acquirer |
 | the review minutes: of the acceptance reviews the transition process supports | product provided, obligations satisfied | the transition process |
 | the product release strategy | product provided | the project planning process; the maintenance process |
@@ -49,7 +49,7 @@ The outcomes are those `references/process.md` names.
 | the commitment / agreement: a commitment or the licence and the published terms of support | agreement established | the acquirer; the project assessment and control process; the stakeholder needs and requirements definition process; the implementation process |
 | the change request | agreement established | the acquirer; the project assessment and control process; the configuration management process |
 | the meeting support record: the meeting agenda and minutes | obligations satisfied | the acquirer |
-| the progress status record | obligations satisfied | the acquirer |
+| the progress report | obligations satisfied | the acquirer |
 | the customer satisfaction data | obligations satisfied | the quality management process; the measurement process |
 | the configuration item: each of the release | product provided | the configuration management process |
 | the product release information | product provided | the acquirer; the operation process |

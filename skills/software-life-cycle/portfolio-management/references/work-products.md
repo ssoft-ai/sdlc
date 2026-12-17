@@ -20,7 +20,7 @@ party whose accountability and authority this process defines.
 | the stakeholder requirements | opportunities qualified, projects sustained, projects redirected or terminated | the stakeholder needs and requirements definition process |
 | the project plan | resources allocated, authority defined, projects sustained, projects redirected or terminated | the project planning process |
 | the risk management plan | resources allocated, projects sustained, projects redirected or terminated | the risk management process |
-| the project status report | projects sustained | the project assessment and control process |
+| the progress report | projects sustained | the project assessment and control process |
 | the process performance data | projects redirected or terminated | the measurement process |
 | the process repository | projects sustained, projects redirected or terminated | the life cycle model management process |
 | the review minutes | projects sustained, projects redirected or terminated | the project assessment and control process, from the management and technical reviews of the project |
@@ -43,7 +43,7 @@ party whose accountability and authority this process defines.
 | the record of the portfolio: the projects recommended, under way with their assessments, potential with their priority, rejected, to be stopped or otherwise not recommended, awaiting information for analysis, closed | opportunities qualified, projects defined, resources allocated, projects sustained, projects redirected or terminated, projects closed | organization management |
 | the roles of the project team, with the responsibility, accountability and authority of each; the need for knowledge and competence in AI | authority defined, resources allocated | the human resource management process |
 | the communication record | authority defined, projects sustained | the project manager: the accountability, the authority and the reporting requirements, the decisions of an assessment |
-| the project status report; the report on the execution of the portfolio as a whole | projects sustained | organization management |
+| the progress report; the report on the execution of the portfolio as a whole | projects sustained | organization management |
 | the corrective actions for the deviations of a project's indicators from the planned ones | projects sustained, projects redirected or terminated | the project assessment and control process |
 | the change request of the portfolio | projects redirected or terminated | organization management, for decision |
 | the process repository | projects redirected or terminated | the life cycle model management process |
