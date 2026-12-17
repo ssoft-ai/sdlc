@@ -25,7 +25,6 @@ organization's policy and procedures, where set.
 | agreement | the contract or the order the project delivers under; for a self-run project, the goals and expected outputs recorded at its definition |
 | progress status record, project status report, communication record, analysis report | the status note or report the project keeps - a note at a milestone, a status page, the reply; the same note may serve as all of them |
 | corrective action register | the records of the actions on the problems, where the project keeps them |
-| change request | the information item proposing the change, kept where the project keeps change requests |
 
 Where the work needs a change to an accepted output of another process, pass a change request to the process that owns that output, which decides it.
 

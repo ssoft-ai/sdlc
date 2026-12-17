@@ -8,7 +8,6 @@ Outcomes served: procedures implemented.
 |---|---|
 | Closed loop | Establish a problem resolution process for all problems, nonconformities included, detected in the products and the activities, as a closed loop: each problem detected is reported and entered into the process, the actions on it are initiated, the parties concerned are informed, its causes are identified, analysed and eliminated where possible, its resolution is reached and distributed, its status is tracked and reported; and record it as the problem management plan: its activities, the approach to resolution, the tracking and the time limits |
 | Categories and priorities | You should include in the process a scheme of categories and priorities to classify the problems by, for trend analysis and resolution |
-| Change requests | You may apply or adapt the loop to handling, tracking and controlling change requests for software, which the configuration management process identifies and records |
 
 ## Responding to incidents and problems
 

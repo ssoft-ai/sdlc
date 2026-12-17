@@ -73,7 +73,6 @@ The tasks apply whenever requirements are defined or changed, from a requirement
 | Characteristics | You should check each requirement and the set as necessary, implementation-independent, unambiguous, consistent, complete, singular, feasible, traceable, verifiable, affordable and bounded, and identify the deficiencies, conflicts and bottlenecks of the set |
 | Verification and validation | You should apply verification and validation in the analysis |
 | Change | Evaluate the impact of the change or new requirement on cost, dates, risks and technical consequences |
-| Change rationale | You should give a change request for a requirement the rationale that shows its acceptability and its conformance to the stakeholder requirements |
 | Its decision | Have the change or the new requirement approved or rejected before it enters the specification |
 | Change record | Record the change or the new requirement with its evaluation and decision |
 | Feedback | Feed back the analysed requirements to the stakeholders concerned for examination, to confirm that their needs, requirements and expectations are interpreted and expressed correctly in the system requirements |

@@ -21,7 +21,6 @@ organization's policy and procedures, where set.
 | project | work with its own purpose, resources, management and decision to start: a product, a new version, a major change |
 | plan, its parts included | the record of goals, scope, work, schedule, resources and duties, in the information items where the project keeps its plans; the interdependencies of the work items serve as the project network diagram, the milestones as the product release strategy and release plan |
 | life cycle model, project strategy | what the project's plans record: the life cycle model and processes selected or tailored from the organization's ones for the project, a release or a stage; where it has recorded none, the model `software-life-cycle` has the agent propose |
-| change request | the information item proposing the change, kept where the project keeps change requests |
 | agreement | the contract or the order the project delivers under; for a self-run project, the goals and expected outputs recorded at its definition |
 
 ## Where the other situations stand
