@@ -17,7 +17,7 @@ Outcomes served: approach defined.
 | Step | What the agent does |
 |---|---|
 | Qualification requirements | For the system, you should include in its qualification requirements the criteria for evaluating conformance to the system requirements |
-| Earlier tests | You may develop the tests of the system during the analysis of the system requirements, and the tests and the test data of the software product during the analysis of the software requirements, the detailed design or the construction of the software |
+| Earlier tests | You may develop the tests of the system during the analysis of the system requirements, and the test cases and the test data of the software product during the analysis of the software requirements, the detailed design or the construction of the software |
 
 ## Performing verification
 
