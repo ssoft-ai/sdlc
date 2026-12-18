@@ -1,19 +1,14 @@
 # Qualification testing and readiness for delivery
 
-These rules add to `SKILL.md` where a software item or the system is qualification-tested, or the
-system is concluded ready for delivery. Qualification testing is the verification of an integrated
-software item or of the integrated system against its qualification requirements: the criteria by
-which it is recognized as conforming to its specified requirements and ready for use or for
-integration. A row naming a software item or the system applies where that item or the system is
-qualification-tested.
+Qualification testing verifies an integrated software item or the integrated system against its qualification requirements, so that the implementation of each software requirement and of each system requirement is tested for compliance, the integrated software product satisfies its specified requirements, and the system is ready for delivery.
+A row naming a software item or the system applies where that item or the system is qualification-tested.
 
-| Term | Meaning |
+| Term | Stands for |
 |---|---|
-| qualification requirement | a requirement of a software item or of the system that its qualification testing tests |
+| qualification requirement | a criterion by which a software item or the system is recognized as conforming to its specified requirements and ready for use or for integration, which its qualification testing tests |
 | deliverable product | the product delivered to the acquirer or released to its users |
 
-Carry out the tasks of this file that concern a software item for each software item, or for each
-configuration item where the project defines configuration items.
+Carry out the tasks of this file that concern a software item for each software item, or for each configuration item where the project defines configuration items.
 
 ## Preparing for verification
 
@@ -50,4 +45,3 @@ Outcomes served: readiness confirmed, report made.
 | Step | What the agent does |
 |---|---|
 | Readiness | For the system, confirm that it is ready for delivery only where each of its qualification requirements is verified, and name each condition of delivery that only the checks of acceptance can confirm |
-| Communication | For the system, communicate its test results to all the stakeholders |
