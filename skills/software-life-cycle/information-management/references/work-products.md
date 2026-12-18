@@ -22,7 +22,7 @@ sources are the bodies that publish documentation standards.
 | the quality criteria | information handled | the quality assurance process |
 | the review plan | information handled | this process, for the information maintenance actions |
 | the change request | information handled | every process that applies the document |
-| the change history | information handled, information available | the maintenance process; the disposal process, for the change history of the system kept in the archive |
+| the configuration record | information handled, information available | the maintenance process; the disposal process, for the record of the system kept in the archive |
 | the backup / recovery record | information handled | the infrastructure management process; the life cycle model management process |
 | the assessment results repository | information handled | the life cycle model management process |
 | the revocation of a leaving person's access rights | information available | the human resource management process |
@@ -41,6 +41,6 @@ sources are the bodies that publish documentation standards.
 | the work product list | information defined | every process whose information items are managed |
 | the acceptance record: the approval of a document | information handled, information available | the stakeholders of the document |
 | the review record | information handled, information available | every process whose information items are managed |
-| the change history | information handled, information available | every process whose information items are managed |
+| the configuration record, of a document under configuration management | information handled, information available | every process whose information items are managed |
 | the work product distribution register | representations defined, information handled | the stakeholders who receive the items; the measurement process, for the receivers of its results |
 | the change request: a change of a document under configuration management | information handled | the configuration management process |

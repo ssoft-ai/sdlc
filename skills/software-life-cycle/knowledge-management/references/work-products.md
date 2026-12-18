@@ -37,7 +37,7 @@ across the organization reaches each of them.
 | the change request | taxonomy defined, knowledge developed | the users of an asset; the maintenance process |
 | the field measure: the failure data, the other operational data, the costs and the trends | knowledge available | the maintenance process, for the trends to share with the other projects that create or use similar systems |
 | the problem report | knowledge available | the users of an asset; the quality assurance process |
-| the change control record | taxonomy defined, knowledge developed, knowledge available | the configuration management process |
+| the configuration record | taxonomy defined, knowledge developed, knowledge available | the configuration management process |
 | the configuration status report | knowledge available | the configuration management process |
 | the asset use data | strategy defined, knowledge available, use analysed | this process, from monitoring the use of assets |
 | the analysis report | knowledge developed | the disposal process, for the operating knowledge and the experience of a system withdrawn |
@@ -70,7 +70,7 @@ across the organization reaches each of them.
 | the asset repository | taxonomy defined, knowledge available, use analysed | all life cycle processes, which apply assets |
 | the reuse library | strategy defined, knowledge available | all life cycle processes, which apply assets; this process, for the readiness assessment |
 | the reuse proposal | strategy defined, knowledge available | the architecture definition process; the implementation process, for the decision on the proposal |
-| the change control record | taxonomy defined, knowledge developed, knowledge available | the configuration management process |
+| the configuration record | taxonomy defined, knowledge developed, knowledge available | the configuration management process |
 | the configuration status report | knowledge available | the users of an asset, with a notification |
 | the asset use data | strategy defined, knowledge available, use analysed | this process, for the readiness assessment, the revaluation of assets and the assessment of the program; the measurement process |
 | the reuse evaluation report | knowledge developed, knowledge available, use analysed | the portfolio management process |
