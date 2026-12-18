@@ -9,6 +9,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ### Changed
 
 - [software-life-cycle] Held each act committing the project for its decision, in every process
+- [requirements-definition] Applied the rules for every requirement to a feature's requirement too
 
 ## [0.2.0] - 2026-12-15
 
