@@ -57,10 +57,9 @@ metadata:
   reason for it to stand there. Need is never judged by reading the skill: a process skill holds
   every item of its process, and a work-product skill every element of its work product
   (`catalog.md`).
-- A statement stands in the most general skill whose work it belongs to. A statement that holds
-  only for a particular work product, language or tool stands in the skill of that work product,
-  language or tool. The `description` may still use any word a request for the skill's work
-  carries.
+- A statement stands in the most general skill whose work it belongs to. A statement whose subject
+  is a particular work product, language or tool stands in the skill of that subject, and in no
+  other skill. The `description` may still use any word a request for the skill's work carries.
 - A narrower skill builds on the statements of the skills above it without restating them, the
   convention of force excepted.
 - A skill holds no item bound to the regulation of a particular jurisdiction.
@@ -118,10 +117,14 @@ from or goes to.
 | Purpose | what the work product is for, the outcomes it serves and who reads it |
 | Content | the elements the work product holds, each with the condition under which it is required and what makes it complete |
 | States | the states the work product passes through from its creation to its disposal |
-| Transitions | each transition between the states: the condition that starts it, who performs it and the result that completes it |
+| Transitions | each transition between its states: who performs it, the result that completes it and the condition that starts it, such as a change of state of another work product |
 | Work | how the work on the work product is done, its forming first: the steps and the decisions taken on the way |
 | Checks | the criteria a check or a review of the work product applies to it |
 | Relations | the work products it relates to, with the relation to each |
+| Example | where the work product takes a form an example can show: a typical example of it, which the agent follows where the project sets no form of its own |
+
+States and Transitions should be given as a state machine diagram where an agent follows it more
+readily than prose.
 
 ## Files and references
 
