@@ -28,7 +28,7 @@ Outcomes served: technical reviews held, element verified, evidence provided.
 
 | Step | What the agent does |
 |---|---|
-| Review | Hold the technical review - evaluate the status and the software products or services of an activity and present evidence that they are complete; conform to the accepted standards and specifications; that their changes are properly implemented and affect only the areas the configuration management process identified; that they adhere to the established schedules; are ready for the next planned activity; and are developed, operated or maintained under the project's plans, schedules, standards and guidelines - and record its results in a review record as planned |
+| Review | Hold the technical review - evaluate the status and the software products or services of an activity and present evidence that they are complete; conform to the accepted standards and specifications; that their changes are properly implemented and affect only the areas the configuration management process identified; that they adhere to the established schedules; are ready for the next planned activity; and are developed, operated or maintained under the project's plans, schedules, standards and guidelines - and record its results in the review minutes as planned |
 
 ## Managing verification results
 
@@ -36,7 +36,7 @@ Outcomes served: technical reviews held, report made.
 
 | Step | What the agent does |
 |---|---|
-| Analysis | Analyse the review report and record the analysis in an analysis report: identify the problems and the risks, propose the resolution of the review results, and determine the priority of the actions |
+| Analysis | Analyse the review minutes and record the analysis in an analysis report: identify the problems and the risks, propose the resolution of the review results, and determine the priority of the actions |
 | Risks | Record the risks the review finds and pass them to the risk management process |
 | Outcome | Record the results of the review with the evaluation of its adequacy - acceptance, non-acceptance or conditional acceptance of its results - in an acceptance record, and, for a review an agreement provides for, in a contract review record; distribute them, and make them available to all the participating and interested parties |
 | Agreed outcome | Have the participating parties agree on the outcome of the review, on the responsibility for its action items and on their criteria for closure |

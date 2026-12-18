@@ -57,7 +57,7 @@ at the level below in the system hierarchy.
 | the system | system integrated, internal interfaces checked, external interfaces checked, enabling systems available | the verification process; the validation process, for an enabling system of integration to be confirmed fit for its intended use |
 | the product | system integrated | the supply process |
 | the test item transmittal report | approach defined, system integrated, internal interfaces checked | the verification process |
-| the review record | internal interfaces checked, external interfaces checked | the project assessment and control process, for the management review; the verification process, for the technical review |
+| the review minutes | internal interfaces checked, external interfaces checked | the project assessment and control process, for the management review; the verification process, for the technical review |
 | the traceability record | traceability established | the verification process; the quality assurance process |
 | the test log | internal interfaces checked, external interfaces checked, anomalies recorded | the verification process |
 | the test incident report | internal interfaces checked, external interfaces checked, anomalies recorded | the quality assurance process, for problem resolution; the verification process |

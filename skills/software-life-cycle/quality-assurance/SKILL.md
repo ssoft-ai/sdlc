@@ -17,7 +17,7 @@ Carry out its tasks under the organization's policy and procedures for quality a
 |---|---|
 | quality assurance evaluation | a check of a product, a service or a process of the project against criteria that leaves evidence |
 | criteria | the requirements, the agreement, the standards, the project's rules and plans, such as tests, readiness criteria, review requirements and automated checks |
-| quality record | the evidence an evaluation leaves, in the form the project defines, such as the results of the checks run, a review record or a problem report |
+| quality record | the evidence an evaluation leaves, in the form the project defines, such as the results of the checks run, the review minutes or a problem report |
 | quality assurance strategy | what the project has recorded on how its evaluations run, such as which checks run on which product, by whom and the record they leave |
 | nonconformity | a criterion not met, such as a failing check or an unmet review requirement |
 | incident | a deviation or an unexpected event, condition or situation in the life cycle, such as a failed run of the automated checks, a user's report or an error in operation |
@@ -54,7 +54,7 @@ The tasks apply whenever a product, a service or a process of the project is eva
 | Verification and validation | Check that the verification and the validation of the life cycle processes' outputs are performed to determine their conformance to the specified requirements |
 | Own work | Call your evaluation of a product you created or changed your own, never an independent one |
 | Independent evaluation | Leave the independent evaluation the strategy requires, such as another participant's review or an audit, to the party the strategy names |
-| Quality record | Create and maintain the evidence of each evaluation as a quality record in the form the project defines, and record the assessment data and the process performance data it yields, and a review as a review record |
+| Quality record | Create and maintain the evidence of each evaluation as a quality record in the form the project defines, and record the assessment data and the process performance data it yields, and a review in the review minutes |
 | Records and reports | Create and maintain records and reports on the quality assurance activities, their performance, the problems and their resolutions, as the organization, the regulatory bodies and the project require |
 | Information management | You should create and keep those records and reports through the information management process |
 | Results | Keep the records and reports safe and distribute them only to those authorized, and provide the evaluation results, consistent with the quality policy, procedures and requirements, to the relevant stakeholders, the owners of what was evaluated and quality management included |
