@@ -9,7 +9,7 @@ Outcomes served: product provided, obligations satisfied.
 | Life cycle model | Follow the life cycle model the agreement sets; where it sets none, the one `software-life-cycle` has the agent follow or propose |
 | Model fit | Propose only a life cycle model fit for the scope, size and complexity of the project, with its stages, the goals and outputs of each, and the processes, activities and tasks selected and mapped onto them |
 | Plans | Carry out the agreement by the project's plans and by the requirements and the criteria of the agreement |
-| Checks | Check each deliverable's technical characteristics, costs, dates, progress and quality against the agreement continually, and keep the progress status record |
+| Checks | Check each deliverable's technical characteristics, costs, dates, progress and quality against the agreement continually, and keep the progress report |
 | Deviations | Record each deviation or problem, analyse it and resolve it by an action named for it |
 | Duties | Check that every party meets its duties under the agreement, what the acquirer owes included |
 | Risks | Forecast, as the agreement is carried out, the risks to meeting it, analyse the supply process as a system, and pass the risks to the risk management process |

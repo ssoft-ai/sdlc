@@ -32,7 +32,7 @@ organization's policy and procedures.
 | the review minutes | policy improved | this process, from earlier reviews; the project assessment and control process, from the reviews of the project |
 | the benchmarking data | policy improved | other organizations and the industry |
 | the process performance data | policy improved | the measurement process |
-| the progress status record | policy improved | the project assessment and control process |
+| the progress report | policy improved | the project assessment and control process |
 | the problem report | policy improved | the quality assurance process, for incidents and problems |
 | the corrective action register | results analysed, policy improved | the quality assurance process, for actions on the results of its evaluations; the project assessment and control process, for actions within the project |
 

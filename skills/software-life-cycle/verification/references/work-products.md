@@ -48,7 +48,7 @@ The acquirer, the other stakeholders and the participating parties of a technica
 | the problem report | technical reviews held | the quality assurance process |
 | the tracking system | report made, technical reviews held | the infrastructure management process |
 | the review plan | technical reviews held | the project assessment and control process, for the technical reviews it assigns |
-| the progress status record | technical reviews held | the project assessment and control process, for the status the technical reviews evaluate |
+| the progress report | technical reviews held | the project assessment and control process, for the status the technical reviews evaluate |
 | the contract | technical reviews held | the acquisition process; the supply process, for the standards and specifications the products are reviewed against |
 | the risk management plan | technical reviews held | the risk management process |
 | the risk mitigation plan | technical reviews held | the risk management process |

@@ -111,7 +111,7 @@ Check the minutes by the criteria below.
 | the work product reviewed, such as the source code, a design or a test procedure | is evaluated by the review the minutes record, which name it with its version |
 | the review plan | sets the date, the scope and the participants of a review the minutes record |
 | the contract | provides for the joint reviews with the other party to the agreement, and sets the standards and the specifications the products are reviewed against |
-| the progress status record | holds the status of the project that a review evaluates |
+| the progress report | holds the status of the project that a review evaluates |
 | the problem report | carries a problem the review finds into problem resolution, and is referred to under Findings |
 | the corrective action register | tracks the action items of the minutes to closure |
 | the analysis report | holds the analysis of the minutes: the problems and the risks identified, the resolution proposed and the priority of the actions |
