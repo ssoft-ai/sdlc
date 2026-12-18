@@ -12,10 +12,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [decision-record] Added the skill of the decision record, refining `decision-management`
 - [software-design-description] Added the skill of the software design description
 - [problem-report] Added the skill of the problem report, refining `quality-assurance`
+- [modification-request] Added the skill of the modification request, refining `maintenance`
 
 ### Changed
 
 - [software-life-cycle] Held each act committing the project for its decision, in every process
+- [maintenance] Analysed each modification for its resources, costs, benefits, risks and documents
 - [requirements-definition] Applied the rules for every requirement to a feature's requirement too
 - [decision-management] Applied weighted criteria, system analysis and tracking to every decision
 - [design-definition] Applied design tools, characteristic types and feedback to any design
