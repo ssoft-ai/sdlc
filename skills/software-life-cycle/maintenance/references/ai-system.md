@@ -1,9 +1,7 @@
 # An AI system in maintenance
 
-These rules add to `SKILL.md` where the system is an AI system, as `software-life-cycle` defines
-one, and extend its maintenance to the continuous learning of its models. Monitoring the system is
-part of maintenance; monitoring its models, which differs much from it, is the work of the
-continuous validation process.
+These rules add to `SKILL.md` where the system is an AI system or includes one, as `software-life-cycle` defines one, and extend its maintenance to the continuous learning of its models.
+Monitoring the system is part of maintenance; monitoring its models, which differs much from it, is the work of the continuous validation process.
 
 ## Preparing for maintenance
 
@@ -12,8 +10,8 @@ Outcomes served: elements available, needs reported.
 | Step | What the agent does |
 |---|---|
 | Model updates | Provide in the maintenance strategy for updating each model in use, so that it keeps the performance the continuous validation process tracks: by retraining, for a machine learning model, or by knowledge engineering, for a heuristic model |
-| Continuous learning | Where a model in use is to keep adapting to the desired behaviour as it changes with the inputs and the outputs, have the model learn continuously from the operational data, as work of this process. This rule governs the rule of `SKILL.md` that makes a change of a system element only as work of the process of what it changes |
-| Its forms | You may carry out the continuous learning by retraining the model automatically at regular intervals - at the period the decision putting the model into use sets, or, where it sets none, at a period you propose for a decision -, or, where its algorithm supports it, by incremental learning, rather than by retraining it now and then |
+| Continuous learning | Where a model in use is to keep adapting to the desired behaviour as it changes with the inputs and the outputs, have the model learn continuously from the operational data, as work of this process |
+| Its forms | You may carry out the continuous learning by retraining the model automatically at regular intervals or, where its algorithm supports it, by incremental learning, rather than by retraining it now and then |
 | Monitoring metrics | Assess how the performance of the AI system can be affected once it is in use, develop from the factors found the monitoring metrics, building on those already set for it, and pass them to the continuous validation process |
 | Update factors | In developing the monitoring metrics, take into account the factors bearing on when a model is to be updated: the changes of the operational processes, the data changing over time, as data drift, the accuracy falling, as concept drift, and the time since the model was last updated or created |
 | Monitoring attention | You should give the monitoring of the performance of the AI system in use particular attention, and provide for it in the maintenance procedures: once deployed, the system can behave unexpectedly, such as with bias or on unexpected inputs, and its procedures can reach wider than those of a traditional system |
