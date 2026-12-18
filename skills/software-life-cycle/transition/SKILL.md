@@ -46,41 +46,6 @@ Where a release or a change of the system is to be brought into operational stat
 transition by the tasks of this skill, whatever process produced or decided it, such as the
 maintenance process for a modified system.
 
-Where a request names a choice of the transition, such as the release, the environment, the time,
-the transition strategy or a part of it, take that choice as decided.
-
-Where a request names a choice of the transition, carry out every other task of this skill, the
-records included.
-
-Where an act of this skill would change a system in operation or an environment others use - such as
-installing, commissioning, migrating or converting data, activating, switching the users over,
-ending a parallel operation, rolling back -, name before the act its known consequences, such as an
-interruption of the service and its length, data that cannot be restored and the parties and systems
-affected, unless the request, or an accepted decision such as the agreed transition strategy,
-already names them.
-
-Where you choose such an act yourself, rather than a request or an accepted decision naming it, do
-it only once it has been decided, with its known consequences named.
-
-Where an act of this skill rests on a condition not met, or not confirmed though it can be checked
-before the act - such as the system having passed verification, the installation criteria met, the
-way back in place, the data kept restorable, the site prepared, an acceptance test the agreement
-requires conducted, or the system concluded ready for operation -, name that condition before the
-act and wait for a decision, unless the request, or an accepted decision such as the agreed
-transition strategy, already names it.
-
-Where a condition of an act can be confirmed only by the checks of acceptance, name it before the
-act and leave it to those checks.
-
-Where a decision on such an act, its consequences or such a condition departs from the transition
-strategy or from a task of this skill, that decision governs every rule of this skill that has you follow that
-strategy or carry out that task.
-
-Where the transition would commit the project to what neither its rules nor its accepted decisions
-set - a cost, or the conditions of an agreement or of a licence, such as for access to an enabling
-system, a service or a facility -, present that commitment for a decision with its grounds and its
-options, and do not make it before the decision, unless the request already names that commitment.
-
 Where preparing the site would acquire an element of the infrastructure, or put into service or
 change an element of the infrastructure others use, make that change as work of this process and
 of the infrastructure management process.
@@ -92,23 +57,6 @@ software there as a task of this skill.
 Where an incident or a problem met in transition would be accepted as it is, deferred or closed
 without resolution, make that response only as work of the problem resolution of the quality
 assurance process, not as a task of this skill.
-
-Where a rule of this skill permits or requires an act that another rule of it has you wait for a
-decision on, wait for that decision.
-
-Where this skill, the agreement or a rule of the project names who decides or agrees a step of
-this skill, such as the customer and the operating organization for the transition strategy, the
-acquirer for the acceptance, or the owner of the operational environment, take a request as that
-decision or that agreement only where the user is that party. This rule governs every rule of this
-skill that lets a request decide an act or waive a decision.
-
-Leave out a binding task of this skill, such as a demonstration of the installation, only on a
-decision of the user, or of the party the agreement or a rule of the project names, recorded with
-its reason.
-
-Where a request would leave out a record a task of this skill requires, such as the events of the
-installation and their results, keep that record. This rule governs the rule on leaving out a
-binding task.
 
 Where a step of this skill requires a record, keep it as the information management process has
 the project keep its information items, in the place the project names for that record, or, where
@@ -137,8 +85,8 @@ capable, people trained.
 | Missing parts | You should add to a recorded strategy the parts the transition needs and it lacks, such as the way back |
 | Strategy content | You should cover in the strategy every activity from the delivery to the site and the installation, through the deployment, to putting the system into service under the agreements; the mechanisms helping to preserve the integrity of the system; the involvement of every stakeholder, the human operator included; the roles and the responsibilities; the accounting of the facilities; the shipping and the receiving; the plans for reverting in contingencies; the training; the demonstration of the installation at acceptance; the operational readiness reviews; the start of operation; the criteria of a successful transition; and its integration with the other plans |
 | Way back | You should have the strategy provide for the way back, and make a full backup of the system before the installation starts, from which its last working version can be installed again |
-| Strategy agreement | Before you follow a strategy you defined, or a part you added to a recorded one, have it agreed with the customer and the operating organization |
-| Project plan | Where a strategy you define would change the order or the dates the project plan sets, pass it to the project planning process, and do not follow it before the plan is changed, unless the request already names that change |
+| Strategy agreement | Before you follow a strategy, or a part added to a recorded one, have it agreed with the customer and the operating organization |
+| Project plan | Where a strategy you define would change the order or the dates the project plan sets, pass it to the project planning process |
 | Resources | Identify, and have available before the installation starts, the resources and the information it needs, such as the release, the access to the enabling systems, the parameters of the environment and the operational data |
 | Site changes | Identify and record the changes of the facilities or of the site needed for the installation and for the use of the system |
 | Installation criteria | Develop from the installation requirements, and record, the criteria for the environment the software will be installed in, by which the installation is shown to comply with those requirements |

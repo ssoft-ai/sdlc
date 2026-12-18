@@ -1,12 +1,5 @@
 # Evaluating and motivating personnel
 
-## Acts of this situation
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| evaluating a person's work | no objective criteria for the evaluation are known to be defined; the act contradicts the organization's human resource policy | Criteria of `SKILL.md`, Evaluation, Feedback, Records to Public artifacts of `SKILL.md` |
-| rewarding a person | the act contradicts the organization's human resource policy | Motivation, which the reward carries out |
-
 ## Acquiring and providing skills
 
 Outcomes served: people provided, skills developed, workforce sustained.

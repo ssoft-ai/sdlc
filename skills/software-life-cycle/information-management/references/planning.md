@@ -1,11 +1,5 @@
 # Planning information management
 
-## Acts of this situation
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| setting or changing the information management strategy: the places, the formats, the retention periods | - | Strategy; Documentation plan |
-
 ## Preparing for information management
 
 Outcomes served: information defined, representations defined, information handled.

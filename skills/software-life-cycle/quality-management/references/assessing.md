@@ -14,4 +14,4 @@ Outcomes served: results analysed, policy improved.
 | Actual management | Monitor the actual quality management against the quality goals |
 | Process evaluation | Collect and analyse the results of evaluating the quality management process against the quality evaluation criteria, forecasting the risks and analysing the process as a system, and record them in the analysis report |
 | Review of the policy | Review the quality policy and procedures, and identify the corrections they need, on the basis of the results of the projects and the organization this assessment gathers and of the systems analysis of the process |
-| Proposal | Propose each improvement or correction the review finds as a change to a rule on quality, an act of the table of `SKILL.md` |
+| Proposal | Propose each improvement or correction the review finds as a change to a rule on quality |

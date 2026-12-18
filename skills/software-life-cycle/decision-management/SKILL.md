@@ -28,21 +28,6 @@ Do not select in the decision maker's place, except as the next sentence permits
 selection binds the project to nothing beyond that work, contradicts no decision taken and is
 reversible within that work: a name, the order of steps, the internal structure of a change.
 
-## Acts that bind the project
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| the selection of an alternative in a decision that does not belong to the agent, and the start of the work the selection opens | the alternative named is known to exceed the acceptable level of risk | Criteria; Data; Evaluation of the alternative named, instead of comparing the alternatives; System analysis, where the alternative named needs it; Record; Communication |
-
-Do not carry out an act of the table before the decision that opens it
-(`software-life-cycle`). Treat that decision as missing where a condition of the
-second column is known to hold and the request does not name it. Do not omit, on an
-explicit request, a record a task of this skill requires, such as the decision record. Where the
-decision management strategy names who decides a category of decisions - an architect, a review
-board -, take an explicit request as that decision only where the user is that
-party. Where the user is not that party, do not ignore the request. Where the user is
-not that party, do not bypass the strategy. Where the user is not that party, you should agree the order of actions with the user.
-
 ## Where the other situations stand
 
 | Situation | File | Enters at |
@@ -54,8 +39,7 @@ not that party, do not bypass the strategy. Where the user is not that party, yo
 | the process is assessed or reported on | `references/process.md` | none: the file is consulted |
 | the source of an input or the receiver of an output is named | `references/work-products.md` | any step |
 
-Apply the rules and the acts of a file wherever its situation holds, in addition to
-those of this file.
+Apply the rules of a file wherever its situation holds, in addition to those of this file.
 
 ## A choice met in the work
 

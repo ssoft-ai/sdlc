@@ -28,20 +28,6 @@ organization's policy and procedures for quality assurance, where the organizati
 | problem resolution process | the place the project keeps its problem reports, or another means the project handles problems with |
 | quality management, as a receiver | whoever sets the project's rules on quality: the owner, the maintainers |
 
-## Acts that bind the project
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| accepting a product, a service or a process with a known nonconformity - a departure, a deviation permit | the problem resolution has not been checked; an evaluation has found a nonconformity to a criterion; an evaluation that the strategy requires has not been performed or has been performed without the required independence | Problems found; Problem recorded, Analysis, Options and Closure of `references/problems.md` |
-
-Do not carry out an act of the table before the decision that opens it
-(`software-life-cycle`). Treat that decision as missing where a condition of the
-second column is known to hold and the request does not name it. Do not omit, on an
-explicit request, a record a task of this skill requires, such as the quality record of an
-evaluation. Where the agreement, the strategy or a rule of the project names who decides an act of
-this skill - a maintainer, a release manager -, take an explicit request as that
-decision only where the user is that party.
-
 ## Where the other situations stand
 
 | Situation | File | Enters at |
@@ -55,8 +41,7 @@ decision only where the user is that party.
 | the process is assessed or reported on | `references/process.md` | none: the file is consulted |
 | the source of an input or the receiver of an output is named | `references/work-products.md` | any step |
 
-Apply the rules and the acts of a file wherever its situation holds, in addition to
-those of this file.
+Apply the rules of a file wherever its situation holds, in addition to those of this file.
 
 ## Evaluating a product
 
@@ -80,7 +65,4 @@ is delivered - "check this change before it goes into the main branch".
 | Alignment | You should align the results of quality assurance with those of quality management and with the general requirements for a quality management system |
 | Problems found | Identify, record and report to the stakeholders, for information and action, the incidents and problems an evaluation meets, and pass the problems and the nonconformities with the agreement to problem resolution |
 
-Taking criteria from the recorded rules for an evaluation is no act of `references/planning.md`.
-Passing information outside the project to receivers the strategy does not designate is an act of
-the information management process, other than an alert notification, which
-`references/problems.md` holds.
+Passing information outside the project to receivers the strategy does not designate is an act of the information management process, other than an alert notification, which `references/problems.md` holds.

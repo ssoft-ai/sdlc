@@ -34,28 +34,10 @@ organization's systems, its infrastructure, architecture, new products and softw
 | classification scheme | the classification of knowledge and skills and the asset classification scheme, as recorded |
 | a role of the reuse processes: the reuse sponsor, the steering function, a domain engineer, an asset manager, a program administrator | whoever the project assigns to it; where no one is assigned, the organization |
 
-## Acts that bind the project
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| publishing knowledge or an asset outside the organization, or opening access to it | the knowledge is classified or important information with restricted access; the rights to the asset do not allow distributing it; a condition that can be checked before the act but is not confirmed counts as unmet, and the act waits | Protection, Record |
-
-Do not carry out an act of the table before the decision that opens it
-(`software-life-cycle`). Treat that decision as missing where a condition of the
-second column is known to hold and the request does not name it. Do not omit, on an
-explicit request, a record a task of this skill requires, such as the record of a knowledge item.
-Where a rule of the project names who decides an act of the table - a maintainer, the holder of the
-rights -, take an explicit request as that decision only where the user is that
-party. You may record knowledge in the knowledge repository, where the project's rules call
-for that record, without a further decision, unless the record publishes it outside the organization
-or changes a project rule on how work is done.
-
-Hold each review that a rule of this skill requires with the participants that rule
-names, in the way the project holds its reviews. Record each such review.
-
-Setting, changing or cancelling a rule on how work is done is an act of the life cycle model
-management process. Delivering or publishing a product to whoever obtains it is an act of the supply
-process.
+Hold each review that a rule of this skill requires with the participants that rule names, in the way the project holds its reviews.
+Record each such review.
+Setting, changing or cancelling a rule on how work is done is an act of the life cycle model management process.
+Delivering or publishing a product to whoever obtains it is an act of the supply process.
 
 ## Where the other situations stand
 
@@ -71,8 +53,7 @@ process.
 | the process is assessed or reported on | `references/process.md` | none: the file is consulted |
 | the source of an input or the receiver of an output is named | `references/work-products.md` | any step |
 
-Apply the rules and the acts of a file wherever its situation holds, in addition to
-those of this file.
+Apply the rules of a file wherever its situation holds, in addition to those of this file.
 
 ## Knowledge met in the work
 

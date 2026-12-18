@@ -25,21 +25,6 @@ policy and procedures for measurement, where the organization has set them.
 | measurement result | a value obtained by measurement under a measure and checked; a value obtained otherwise - an expectation, a value measured on another state of the object than the one the need asks about - is an estimate |
 | measurement strategy | what the project has recorded - the measures it collects, how and when, such as in its enabling systems |
 
-## Acts that bind the project
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| adopting or changing the set of measures the project collects, and the thresholds by which the project acts - a threshold of a measure that stops a change from entering a baseline; a measure developed for a request joins the set only by this act | the measure does not answer the information need for which it is requested; the new threshold is known to contradict the quality requirements of the agreement with the acquirer | Measure; No measure without a need |
-| passing measurement data, results or estimates outside the project beyond what the agreement and the strategy provide for | the data are not checked; the receiver is not authorized for information with a restriction; the source of the source data or the right to use them is not confirmed; a condition that can be checked before the act but is not confirmed counts as unmet, and the act waits; a condition that can be checked only at acceptance is named and left to the acceptance checks | Collection; Reporting |
-
-Do not carry out an act of the table before the decision that opens it
-(`software-life-cycle`). Treat that decision as missing where a condition of the
-second column is known to hold and the request does not name it. Do not omit, on an
-explicit request, a record a task of this skill requires, such as the record of a measure with its
-information need. Where a rule of the project names who changes the measures the project collects or
-its thresholds - a maintainer -, take an explicit request as that decision only
-where the user is that party.
-
 ## Where the other situations stand
 
 | Situation | File | Enters at |
@@ -51,8 +36,7 @@ where the user is that party.
 | the process is assessed or reported on | `references/process.md` | none: the file is consulted |
 | the source of an input or the receiver of an output is named | `references/work-products.md` | any step |
 
-Apply the rules and the acts of a file wherever its situation holds, in addition to
-those of this file.
+Apply the rules of a file wherever its situation holds, in addition to those of this file.
 
 ## Measuring and reporting a value
 

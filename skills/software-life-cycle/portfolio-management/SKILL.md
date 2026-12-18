@@ -40,21 +40,6 @@ a new project, whose authorization opens its development stage.
 | agreement on the project's products and services | the contract or the order the project delivers under; for a self-run project, the goals, objectives and expected outcomes recorded under Goals |
 | market analysis report; commitment; record of the portfolio decision | the record of the proposal and of the decision on it, in the information item where the project keeps its decisions |
 
-## Acts that bind the project
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| selecting an opportunity or a project; authorizing a project | - | Business needs, Business goals, Evaluation, Potential projects, Priority, Definition, Notice, Goals, Reporting; where the organization has recorded no portfolio management methods, Methods of `references/methods.md`; where the organization has other projects, Categories of `references/several-projects.md` |
-| allocating resources and budget to a project, a person committed to it included; the assignment of a project's management and authority | the resource is known to be already given to another authorized project; for a person, the person is known to be committed to another project beyond what they can give, or the act contradicts the organization's human resource policy | Definition, Resources, Notice; where the organization has other projects, Balance and Interactions of `references/several-projects.md` |
-
-Do not carry out an act of the table before the decision that opens it
-(`software-life-cycle`). Treat that decision as missing where a condition of the
-second column is known to hold and the request does not name it. You should record a decision
-taken by a choice among the options it presented - who decided, the option, its grounds - as the
-record of the portfolio decision. Do not omit, on an explicit request, a record a task
-of this skill requires, such as the record of a project's authorization. Where a policy or a rule of
-the organization names who decides an act of the table - the owner, a steering board -, take an explicit request as that decision only where the user is that party.
-
 ## Where the other situations stand
 
 | Situation | File | Enters at |
@@ -67,8 +52,7 @@ the organization names who decides an act of the table - the owner, a steering b
 | the process is assessed or reported on | `references/process.md` | none: the file is consulted |
 | the source of an input or the receiver of an output is named | `references/work-products.md` | any step |
 
-Apply the rules and the acts of a file wherever its situation holds, in addition to
-those of this file.
+Apply the rules of a file wherever its situation holds, in addition to those of this file.
 
 ## A project started
 

@@ -1,14 +1,5 @@
 # Tailoring
 
-## Acts of this situation
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| the decision on tailoring the reference process set, also for a project that applies it directly | - | Circumstances, Criticality, Inputs, Decision, Selection |
-
-Which tailoring is an act of the project planning process stands in `SKILL.md`, under the table of
-acts.
-
 ## Establishing the processes
 
 Outcomes served: rules established, processes maintained.

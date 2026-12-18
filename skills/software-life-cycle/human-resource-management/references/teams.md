@@ -1,11 +1,5 @@
 # Teams
 
-## Acts of this situation
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| the structure of a team, its rules and authority | the act contradicts the organization's human resource policy | Team needs, Authority, Team readiness |
-
 ## Acquiring and providing skills
 
 Outcomes served: people provided, skills developed, workforce sustained.

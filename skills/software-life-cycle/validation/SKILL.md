@@ -40,76 +40,15 @@ procedures, where set.
 Where an item is to be validated, validate it by the tasks of this skill, whatever process produced
 it or calls for its validation, such as a process relying on an enabling system.
 
-Where a request names a choice of the validation, such as an item to validate, an action, a method,
-the users taking part or the environment, take that choice as decided.
+Where a decided change alters what a validation action confirms an item against, develop or change that action, its criteria and its expected results to follow the change, as a task of this skill.
 
-Where a request names a choice of the validation, carry out every other task of this skill, the
-records included.
-
-Where a validation action, a validation criterion or an expected result is already set, change,
-narrow, weaken, disable or remove it only on a decision naming that change, never as your choice to
-make a check pass.
-
-Where a request names such a change of a validation action, a criterion or an expected result, take
-the request as the decision on it.
-
-Where a validation action, a criterion or an expected result is to be changed, narrowed, weakened,
-disabled or removed, name before the change the stakeholder needs and requirements it leaves
-unconfirmed and its risk, and record the change with its reason and its decision in the validation
-results.
-
-Where a decided change of the stakeholder needs, the requirements or the item validated alters what
-a validation action confirms, develop or change that action, its criteria and its expected results
-to follow the change, as a task of this skill; the decided change is the decision the rules above
-require.
-
-Where a decision changes a validation action, a criterion or the validation strategy, that decision
-governs every rule of this skill that has you follow them.
-
-Where the work would set, change or cancel a rule on quality, such as the quality standards the
-validation is performed against or the organization's quality criteria, make that change only as
-work of the quality management process, not as a task of this skill. This rule governs every rule
-of this skill that lets a request decide an act.
-
-Where a change falls under the rule on a validation action, criterion or expected result already set
-and under the rule on quality, make it as work of this process and of the quality management
-process.
-
-Where an act of this skill would load or change a system in operation or an environment others use,
-or would engage parties beyond the user - such as running a procedure in the operational
-environment, releasing a beta to users, or having users try the product -, name before the act its
-known consequences, such as an interruption of the service, data changed and the parties and
-systems affected, unless the request, or an accepted decision such as the agreed validation
-strategy, already names them.
-
-Where you choose such an act yourself, rather than a request or an accepted decision naming it, do
-it only once it has been decided, with its known consequences named.
-
-Where the validation would commit the project to what neither its rules nor its accepted decisions
-set - a cost, an organization engaged, or the conditions of an agreement or of a licence, such as
-for access to an enabling system or a service -, present that commitment for a decision with its
-grounds and its options, and do not make it before the decision, unless the request already names
-that commitment.
+Where the work would set, change or cancel a rule on quality, such as the quality standards the validation is performed against or the organization's quality criteria, make that change only as work of the quality management process, not as a task of this skill.
 
 Where a problem or a nonconformity met in validation would be accepted as it is, deferred or closed
 without resolution, make that response only as work of the problem resolution of the quality
 assurance process, not as a task of this skill.
 
-Where a rule of this skill permits or requires an act that another rule of it has you wait for a
-decision on, wait for that decision.
-
-Where this skill, the agreement or a rule of the project names who decides or accepts a step of this
-skill, such as the stakeholders for the acceptance of the validation, or a maintainer or a review
-board, take a request as that decision or that acceptance only where the user is that party, and,
-for a group such as the stakeholders, only where the user is the whole group. This rule governs
-every rule of this skill that lets a request decide an act or waive a decision.
-
-Leave out a binding task of this skill, such as following a nonconformity found to its elimination,
-only on a decision of the user, or of the party the agreement or a rule of the project names,
-recorded with its reason.
-
-Where a request would leave out a record a task of this skill requires, such as the validation
-results, keep that record. This rule governs the rule on leaving out a binding task.
+Where a change falls under rules above that send it to different processes, make it as work of each of those processes.
 
 Where a step of this skill requires a record, keep it as the information management process has the
 project keep its information items, in the place the project names for that record, or, where the
@@ -152,7 +91,7 @@ available.
 | Missing parts | You should add to a recorded strategy the parts the validation needs and it lacks |
 | Strategy decision | You should present a strategy you defined, or a part you added to a recorded one, with the output of the work for a decision |
 | Plan | Develop and record the validation plan, building on the plan the project has recorded: the items validated; the validation tasks; their resources, the responsibilities and the schedule; and the procedure for forwarding the validation reports to the acquirer and the other parties |
-| Project plan | Where the validation plan would change the order or the dates the project plan sets, pass it to the project planning process, and do not follow it before the project plan is changed, unless the request already names that change |
+| Project plan | Where the validation plan would change the order or the dates the project plan sets, pass it to the project planning process |
 | Constraints | Identify the constraints the validation strategy places on the system, for their inclusion in the stakeholder requirements |
 | Constraint content | You should include among them the practical constraints of accuracy, uncertainty, repeatability, validation means, measurement methods, suitability, availability and the interactions with the enabling systems |
 | Constraints passed | Pass the validation constraints to the stakeholder needs and requirements definition process |
@@ -180,8 +119,6 @@ Outcomes served: validation performed, suitability confirmed, evidence provided.
 | Not performed | Report an action not performed, not completed or whose result cannot be observed as not performed, with its reason, never as passed, and count a result not known to have passed as not passed |
 | Uncertainty | Where uncertainty remains in the degree of conformance an item reaches, name it and wait for the decision on whether that degree is acceptable, unless the request, or an accepted decision, already names that uncertainty |
 | Examination | Examine the validation results and resolve the issues they raise, to confirm that the product satisfies its intended use, that the system is functionally ready with respect to the stakeholder needs and requirements, and that the services the stakeholders require are suitable |
-| Unconfirmed condition | Where a condition of that confirmation can be checked before it and is not confirmed, count the condition as unmet |
-| Acceptance condition | Where a condition of that confirmation can be confirmed only by the checks of acceptance, name it and leave it to those checks |
 | Validation data | Provide the validation data the validation actions yield |
 | Acceptance | Present the validation results and the conclusion to the stakeholders for their acceptance |
 | Not on their behalf | Do not declare the validation accepted on behalf of the stakeholders |

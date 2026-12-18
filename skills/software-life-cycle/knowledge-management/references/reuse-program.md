@@ -1,15 +1,5 @@
 # The reuse program
 
-## Acts of this situation
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| adopting or changing the reuse strategy or the reuse plan - the program implementation plan -, the plan's acceptance by the steering function and the managers included | - | for the strategy, Start; for the plan, Implementation plan, Its evaluation, Its review |
-| assigning the sponsor and the roles and functions of the program | - | Sponsor, Participants and roles, Steering function, Support function |
-
-Take an explicit request as the acceptance of the reuse plan only where the user is
-the steering function or among the managers who accept it.
-
 ## Planning knowledge management
 
 Outcomes served: strategy defined, knowledge developed.

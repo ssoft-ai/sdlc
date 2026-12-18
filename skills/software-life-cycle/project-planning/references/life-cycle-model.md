@@ -1,11 +1,5 @@
 # The project's life cycle model and processes
 
-## Acts of this situation
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| selecting, tailoring or changing the life cycle model and the processes of the project, a release or a stage | - | Life cycle model, Fit, Processes |
-
 ## Defining the project
 
 Outcomes served: plans defined.

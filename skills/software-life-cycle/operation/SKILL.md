@@ -49,52 +49,6 @@ names that action.
 Where a request names an operator action and the operator functions are not assigned to you, take
 the request as assigning you that action alone.
 
-Where a request names a choice of the operation, such as an operator action, the service, the time,
-or the operation strategy or a part of it, take that choice as decided.
-
-Where a request names a choice of the operation, carry out every other task of this skill that the
-work the request names involves, the records included.
-
-Where an act of this skill would change a system in operation or an environment others use, or
-would engage parties beyond the user - such as an operator action, a contingency operation,
-admitting a release to operational use, ending a parallel operation or assigning the operator
-functions -, name before the act its known consequences, such as an interruption of the services
-and its length, data that cannot be restored, and the parties and systems affected.
-
-Where you choose such an act yourself, rather than a request or an accepted decision naming it -
-such as an approved operating procedure prescribing it for the case that has arisen, or the accepted
-operation strategy -, do it only once it has been decided, with its known consequences named.
-
-Where an act of this skill rests on a condition not met, or not confirmed though it can be checked
-before the act - such as a release meeting the criteria for operational use, the data kept
-restorable, or the acceptance test an agreement requires passed before a parallel operation ends -,
-name that condition before the act and wait for a decision, unless the request, or an accepted
-decision such as the accepted operation strategy, already names it.
-
-Where a condition of an act can be confirmed only by the checks of acceptance, name it before the
-act and leave it to those checks.
-
-Where a limit of a performance parameter, a criterion for operational use, an operating procedure
-or another operational criterion or threshold is already set, change, narrow, weaken, disable or
-remove it only on a decision naming that change, never as your choice to make a measurement pass.
-
-Where a request names such a change of a limit, a criterion, a procedure or a threshold, take the
-request as the decision on it.
-
-Where a limit, a criterion, a procedure or a threshold is to be changed, narrowed, weakened,
-disabled or removed, name before the change what it leaves unmonitored or unchecked and its risk,
-and record the change with its reason and its decision where that limit, criterion, procedure or
-threshold is kept.
-
-Where a decision on such an act, its consequences, such a condition or such a change departs from
-the operation strategy, an operating procedure or a task of this skill, that decision governs every
-rule of this skill that has you follow that strategy or that procedure or carry out that task.
-
-Where the operation would commit the project to what neither its rules nor its accepted decisions
-set - a cost, or the conditions of an agreement or of a licence, such as for access to an enabling
-system or a service -, present that commitment for a decision with its grounds and its options,
-and do not make it before the decision, unless the request already names that commitment.
-
 Where the work would change an element of the system in operation - correct it, add a function or
 a feature omitted before, enhance it, or repair or replace it, preventively included -, make that
 change only as work of the maintenance process, not as a task of this skill.
@@ -116,22 +70,6 @@ each of those processes.
 Where an agreement covers the operation or the support of the system, carry out the duties of
 operation and support it sets, such as the assistance, the service levels and the reports it
 requires. This rule governs every rule of this skill that permits another option.
-
-Where a rule of this skill permits or requires an act that another rule of it has you wait for a
-decision on, wait for that decision.
-
-Where this skill, the agreement or a rule of the project names who decides or agrees a step of
-this skill, such as the acquirer for the service requirements, the owner of the operational
-environment, or the approver of the operating procedures, take a request as that decision or that
-agreement only where the user is that party. This rule governs every rule of this skill that lets a
-request decide an act or waive a decision.
-
-Leave out a binding task of this skill that the work involves, such as monitoring the operation,
-only on a decision of the user, or of the party the agreement or a rule of the project names,
-recorded with its reason.
-
-Where a request would leave out a record a task of this skill requires, such as the record of an
-operational incident, keep that record. This rule governs the rule on leaving out a binding task.
 
 Where a step of this skill requires a record, keep it as the information management process has
 the project keep its information items, in the place the project names for that record, or, where

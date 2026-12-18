@@ -8,17 +8,6 @@
 | view | a work product expressing the architecture for specific concerns: a diagram, a section of the architecture document |
 | software item | code and data singled out as a unit: a module, a service |
 
-## Acts of this situation
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| selecting the preferred architecture or a key architecture decision, and changing the accepted architecture | the decision contradicts an accepted requirement, a constraint, the accepted architecture or its principles of design and evolution; leaves a key concern or a critical requirement unaddressed | Evaluation, Confirmation and Against concerns of the decision named, with no other candidate evaluated; Selection; Evolution |
-| establishing the architecture baseline | - | Baseline, Communication |
-
-Treat a request naming an architecture decision - "split the export into its own
-service" - as the explicit request for its selection, within the limits of this table. Take an explicit request as the agreement of a stakeholder only where the user is that
-stakeholder.
-
 ## Preparing for architecture definition
 
 Outcomes served: concerns addressed, candidates evaluated.

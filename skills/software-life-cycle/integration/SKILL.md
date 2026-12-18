@@ -55,52 +55,16 @@ integrated as any other element.
 Where a change of an integrated element or of the system has been decided, integrate it by the
 tasks of this skill, whatever process decided it.
 
-Where a request names a choice of the integration, such as an element to combine, the order of
-combining or a configuration to build, take that choice as decided.
-
-Where a request names a choice of the integration, carry out every other task of this skill, the
-records included.
-
-Where combining an element, by a request or by your choice, is known to contradict an accepted
-requirement, the accepted architecture or design, the integration strategy or the baseline the
-element enters, name that conflict before combining it and wait for a decision, unless the request
-already names that conflict.
-
-Where a configuration assembled would enter a baseline while a check of this skill on it or on its
-elements has failed or has not been run, name that check and wait for a decision before the
-configuration enters, unless the request already names that check.
-
-Where a decision on such a conflict or such a check departs from an accepted output, the
-integration strategy or a check of this skill, that decision governs every rule of this skill that
-has you follow that output or that strategy or run that check.
-
-Where the integration would commit the project to what neither its rules nor its accepted decisions
-set - a cost, or the conditions of an agreement or of a licence, such as for access to an enabling
-system, a service or a material -, present that commitment for a decision with its grounds and its
-options, and do not make it before the decision, unless the request already names that commitment.
-
 Where the work would remove, disable, weaken or otherwise change a verification action, criterion
 or expected result already set, such as a test a configuration is checked by, other than to follow
-a decided change of the requirements, the interfaces or the elements it checks, make that change
+a decided change of what it checks against, make that change
 only as work of the verification process, not as a task of this skill. This rule governs every
 other rule of this skill and of its reference files.
 
-Where the work would set, change or cancel a rule on quality, make that change only as work of the
-quality management process, not as a task of this skill. This rule governs every rule of this skill
-that lets a request decide an act.
+Where the work would set, change or cancel a rule on quality, make that change only as work of the quality management process, not as a task of this skill.
 
 Where a change falls under the rule on verification actions and under the rule on quality, make it
 as work of both processes.
-
-Where a rule of this skill permits or requires an act that another rule of it has you wait for a
-decision on, wait for that decision.
-
-Where a rule of the project names who decides a step of this skill, such as a maintainer or a
-review board, take a request as that decision only where the user is that party. This rule governs
-every rule of this skill that lets a request decide an act or waive a decision.
-
-Leave out a binding task of this skill only on a decision of the user, or of the party a rule of
-the project names, recorded with its reason.
 
 Where a step of this skill requires a record, keep it as the information management process has
 the project keep its information items, in the place the project names for that record, or, where
@@ -132,7 +96,7 @@ systems available.
 | Its content | You should provide in the integration strategy for checking against an increasingly complete configuration as the elements become available, for the isolation of faults and a diagnosis strategy, and, wherever possible, for a human operator in the configuration integrated |
 | Regression strategy | Where no recorded regression strategy covers the elements, develop it: the checks repeated on the integrated elements when an element, a software unit, or the requirements, the design or the code it rests on change |
 | Strategy decision | You should present a strategy you defined, or a part you added to a recorded one, with the output of the work for a decision |
-| Project plan | Where a strategy you define would change the order or the dates the project plan sets, pass it to the project planning process, and do not follow it before the plan is changed, unless the request already names that change |
+| Project plan | Where a strategy you define would change the order or the dates the project plan sets, pass it to the project planning process |
 | Plan | Develop and record the integration plan for combining the software units and software components into the software item - the test requirements, the procedures, the data, the responsibilities and the schedule -, building on the plan the project has recorded for it and on the test requirements and the software integration schedule the architecture definition, design definition and implementation processes provided |
 | Tests | Develop the criteria for verifying the conformance of each element to the requirements allocated to it, the interfaces between the elements included, and describe the tests of each element and of each integrated software item, the checks of the interfaces included: the requirements under test, the input data, the elements the test needs and the criteria |
 | Enabling systems | Identify and plan the enabling systems and services integration needs |

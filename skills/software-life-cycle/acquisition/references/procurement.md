@@ -1,13 +1,5 @@
 # Procurement
 
-## Acts of this situation
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| sending the request for supply | a requirement the product does not meet; an acceptance criterion not passed; a licence or terms that do not allow the project's use; missing support; an open item | Request, Sending; Unconfirmed condition of `SKILL.md` |
-| approval of the requirements developed by the supplier | a requirement the product does not meet; an open item | Supplier's requirements; Check and Unconfirmed condition of `SKILL.md` |
-| payment and closure | an open item | Closure, Open items, Notice of completion, Portfolio; Unconfirmed condition of `SKILL.md` |
-
 ## Who performs the acquisition
 
 Where the project, itself a supplier under another agreement, gives part of its work to a
