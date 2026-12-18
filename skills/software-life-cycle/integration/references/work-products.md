@@ -10,7 +10,7 @@ at the level below in the system hierarchy.
 |---|---|---|
 | the project plan: the order and the dates of integration | approach defined | the project planning process |
 | the system requirements | approach defined, traceability established | the system/software requirements definition process |
-| the software requirements | approach defined, internal interfaces checked | the system/software requirements definition process |
+| the software requirements specification | approach defined, internal interfaces checked | the system/software requirements definition process |
 | the interface requirements | internal interfaces checked, external interfaces checked, traceability established | the system/software requirements definition process |
 | the system architectural design | approach defined, system integrated, internal interfaces checked, traceability established | the architecture definition process |
 | the high level software design | approach defined, system integrated, internal interfaces checked, traceability established | the architecture definition process |
