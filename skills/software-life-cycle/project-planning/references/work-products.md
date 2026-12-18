@@ -51,7 +51,7 @@ organization, not processes.
 | the verification plan | plans defined | the verification process |
 | the validation test plan | plans defined | the validation process |
 | the project plan | plans defined, roles defined, resources requested, plans activated | this process; the project assessment and control process, for replanning; the portfolio management process, for the plan it authorized; the implementation process, for the implementation plans |
-| the change request | plans defined, plans activated | the project assessment and control process; the acquisition process; the decision management process, for a decision that changes the project plan |
+| the change request | plans defined, plans activated | the project assessment and control process; the acquisition process; the decision management process, for a decision that changes the project plan; the quality assurance process, for a change a problem needs in the project plan |
 
 ## Outputs
 
