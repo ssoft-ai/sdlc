@@ -1,8 +1,5 @@
 # An element acquired, reused or adapted
 
-These rules add to `SKILL.md` where an element is acquired, reused or adapted rather than
-developed, or where an implemented element is fit for reuse.
-
 ## Preparing for implementation
 
 Outcomes served: element implemented.

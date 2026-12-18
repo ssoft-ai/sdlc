@@ -1,7 +1,7 @@
 # Work products of implementation
 
-The outcomes are those `references/process.md` names. Where this process is the source, the work
-product is the previous version the process updates.
+The outcomes are those `references/process.md` names.
+Where this process is the source, the work product is the previous version the process updates.
 
 ## Inputs
 
@@ -49,7 +49,7 @@ product is the previous version the process updates.
 | the problem report: the anomalies met in the implementation, with their source, and the problems and nonconformities found in its products and tasks | element implemented | the project assessment and control process; the quality assurance process, for problem resolution |
 | the element specification, for an element the implementation strategy acquires | element implemented | the acquisition process |
 | the implementation constraints | constraints identified | the system/software requirements definition process; the architecture definition process; the design definition process |
-| the change request: a defect of an accepted output | constraints identified, element implemented | the system/software requirements definition process; the architecture definition process; the design definition process |
+| the change request: a change the work needs in an accepted output of another process, a defect found in it included | constraints identified, element implemented | the system/software requirements definition process; the architecture definition process; the design definition process; the process whose accepted output the work changes |
 | the infrastructure requirements: for the enabling systems of the process | enabling inputs identified | the infrastructure management process |
 | the life cycle model: the activities and tasks of this process placed in it | element implemented | the project planning process |
 | the project plan: the implementation plans | element implemented | the project planning process |
