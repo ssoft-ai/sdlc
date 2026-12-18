@@ -24,7 +24,7 @@ Outcomes served: elements available, needs reported, data recorded.
 
 | Step | What the agent does |
 |---|---|
-| Deviations | Where a change request or a problem record rests on a validation log of the continuous validation process, base its analysis on the deviations the log records |
+| Deviations | Where a change request or a problem report rests on a validation log of the continuous validation process, base its analysis on the deviations the log records |
 | Behaviour | You should not rest the analysis of a problem or the confirmation of a modification on the engineering documentation or on the versions of the configuration items alone: the behaviour of an AI system can be unstable and is not always explainable by them, and those versions do not always show it |
 | Reverting | Where a model in use performs below its best because the operational data have changed or a bias has been found, you may revert it to a better earlier version, correct it, or make it more robust and resilient, and you may use an automated reverting for a quick resolution |
 | Model update | Where a machine learning model is to be retrained, have it retrained on the training data the AI data engineering process passes for it |

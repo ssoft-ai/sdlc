@@ -9,7 +9,7 @@ The stakeholders are the individuals and organizations with an interest in the d
 | Work product | Outcomes it serves | Source |
 |---|---|---|
 | the decision making strategy | decisions identified | this process |
-| the problem record | decisions identified, alternatives evaluated, course selected | the quality assurance process; the maintenance process; the acquisition process |
+| the problem report | decisions identified, alternatives evaluated, course selected | the quality assurance process; the maintenance process; the acquisition process |
 | the project plan | alternatives evaluated, course selected | the project planning process |
 | the decision making criteria | alternatives evaluated, course selected | this process, for the criteria in force; the process whose decision it is, for the goals and the constraints of the decision |
 | the alternative solution | alternatives evaluated, course selected | the system analysis process; the business or mission analysis process; the architecture definition process; the design definition process |

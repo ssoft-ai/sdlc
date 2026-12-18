@@ -101,7 +101,7 @@ Check the record by the criteria below.
 | Work product | Relation to the record |
 |---|---|
 | the decision making strategy | names the decision maker the record names, and the categories its circumstances take |
-| the problem record | raises the problem the decision resolves |
+| the problem report | raises the problem the decision resolves |
 | the decision making criteria | the alternatives in the record are evaluated against them |
 | the alternative solution | is considered and evaluated in the record |
 | the analysis report | holds the analysis the evaluation in the record rests on |

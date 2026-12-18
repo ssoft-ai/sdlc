@@ -9,6 +9,6 @@
 | progress analysed | technical analyses of the project's progress are performed | the record of each management review and of each analysis the project requires |
 | deviations analysed | deviations of the work from the plans are investigated and analysed | each significant deviation recorded with its investigation and analysis |
 | status communicated | the project's status is communicated to the stakeholders | each status report and progress report communicated to the stakeholders the agreement and the procedures name |
-| actions defined | corrective actions are defined and directed, or replanning is performed | each problem recorded with its solution in the problem record and the corrective action register, and each action on a problem a review found tracked to closure |
+| actions defined | corrective actions are defined and directed, or replanning is performed | each problem recorded with its solution in its problem report and the corrective action register, and each action on a problem a review found tracked to closure |
 | progress agreed | the actions to progress, or not to progress, to the next milestone or event are agreed | progress to the next milestone authorized or withheld by a decision that names the achievement criteria it rests on |
 | goals achieved | the project's goals are achieved | the achievement of the project's goals recorded, and the decision declaring the project complete |

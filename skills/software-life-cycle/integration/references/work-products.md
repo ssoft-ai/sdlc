@@ -61,6 +61,6 @@ at the level below in the system hierarchy.
 | the test log | internal interfaces checked, external interfaces checked, anomalies recorded | the verification process |
 | the test incident report | internal interfaces checked, external interfaces checked, anomalies recorded | the quality assurance process, for problem resolution; the verification process |
 | the defect report | internal interfaces checked, external interfaces checked, anomalies recorded | the quality assurance process, for problem resolution; the implementation process |
-| the problem record: the anomalies met in integration, with their source | anomalies recorded | the project assessment and control process, for the analysis of their root cause, corrective actions, improvements and lessons learned |
+| the problem report: the anomalies met in integration, with their source | anomalies recorded | the project assessment and control process, for the analysis of their root cause, corrective actions, improvements and lessons learned |
 | the configuration item: the baseline, the integration strategy | system integrated | the configuration management process |
 | the integration strategy | approach defined | the configuration management process, for the baseline; the project planning process, for the order and the dates it sets in the project plan |
