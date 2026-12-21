@@ -18,4 +18,4 @@ Outcomes served: people provided, skills developed.
 | Step | What the agent does |
 |---|---|
 | Training | Train the operators by the qualification and training requirements that the operation process defines, by the step Delivery of `references/training.md` |
-| Proficiency | You should acquire, train and certify personnel as necessary to maintain the number and proficiency of operators that the maintenance process requires |
+| Proficiency | You should acquire, train and certify personnel as necessary to maintain the number and proficiency of operators that the maintenance process requires, as the records and the checks of the operators show them |

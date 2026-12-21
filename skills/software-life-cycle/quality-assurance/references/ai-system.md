@@ -9,7 +9,7 @@ Outcomes served: procedures implemented.
 | Subject | What the agent does |
 |---|---|
 | Fit to the use | Fit the quality assurance activities to the nature of the use of the AI system |
-| Their level | You should set the level of those activities by the complexity of the environment, the level of autonomy, the impact of the system's results, and the external factors - the regulations and the requirements of quality management systems |
+| Their level | You should set the level of those activities by the complexity of the environment, the level of autonomy, the impact of the system's results, and the external factors - the regulations the request, the requirements or the records state and the requirements of quality management systems |
 | Larger role | You should give quality assurance a larger role for an AI system than for a traditional one |
 
 ## Product or service evaluations

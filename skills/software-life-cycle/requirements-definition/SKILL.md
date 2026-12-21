@@ -77,8 +77,8 @@ The tasks apply whenever requirements are defined or changed, from a requirement
 | Change record | Record the change or the new requirement with its evaluation and decision |
 | Feedback | Feed back the analysed requirements to the stakeholders concerned for examination, to confirm that their needs, requirements and expectations are interpreted and expressed correctly in the system requirements |
 | Its purpose | You should confirm by it that they are a necessary and sufficient response to the stakeholder requirements and a necessary and sufficient input to architecture and design |
-| Agreement | Obtain the detailed agreement of the stakeholders concerned that their needs and requirements are reflected correctly in the system requirements |
-| Its content | You should confirm in it that they are feasible for their builders, and that resolving conflicts has not distorted or compromised the stakeholders' intentions |
+| Agreement | Present the system requirements for the detailed agreement of the stakeholders concerned that their needs and requirements are reflected correctly in them, and record the answer |
+| Its content | You should ask in it for the confirmation that they are feasible for their builders, and that resolving conflicts has not distorted or compromised the stakeholders' intentions |
 | Not on their behalf | Do not declare agreement on a stakeholder's behalf |
 | Baseline | Accept and baseline the requirements that passed evaluation and review |
 | Candidates | You should carry out the step Baseline by proposing the requirements to the configuration management process as the candidates for the baseline, which that process establishes and maintains |

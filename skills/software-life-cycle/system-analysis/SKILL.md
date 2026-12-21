@@ -13,7 +13,7 @@ you depart with a stated reason; "you may" grants a permitted option, not a duty
 
 This skill refines `software-life-cycle` for the system analysis process: a rigorous basis of data
 and information for the technical understanding of the system, on which the decisions of its life
-cycle rest. The analysis develops the inputs of technical assessment, which give confidence in the
+cycle rest. The analysis develops the inputs of technical assessment, which give evidence of the
 applicability and the integrity of the requirements, the architecture and the design, at every
 stage of the life cycle. Carry out its tasks under the organization's policy and procedures,
 where set.
@@ -73,7 +73,7 @@ Outcomes served: assumptions agreed, results provided.
 
 | Step | What the agent does |
 |---|---|
-| Assumptions | Identify the assumptions and agree them with the stakeholders of the analysis |
+| Assumptions | Identify the assumptions, present them for the agreement of the stakeholders of the analysis, and record the answer |
 | Not on their behalf | Do not declare that agreement on behalf of the stakeholders |
 | Analysis | Apply the selected methods to perform the analysis the question requires |
 | Its subjects | You should develop by it the inputs of technical assessment the question needs: the evaluations of the technical performance, the behaviour, the feasibility, the affordability, the critical quality characteristics, the technical risks, the life cycle costs and the sensitivity to the range of parameter values, for the operational concepts, the values of requirements, the resolution of conflicts between requirements, the assessment of alternative architectures or system elements, and the assessment of technical strategies - integration, verification, validation, maintenance |

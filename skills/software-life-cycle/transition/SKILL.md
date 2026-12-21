@@ -85,7 +85,7 @@ capable, people trained.
 | Missing parts | You should add to a recorded strategy the parts the transition needs and it lacks, such as the way back |
 | Strategy content | You should cover in the strategy every activity from the delivery to the site and the installation, through the deployment, to putting the system into service under the agreements; the mechanisms helping to preserve the integrity of the system; the involvement of every stakeholder, the human operator included; the roles and the responsibilities; the accounting of the facilities; the shipping and the receiving; the plans for reverting in contingencies; the training; the demonstration of the installation at acceptance; the operational readiness reviews; the start of operation; the criteria of a successful transition; and its integration with the other plans |
 | Way back | You should have the strategy provide for the way back, and make a full backup of the system before the installation starts, from which its last working version can be installed again |
-| Strategy agreement | Before you follow a strategy, or a part added to a recorded one, have it agreed with the customer and the operating organization |
+| Strategy agreement | Before you follow a strategy, or a part added to a recorded one, present it for the agreement of the customer and the operating organization, and record the answer |
 | Project plan | Where a strategy you define would change the order or the dates the project plan sets, pass it to the project planning process |
 | Resources | Identify, and have available before the installation starts, the resources and the information it needs, such as the release, the access to the enabling systems, the parameters of the environment and the operational data |
 | Site changes | Identify and record the changes of the facilities or of the site needed for the installation and for the use of the system |
@@ -114,7 +114,7 @@ Outcomes served: site prepared, installed and capable, people trained, ready for
 | Delivery | Package and deliver the system for installation, to the place and at the time defined, as the agreement defines where there is one: the product that has passed qualification, its release approved by the configuration management process, with its detailed configuration and its technical and operational documentation |
 | Interim storage | Where the delivery needs interim storage, you should keep the product in it until the delivery |
 | Staged delivery | Where the delivery is staged, you should deliver in complete parts |
-| Disruption | Where the system is upgraded in operation, you should carry out its transition with the least disruption of its continuing operation, agreeing the interruption and its time with the users of the system beforehand |
+| Disruption | Where the system is upgraded in operation, you should carry out its transition with the least disruption of its continuing operation, presenting the interruption and its time beforehand for the agreement of the users of the system, and recording the answer |
 | Installation | Install the system in its operational location, interfaced with its environment, under the transition strategy, and record the events of the installation and their results |
 | Configuration | Configure the system, as you install it, with the operational data it needs and with the changes of the environment or of the business process |
 | Data migration | Where the installation requires the migration of data, you should account for that migration in it |

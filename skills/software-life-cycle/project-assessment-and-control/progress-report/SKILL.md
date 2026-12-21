@@ -19,7 +19,7 @@ The terms and the tasks of `project-assessment-and-control` apply to the report;
 
 ## Purpose
 
-The report shows where the work stands against its plans - the tasks, the results, the schedule, the budget, the resources and the quality, actual against planned -, how far it adheres to the plans, the deviations with their causes, the threats to the goals with the plans to meet them, and the actions under way, so that management and the stakeholders share an understanding of the status and base on it their decisions on the actions, the redirection of the work and the progress to the next milestone, and so that the status and the results of the assessment stay available.
+The report shows where the work stands against its plans - the tasks, the results, the schedule, the budget, the resources and the quality, actual against planned -, how far it adheres to the plans, the deviations with their causes, the threats to the goals with the plans to meet them, and the actions under way, so that management and the stakeholders are informed of the status, for a shared understanding of it, and can base on it their decisions on the actions, the redirection of the work and the progress to the next milestone, and so that the status and the results of the assessment stay available.
 It serves the outcomes assessment results available, progress analysed, deviations analysed, status communicated and goals achieved.
 It is read by management, by the stakeholders the agreement and the procedures name, such as the acquirer and organization management, by the participating parties of a review that evaluates the status, and by the receivers `project-assessment-and-control` names for the progress report.
 

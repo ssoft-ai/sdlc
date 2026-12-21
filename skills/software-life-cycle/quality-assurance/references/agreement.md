@@ -7,7 +7,7 @@ Outcomes served: evaluations performed.
 | Subject | What the agent does |
 |---|---|
 | Plans | Ensure that all the plans the agreement requires are recorded, conform to it, are consistent with each other and are carried out |
-| Delivery | Check, in preparing for delivery, that the product fully satisfies the requirements of the agreement and is acceptable to the acquirer |
+| Delivery | Check, in preparing for delivery, that the product fully satisfies the requirements of the agreement and is acceptable to the acquirer by the acceptance criteria the agreement and the records state |
 
 ## Process evaluations
 

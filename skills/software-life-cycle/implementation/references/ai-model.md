@@ -31,7 +31,7 @@ Outcomes served: model working, model building documented.
 | Generalisation | You should have the model generalise from the examples without overfitting |
 | Tuning | Tune a machine learning model by optimisation methods that search for the hyperparameter values giving the best performance on the validation data |
 | Iteration | You should repeat the selection of the model type and the tuning and change of its hyperparameters until the model performs adequately on the training data |
-| Experts | You should have the model engineering, which depends on the experience of experts, carried out or guided by experts experienced in it |
+| Experts | You should have the model engineering, which depends on the experience of experts, carried out or guided by experts whose experience in it a record shows |
 | Automation | You may automate the selection and the tuning of a machine learning model in part or in whole by automated machine learning |
 | Parallel experiments | You should distribute the experiments among the experts and the computing resources, so that they run in parallel |
 | Further tuning | Where a model works to specifications of exceptions or to specifications set beforehand, you may tune it further on the validation data and then test it on the test data |

@@ -13,8 +13,8 @@ Outcomes served: requirements defined.
 | Autonomy | You should define the degree of autonomy of the system: whether a human is in the loop and, where one is, which decisions on the behaviour of the system that human can take, such as setting and adjusting thresholds |
 | Unexpected behaviour | You should define the response to unexpected behaviour of the system, such as additional deterministic rules for safety |
 | Execution performance | You should define the performance of the system, such as the desired execution time, which often depends on the type of the model |
-| Transparency | You should define the transparency and the explainability of the system's decisions, from a detailed explanation to a high-level one - which data and which type of machine learning algorithm -, the explanation to which a person can have a legal right included, above all of a decision causing serious harm |
-| Disclosure | You should provide for informing persons, under the regulations that apply, that they interact with an AI system |
+| Transparency | You should define the transparency and the explainability of the system's decisions, from a detailed explanation to a high-level one - which data and which type of machine learning algorithm -, the explanation to which the requirements give a person a legal right included, above all of a decision causing serious harm |
+| Disclosure | You should provide for informing persons, under the regulations the request, the requirements or the records state, that they interact with an AI system |
 | Continuous validation | You should define the requirements for continuous validation |
 | Fairness | You should define the requirements for the fairness and the inclusiveness of the algorithm and the data towards the groups of society, with fairness measures |
 | Clear features | Have the decisions of the AI system rest on clear and understandable features, so that their fairness can be checked |

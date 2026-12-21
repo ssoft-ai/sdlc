@@ -41,7 +41,7 @@ Outcomes served: requirements defined, agreement achieved, traceability establis
 
 | Subject | What the agent does |
 |---|---|
-| Approvals | Obtain the agreement, with the necessary approvals, of the representatives of all teams working to the requirements and of the other parties bound to them by a contract |
+| Approvals | Present the requirements for the agreement, with the necessary approvals, of the representatives of all teams working to them and of the other parties bound to them by a contract, and record the answers |
 | Supply | Take the agreed set, where the project supplies under an agreement, as the basis for negotiating and agreeing supply |
 | Review | Review the requirements at the points of key decisions of the life cycle to take account of changed needs |
 | Candidates | You should propose the needs, the stakeholder requirements and the operational concepts as the candidates for the baseline, which the configuration management process establishes and maintains |

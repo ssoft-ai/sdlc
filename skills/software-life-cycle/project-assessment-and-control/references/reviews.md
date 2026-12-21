@@ -1,6 +1,6 @@
 # Analyses and management reviews
 
-Management reviews, held at the project management level throughout the life of the project, maintain with the stakeholders a common understanding of the progress against the objectives of the agreement and of what is to be done to develop a product that satisfies them; at the technical level, the step Who holds them leaves that to other processes.
+Management reviews, held at the project management level throughout the life of the project, inform the stakeholders of the progress against the objectives of the agreement and of what is to be done to develop a product that satisfies them, for a common understanding of it; at the technical level, the step Who holds them leaves that to other processes.
 
 | Term | Stands for |
 |---|---|
@@ -26,15 +26,15 @@ Outcomes served: progress analysed, deviations analysed, status communicated, ac
 | Step | What the agent does |
 |---|---|
 | Dates | Hold periodic project management reviews at the dates the project plans define in advance |
-| Ad hoc reviews | You should have the stakeholders determine the need for ad hoc management reviews beyond the periodic ones |
-| Other parties | You may let other parties take part in an ad hoc review by agreement |
+| Ad hoc reviews | You should take the need for ad hoc management reviews beyond the periodic ones from the stakeholders, as the user reports it or a record shows it |
+| Other parties | You may let other parties take part in an ad hoc review by an agreement the user reports or a record shows |
 | Resources | Provide all a review needs: personnel, location, service facilities, hardware and software, tools |
-| Agenda | Have the participating parties of each review agree on its agenda, the products and the problems considered, its scope and procedures, and its entry and exit criteria |
+| Agenda | Present the agenda of each review, the products and the problems considered, its scope and procedures, and its entry and exit criteria for the agreement of its participating parties, and record the answer |
 | Material | Collect, prepare and distribute the review material |
 | Holding | Evaluate at the review the state of the project against the plans, schedules, standards and guidelines |
 | Outcome to management | Present the outcome to management for its decisions: activating the work under the plan, keeping the project under management by allocating resources, changing its direction or planning further, and evaluating and guiding the resolution of the risks that threaten its success |
 | Analysis | Analyse the results of the review: identify the risks and problems and record them in the analysis report, propose solutions on the results and set the priority of the actions |
 | Results | Record the results, as planned, in the review minutes, with the evaluation of the review's adequacy - acceptance, non-acceptance or conditional acceptance - in the acceptance record, and distribute them |
 | Access to results | Keep the results available to all participating and interested parties |
-| Action items | Have the participating parties agree on the outcome of the review, the responsibility for the action items and the criteria for closing them |
+| Action items | Present the outcome of the review, the responsibility for the action items and the criteria for closing them for the agreement of the participating parties, and record the answer |
 | Closure | Track the actions on the problems found to closure in the corrective action register, and report and record the changes of work products and processes |

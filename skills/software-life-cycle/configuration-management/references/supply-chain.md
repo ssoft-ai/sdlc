@@ -16,6 +16,6 @@ Outcomes served: baselines established.
 
 | Step | What the agent does |
 |---|---|
-| Acquirer's agreement | Obtain the acquirer's agreement before a baseline is established with the supplier |
-| Analyses | You should reach that agreement through the analyses of the project assessment and control process |
-| Formal baselines | You should formalize the selected baselines with the acquirer following the practice of the industry, as far as the agreement involves the acquirer |
+| Acquirer's agreement | Before a baseline is established with the supplier, present it for the acquirer's agreement and record the answer |
+| Analyses | You should base that presentation on the analyses of the project assessment and control process |
+| Formal baselines | You should present the selected baselines for the acquirer to formalize with you, following the practice of the industry, as far as the agreement involves the acquirer, and record the answer |

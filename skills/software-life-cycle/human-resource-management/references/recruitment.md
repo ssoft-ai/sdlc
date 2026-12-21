@@ -14,8 +14,8 @@ Outcomes served: people provided, skills developed.
 
 | Step | What the agent does |
 |---|---|
-| Recruitment and retention | You should recruit and retain personnel with the experience and skills the projects need |
+| Recruitment and retention | You should recruit personnel with the experience and skills the projects need, as the records of their experience and skills show, and provide for retaining them |
 | Staff composition | You should evaluate and analyse the staff composition: mastery, motivation, the ability to work in a team, the need for retraining, reassignment or redeployment |
 | Human resource plan | Draw up, record and keep up to date the human resource management plan: the staffing and the skill development of the projects and the organization |
 | Recruitment plan | Draw up and record a systematically updated recruitment plan for personnel competent for the needs of the projects and the organization, as part of the human resource management plan |
-| Pool | Maintain and manage the pool of qualified personnel needed to staff the ongoing projects |
+| Pool | Maintain and manage the pool of personnel, qualified as the records show, needed to staff the ongoing projects |

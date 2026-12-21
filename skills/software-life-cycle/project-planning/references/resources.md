@@ -21,4 +21,4 @@ Outcomes served: resources requested.
 
 | Subject | What the agent does |
 |---|---|
-| Requests | Formally submit the requests for the resources and services needed, and obtain commitments for them, for the resources of the parties responsible for risk management included, recording each request with the commitment obtained for it |
+| Requests | Formally submit the requests for the resources and services needed, for the resources of the parties responsible for risk management included, and record each request with the commitment given for it |

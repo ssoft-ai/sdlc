@@ -2,7 +2,7 @@
 
 | Name | Statement | Observable as |
 |---|---|---|
-| purpose | a rigorous basis of data and information is provided for the technical understanding of the system, on which the decisions of its life cycle rest: the inputs of technical assessment, developed at every stage of the life cycle, give confidence in the applicability and the integrity of the requirements, the architecture and the design | - |
+| purpose | a rigorous basis of data and information is provided for the technical understanding of the system, on which the decisions of its life cycle rest: the inputs of technical assessment, developed at every stage of the life cycle, give evidence of the applicability and the integrity of the requirements, the architecture and the design | - |
 | studies identified | the system studies needed are identified | each question recorded with its stakeholders, scope, goals, required fidelity and the methods selected, under the system analysis strategy |
 | assumptions agreed | the assumptions of the analysis and its results are agreed | the assumptions recorded with the agreement of the stakeholders of the analysis, and the results recorded with them |
 | results provided | the analysis results are provided for decisions | the analysis report passed to whoever decides on it, with its conclusions and recommendations, examined for quality and validity, traceable to the items it supports and offered for the baseline |

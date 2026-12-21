@@ -13,7 +13,7 @@ you depart with a stated reason; "you may" grants a permitted option, not a duty
 
 This skill refines `software-life-cycle` for the quality management process: products, services and
 the implementation of quality management meet the quality goals of the organization and of the
-project, meet the requirements of the customer and the users of the system, and satisfy the
+project, meet the requirements of the customer and the users of the system, and achieve, as the records show, the satisfaction of the
 customer. Follow the organization's policy and procedures, where the organization
 has set them.
 

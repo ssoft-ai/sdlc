@@ -56,7 +56,7 @@ The common situation is an information item written or changed in the work - "up
 | Documents | Develop each document when a process needs it, by the documentation standards: media, format, content, numbering, figures and tables, markings of rights and secrecy, packaging and other elements of presentation |
 | Preparation | You should gather data, information or information items from their sources, prepare correspondence, illustrate or transform the data for the stakeholders, and examine, agree and edit them by the documentation standards |
 | Means | You may generate or gather information in any form, on any medium, with automated documentation tools |
-| Source data | Confirm the source of a document's source data and the right to use them, such as the licence of a borrowed text or image |
+| Source data | Confirm the source of a document's source data and, as a record shows it, the right to use them, such as the licence of a borrowed text or image |
 | Facts | You should rest a statement entered as a fact on a named source or the project's artifacts |
 | Unchecked statements | You should mark a statement it has not checked as unchecked |
 | Marking | You should mark information with a restriction or an assumption as such |

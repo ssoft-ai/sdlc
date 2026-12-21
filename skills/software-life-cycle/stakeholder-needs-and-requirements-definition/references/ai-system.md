@@ -34,6 +34,6 @@ Outcomes served: needs defined, requirements defined, measures defined, agreemen
 
 | Subject | What the agent does |
 |---|---|
-| Explicit agreement | You should obtain the stakeholders' agreement explicitly (Agreement of `SKILL.md`), the critical performance measures by which technical achievement is assessed included |
+| Explicit agreement | You should present the requirements for the stakeholders' explicit agreement (Agreement of `SKILL.md`), the critical performance measures by which technical achievement is assessed included, and record the answer |
 | Refinement | You should study and refine what the identification of the stakeholders gave - for the interface, the documentation, the use cases - until it becomes part of the system requirements |
 | Frameworks | You may take as an aid the frameworks on regulation, human rights, social responsibility and the environment |

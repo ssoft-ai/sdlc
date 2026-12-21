@@ -11,9 +11,9 @@ Outcomes served: risks identified.
 |---|---|
 | Objectives | You should take as objectives of risk management fairness, privacy, reliability, transparency, explainability, accountability, availability, integrity and maintainability |
 | Organization's goals | Include in the risk mitigation plan, beside the usual risks such as safety and privacy, the risks to the goals the organization has set for the AI system |
-| Purpose and regulation | You should take into account the further requirements on risk management that the purpose of the AI system and the regulations of its use impose |
+| Purpose and regulation | You should take into account the further requirements on risk management that the purpose of the AI system and the regulations of its use impose, as the request, the requirements or the records state them |
 | Safety and security use | You should apply, where the organization uses AI for safety or security, the risk management rules of that area as well |
-| Medical device | Manage the risks of an AI system that is a medical device as the rules that apply to medical devices require |
+| Medical device | Manage the risks of an AI system that is a medical device, as the request, the requirements or the records state, by the rules on medical devices they state |
 | Audit strategy | Develop, with the AI system, the strategy of its audit |
 | Its content | You may cover in that strategy keeping the decisions taken with a reference to the model used and how it was built, and recording the key decisions of development with their rationale, such as why the model was chosen |
 | Audit logs | Keep, for an AI system related to safety, audit logs of the provenance of the data, the validation of their sources, the analysis and mitigation of risks, and the decisions |

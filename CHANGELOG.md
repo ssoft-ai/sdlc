@@ -22,7 +22,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
-- [software-life-cycle] Held each act committing the project for its decision, in every process
+- [software-life-cycle] Named a possible breach of a law or of rights; the user's answer decides
+- [software-life-cycle] Held each act committing the project for the user's decision, in every process
 - [maintenance] Analysed each modification for its resources, costs, benefits, risks and documents
 - [requirements-definition] Applied the rules for every requirement to a feature's requirement too
 - [decision-management] Applied weighted criteria, system analysis and tracking to every decision

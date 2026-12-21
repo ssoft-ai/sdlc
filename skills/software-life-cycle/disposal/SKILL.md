@@ -14,11 +14,11 @@ you depart with a stated reason; "you may" grants a permitted option, not a duty
 This skill refines `software-life-cycle` for the disposal process: the existence of the system or of
 a system element for its intended use is ended, the replaced or retired elements handled
 appropriately and with due attention to the critical needs, such as the agreement, the
-organization's policy, environmental and legal norms, and the requirements of safety and security.
+organization's policy, the environmental and legal norms the request, the requirements or the records state, and the requirements of safety and security.
 The process ends the operation and the active support of the system or the element, deactivates,
 dismantles and removes it, takes each unneeded product - a product of any stage, an unfinished one
 included - to its final state, destroys, stores or reclaims the system, its elements and the waste
-products in an environmentally sound way under the legislation, the agreements, the organizational
+products in an environmentally sound way under the legislation the request, the requirements or the records state, the agreements, the organizational
 constraints and the stakeholder requirements, keeps expired, disposable or inadequate elements from
 returning to the supply, returns the environment to its original or an acceptable state and, where
 required, keeps records supporting the health of the operators and the users, the safety of the
@@ -125,7 +125,7 @@ Outcomes served: constraints provided, enabling systems available, elements disp
 | Infrastructure requirements | Pass the requirements of the enabling systems as infrastructure requirements to the infrastructure management process |
 | Access | Obtain or acquire access to the enabling systems and services to be used |
 | Their fitness | You should have the validation process confirm, by objective evidence, that an enabling system achieves its intended use |
-| Retention | Before data or records are destroyed, transferred or stored, identify the retention period a legal or contractual obligation or the organization's policy sets for them |
+| Retention | Before data or records are destroyed, transferred or stored, identify from the records the retention period a legal or contractual obligation or the organization's policy sets for them |
 | Storage | Where a withdrawn element, a waste product or data are to be stored, define and record the facilities, the storage locations, the inspection criteria, such as a check that an archive can still be read, and the storage periods, none shorter than the retention period identified for what is stored |
 | Supply chain | Define and record the preventive methods that keep the elements and the materials not to be offered again, reclaimed or used from returning to the supply chains, such as withdrawing a release from the place it is published in |
 
@@ -137,7 +137,7 @@ Outcomes served: elements disposed, environment restored, reports available.
 |---|---|
 | Shutdown | Carry out the disposal strategy and the software retirement plan, where there is one, ending the operation of the withdrawn element to prepare it for its withdrawal from operation |
 | Dependents | You should take into account the interfaces with other systems, such as those that call the withdrawn element, feed it data or supply it with resources |
-| Disconnection | You should disconnect the withdrawn element by the instructions for its disassembly and the legal requirements on health, safety, security and privacy |
+| Disconnection | You should disconnect the withdrawn element by the instructions for its disassembly and the legal requirements on health, safety, security and privacy the request, the requirements or the records state |
 | Upgrade | Where the system, or a prototype in Concept or Development, is modified in a technological or functional upgrade, you should withdraw only the elements the modification affects |
 | Continuity | You should preserve the integrity of the organization's operations while the products, the systems or the services are withdrawn |
 | Withdrawal | Withdraw the system, the element or the material from operation for its disposition, under the requirements of safety and security |
