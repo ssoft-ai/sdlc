@@ -18,7 +18,6 @@ Carry out its tasks under the organization's policy and procedures for decision 
 | decision management strategy, decision making strategy | what the project has recorded on who makes its decisions and how |
 | decision maker | the party the strategy gives authority for decisions of that category; where none is named, the user (`software-life-cycle`) |
 | the process whose decision it is | the process whose work meets the decision |
-| decision record | the record of the step Record - an information item, a comment on the change request that opened the work -, kept where the project keeps decisions |
 
 Do not select an alternative in the decision maker's place, except as the next sentence permits.
 
@@ -31,7 +30,6 @@ Apply the rules of a file below wherever its situation holds, in addition to tho
 | Situation | File | Enters at |
 |---|---|---|
 | the project records no decision management strategy, or none covering the decision at hand, or the strategy is defined or changed | `references/strategy.md` | Circumstances |
-| a decision taken is changed | `references/after-the-decision.md` | Record |
 | the system is an AI system or includes one, as `software-life-cycle` defines one | `references/ai-system.md` | Naming; Criteria |
 | the outcomes of the process are checked, assessed or reported on | `references/process.md` | none: the file is consulted |
 | the source of an input or the receiver of an output is named | `references/work-products.md` | any step |
