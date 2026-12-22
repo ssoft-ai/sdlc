@@ -15,6 +15,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [modification-request] Added the skill of the modification request, refining `maintenance`
 - [source-code] Added the skill of the source code, refining `implementation`
 - [cpp-source-code] Added the skill of C++ source code, refining `source-code`
+- [qml-source-code] Added the skill of QML source code, refining `source-code`
 - [software-test-procedure] Added the skill of the software test procedure, refining `verification`
 - [review-minutes] Added the skill of the review minutes, refining `verification`
 - [change-request] Added the skill of the change request, refining `configuration-management`
