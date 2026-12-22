@@ -28,7 +28,7 @@ The stakeholders are those informed of the results of the evaluations and of the
 | the configuration management record | evaluations performed | the configuration management process |
 | the review record | evaluations performed | the quality management process |
 | the tracking system | evaluations performed, results provided | the infrastructure management process |
-| the problem record | evaluations performed, results provided | the acquisition process; the supply process; the measurement process; the project assessment and control process; the implementation process; the transition process; the operation process; the maintenance process; the verification process; the validation process; the continuous validation process, for a problem a deviation of an AI model points to |
+| the problem report | evaluations performed, results provided | the acquisition process; the supply process; the measurement process; the project assessment and control process; the implementation process; the transition process; the operation process; the maintenance process; the verification process; the validation process; the continuous validation process, for a problem a deviation of an AI model points to |
 | the test incident report | evaluations performed | the acquisition process; the implementation process; the integration process; the verification process; the transition process; the maintenance process |
 | the defect report | evaluations performed | the integration process; the verification process |
 | the verification results | evaluations performed | the verification process |
@@ -53,7 +53,7 @@ The stakeholders are those informed of the results of the evaluations and of the
 | the process performance data | evaluations performed | the measurement process |
 | the assessment data | evaluations performed | the quality management process; the measurement process |
 | the review record | evaluations performed | every process whose products and processes were evaluated |
-| the problem record | evaluations performed, results provided | the quality management process; the project assessment and control process; the decision management process; the knowledge management process; the verification process, for the technical reviews |
+| the problem report | evaluations performed, results provided | the quality management process; the project assessment and control process; the decision management process; the knowledge management process; the verification process, for the technical reviews |
 | the change request: a change the response to a problem needs | evaluations performed | the configuration management process, for the record and control of the fix of a diagnosed error; the project planning process, for a change of the project plan; the process whose accepted output the response changes |
 | the corrective action register | evaluations performed, results provided | the project assessment and control process; the quality management process; the verification process; the validation process |
 | the analysis report | evaluations performed, results provided | the audited party; those responsible for resolving the problem |

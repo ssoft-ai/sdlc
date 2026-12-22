@@ -24,7 +24,7 @@ organization's policy and procedures, where set.
 | strategy for assessment and control | what the project has recorded - the project plan, the review plan, the reporting requirements of the agreement and the procedures |
 | agreement | the contract or the order the project delivers under; for a self-run project, the goals and expected outputs recorded at its definition |
 | progress status record, project status report, communication record, analysis report | the status note or report the project keeps - a note at a milestone, a status page, the reply; the same note may serve as all of them |
-| problem record, corrective action register | the problem reports and the records of their actions, where the project keeps them |
+| corrective action register | the records of the actions on the problems, where the project keeps them |
 | change request | the information item proposing the change, kept where the project keeps change requests |
 
 Where the work needs a change to an accepted output of another process, pass a change request to the process that owns that output, which decides it.
@@ -75,7 +75,7 @@ included - "are we on track for the release?".
 | Impact | You should determine, regulate and control each change's impact on cost, schedule, technical scope and process definitions |
 | Process change | You should consider whether an action changes how the life cycle processes are implemented and performed |
 | Correction | When the goals are not achieved, correct the deviations from the plan and prevent the problems from recurring |
-| Problem record | Record the problems and their solutions in the problem record and the corrective action register |
+| Problem report | Record each problem and its solution in its problem report and in the corrective action register |
 | Replanning | Include replanning in the solution of a problem or in a redirection that needs a change of the plans, by a change request to the project planning process, which decides it |
 | Recurrence | You should use the assessment results and the plan's update to prevent recurrence |
 | Actions analysed | You should record and analyse each action for adequacy and timeliness |

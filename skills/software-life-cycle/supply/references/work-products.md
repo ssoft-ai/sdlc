@@ -32,7 +32,7 @@ The outcomes are those `references/process.md` names.
 | the product release approval record | product provided | the configuration management process, for the delivery |
 | the customer support procedure | product provided, obligations satisfied | the operation process |
 | the acceptance test plan | product provided | the acquirer |
-| the problem record | product provided | the acquirer |
+| the problem report | product provided | the acquirer |
 | the acceptance record | product provided, obligations satisfied, responsibility transferred | the acquirer |
 
 ## Outputs
@@ -63,7 +63,7 @@ The outcomes are those `references/process.md` names.
 | the delivery record | product provided | the acquirer; the configuration management process |
 | the acceptance test plan | product provided | the acquirer |
 | the installation record | product provided | the acquirer; the configuration management process |
-| the problem record | product provided | the acquirer; the quality assurance process |
+| the problem report | product provided | the acquirer; the quality assurance process |
 | the confirmation of payment | obligations satisfied | the acquirer |
 | the record of transfer | responsibility transferred | the acquirer or the party the agreement names |
 | the record of closure of the agreement | obligations satisfied | the acquirer; the portfolio management process |

@@ -28,7 +28,7 @@ and the supplier organization are parties outside the life cycle.
 | the recovery plan | services delivered | the risk management process |
 | the customer support procedure | services delivered, customer supported | this process |
 | the customer request | customer supported | the acquirer and the users |
-| the problem record | performance monitored, customer supported | the acquirer and the users |
+| the problem report | performance monitored, customer supported | the acquirer and the users |
 | the software retirement plan: the transition to the new product and the parallel operation | services delivered | the disposal process |
 
 ## Outputs
@@ -56,8 +56,8 @@ and the supplier organization are parties outside the life cycle.
 | the operational data: the data the system meets in operation, and the outputs an AI model gives on them | performance monitored | the AI data engineering process, for collecting data and checking their consistency with the training and test data; the continuous validation process, for monitoring data drift and concept drift |
 | the customer support procedure | services delivered, customer supported | the supply process; the transition process |
 | the customer request: the user requests | customer supported | the maintenance process |
-| the problem record | performance monitored, customer supported | the quality assurance process, for problem resolution; the maintenance process |
-| the problem record: the anomalies met in operation, with their source | performance monitored | the project assessment and control process, for the analysis of their root cause, corrective actions, improvements and lessons learned |
+| the problem report | performance monitored, customer supported | the quality assurance process, for problem resolution; the maintenance process |
+| the problem report: the anomalies met in operation, with their source | performance monitored | the project assessment and control process, for the analysis of their root cause, corrective actions, improvements and lessons learned |
 | the customer satisfaction survey | customer supported | the quality management process |
 | the customer satisfaction data | customer supported | the quality management process; the measurement process; the supplier organization; the customers |
 | the customer satisfaction report | customer supported | the quality management process; the supplier organization |
