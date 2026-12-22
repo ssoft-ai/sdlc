@@ -29,6 +29,6 @@ The stakeholders are the individuals and organizations with an interest in the d
 | the decision making criteria | alternatives evaluated, course selected | the stakeholders: the decision maker |
 | the alternative solution | alternatives evaluated, course selected | the stakeholders: the decision maker |
 | the analysis question | alternatives evaluated | the system analysis process |
-| the decision: the decision record | course selected, rationale recorded | the process whose decision it is; the stakeholders |
+| the decision: the decision record | course selected, rationale recorded | the process whose decision it is; the design definition process, for a selection among design alternatives; the stakeholders |
 | the selected solution class: the decision record | course selected, rationale recorded | the business or mission analysis process |
 | the proposal review record | course selected | the supply process; the acquisition process |
