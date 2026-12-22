@@ -39,6 +39,6 @@ the repository as working material, marks each skill reworked under the accepted
 
 - Skills of different ages stand side by side; the register beside the repository tells
   which follow the accepted records.
-- A pull request goes from the main line of development on its own, with no chain beneath
-  it.
+- A pull request goes from the main line of development, or from the branch of an open pull
+  request its work builds on, and does not enter the main line while that request is open.
 - A skill of a work product always refines a process skill already reworked.
