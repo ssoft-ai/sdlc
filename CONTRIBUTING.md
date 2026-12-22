@@ -70,7 +70,7 @@ No commit shall land on `main` or `dev` directly.
 | Branch | shall | from `dev`, or from a working branch of the project with an open pull request the work builds on; named as the Commits and branches section states |
 | Changelog | shall | a key change has an entry in `CHANGELOG.md`, new or corrected, as the Changelog section states |
 | Pull request | shall | targets `dev`, or the working branch it was started from while the request of that branch is open; titled `SDLC-<n>: Subject`, where `<n>` is the number of the issue, or in the form of a commit subject where the request has no issue; the description carries the sections `Problem`, `Summary`, `Implementation` and `Test plan` |
-| Merge | shall | the request is merged into `dev` once its checks have passed, its review is given and every acceptance criterion of its issue is checked; a request built on an open request merges after it |
+| Merge | shall | the request is merged into `dev` once its checks have passed, its review is given and every acceptance criterion of its issue is checked; a maintainer gives the review of their own request as the comment `LGTM`; a request built on an open request merges after it |
 | Close | shall | the issue is closed once its request merges into `dev`: GitHub closes an issue by itself only on a merge into the default branch, `main` |
 
 ### From a clone to a pull request
