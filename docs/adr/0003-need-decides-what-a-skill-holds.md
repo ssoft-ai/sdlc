@@ -22,7 +22,9 @@ line to stand in a skill, and a skill names no source of its rules.
 
 The skills form layers that agree with one another: a statement stands in the skill whose
 work needs it, and a narrower skill builds on it without restating it, the convention of
-force of ADR-0002 excepted.
+force of ADR-0002 and the steps before the work excepted. By these steps the agent loads the skill
+a narrower one refines, as it can come to the narrower one first, and decides in writing on each
+file named under a condition, as a model seldom reads such a file otherwise.
 
 Material supporting the authoring of skills, such as source lists and mappings, may cite its
 sources; it stays outside the skills.

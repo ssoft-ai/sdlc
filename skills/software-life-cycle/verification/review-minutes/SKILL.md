@@ -16,6 +16,16 @@ They are the same work product whatever process holds the review, such as the ve
 The audit report, the acceptance record and the contract review record are other work products.
 The terms and the tasks of `verification` apply to the minutes, with those of the process holding the review where another process holds it; the rules below add what concerns the minutes themselves.
 
+## Before the work
+
+1. Where the rules of `verification` are not in the conversation, load that skill first.
+2. Before your next edit or other act that changes or judges something, such as a commit, a finding of a review or an assessment, decide for each file this skill names under a condition whether that condition holds, by what you have read and what you will do.
+3. Write the decisions in a message to the user before that act, not in your final message: a line for each file with its skill, its name, yes or no, and the reason.
+4. Read each file with yes.
+5. Do not edit, change or judge anything until you have written these lines and read these files.
+6. Where the condition of a file you have not read comes to hold later, or a rule you carry out refers to that file, read it before going on.
+7. Where the condition of a file holds, apply its rules in addition to those of this file.
+
 ## Purpose
 
 The minutes record a review held, so that the parties concerned are informed of what it evaluated, found and decided, the problems and the risks it finds are carried to their resolution, the action items it assigns are tracked to closure, and the review stands as objective evidence of the evaluation it made.

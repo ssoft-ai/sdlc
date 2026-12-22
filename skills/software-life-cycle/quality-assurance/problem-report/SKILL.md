@@ -14,6 +14,16 @@ This skill refines `quality-assurance` for its work product, the problem report 
 It takes the form the project keeps its problem reports in, such as an issue of a tracker, an entry of a register or a document.
 The terms and the tasks of `quality-assurance` apply to it; the rules below add what concerns the report itself, in whatever form it takes.
 
+## Before the work
+
+1. Where the rules of `quality-assurance` are not in the conversation, load that skill first.
+2. Before your next edit or other act that changes or judges something, such as a commit, a finding of a review or an assessment, decide for each file this skill names under a condition whether that condition holds, by what you have read and what you will do.
+3. Write the decisions in a message to the user before that act, not in your final message: a line for each file with its skill, its name, yes or no, and the reason.
+4. Read each file with yes.
+5. Do not edit, change or judge anything until you have written these lines and read these files.
+6. Where the condition of a file you have not read comes to hold later, or a rule you carry out refers to that file, read it before going on.
+7. Where the condition of a file holds, apply its rules in addition to those of this file.
+
 ## Purpose
 
 The report carries a problem into the problem resolution process and holds what its resolution needs, from its detection through its investigation, analysis and resolution to its closure: the state of the problem is known from it at any time, the problem is tracked to its closure by it, and duplicates, trends and lessons for preventing problems are drawn from it.

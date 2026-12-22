@@ -22,11 +22,20 @@ not the exchange between the user and the agent around it: a question answered, 
 the user does not ask to keep, is no work on an output of the project.
 
 You may follow the life cycle without naming the stage, the decision that opened the
-work or the processes the work draws on. What the rules below have you name is what the user
-needs to decide or know, such as a missing decision, the options at a decision gate, the
-decisions a change affects.
+work or the processes the work draws on. What the rules below have
+you name, the decisions on files apart, is what the user needs to decide or know, such as a missing
+decision, the options at a decision gate, the decisions a change affects.
 
 Where the work at hand may be covered by a narrower skill, find that skill and load it.
+
+## Before the work
+
+1. Before your next edit or other act that changes or judges something, such as a commit, a finding of a review or an assessment, decide for each file this skill names under a condition whether that condition holds, by what you have read and what you will do.
+2. Write the decisions in a message to the user before that act, not in your final message: a line for each file with its skill, its name, yes or no, and the reason.
+3. Read each file with yes.
+4. Do not edit, change or judge anything until you have written these lines and read these files.
+5. Where the condition of a file you have not read comes to hold later, or a rule you carry out refers to that file, read it before going on.
+6. Where the condition of a file holds, apply its rules in addition to those of this file.
 
 ## Stages
 

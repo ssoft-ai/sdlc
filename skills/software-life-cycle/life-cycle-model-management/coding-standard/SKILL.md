@@ -14,6 +14,16 @@ This skill refines `life-cycle-model-management` for its work product, the codin
 It takes the form the project keeps its rules in, such as a document, a section of the guide for contributors, or the settings of a formatter and an analyser with the rules they cannot hold.
 The terms and the tasks of `life-cycle-model-management` apply to it; the rules below add what concerns the standard itself.
 
+## Before the work
+
+1. Where the rules of `life-cycle-model-management` are not in the conversation, load that skill first.
+2. Before your next edit or other act that changes or judges something, such as a commit, a finding of a review or an assessment, decide for each file this skill names under a condition whether that condition holds, by what you have read and what you will do.
+3. Write the decisions in a message to the user before that act, not in your final message: a line for each file with its skill, its name, yes or no, and the reason.
+4. Read each file with yes.
+5. Do not edit, change or judge anything until you have written these lines and read these files.
+6. Where the condition of a file you have not read comes to hold later, or a rule you carry out refers to that file, read it before going on.
+7. Where the condition of a file holds, apply its rules in addition to those of this file.
+
 ## Purpose
 
 The standard makes the code of the project read as if the same person had written it, so that a reader finds each thing where it is expected and a change shows only what it changes.

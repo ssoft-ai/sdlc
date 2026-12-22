@@ -17,6 +17,16 @@ It is the same work product whatever process issues it, such as the supply proce
 The communication record, the analysis report, the problem report, the corrective action register, the change request, the review minutes, the project measure, the process performance report, the configuration status report and the verification results are other work products.
 The terms and the tasks of `project-assessment-and-control` apply to the report; the rules below add what concerns the report itself, in whatever form it takes.
 
+## Before the work
+
+1. Where the rules of `project-assessment-and-control` are not in the conversation, load that skill first.
+2. Before your next edit or other act that changes or judges something, such as a commit, a finding of a review or an assessment, decide for each file this skill names under a condition whether that condition holds, by what you have read and what you will do.
+3. Write the decisions in a message to the user before that act, not in your final message: a line for each file with its skill, its name, yes or no, and the reason.
+4. Read each file with yes.
+5. Do not edit, change or judge anything until you have written these lines and read these files.
+6. Where the condition of a file you have not read comes to hold later, or a rule you carry out refers to that file, read it before going on.
+7. Where the condition of a file holds, apply its rules in addition to those of this file.
+
 ## Purpose
 
 The report shows where the work stands against its plans - the tasks, the results, the schedule, the budget, the resources and the quality, actual against planned -, how far it adheres to the plans, the deviations with their causes, the threats to the goals with the plans to meet them, and the actions under way, so that management and the stakeholders are informed of the status, for a shared understanding of it, and can base on it their decisions on the actions, the redirection of the work and the progress to the next milestone, and so that the status and the results of the assessment stay available.

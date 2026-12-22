@@ -14,6 +14,16 @@ This skill refines `configuration-management` for its work product, the configur
 It takes the form the project keeps its rules in, such as a document, a section of the project plan, or the guide for contributors with the settings of the version control system and its host.
 The terms and the tasks of `configuration-management` apply to it; the rules below add what concerns the plan itself.
 
+## Before the work
+
+1. Where the rules of `configuration-management` are not in the conversation, load that skill first.
+2. Before your next edit or other act that changes or judges something, such as a commit, a finding of a review or an assessment, decide for each file this skill names under a condition whether that condition holds, by what you have read and what you will do.
+3. Write the decisions in a message to the user before that act, not in your final message: a line for each file with its skill, its name, yes or no, and the reason.
+4. Read each file with yes.
+5. Do not edit, change or judge anything until you have written these lines and read these files.
+6. Where the condition of a file you have not read comes to hold later, or a rule you carry out refers to that file, read it before going on.
+7. Where the condition of a file holds, apply its rules in addition to those of this file.
+
 ## Purpose
 
 The plan lets everyone who changes the project identify, change, combine and release its items alike, so that each version can be traced and restored.

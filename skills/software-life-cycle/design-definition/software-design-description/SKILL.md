@@ -13,6 +13,16 @@ Force: a bare imperative is a duty - the work is wrong or harmful without it; "y
 This skill refines `design-definition` for its work product, the software design description - "the description" below: the design artifact recording the design of a software item or of an interface, from the decisions taken for the item as a whole and its software architectural design down to the detailed design of the software units its code is built from.
 The terms and the tasks of `design-definition` apply to it; the rules below add what concerns the description itself, in whatever form the project keeps it, such as a document, a set of models and diagrams or design files beside the code.
 
+## Before the work
+
+1. Where the rules of `design-definition` are not in the conversation, load that skill first.
+2. Before your next edit or other act that changes or judges something, such as a commit, a finding of a review or an assessment, decide for each file this skill names under a condition whether that condition holds, by what you have read and what you will do.
+3. Write the decisions in a message to the user before that act, not in your final message: a line for each file with its skill, its name, yes or no, and the reason.
+4. Read each file with yes.
+5. Do not edit, change or judge anything until you have written these lines and read these files.
+6. Where the condition of a file you have not read comes to hold later, or a rule you carry out refers to that file, read it before going on.
+7. Where the condition of a file holds, apply its rules in addition to those of this file.
+
 ## Purpose
 
 The description gives the design of the software item in the detail its implementation needs: the software is built to it, and its reusable elements are developed or selected from it.
