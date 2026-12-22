@@ -23,6 +23,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [change-request] Added the skill of the change request, refining `configuration-management`
 - [coding-standard] Added the skill of the coding standard, with those of C++ and QML
 - [configuration-record] Added the skill of the configuration record, of items, baselines and changes
+- [git-configuration-record] Added the skill of commits, their messages and their correction in git
+- [git-configuration-management-plan] Added the skill of the rules for branches and commits in git
 - [progress-report] Added the skill of the progress report, refining `project-assessment-and-control`
 
 ### Changed
