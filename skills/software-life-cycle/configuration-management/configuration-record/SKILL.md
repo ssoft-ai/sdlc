@@ -1,6 +1,6 @@
 ---
 name: configuration-record
-description: Forms and keeps the configuration record - the record of the configuration items and their changes, the change history and the change control record among its parts, kept such as in a configuration management database - each item with its versions and status, the baselines, each change with its reason and authority, the releases and the actions on the items; what it holds, its states, kept and archived, how it is checked, and a typical form of it. Use when an item, a version, a baseline, a change and its approval, a release, a delivery, a backup, an audit result or a retirement is recorded, corrected or looked up in the configuration record; when what the record must hold or its state is in question. Not for the configuration status report, a changelog or release notes, nor for proposing, deciding, making or releasing a change.
+description: Forms and keeps the configuration record - the record of the configuration items and their changes, the change history and the change control record among its parts, kept such as in a configuration management database - each item with its versions and status, the baselines, each change with its reason and authority, the releases and the actions on the items; what it holds, its states, kept and archived, how it is checked, and a typical form of it. Use when an item, a version, a baseline, a change and its approval, a release, a delivery, a backup, an audit result or a retirement is recorded, corrected or looked up in the configuration record; when work is divided into changes and each is described, such as in commits; when what the record must hold or its state is in question. Not for the configuration status report, a changelog or release notes, nor for proposing, deciding, making or releasing a change.
 metadata:
   sdlc-refines: configuration-management
   sdlc-level: work-product
@@ -16,6 +16,14 @@ The change history of an item and the change control record, which holds the dec
 It takes the form the project keeps its configuration information in, such as the history of its version control system with the reviews of its merges and the tags of its baselines, a register of the items, a change log or a configuration management database, alone or together.
 The configuration status information is what it holds; the configuration status report, such as a changelog or release notes, reports from it and is another work product, as are the configuration items themselves, the change request, the product release approval record and the delivery record, to which it refers.
 The terms and the tasks of `configuration-management` apply to the record; the rules below add what concerns the record itself, in whatever form it takes.
+
+## Where the other situations stand
+
+Apply the rules of the file below wherever its situation holds, in addition to those of this file.
+
+| Situation | File | Enters at |
+|---|---|---|
+| a change made is entered in the record, such as by a commit, or such entries are reviewed | `references/changes.md` | the transition Record |
 
 ## Purpose
 
