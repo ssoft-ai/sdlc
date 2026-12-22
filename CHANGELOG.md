@@ -21,6 +21,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [node-software-test-procedure] Added the skill of tests written with the test runner of Node.js
 - [review-minutes] Added the skill of the review minutes, refining `verification`
 - [change-request] Added the skill of the change request, refining `configuration-management`
+- [coding-standard] Added the skill of the coding standard, with those of C++ and QML
 - [configuration-record] Added the skill of the configuration record, of items, baselines and changes
 - [progress-report] Added the skill of the progress report, refining `project-assessment-and-control`
 
