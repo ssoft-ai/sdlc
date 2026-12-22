@@ -8,7 +8,7 @@ product is the previous version the process updates.
 | Work product | Outcomes it serves | Source |
 |---|---|---|
 | the system requirements | constraints identified, element implemented, traceability established | the system/software requirements definition process |
-| the software requirements | constraints identified, element implemented, element packaged or stored, traceability established | the system/software requirements definition process |
+| the software requirements specification | constraints identified, element implemented, element packaged or stored, traceability established | the system/software requirements definition process |
 | the interface requirements | element implemented, traceability established | the system/software requirements definition process |
 | the system architectural design | constraints identified, element implemented, traceability established | the architecture definition process |
 | the system element | element implemented | the architecture definition process |

@@ -24,7 +24,7 @@ life cycle.
 | the validation log | needs reported | the continuous validation process, for the deviations of an AI model in use |
 | the stakeholder requirements | needs reported | the stakeholder needs and requirements definition process |
 | the system requirements | needs reported | the system/software requirements definition process |
-| the software requirements | elements available, needs reported | the system/software requirements definition process |
+| the software requirements specification | elements available, needs reported | the system/software requirements definition process |
 | the system test plan | elements available | the integration process |
 | the documentation requirements | elements available | the information management process |
 | the customer manual: updated during qualification testing | elements available | the verification process |
