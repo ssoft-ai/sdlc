@@ -1,6 +1,6 @@
 ---
 name: quality-assurance
-description: Evaluates a project's products and processes against their criteria, keeping independent, recorded evidence, and resolves the problems found. Use when work is checked against the project's rules, with the independence they require, before a merge or delivery; when a defect or nonconformity is recorded and tracked to resolution, not fixed; when a known defect is accepted or deferred; when audited.
+description: Evaluates a project's products and processes against their criteria, keeping independent, recorded evidence, and resolves the problems found. Use when work is checked against the project's rules, with the independence they require, before a merge or delivery; when a defect or nonconformity is recorded and tracked to resolution; when the cause of a bug, a crash, a hang, a regression or a flaky test is sought or fixed; when review comments or findings are received and answered; when a known defect is accepted or deferred; when audited.
 metadata:
   sdlc-refines: software-life-cycle
   sdlc-level: process
@@ -33,6 +33,8 @@ Apply the rules of a file below wherever its situation holds, in addition to tho
 |---|---|---|
 | the project records no quality assurance strategy or plan, or none covering the work at hand, or the strategy, the plan, the form of the quality record or the independence of quality assurance is defined or changed | `references/planning.md` | Planned activities |
 | an incident or a problem is met or answered, such as a defect report, a problem outside the assigned work, or a problem accepted, deferred or closed | `references/problems.md` | Problems found |
+| the cause of a failure is sought or a failure is corrected, such as a wrong result, a crash, a hang or a failing test | `references/failure-causes.md` | Problems found |
+| findings of a review or an evaluation are received on a work product of the project | `references/findings.md` | Problems found |
 | an audit is planned, conducted or answered | `references/audit.md` | Evaluation |
 | the project's processes, the tools and the environments supporting them, or the skills of its personnel are evaluated, or the strategy or the plan sets a process evaluation | `references/process-evaluation.md` | Evaluation |
 | the work runs under an agreement with an acquirer, a supplier or a subcontractor | `references/agreement.md` | Evaluation; Results |
