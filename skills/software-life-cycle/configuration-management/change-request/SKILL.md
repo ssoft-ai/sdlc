@@ -1,6 +1,6 @@
 ---
 name: change-request
-description: Forms and keeps the change request, the recorded proposal of a change to a configuration item or an accepted output, such as a request for change or an engineering change proposal - what it holds, its states from submitted through evaluated, approved and verified to closed, how it is checked, and a typical form of it. Use when a change to code, a requirement, a design, a plan, an agreement or a controlled document is proposed, filed, evaluated, approved, rejected, deferred, verified or closed as a change request; when what a change request must hold or its state is in question. Not for asking to modify software in use, reporting a problem or asking to accept an item that departs from its requirements, nor for evaluating, deciding or making the change.
+description: Forms and keeps the change request, the recorded proposal of a change to a configuration item or an accepted output, such as a request for change or an engineering change proposal - what it holds, its states from submitted through evaluated, approved and verified to closed, how it is checked, and a typical form of it. Use when a change to code, a requirement, a design, a plan, an agreement or a controlled document is proposed, filed, evaluated, approved, rejected, deferred, verified or closed as a change request; when a merge request or a pull request is opened, described, updated or merged; when what a change request must hold or its state is in question. Not for asking to modify software in use, reporting a problem or asking to accept an item that departs from its requirements, nor for evaluating, deciding or making the change.
 metadata:
   sdlc-refines: configuration-management
   sdlc-level: work-product
@@ -16,6 +16,14 @@ It takes the form the project keeps its change requests in, such as an issue of 
 A request for variance, to accept an item as it departs from its requirements or its recorded configuration, changes neither and is another work product; so is a request for a standard change that a decision in force approves in advance, such as a change a maintenance procedure sets, which is a service request.
 The modification request and the problem report are other work products too, and each may need a change request to carry the change it calls for.
 The terms and the tasks of `configuration-management` apply to the request; the rules below add what concerns the request itself, in whatever form it takes.
+
+## Where the other situations stand
+
+Apply the rules of the file below wherever its situation holds, in addition to those of this file.
+
+| Situation | File | Enters at |
+|---|---|---|
+| a change is offered for review and merge by a merge request | `references/merge-requests.md` | the transitions Submit, Verify and Complete |
 
 ## Purpose
 
