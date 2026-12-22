@@ -1,14 +1,5 @@
 # Managing the architecture
 
-## Acts of this situation
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| formalizing the approach to managing the architecture, and the assignment of roles and authority in it | - | Approach |
-| the formal agreement of the stakeholders to the architecture | - | Agreement, for the other stakeholders |
-
-The explicit request for an agreement takes the rule of `references/decision.md`.
-
 ## Managing the selected architecture
 
 Outcomes served: concerns addressed, baseline achieved.

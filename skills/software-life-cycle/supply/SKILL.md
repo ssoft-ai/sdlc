@@ -33,21 +33,6 @@ Supply it by this skill as well, with the terms mapped as follows.
 | agreement | its licence and its published terms of support |
 | delivery by the agreed delivery terms | its publication through its channel: a public distribution place, a release page |
 
-## Acts that bind the project
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| a release and its delivery to its acquirer, publication included | a criterion not passed; a date that cannot be met; an action the agreement forbids; an open item - a duty of either party that has fallen due and is not met; the right to use a third-party component the release includes is not confirmed; what can be checked is checked; a release criterion whose fulfilment cannot be shown counts as unmet; a condition that can be checked before the act but is not confirmed counts as unmet, and the act waits; a condition that can be checked only at acceptance is named and left to the acceptance checks | Content, Baseline, Documentation, Support terms, Channel, Packaging, Unconfirmed condition, Unchecked condition, No acceptance, Check, Unshown criterion, Integrity, Delivery, Delivery record, Publication |
-
-Do not carry out an act of the table before the decision that opens it
-(`software-life-cycle`). Treat that decision as missing where a condition of the
-second column is known to hold and the request does not name it. Where no explicit request has
-opened an act, present it for decision by naming the act, its grounds and its
-options. Record the decision taken on them as `software-life-cycle` records a
-decision at a gate. Do not omit, on an explicit request, a record a task of this skill
-requires, such as the delivery record. Where the agreement or a rule of the project names who
-decides an act of this skill - a maintainer who releases, a person authorized to sign -, take an explicit request as that decision only where the user is that party.
-
 ## Where the other situations stand
 
 | Situation | File | Enters at |
@@ -60,8 +45,7 @@ decides an act of this skill - a maintainer who releases, a person authorized to
 | the process is assessed or reported on | `references/process.md` | none: the file is consulted |
 | the source of an input or the receiver of an output is named | `references/work-products.md` | any step |
 
-Apply the rules and the acts of a file wherever its situation holds, in addition to
-those of this file.
+Apply the rules of a file wherever its situation holds, in addition to those of this file.
 
 ## Delivering a release
 
@@ -80,13 +64,10 @@ The common situation is a new release of the product delivered to its acquirer o
 | Channel | Define the delivery mechanism and channel - a public distribution place, a medium, a server - by the needs of the receiver and of the end user |
 | Packaging | Prepare the packaging of the release for its delivery channel and write the delivery instructions for the receiver |
 | Parts | You should assemble each part complete, where the product is delivered in parts |
-| Unconfirmed condition | Count a condition of a table of acts you can check before the act, but has not confirmed, as unmet |
-| Unchecked condition | Name a condition you can check only at acceptance, such as a contribution of the acquirer not yet assigned, and leave it to the acceptance checks |
-| No acceptance | Count such a condition of a published product, which has no acceptance checks, as unmet |
+| No acceptance | Count a condition of a published product that only acceptance checks could confirm as unmet, since it has none |
 | Check | Check the release, its documentation and packaging included, against the acceptance and release criteria before delivery, and check that the licence of each third-party component it includes permits its distribution under the release's terms, against the record of meeting the licence conditions where the project keeps one |
 | Unshown criterion | Count a criterion whose fulfilment you cannot show at "Check" as unmet |
 | Approval record | Record the result, with the criteria checked, in the product release approval record, in the place the project keeps it, as the input of the release the configuration management process approves |
-| Unmet criterion | Do not deliver a release with an unmet criterion without a decision naming the criterion |
 | Integrity | You should keep the product unchanged on its way to the acquirer: protected against unauthorized change, such as by a checksum or a signature, and checked for malicious code, before it is delivered |
 | Delivery | Deliver by the agreed delivery terms |
 | Delivery record | Record the delivery, with the confirmation of receipt, in the delivery record, such as the release page |

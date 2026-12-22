@@ -1,14 +1,7 @@
 # Feedback on the accepted architecture and requirements
 
-## Acts of this situation
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| a correction of the accepted requirements or architecture that the design requires | - | Unachievable |
-
 Taking or changing an architecture decision is an act of the architecture definition process.
-Baselining or changing accepted system or software requirements is an act of the system/software
-requirements definition process.
+Baselining or changing accepted system or software requirements is an act of the system/software requirements definition process.
 
 ## Design characteristics and design enablers of each element
 

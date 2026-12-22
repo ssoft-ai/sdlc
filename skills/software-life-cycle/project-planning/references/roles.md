@@ -1,11 +1,5 @@
 # Roles and authority in the project
 
-## Acts of this situation
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| assigning roles and authority | the assignment exceeds the project's authority or resources; the resource is known to be already given to another authorized project; authority for the project has not been obtained; the action requires a change of the agreement; the person is known to be committed to another project beyond what they can give; the act contradicts the organization's human resource policy | Roles, Skills, Persons and groups, Allocation, Commitments |
-
 Assigning a person to a project or a role is also an act of the human resource management process.
 
 ## Planning project and technical management

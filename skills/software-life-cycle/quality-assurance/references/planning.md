@@ -1,11 +1,5 @@
 # Planning quality assurance
 
-## Acts of this situation
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| adopting or changing the quality assurance strategy, plan, criteria or methods | the new rule is known to contradict the quality requirements of the agreement with the acquirer | Strategy; Content of the strategy; Plan; Record form; Independence; Criteria and methods of `SKILL.md` |
-
 ## Preparing for quality assurance
 
 Outcomes served: procedures implemented, criteria defined.

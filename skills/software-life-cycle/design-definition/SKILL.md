@@ -29,20 +29,6 @@ set. You may apply the process iteratively at each level of the system hierarchy
 | design definition strategy | what the project has recorded - in its rules of work or the design documents |
 | enabling systems | the design and collaboration tools and the stores of design information |
 
-## Acts that bind the project
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| the selection of a design decision a request names - a pattern, a data structure, an algorithm, an off-the-shelf component, an interface -, and a change to the accepted design | the decision contradicts the accepted architecture (its entities, interfaces, principles of design and evolution), a requirement or a constraint; a characteristic is not achievable with it | Evaluation of alternatives, for the decision named alone; Agreed change of `references/design-change.md`, for a change |
-| the selection of the preferred alternative for obtaining an element when it is bought, licensed or taken from the acquirer | the decision contradicts the accepted architecture (its entities, interfaces, principles of design and evolution), a requirement or a constraint; a characteristic is not achievable with it | Evaluation of alternatives, for the alternative named alone |
-
-Do not carry out an act of the table before the decision that opens it
-(`software-life-cycle`). Treat that decision as missing where a condition of the
-second column is known to hold and the request does not name it. Do not omit, on an
-explicit request, a record a task of this skill requires, such as the design rationale. Where a rule
-of the project names who decides an act - an architect, a review board -, take an
-explicit request as that decision only where the user is that party.
-
 ## Where the other situations stand
 
 | Situation | File | Enters at |
@@ -54,8 +40,7 @@ explicit request as that decision only where the user is that party.
 | the process is assessed or reported on | `references/process.md` | none: the file is consulted |
 | the source of an input or the receiver of an output is named | `references/work-products.md` | any step |
 
-Apply the rules and the acts of a file wherever its situation holds, in addition to
-those of this file.
+Apply the rules of a file wherever its situation holds, in addition to those of this file.
 
 ## An element designed within the accepted architecture
 
@@ -66,7 +51,7 @@ The common situation is an element designed within the accepted architecture bef
 
 | Step | What the agent does |
 |---|---|
-| Accepted decisions | Leave to the architecture definition process a decision that changes the architectural entities, their relationships, the allocation of requirements to the architectural entities or the principles of design and evolution; it governs an act of the tables of this skill that would make such a change |
+| Accepted decisions | Leave to the architecture definition process a decision that changes the architectural entities, their relationships, the allocation of requirements to the architectural entities or the principles of design and evolution |
 | Technologies | Name the technologies and the means of implementation the element needs |
 | Their range | You should consider all the applicable technologies and the contribution of each to the system solution |
 | Basis | You should base the design on the requirements as the architecture and the more detailed feasibility analyses explored them |

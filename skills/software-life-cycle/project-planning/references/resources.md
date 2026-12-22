@@ -1,11 +1,5 @@
 # Resources, infrastructure and acquisitions
 
-## Acts of this situation
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| requesting resources and accepting a commitment for them | the request exceeds the project's authority or resources or the scope of the agreement; authority for the project has not been obtained; the resource is known to be already given to another authorized project; for a person, the person is known to be committed to another project beyond what they can give, or the act contradicts the organization's human resource policy | Requests; Feasibility of `SKILL.md` |
-
 ## Planning project and technical management
 
 Outcomes served: plans defined, resources requested.

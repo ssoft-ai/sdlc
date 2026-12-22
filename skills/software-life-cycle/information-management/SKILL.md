@@ -28,18 +28,6 @@ becomes one only once placed where the project keeps information.
 | designated stakeholders | the receivers the strategy names, such as the readers of the place keeping the item |
 | release of a document | the point from which its designated stakeholders read it as in force: its entry into the baseline they read, or its publication |
 
-## Acts that bind the project
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| releasing a document whose approval the strategy reserves for a role | the document has not passed the review or approval that the strategy requires; the source of the source data or the right to use them is not confirmed; a condition that can be checked before the act but is not confirmed counts as unmet, and the act waits; a condition that can be checked only at acceptance is named and left to the acceptance checks | Source data; Examination; Approval; Own document; Approval record; Delivery and Distribution record of `references/distribution.md` |
-
-Do not carry out an act of the table before the decision that opens it
-(`software-life-cycle`). Treat that decision as missing where a condition of the
-second column is known to hold and the request does not name it. Do not omit, on an
-explicit request, a record a task of this skill requires, such as the approval record. Where the
-strategy names who decides the release of a document - a maintainer, a reviewer, an owner -, take an explicit request as that decision only where the user is that party.
-
 ## Where the other situations stand
 
 | Situation | File | Enters at |
@@ -51,8 +39,7 @@ strategy names who decides the release of a document - a maintainer, a reviewer,
 | the process is assessed or reported on | `references/process.md` | none: the file is consulted |
 | the source of an input or the receiver of an output is named | `references/work-products.md` | any step |
 
-Apply the rules and the acts of a file wherever its situation holds, in addition to
-those of this file.
+Apply the rules of a file wherever its situation holds, in addition to those of this file.
 
 ## Writing or changing an information item
 
@@ -73,7 +60,7 @@ The common situation is an information item written or changed in the work - "up
 | Facts | You should rest a statement entered as a fact on a named source or the project's artifacts |
 | Unchecked statements | You should mark a statement it has not checked as unchecked |
 | Marking | You should mark information with a restriction or an assumption as such |
-| Restricted information | Do not carry information with a restriction - credentials, personal data, information proprietary under an agreement - into an item with a wider circle of access without the disclosure act of `references/distribution.md` |
+| Restricted information | Do not carry information with a restriction - credentials, personal data, information proprietary under an agreement - into an item with a wider circle of access without a decision on that disclosure |
 | Controlled change | Change a document under configuration management only through that process |
 | Product in maintenance | Change the documentation of a product in maintenance by the tasks of maintenance |
 | Baseline documents | You should distribute through configuration management a document of the product's baseline, and change and distribute through it a document not yet under it whose control and stability matter |

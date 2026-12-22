@@ -1,13 +1,6 @@
 # Making an asset reusable
 
-## Acts of this situation
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| accepting an asset into the asset repository | the asset has not passed the acceptance or certification criteria | Submission, Acceptance, Record |
-
-The asset criteria, the asset classification scheme and the storage and retrieval mechanism are
-those of `references/strategy.md`.
+The asset criteria, the asset classification scheme and the storage and retrieval mechanism are those of `references/strategy.md`.
 
 ## Distributing knowledge assets
 

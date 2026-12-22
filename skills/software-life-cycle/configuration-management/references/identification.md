@@ -1,8 +1,7 @@
 # Configuration identification
 
 A baseline established with a supplier under an agreement also takes the rules of
-`references/supply-chain.md`. A change to the set of items is an act of the table in
-`references/planning.md`.
+`references/supply-chain.md`.
 
 ## Configuration identification
 

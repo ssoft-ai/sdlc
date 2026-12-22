@@ -42,59 +42,11 @@ its tasks under the organization's policy and procedures, where set.
 Where a work product is to be verified, verify it by the tasks of this skill, whatever process
 produced or changed it.
 
-Where a request names a choice of the verification, such as a work product to verify, an action,
-a method or a tool, take that choice as decided.
+Where a decided change alters what a verification action checks a work product against, develop or change that action, its criteria and its expected results to follow the change, as a task of this skill.
 
-Where a request names a choice of the verification, carry out every other task of this skill, the
-records included.
+Where the work would set, change or cancel a rule on quality, such as a coding standard or the organization's quality criteria, make that change only as work of the quality management process, not as a task of this skill.
 
-Where a verification action, a verification criterion or an expected result is already set,
-change, weaken, disable or remove it only on a decision naming that change, never as your choice
-to make a check pass.
-
-Where a request names such a change of a verification action, a criterion or an expected result,
-take the request as the decision on it.
-
-Where a verification action, a criterion or an expected result is to be changed, weakened,
-disabled or removed, name before the change the requirements it leaves unverified and its risk,
-and record the change with its reason and its decision in the verification results.
-
-Where a decided change of the requirements, the architecture, the design or an element alters
-what a verification action checks, develop or change that action, its criteria and its expected
-results to follow the change, as a task of this skill; the decided change is the decision the
-rules above require.
-
-Where a decision changes a verification action, a criterion or the verification strategy, that
-decision governs every rule of this skill that has you follow them.
-
-Where the work would set, change or cancel a rule on quality, such as a coding standard or the
-organization's quality criteria, make that change only as work of the quality management process,
-not as a task of this skill. This rule governs every rule of this skill that lets a request decide
-an act.
-
-Where a change falls under the rule on a verification action, criterion or expected result already
-set and under the rule on quality, make it as work of this process and of the quality management
-process.
-
-Where the verification would commit the project to what neither its rules nor its accepted
-decisions set - a cost, an organization engaged, or the conditions of an agreement or of a
-licence, such as for access to an enabling system or a service -, present that commitment for a
-decision with its grounds and its options, and do not make it before the decision, unless the
-request already names that commitment.
-
-Where a rule of this skill permits or requires an act that another rule of it has you wait for a
-decision on, wait for that decision.
-
-Where a rule of the project names who decides a step of this skill, such as a maintainer or a
-review board, take a request as that decision only where the user is that party. This rule governs
-every rule of this skill that lets a request decide an act or waive a decision.
-
-Leave out a binding task of this skill, such as following a nonconformity found to its
-elimination, only on a decision of the user, or of the party a rule of the project names,
-recorded with its reason.
-
-Where a request would leave out a record a task of this skill requires, keep that record. This rule
-governs the rule on leaving out a binding task.
+Where a change falls under rules above that send it to different processes, make it as work of each of those processes.
 
 Where a step of this skill requires a record, keep it as the information management process has
 the project keep its information items, in the place the project names for that record, or, where
@@ -136,7 +88,7 @@ systems available.
 | Removal | You should evaluate by its risks an action considered for removal from the strategy |
 | Updates | You should update the strategy and the schedules as the project proceeds, and revise or reschedule the planned actions on unexpected events or an evolution of the system |
 | Strategy decision | You should present a strategy you defined, or a part you added to a recorded one, with the output of the work for a decision |
-| Project plan | Where a strategy you define would change the order or the dates the project plan sets, pass it to the project planning process, and do not follow it before the plan is changed, unless the request already names that change |
+| Project plan | Where a strategy you define would change the order or the dates the project plan sets, pass it to the project planning process |
 | Regression strategy | Where no recorded regression strategy covers the elements verified, develop it: the actions repeated on a verified element, the integrated software among them, when it, an element of it, or the requirements, the design or the code it rests on change |
 | Independence | Where the project provides for verification work that needs a degree of organizational independence, define the conditions for performing it with that degree |
 | Verification process | Where the project provides for verification work, establish a verification process for the software product |

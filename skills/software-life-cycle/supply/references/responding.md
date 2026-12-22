@@ -1,13 +1,5 @@
 # Responding to a request
 
-## Acts of this situation
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| the choice of a supply strategy option | a criterion not passed; a date that cannot be met; an action the agreement forbids; an open item - a duty of either party that has fallen due and is not met; what can be checked is checked; a release criterion whose fulfilment cannot be shown counts as unmet; a condition that can be checked before the act but is not confirmed counts as unmet, and the act waits; a condition that can be checked only at acceptance is named and left to the acceptance checks | Options, Recommendation, Named option, Strategy |
-| the decision to respond to a request or to accept a contract the acquirer proposed; for a published product, to take a request on | a criterion not passed; a date that cannot be met; an action the agreement forbids; an open item - a duty of either party that has fallen due and is not met; what can be checked is checked; a release criterion whose fulfilment cannot be shown counts as unmet; a condition that can be checked before the act but is not confirmed counts as unmet, and the act waits; a condition that can be checked only at acceptance is named and left to the acceptance checks | Review, Unclear requirement |
-| sending the response, and a promise of a price or a date | a criterion not passed; a date that cannot be met; an action the agreement forbids; an open item - a duty of either party that has fallen due and is not met; what can be checked is checked; a release criterion whose fulfilment cannot be shown counts as unmet; a condition that can be checked before the act but is not confirmed counts as unmet, and the act waits; a condition that can be checked only at acceptance is named and left to the acceptance checks | Review, Handler, Feasibility study, Feasibility results, Unclear requirement, Own reading, Estimates, Performers, Uncovered part, Answers, Price and date, Unmet requirement, Published product, Regulations |
-
 ## Preparing for the supply
 
 Outcomes served: response given.

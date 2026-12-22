@@ -1,12 +1,5 @@
 # Choosing an option or a candidate
 
-## Acts of this situation
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| the choice of an acquisition option | a requirement the product does not meet; an acceptance criterion not passed; a licence or terms that do not allow the project's use; missing support; an open item | Options, Recommendation; Named option and Unconfirmed condition of `SKILL.md`; Strategy of `references/procurement.md` |
-| the choice of a supplier | a requirement the product does not meet; an acceptance criterion not passed; a licence or terms that do not allow the project's use; missing support; an open item | the criteria rows Source, Evaluation and Agreement; the selection rows Evaluation and Grounds; Off-the-shelf check, Unconfirmed condition, Licence obligations and Meeting them of `SKILL.md` |
-
 ## Preparing for the acquisition
 
 Outcomes served: request prepared, supplier selected.

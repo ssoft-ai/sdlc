@@ -2,12 +2,6 @@
 
 The coordination of the strategy along the supply chain stands in `references/supply-chain.md`.
 
-## Acts of this situation
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| setting or changing the configuration management strategy: the strategy for parallel lines of development, the versioning rules, the set of items | - | Strategy; Plan record |
-
 ## Planning configuration management
 
 Outcomes served: items managed, status maintained, releases approved.

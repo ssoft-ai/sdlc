@@ -33,20 +33,6 @@ that the project does not collect joins its set by an act of that process.
 | customer | the acquirer; for a product published to everyone, its users |
 | quality manual | where the project records its rules on quality and makes them available |
 
-## Acts that bind the project
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| establishing, changing or cancelling a quality policy, goal, procedure, evaluation criterion or evaluation method | the new rule is known to contradict the quality requirements of the agreement with the acquirer | Satisfaction strategy; Goal; Criteria; Consistency; Information |
-
-Do not carry out an act of the table before the decision that opens it
-(`software-life-cycle`). Treat that decision as missing where a condition of the
-second column is known to hold and the request does not name it. Do not omit, on an
-explicit request, a record a task of this skill requires, such as the record of a rule's criterion
-and method. Where a rule of the project names who decides an act of this skill - the owner, the
-maintainers -, take an explicit request as that decision only where the user is that
-party. Until that decision, apply the rule on quality in force.
-
 ## Where the other situations stand
 
 | Situation | File | Enters at |
@@ -58,8 +44,7 @@ party. Until that decision, apply the rule on quality in force.
 | the process is assessed or reported on | `references/process.md` | none: the file is consulted |
 | the source of an input or the receiver of an output is named | `references/work-products.md` | any step |
 
-Apply the rules and the acts of a file wherever its situation holds, in addition to
-those of this file.
+Apply the rules of a file wherever its situation holds, in addition to those of this file.
 
 ## A rule on quality set or changed
 

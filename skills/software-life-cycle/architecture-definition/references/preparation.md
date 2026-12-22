@@ -7,12 +7,6 @@
 | architecture definition strategy | the systematic plan that carries out the approach along the roadmap, as the project has recorded it - in the architecture document or its rules of work |
 | enabling systems | the modelling tools and the stores of architecture information the work uses or acquires |
 
-## Acts of this situation
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| acquiring access to an enabling system that costs money or binds the project by conditions | - | Access |
-
 ## Preparing for architecture definition
 
 Outcomes served: candidates evaluated, enabling systems available.

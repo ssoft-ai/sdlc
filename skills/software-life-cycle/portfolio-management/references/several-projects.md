@@ -19,4 +19,4 @@ Outcomes served: projects sustained, projects redirected or terminated.
 | Step | What the agent does |
 |---|---|
 | Priorities | Refine the priorities of the projects by the integral indicator of the portfolio management methods, or by a need of the organization recorded with its grounds |
-| Optimization | Optimize and balance the portfolio so that it best meets the strategic goals of the organization within its constraints, refining the composition of the portfolio and the allocation of resources and budget among its projects, each change presented for decision as the act it amounts to |
+| Optimization | Optimize and balance the portfolio so that it best meets the strategic goals of the organization within its constraints, refining the composition of the portfolio and the allocation of resources and budget among its projects, each change presented for decision |

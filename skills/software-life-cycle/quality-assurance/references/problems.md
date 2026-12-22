@@ -1,12 +1,5 @@
 # Incidents and problems
 
-## Acts of this situation
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| a response to a problem other than its elimination: accepting it as is, deferring it, closing it without resolution | the problem resolution has not been checked; an evaluation has found a nonconformity to a criterion; an evaluation that the strategy requires has not been performed or has been performed without the required independence | Analysis; Options |
-| an alert notification to parties outside the project | the receiver is not authorized for information with a restriction; the source of the source data or the right to use them is not confirmed; a condition that can be checked before the act but is not confirmed counts as unmet, and the act waits; a condition that can be checked only at acceptance is named and left to the acceptance checks | Alert |
-
 ## Preparing for quality assurance
 
 Outcomes served: procedures implemented.
@@ -43,7 +36,4 @@ Outcomes served: evaluations performed, results provided.
 | Lessons | You should record the lessons learned from incidents and problems and take them into account in the work of the project |
 | Closure | Close a problem as resolved only once the evaluation of its resolution and of its distribution shows the problem resolved, the adverse trend eliminated, the change correctly implemented in the products and the activities, and no new problem created, recording that evaluation as the evaluation report |
 
-The change a response calls for is left to the technical processes of what changes, and a response
-that changes the plan, the resources or the schedule to project assessment and control. Closing a
-problem without resolution is an act of the table of this file, which the step Closure does not
-govern.
+The change a response calls for is left to the technical processes of what changes, and a response that changes the plan, the resources or the schedule to project assessment and control.

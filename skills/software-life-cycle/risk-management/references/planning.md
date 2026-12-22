@@ -1,11 +1,5 @@
 # Planning risk management
 
-## Acts of this situation
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| setting or changing the risk management strategy | - | Strategy, Supply chain, Strategy record |
-
 ## Planning risk management
 
 Outcomes served: risks identified.

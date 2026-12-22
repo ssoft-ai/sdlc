@@ -1,11 +1,5 @@
 # Requirements defined whole
 
-## Acts of this situation
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| rejecting a need in down-selection | - | Down-selection; Agreement and Not on their behalf of `SKILL.md` |
-
 ## Preparing for needs and requirements definition
 
 Outcomes served: stakeholders identified.

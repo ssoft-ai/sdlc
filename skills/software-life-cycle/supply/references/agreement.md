@@ -1,11 +1,5 @@
 # Establishing and changing an agreement
 
-## Acts of this situation
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| the agreement and each change to it, a change of a published product's licence or terms of support included | a criterion not passed; a date that cannot be met; an action the agreement forbids; an open item - a duty of either party that has fallen due and is not met; what can be checked is checked; a release criterion whose fulfilment cannot be shown counts as unmet; a condition that can be checked before the act but is not confirmed counts as unmet, and the act waits; a condition that can be checked only at acceptance is named and left to the acceptance checks | Achievability, Content, Missing term, Without them, Signature, Oral understanding, Confirmation; for a change, Request beyond it, Own need, Impact, Published product, Made, Record, Affected documents, Communication |
-
 ## Establishing and maintaining the agreement
 
 Outcomes served: agreement established.

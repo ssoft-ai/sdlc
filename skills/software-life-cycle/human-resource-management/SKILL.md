@@ -32,22 +32,7 @@ is left to the knowledge management process.
 | personnel records | the personnel database: the records of the project's people with their skills, training and evaluations of work, wherever the organization's policy keeps them |
 | employment contract | the agreement under which a person works for the organization or the project - an employment contract, a contributor agreement -, where the organization concludes one |
 
-## Acts that bind the project
-
-| Act | An explicit request does not decide it while | Tasks still due on an explicit request |
-|---|---|---|
-| bringing a person or an external performer into the project, assigning a person to a project or a role, removing them from it or dismissing them | the person is known to be committed to another project beyond what they can give; the act contradicts the organization's human resource policy | Criteria, for candidates; Agreement; Records; Assignment; Security awareness; Leaving, for a removal or a dismissal |
-| the place of the personnel records and the circle of those who may access them, where the organization's policy sets none | the act contradicts the organization's human resource policy | Place of records |
-
-Do not carry out an act of the table before the decision that opens it
-(`software-life-cycle`). Treat that decision as missing where a condition of the
-second column is known to hold and the request does not name it. Do not omit, on an
-explicit request, a record a task of this skill requires, such as the record of an assignment. Where
-a rule of the project names who decides an act of the table - the maintainers, the owner of an area
-of the product -, take an explicit request as that decision only where the user is that party.
-
-Granting or revoking access rights is an act of the information management process and of the
-infrastructure management process.
+Granting or revoking access rights is an act of the information management process and of the infrastructure management process.
 
 ## Where the other situations stand
 
@@ -64,8 +49,7 @@ infrastructure management process.
 | the process is assessed or reported on | `references/process.md` | none: the file is consulted |
 | the source of an input or the receiver of an output is named | `references/work-products.md` | any step |
 
-Apply the rules and the acts of a file wherever its situation holds, in addition to
-those of this file.
+Apply the rules of a file wherever its situation holds, in addition to those of this file.
 
 ## A role staffed
 
