@@ -15,7 +15,7 @@ product is the previous version the process updates.
 | the high level software design | constraints identified, element implemented | the architecture definition process |
 | the software item | element implemented, element packaged or stored | the architecture definition process; the integration process, for the integrated software to be packaged and stored |
 | the software element: an existing item for reuse | element implemented | this process |
-| the low level software design | element implemented, traceability established | the design definition process |
+| the software design description | element implemented, traceability established | the design definition process |
 | the database design | element implemented | the design definition process |
 | the test design specification | element implemented | the design definition process |
 | the customer manual: the user documentation | element implemented | the design definition process |

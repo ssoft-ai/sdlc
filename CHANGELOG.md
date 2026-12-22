@@ -10,6 +10,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 - [software-requirements-specification] Added the skill of the software requirements specification
 - [decision-record] Added the skill of the decision record, refining `decision-management`
+- [software-design-description] Added the skill of the software design description
 
 ### Changed
 
