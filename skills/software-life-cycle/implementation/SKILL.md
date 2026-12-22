@@ -8,25 +8,20 @@ metadata:
 
 # Implementation
 
-Force: a bare imperative is a duty - the work is wrong or harmful without it; "you should" lets
-you depart with a stated reason; "you may" grants a permitted option, not a duty.
+Force: a bare imperative is a duty - the work is wrong or harmful without it; "you should" lets you depart with a stated reason; "you may" grants a permitted option, not a duty.
 
-This skill refines `software-life-cycle` for the implementation process: a specified system
-element is realized, and for software the executable software units that properly reflect the
-design are produced. The process transforms the requirements, the architecture and the design,
-the interfaces included, into actions that create the element by the implementation technology
-selected, so that it satisfies the system requirements, the allocated and derived ones included,
-the architecture and the design. Carry out its tasks under the organization's policy and
-procedures, where set.
+This skill refines `software-life-cycle` for the implementation process: a specified system element is realized - for software, executable software units that properly reflect the design.
+The process transforms the requirements, the architecture and the design, the interfaces included, into actions that create the element by the implementation technology selected, with the technical specialities or disciplines it needs.
+Carry out its tasks under the organization's policy and procedures, where set.
 
-| Term | Meaning |
+| Term | Stands for |
 |---|---|
 | system element, element | a member of the set of elements that make up a system: in software, a software item and its software units; also a hardware element, a service, or an operational resource such as a procedure or user training |
 | software item | source code, object code, control code, control data, or a collection of these |
 | software unit | a separately compilable piece of code |
 | implement | develop an element - code its software units and databases and test them - or purchase it |
 | adapt | configure a reused or modified element for the system |
-| accepted | of a requirement, an architecture or a design: accepted by a decision |
+| accepted | of a requirement, an architecture or a design: accepted by a decision, as the project records it |
 | implementation strategy | the approach the implementation of the elements follows |
 | implementation constraint | a constraint on the system requirements, the architecture or the design that follows from the implementation strategy and technology, the characteristics of the architecture, the properties of the design or the implementation methods |
 | enabling system | a system or a service that supports the implementation without becoming part of the element, such as a build means, a compiler, an environment or a checking tool |
@@ -34,104 +29,68 @@ procedures, where set.
 | non-deliverable item | an item used in development or maintenance and not delivered with the deliverable product, such as a tool, a script, an environment or a test stub |
 | anomaly | a condition the work meets that departs from what was expected |
 
-Where a change of an implemented element has been decided, implement it by the tasks of this
-skill as a new element, whatever process decided it.
-
-Where a step of this skill requires a record, keep it as the information management process has
-the project keep its information items, in the place the project names for that record, or,
-where the project names none, in a place you propose with the output of the work.
-
 ## Where the other situations stand
+
+Apply the rules of a file below wherever its situation holds, in addition to those of this file.
 
 | Situation | File | Enters at |
 |---|---|---|
-| an element is acquired, reused or adapted rather than developed, or an implemented element is fit for reuse | `references/reuse.md` | Strategy; Procedures; Baseline |
-| the element is a model of an AI system, a machine learning model or a heuristic model | `references/ai-model.md` | Strategy; Enabling systems; Plans; Units; Unit tests; Testing; Results |
-| the process is assessed or reported on | `references/process.md` | none: the file is consulted |
+| the project records no implementation strategy, standards, methods, tools or plans covering the element or the work at hand, or any of them is defined or changed; or an enabling system the implementation needs is not yet available | `references/preparation.md` | Strategy in force; Standards in force; Plans in force; Enabling systems |
+| an element is acquired, reused or adapted rather than developed, or an implemented element is fit for reuse | `references/reuse.md` | Strategy in force; Procedures; Baseline candidates |
+| the element is a hardware element, a service or an operational resource, such as a procedure or user training | `references/other-elements.md` | Procedures; Its criteria |
+| the work runs under an agreement with an acquirer, such as a contract to develop or supply the software | `references/agreement.md` | Packaging; Results to Configuration |
+| the element is a model of an AI system - a machine learning model or a heuristic model -, as `software-life-cycle` defines an AI system | `references/ai-model.md` | Plans in force; Enabling systems; Units; Testing; Results |
+| the outcomes of the process are checked, assessed or reported on | `references/process.md` | none: the file is consulted |
 | the source of an input or the receiver of an output is named | `references/work-products.md` | any step |
 
-Apply the rules of a file wherever its situation holds, in addition to those of this file.
+## Tasks
 
-## Preparing for implementation
+Outcomes served: constraints identified, element implemented, element packaged or stored, enabling inputs identified, enabling systems available, traceability established.
 
-Outcomes served: constraints identified, element implemented, enabling inputs identified,
-enabling systems available.
+The tasks apply whenever a system element is implemented or an implemented element is changed, whatever process decided the change, from a fix in a function - "fix the crash when the cart is empty" - to a whole software item; for a change, to the parts of the element the change affects.
 
 | Step | What the agent does |
 |---|---|
-| Strategy | Where the project has recorded an implementation strategy that covers the element, follow it |
-| New strategy | Where no recorded strategy covers the element, define the implementation strategy |
-| Disposal | Take into account in the strategy the constraints the disposal of the system places on the implementation methods |
-| Strategy content | You should name in the strategy, for each element, whether it is built new, acquired new or reused, with or without modification, and provide in it for the implementation procedures, the fabrication processes, the tools and equipment, and the uncertainties of an acceptable implementation and of its verification |
-| Repetition | Where an element is to be implemented again, such as a replacement or a replica, you should define in the strategy the implementation procedures and the fabrication processes that give a stable and repeatable result |
-| Technology | You should define, as part of the strategy, how the constraints of the implementation technology are implemented |
-| Strategy decision | You should present a strategy you defined with the output of the work for a decision |
-| Standards | Select, tailor and use the standards, methods, tools and programming languages that the organization has documented and established and that suit the work of this process and of the processes supporting it, unless the agreement sets others |
+| Strategy in force | Follow the implementation strategy the project records for the element |
+| Standards in force | Use the standards, methods, tools and programming languages the project has selected for the work of this process and of the processes supporting it, the coding standard among them |
+| Plans in force | Carry out the plans the project records for the work of this process |
+| Activity order | You may have the activities and tasks of this skill overlap, interact, and be performed iteratively or recursively |
 | Constraints | Identify the implementation constraints |
 | Constraint sources | You should take into account the current and expected constraints of the implementation technology selected, of the materials the acquirer provides, of the elements to be adapted, and of the use of the enabling systems the implementation needs |
-| Constraints passed | Pass the implementation constraints to the system/software requirements definition, architecture definition and design definition processes |
-| Enabling systems | Identify and plan the enabling systems the implementation needs |
+| Constraints passed | Record the implementation constraints and pass them to the system/software requirements definition, architecture definition and design definition processes |
+| Enabling systems | Identify and plan the enabling systems and services the implementation needs |
 | Enabling requirements | You should define the requirements for those enabling systems and for the interfaces with them |
-| Inputs for requirements | Identify the inputs for the requirements of the enabling systems and of the system elements that serve the implementation |
-| Infrastructure requirements | Pass the inputs for the enabling systems as infrastructure requirements to the infrastructure management process |
-| Element inputs | Record the inputs for the system elements that serve the implementation with the implementation results |
+| Enabling inputs | Identify the inputs for the requirements of the enabling systems and of the system elements that serve the implementation, and record them with the implementation results |
 | Access | Obtain or acquire access to the enabling systems, services and materials to be used |
-| Validation | You should have the validation process confirm, by objective evidence, that an enabling system achieves its intended use |
-| Activities | Select the activities and tasks of this skill, place them in the project's life cycle model - the life cycle model the agreement sets, where it sets one - and plan them by its stages, their goals and their outputs |
-| Activity order | You may have the activities and tasks overlap, interact, and be performed iteratively or recursively |
-| Plans | Develop plans for the work of this process, naming the standards, methods, tools, actions and responsibilities for the development and the qualification of every requirement, safety and security included |
-| Plan record | Record the plans and carry them out |
-| Separate plans | You may develop separate plans for parts of the work |
 | Non-deliverable items | You may use non-deliverable items in development and maintenance |
 | Deliverable product | Keep the operation and the maintenance of the deliverable product after its delivery independent of the non-deliverable items, or treat an item it depends on as deliverable |
-
-## Performing implementation
-
-Outcomes served: element implemented, element packaged or stored.
-
-| Step | What the agent does |
-|---|---|
 | Accepted outputs | Build the element to the accepted requirements, architecture and design |
 | Open choices | Make in the implementation a choice the accepted design leaves open inside an element |
-| Design changes | Where a choice would change the interfaces or the interactions of elements, the data they share or the allocation of requirements, take it through the architecture definition or design definition process rather than in the implementation |
+| Others' outputs | Where the work needs a change in an accepted output of another process, such as a requirement, the architecture or the design - the interfaces and the interactions of elements, the data they share and the allocation of requirements among them included -, or the correction of a defect found in it, and no decision opening an act of this skill, such as an agreed change request, carries that change, pass a change request to that process, which decides it, rather than changing that output |
 | Procedures | Implement or adapt the element under the implementation procedures defined, with the enabling systems and the resources specified |
 | Care | You should implement or adapt it with regard to the safety and security standards, the guidelines or legislation protecting privacy and the environment, and the methods of the technology |
 | Units | For each software item, or each configuration item where the project defines them, develop and record each software unit and database as an executable representation that properly reflects the software design |
-| Unit tests | Develop and record, for each software unit and database, the verification criteria against its requirements and the procedures that check it satisfies its design requirements: the unit test cases, the unit test data and the code review |
+| Unit tests | Develop and record, for each software unit and database, the verification criteria against its requirements and the procedures that check it satisfies its design requirements - the unit test cases, the unit test data and the code review -, in the unit test plan, the test case specification, the test procedure and the test data |
 | Testing | Test each software unit and database by those procedures, so that it satisfies its requirements and its design |
-| Test results | Record the results of testing each software unit and database |
-| Other methods | You may check the code by other methods as well, such as static analysis |
+| Test results | Record the results of testing each software unit and database in the test log, the code review in a review record, and each test incident in a test incident report passed to the problem resolution of the quality assurance process |
+| Other methods | You may check the code by other methods as well, such as static analysis or an inspection |
 | User documentation | Update the user documentation as necessary |
 | Documentation content | You should include in the user documentation the preliminary versions of the installation, operation and maintenance documentation |
-| Integration tests | Update the test requirements and the software integration schedule |
+| Integration tests | Update the test requirements and the software integration schedule, in the software test plan and the software integration test plan |
 | Verification | You should apply the verification process to confirm by objective evidence that the element meets its requirements and quality characteristics, and the validation process to confirm that it is ready for use in its operational environment as the stakeholders require, rather than count the steps above as either |
-| Criteria by kind | You should have an element verified against the criteria of its kind: a software element against the system requirements and the design criteria; a hardware element, acquired or fabricated by the methods of its physical technology and its materials, against the system requirements and the critical quality characteristics; a service element against the system requirements and the service delivery criteria; an operational resource against the system requirements and the operational concept |
-| Packaging | Package and store the system element |
-| Software item | Where an agreement sets the delivery of a software item, package and store it with its build list under that agreement |
+| Its criteria | You should have a software element verified against the system requirements and the design criteria |
+| Packaging | Package and store the system element, a software item with its build list |
 | Preservation | You should keep the element so that its transport and its storage preserve its characteristics |
 | Storage | Where an element is placed in storage, you should have its final configuration and its product information governed by the configuration management and information management processes |
 | Evidence | Record objective evidence that the element satisfies the system requirements |
 | Evidence content | You should make the evidence conform to the agreements of supply, the legislation and the organization's policy, include in it the modifications of the element made for the changes or nonconformities verification and validation found, and the results of the tests, analyses, inspections, event reviews, demonstrations, production or technical analyses and other verification actions, and make it part of the element, such as of its implemented baseline |
-
-## Managing implementation results
-
-Outcomes served: constraints identified, element implemented, element packaged or stored,
-traceability established.
-
-| Step | What the agent does |
-|---|---|
-| Results | Record the implementation results and each anomaly met |
+| Results | Record the implementation results, as the information management process has the project keep its information items, and each anomaly met in a problem report |
 | Anomalies | You should look for anomalies in the implementation strategy, the enabling systems, the execution of the implementation and the definition of the system, and name the source of each |
-| Anomaly analysis | You should have the project assessment and control process analyse the data of the anomalies for their root cause, corrective actions, improvements and lessons learned |
-| Defects | Where an anomaly is a defect of an accepted requirement, architecture or design, pass the correction you propose for it as a change request to the process that owns that output: the system/software requirements definition, the architecture definition or the design definition process |
-| Problems | Record the problems and nonconformities found in the software products and in the tasks of this process |
-| Problem resolution | Have those problems and nonconformities resolved through the problem resolution of the quality assurance process |
-| Evaluation | Evaluate the code and the test results for traceability to the requirements and the design of the software item, external consistency with them, internal consistency between the requirements of the software units, test coverage of the software units, appropriateness of the coding methods and standards used, feasibility of software integration and testing, and feasibility of operation and maintenance |
-| Evaluation record | Record the results of the evaluation |
-| Traceability | Maintain and record the traceability of the implemented elements, establishing consistency and traceability between the software units, the requirements and the design |
+| Anomaly analysis | You should have the project assessment and control process analyse the data of the anomalies, passed in a problem report, for their root cause, corrective actions, improvements and lessons learned |
+| Problems | Record each problem and nonconformity found in the software products and in the tasks of this process in a problem report, and have each problem resolved and each nonconformity removed through the problem resolution of the quality assurance process |
+| Evaluation | Evaluate the code and the test results for traceability to the requirements and the design of the software item, external consistency with them, internal consistency between the requirements of the software units, test coverage of the software units, appropriateness of the coding methods and standards used, feasibility of software integration and testing, and feasibility of operation and maintenance, and record the results |
+| Traceability | Maintain the traceability of the implemented elements, establishing consistency and traceability between the software units, the requirements and the design, and record it in the traceability record, passed to the verification and the quality assurance processes |
 | Traceability extent | You should keep it bidirectional throughout the life cycle, between the implemented elements and the architecture, the design, the system requirements, the interface requirements and the definitions the implementation needs |
 | Baseline | Maintain the key information items selected for baselines |
 | Baseline candidates | You should offer the implemented elements to the configuration management process as candidates for the baseline, which that process identifies, establishes and maintains |
 | Configuration | Pass the implementation results to the configuration management process and manage their changes through it |
-| Dates | Where the acquirer and the supplier set dates for them, have the baselines established and the configuration items combined at those dates |
-| Supporting processes | Carry out the supporting processes to the extent the agreement requires |
