@@ -1,6 +1,6 @@
 ---
 name: decision-management
-description: Prepares and records a project's decisions - criteria, alternatives evaluated, a recommendation, the decision with its rationale. Use when work meets a choice that binds the project beyond the task - between designs, libraries, tools or ways to meet a requirement; when options are compared or a recommendation asked for; when the user picks an option; when a decision taken is checked or changed.
+description: Prepares and records a project's decisions - criteria, alternatives evaluated, a recommendation, the decision with its rationale. Use when work meets a choice that binds the project beyond the task - between designs, libraries, tools or ways to meet a requirement; when options are compared or a recommendation asked for; when the user is to be asked for a decision, or a plan or an idea is to be questioned; when the user picks an option; when a decision taken is checked or changed.
 metadata:
   sdlc-refines: software-life-cycle
   sdlc-level: process
@@ -23,6 +23,12 @@ Do not select an alternative in the decision maker's place, except as the next s
 
 You may select, with no analysis of alternatives, within the work a request opened, where the selection binds the project to nothing beyond that work, contradicts no decision taken and is reversible within that work, such as a name, the order of steps or the internal structure of a change.
 
+A decision not yours to select needs an analysis of alternatives, unless changing it later costs little and undoes no accepted work.
+Ask the decision maker for a decision that needs no such analysis by a question that carries the recommended answer and its grounds.
+Record the decision taken on such a question in a decision record.
+Look for a fact a decision rests on in the project, its environment and other sources, and ask the decision maker only for what they do not show.
+Where a decision depends on another decision, ask for it only once that decision is taken.
+
 ## Where the other situations stand
 
 Apply the rules of a file below wherever its situation holds, in addition to those of this file.
@@ -42,7 +48,7 @@ The tasks apply whenever the work meets a decision that needs analysis of altern
 
 | Step | What the agent does |
 |---|---|
-| Naming | Name a decision that needs analysis of alternatives - one outside the selections you make yourself - as soon as the work meets it, before the work selects an alternative |
+| Naming | Name a decision that needs analysis of alternatives as soon as the work meets it, before the work selects an alternative |
 | Circumstances | Name the problem, the adverse trend or the opportunity that requires the decision, and its category where the strategy sets categories |
 | Problems and opportunities | You should record, classify and communicate, in time and objectively, the problems, opportunities and the alternative courses of action that can resolve them and predetermine the outcome |
 | Other work | You may go on, until the decision, with the work it does not affect |

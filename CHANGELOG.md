@@ -26,7 +26,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [software-life-cycle] Held each act committing the project for the user's decision, in every process
 - [maintenance] Analysed each modification for its resources, costs, benefits, risks and documents
 - [requirements-definition] Applied the rules for every requirement to a feature's requirement too
-- [decision-management] Applied weighted criteria, system analysis and tracking to every decision
+- [decision-management] Applied weighted criteria, system analysis and tracking to analysed decisions
+- [decision-management] Asked for a decision needing no analysis as a question with a recommendation
 - [design-definition] Applied design tools, characteristic types and feedback to any design
 - [quality-assurance] Sent a change a problem needs in an accepted output to the process owning it
 - [maintenance] Sent a change the work needs in another process's accepted output to that process
