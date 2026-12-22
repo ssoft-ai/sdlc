@@ -38,7 +38,7 @@ Hold in the report each element below whose condition holds, complete as its las
 | Severity | always | the severity of the problem on the scale the project sets, such as critical, major or minor, and its impact |
 | Classification | the problem is classified by the scheme of categories and priorities or by other attributes | the category and the priority the scheme gives the problem, and each other attribute it is classified by |
 | Related | the problem relates to another report, a request or a fix, or the report consolidates other problem reports | a reference to each: the similar problems reported earlier, the related defect reports, customer requests, recurring problems and fixes, the change requests passed for the problem, and each problem report the report consolidates |
-| Additional information | information on the problem stands outside the report, such as a dump, a log or a file | each item, attached or referred to |
+| Additional information | information on the problem stands outside the report, such as a log or a file | each item, attached or referred to; a dump of a process, which holds its data, named by where its owner keeps it and never attached |
 | Analysis | the problem is analysed | the cause found, the impact evaluated, the response options where the analysis names them, and the response decided with the resolution or the corrective action recommended, with what the organization's internal analysis adds; or a reference to the analysis report where it holds them |
 | Prevention | the problem is analysed | the lessons learned for preventing problems of its kind, or why none is recorded |
 | Responsible | the problem is assigned for correction | the person or the group responsible for correcting it |
