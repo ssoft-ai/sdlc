@@ -60,6 +60,8 @@ The tasks apply whenever a change of a configuration item is proposed, decided, 
 | Others' outputs | Where the work needs a change in an accepted output of another process, such as a requirement, the design, the code or the project plan, or the correction of a nonconformity found in it, and no decision opening an act of this skill, such as an approved change request, carries that change, pass a change request to that process, which decides it, rather than changing that output |
 | Change control | You should change a baseline only by the change control method the project has adopted for it, such as the review and the merge of a pull request |
 | Concurrent changes | You should control concurrent changes of the same item by independent performers, other agents included: overwrite none, and resolve a conflict between them by keeping each change or by presenting the conflict for a decision |
+| Uncommitted edits | Leave the user's edits that are not under version control yet as they are: discard, move or record them only on the user's request |
+| Another version | Look at or run another version of an item outside the user's working copy |
 | Verified | Have each change verified before it enters a baseline |
 | Items only | You should enter into a baseline only configuration items, never what the project does not place under configuration management, such as a build output, a local setting or a credential |
 | Tracking | Track and manage each approved change of a baseline and each request for variance until its closure - the item implemented, verified and released -, recording its state with the request |
