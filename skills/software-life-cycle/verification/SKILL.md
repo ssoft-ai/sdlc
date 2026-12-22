@@ -1,6 +1,6 @@
 ---
 name: verification
-description: Checks by objective evidence that a work product or the software is built to its specified requirements, architecture and design - by test, inspection, analysis, demonstration, technical review or qualification testing - and reports each check failed or not run as such. Use when code, a design, requirements or documents are tested, reviewed or analysed against their specification; when test cases and their expected results are chosen; when a test or its expected result would be skipped, removed or changed; when a software item or the system is qualification-tested or declared ready for delivery; when a technical review is held. Not for fitness for the intended use, combining parts, or assuring with independence that the work follows the project's rules.
+description: Checks by objective evidence that a work product or the software is built to its specified requirements, architecture and design - by test, inspection, analysis, demonstration, technical review or qualification testing - and reports each check failed or not run as such. Use when code, a design, requirements or documents are tested, reviewed or analysed against their specification; when a pull request, a change or a document is reviewed and its findings are written; when test cases and their expected results are chosen; when a test or its expected result would be skipped, removed or changed; when a software item or the system is qualification-tested or declared ready for delivery; when a technical review is held. Not for fitness for the intended use, combining parts, or assuring with independence that the work follows the project's rules.
 metadata:
   sdlc-refines: software-life-cycle
   sdlc-level: process
@@ -43,6 +43,7 @@ Apply the rules of a file below wherever its situation holds, in addition to tho
 | the work products verified include requirements, a design, the source code, an integration of elements or documentation | `references/criteria.md` | Criteria; Performance |
 | test cases are derived for a test, or the expected result of a test case is set or changed | `references/test-cases.md` | Criteria; Procedures |
 | a software item or the system is qualification-tested, or the system is concluded ready for delivery | `references/qualification.md` | Criteria; Procedures; Performance; Results |
+| a work product or a change of it is reviewed, in a review of any kind | `references/reviews.md` | Criteria; Performance; Results; Report |
 | a technical review - an evaluation of the project's products or services by the parties taking part, on an agenda and criteria they agree - is planned, held or followed up | `references/technical-reviews.md` | Plans in force; Access; Procedures; Performance; Results; Problems; Report |
 | the project supplies the product or a service under an agreement, or an element verified is acquired from a supplier | `references/agreement.md` | Performance |
 | the system is an AI system or includes one, as `software-life-cycle` defines one | `references/ai-system.md` | Strategy in force; Criteria; Performance |
