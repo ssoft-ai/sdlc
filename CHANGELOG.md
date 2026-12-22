@@ -18,6 +18,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [qml-source-code] Added the skill of QML source code, refining `source-code`
 - [software-test-procedure] Added the skill of the software test procedure, refining `verification`
 - [googletest-software-test-procedure] Added the skill of tests written with GoogleTest
+- [node-software-test-procedure] Added the skill of tests written with the test runner of Node.js
 - [review-minutes] Added the skill of the review minutes, refining `verification`
 - [change-request] Added the skill of the change request, refining `configuration-management`
 - [configuration-record] Added the skill of the configuration record, of items, baselines and changes
