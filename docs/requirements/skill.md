@@ -126,6 +126,23 @@ from or goes to.
 States and Transitions should be given as a state machine diagram where an agent follows it more
 readily than prose.
 
+## Parts of a language-or-tool skill
+
+The skill holds what the language or the tool changes in the work-product skill it refines, its
+limits included, under the names of the parts below. A part the language or the tool leaves
+unchanged is absent; Purpose is always present. What the language or the tool does apart from the
+work product stands in its own documentation and in no skill.
+
+| Part | Holds |
+|---|---|
+| Purpose | the language or the tool, the work product, and the work the skill applies to |
+| Content | the construct, the field or the file that carries an element of the work product |
+| States | how the tool shows a state of the work product |
+| Transitions | the command or the act that performs a transition, and the result that shows it completed |
+| Work | the constructs and the commands to use or to avoid in the steps of the work |
+| Checks | the criteria the language or the tool adds, and the command that runs a check, with the result that passes it |
+| Example | a typical example of the work product in the language or the tool |
+
 ## Files and references
 
 - `SKILL.md` holds what applies whenever the skill is active. Material that applies only under a
