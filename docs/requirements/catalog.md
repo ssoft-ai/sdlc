@@ -36,7 +36,7 @@ the accepted records stand above this file.
 | Life cycle | the life cycle model, its stages, the processes each stage draws on, and the decision gates that open and close the work of each stage | - | `software-life-cycle` | `life-cycle` |
 | Process | a life cycle process, in the parts `skill.md` states | the life cycle | the name of the process in ISO/IEC/IEEE 12207, or where it has none, in ISO/IEC 5338, without the word "process" and the qualifier "System/Software" | `process` |
 | Work product | a work product of a process, with no particular language or tool, after the standard refining the process where such a standard exists, in the parts `skill.md` states | the process whose purpose the work product serves | the name of the work product as `skill.md` names it | `work-product` |
-| Language or tool | what a language or a tool changes in the work on a work product: a command, a construct, a limit | a work product | `<language-or-tool>-<work-product>`, the name of the language or the tool in `a-z` and `0-9` | `language-or-tool` |
+| Language or tool | what a language or a tool changes in the work on a work product: a command, a construct, a limit; in the parts `skill.md` states | a work product | `<language-or-tool>-<work-product>`, the name of the language or the tool in `a-z` and `0-9` | `language-or-tool` |
 
 - A concern an existing skill covers should become a rule of that skill, not a new skill.
 
