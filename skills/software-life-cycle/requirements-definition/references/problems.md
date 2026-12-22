@@ -6,6 +6,5 @@ Outcomes served: requirements analysed.
 
 | Subject | What the agent does |
 |---|---|
-| Problems | Resolve the problems of the requirements, those breaking a characteristic of a requirement or of the set included |
-| Deficiencies | You should resolve the deficiencies, conflicts and bottlenecks found in the set |
-| Others' outputs | Pass a change request to the process whose accepted output the resolution of a problem changes - the stakeholder needs and requirements definition process, the architecture definition process -, which decides it |
+| Problems | Resolve the problems of the requirements, those breaking a characteristic of a requirement or of the set and the deficiencies, conflicts and bottlenecks of the set included |
+| Others' outputs | Where the resolution of a problem changes an accepted output of another process - the stakeholder needs and requirements definition process, the architecture definition process -, pass a change request to that process, which decides it |
