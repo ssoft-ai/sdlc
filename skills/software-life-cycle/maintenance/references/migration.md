@@ -1,7 +1,6 @@
 # Migration
 
-These rules add to `SKILL.md` where the system or its data move from an old operational environment
-to a new one.
+These rules add to `SKILL.md` where the system or its data move from an old operational environment to a new one.
 
 ## Performing maintenance
 
@@ -16,6 +15,6 @@ Outcomes served: elements available, needs reported.
 | Training | During the parallel operation, provide the training the agreement requires |
 | Migration done | Once the scheduled migration is carried out, notify all concerned, recording each notification in the communication record |
 | Archive | Place the documentation, the logs and the code of the old environment in archives |
-| Later review | After the period of observing the operation the migration plan sets, or, where it sets none, a period you propose with the plan, review the impact of the changes on the new environment |
+| Later review | After a period of observing the operation, review the impact of the changes on the new environment |
 | Its results | Send the results of that review to the authorities appropriate to it, such as those who approved the migration, for information, guidance and action |
 | Old data | Keep the data used by the old environment or associated with it accessible as the agreement requires for data protection and audit |
