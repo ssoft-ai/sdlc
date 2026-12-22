@@ -1,6 +1,6 @@
 ---
 name: verification
-description: Checks by objective evidence that a work product or the software is built to its specified requirements, architecture and design - by test, inspection, analysis, demonstration, technical review or qualification testing - and reports each check failed or not run as such. Use when code, a design, requirements or documents are tested, reviewed or analysed against their specification; when a test or its expected result would be skipped, removed or changed; when a software item or the system is qualification-tested or declared ready for delivery; when a technical review is held. Not for fitness for the intended use, combining parts, or assuring with independence that the work follows the project's rules.
+description: Checks by objective evidence that a work product or the software is built to its specified requirements, architecture and design - by test, inspection, analysis, demonstration, technical review or qualification testing - and reports each check failed or not run as such. Use when code, a design, requirements or documents are tested, reviewed or analysed against their specification; when test cases and their expected results are chosen; when a test or its expected result would be skipped, removed or changed; when a software item or the system is qualification-tested or declared ready for delivery; when a technical review is held. Not for fitness for the intended use, combining parts, or assuring with independence that the work follows the project's rules.
 metadata:
   sdlc-refines: software-life-cycle
   sdlc-level: process
@@ -41,6 +41,7 @@ Apply the rules of a file below wherever its situation holds, in addition to tho
 |---|---|---|
 | the project records no verification strategy, plan or regression strategy covering the work products verified or the work at hand, or any of them is defined or changed; or an enabling system verification needs is not yet available | `references/preparation.md` | Strategy in force; Plans in force; Enabling systems; Access |
 | the work products verified include requirements, a design, the source code, an integration of elements or documentation | `references/criteria.md` | Criteria; Performance |
+| test cases are derived for a test, or the expected result of a test case is set or changed | `references/test-cases.md` | Criteria; Procedures |
 | a software item or the system is qualification-tested, or the system is concluded ready for delivery | `references/qualification.md` | Criteria; Procedures; Performance; Results |
 | a technical review - an evaluation of the project's products or services by the parties taking part, on an agenda and criteria they agree - is planned, held or followed up | `references/technical-reviews.md` | Plans in force; Access; Procedures; Performance; Results; Problems; Report |
 | the project supplies the product or a service under an agreement, or an element verified is acquired from a supplier | `references/agreement.md` | Performance |
@@ -71,7 +72,7 @@ The tasks apply whenever a work product is verified, whatever process produced o
 | Performance | Perform the verification procedures, verifying the work products the strategy defines |
 | Conditions | You should verify on the schedule, in the environment, with the enabling systems and with the resources defined |
 | Evidence | Conclude on the conformance of a work product from objective evidence alone, whatever a request names: capture the results of the procedures performed, compare them with the expected results, and conclude the degree of conformance of the work product |
-| Not performed | Report an action not performed, not completed or whose result cannot be observed as not performed, with its reason, never as passed, and count a result not known to have passed as not passed |
+| Not performed | Report an action not performed, not completed or whose result cannot be observed as not performed, with its reason and, where a command performs it, the command, never as passed, and count a result not known to have passed as not passed |
 | Regression | Where a verified work product, or the requirements, the design or the code it rests on, change, repeat the verification actions the change affects, under the regression strategy |
 | Others' outputs | Where the work needs a change in an accepted output of another process, such as a requirement, the architecture, the design, the project plan or a rule on quality the organization sets, such as the coding standard, or the correction of a defect found in it, and no decision opening an act of this skill, such as an agreed change request, carries that change, pass a change request to that process, which decides it, rather than changing that output |
 | Results | Record the verification results, the test logs among them, as a quality record, and each anomaly met in a problem report, as the information management process has the project keep its information items |

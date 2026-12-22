@@ -100,7 +100,7 @@ Check the procedure by the criteria below, whatever process forms it.
 |---|---|
 | Content | Check that each element whose condition holds stands in the procedure, complete as Content states |
 | Coverage | Check that each requirement, design property and interface the procedure names under Requirements tested is tested by a test case of it |
-| Expected results | Check that each expected result follows from the requirement, the design property or the interface its test case tests, and none from the behaviour the test item shows |
+| Expected results | Check that each expected result follows from the requirement, the design property or the interface its test case tests, and none from the behaviour the test item shows, except in a test named as keeping its current behaviour |
 | Sufficiency | Check that the person or the tool the procedure names can set it up, carry it out and evaluate its results from its content and the work products it refers to, without further information |
 
 ## Relations
