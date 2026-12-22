@@ -4,18 +4,17 @@
 
 Outcomes served: assessment results available, progress analysed, deviations analysed.
 
-| Subject | What the agent does |
+| Step | What the agent does |
 |---|---|
 | Performance | Assess the project's performance under the agreement as well: cost, dates and work |
-| Baseline | Obtain through an analysis the acquirer's consent to a baseline that the configuration management process asks for |
+| Baseline | Hold the analysis through which the configuration management process obtains the acquirer's agreement to a baseline established with the supplier |
 
 ## Controlling the project
 
 Outcomes served: actions defined.
 
-| Subject | What the agent does |
+| Step | What the agent does |
 |---|---|
 | Change of the agreement | Define the action to change the agreement when changes in cost, time or quality of the product affect what the acquirer or the supplier requires |
 | Interaction | Interact with the acquirer or the supplier to resolve the problem behind such a change |
 | Its content | You should consider in that action changed delivery dates and terms, or the selection of a new supplier |
-| Its passing | Pass a change request to the acquisition or the supply process, which decides it, for a change that requires a correction of the agreement |
