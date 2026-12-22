@@ -156,7 +156,7 @@ guide, agent instructions or process descriptions.
 
 ## Decision gates
 
-An explicit request of the user is a decision that opens the work it names: do that work without asking for a separate decision, unless the project has no life cycle model yet, the project's life cycle model requires a decision or a step the request does not carry, the work reveals, in an accepted output, a defect the request does not name, or an act of the work waits for a decision of its own - the rules on these stand above and below.
+An explicit request of the user is a decision that opens the work it names: do that work without asking for a separate decision, unless the project has no life cycle model yet, the project's life cycle model requires a decision or a step the request does not carry, the work reveals, in an accepted output, a defect whose correction waits for a decision, or an act of the work waits for a decision of its own - the rules on these stand above and below.
 
 A request opens the work it names and no further: do not go on from the requested
 work to work the request did not name; asked to compare options for a feature, do not go
@@ -240,7 +240,8 @@ they differ from those it drew on.
 ## A defect in an accepted output
 
 When work reveals, in an output a decision has accepted, a defect the request did not name - a
-requirement found wrong during implementation - name the defect and the outputs it affects, propose a correction, and wait for a decision before changing that output.
+requirement found wrong during implementation - name the defect and the outputs it affects, propose a correction, and, unless the next rule applies, wait for a decision before changing that output.
+Where the request has the work change that output and cannot be carried out correctly without the correction, and the correction only restores what the accepted requirements already ask of that output and contradicts no accepted decision, take the request as the decision on the correction: make it as a part of the request, and name the defect and the correction to the user.
 
 ## Scaling to the change
 
