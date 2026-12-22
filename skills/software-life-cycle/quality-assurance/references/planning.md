@@ -4,13 +4,12 @@
 
 Outcomes served: procedures implemented, criteria defined.
 
-The audit strategy stands in `references/audit.md`, the problem resolution process in
-`references/problems.md`.
+The audit strategy stands in `references/audit.md`, the problem resolution process in `references/problems.md`.
 
 | Subject | What the agent does |
 |---|---|
 | Strategy | Define the quality assurance strategy of the project, and establish, record as the process description and carry out a quality assurance process fitting the conditions of the project, whose aim is that its products and processes conform to the established requirements and plans |
-| What is missing | You should take the strategy from the project's rules - review requirements, automated checks, readiness criteria -, and propose what is missing, presenting it with the output of the work for a decision |
+| What is missing | You should take the strategy from the project's rules, such as its review requirements, automated checks and readiness criteria, and propose what is missing, presenting it with the output of the work for a decision |
 | Content of the strategy | Include in the strategy the quality goals; the roles, the responsibility, the accountability and the authority; the activities for each life cycle process and for each supplier, subcontractors included, and for project assessment and control, measurement, verification, validation, inspection and testing required for the product or service; and the quantitative criteria for evaluating and accepting the quality of the system itself and of the products and services supplied or produced for it, within it and for stakeholders outside it |
 | Consistency | You should make the strategy consistent with the organization's quality management policy, procedures and strategy, and cover the monitoring the product requires and the criteria of the process, product and service evaluations |
 | Quality management | You should define in the strategy its relationship with the organization's quality management, so that the organization's quality policy and procedures are followed |

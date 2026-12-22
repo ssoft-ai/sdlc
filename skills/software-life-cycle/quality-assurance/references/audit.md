@@ -4,9 +4,8 @@
 
 Outcomes served: procedures implemented, criteria defined.
 
-The problems an audit finds also take the rules of `references/problems.md`. The auditing party is
-the project where it audits its own work or a supplier's; the audited party is the project where
-the acquirer or another party audits it.
+The problems an audit finds also take the rules of `references/problems.md`.
+The auditing party is the project where it audits its own work or a supplier's; the audited party is the project where the acquirer or another party audits it.
 
 | Subject | Party | What the agent does |
 |---|---|---|

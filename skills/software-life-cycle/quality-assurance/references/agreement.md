@@ -24,5 +24,4 @@ Outcomes served: evaluations performed.
 
 Outcomes served: results provided.
 
-Make the records of quality assurance available to the acquirer as the agreement
-defines.
+Make the records of quality assurance available to the acquirer as the agreement defines.
