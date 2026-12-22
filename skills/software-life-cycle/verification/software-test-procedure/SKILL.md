@@ -1,6 +1,6 @@
 ---
 name: software-test-procedure
-description: Forms and keeps the software test procedure - the instructions for setting up, running and evaluating the tests of software against its requirements, such as a test procedure specification or a test script -, what it holds, its states from draft through check and baseline to retirement, how it is checked, and a typical form of it. Use when tests of software - unit, integration, system or qualification tests, run by hand or as a test script - or their test cases and steps are written, ordered, reviewed, baselined, revised, disabled or retired; when a test case or an expected result of it would be added, changed or removed; when what it must hold or its state is in question. Not for running the tests, recording or reporting their results, planning the testing, or the tests of an installation.
+description: Forms and keeps the software test procedure - the instructions for setting up, running and evaluating the tests of software against its requirements, such as a test procedure specification or a test script -, what it holds, its states from draft through check and baseline to retirement, how it is checked, and a typical form of it. Use when tests of software - unit, integration, system or qualification tests, run by hand or as a test script - or their test cases and steps are written, ordered, reviewed, baselined, revised, disabled or retired; when a test case or an expected result of it would be added, changed or removed; when a test depends on the clock, the order or another test, uses a mock, a stub or a fake, or passes without proving anything; when what it must hold or its state is in question. Not for running the tests, recording or reporting their results, planning the testing, or the tests of an installation.
 metadata:
   sdlc-refines: verification
   sdlc-level: work-product
@@ -25,11 +25,12 @@ It is read by the people and the tools that run it, by those who evaluate its re
 ## Content
 
 Hold in the procedure each element below whose condition holds, complete as its last column states.
+An element the project records for its procedures together, such as in the plan of the tests, its rules or the settings of the tool that runs them, need not stand in each of them.
 
 | Element | Required where | Complete when it holds |
 |---|---|---|
 | Identification | always | an identifier and a name no other test procedure of the project carries, naming the test it carries, and the version, as the means the project keeps the procedure in identify it, such as a revision of its version control |
-| Description | always | the test item - the software element tested, such as a software unit, a software item or the software product -, the level of testing, such as unit, integration or qualification testing, and the objective of the test |
+| Description | always | the test item - the software element tested, such as a software unit, a software item or the software product -, the level of testing, such as unit, integration or qualification testing, where the folder, the name or the plan of the tests does not show it, and the objective of the test |
 | Requirements tested | always | each requirement, design property or interface the procedure tests, referred to where it is recorded |
 | Approach | always | how the test item is checked within its requirements, such as the test design technique the test cases are derived by and the coverage items they cover, or the ground they are selected on, such as the risks or the regression strategy; and whether the procedure is run by hand or by a tool, and which |
 | Schedule | always | when the procedure is run, such as at each build or before each release, and the date by which the testing it carries is to be completed; or a reference to where the project records them, such as the software test plan |
@@ -39,7 +40,7 @@ Hold in the procedure each element below whose condition holds, complete as its 
 | Steps | always | each step, numbered or ordered as the script runs it, with the action of the tester or the tool and the result expected of it, and the test case it carries out |
 | Evaluation | always | how a result is evaluated: the criteria by which a test case and the procedure as a whole pass or fail, such as a result matching the expected one within a tolerance |
 | Wrap-up | a run leaves what is to be restored or removed, such as data, a state of the test item or a resource held | each action after the run that restores or removes it |
-| Potential problems | always | each problem foreseen in carrying out the procedure, such as an enabling system shared with other work or a result that depends on timing, with how to deal with it; or the finding that none is foreseen |
+| Potential problems | a problem is foreseen in carrying out the procedure | each problem, such as an enabling system shared with other work or a result that depends on timing, with how to deal with it |
 | Problem resolution | always | what is done where a step fails or an anomaly is met: whether the run stops or goes on, how the incident is recorded and passed on, and which test cases are run again once it is resolved; or a reference to where the project records it |
 
 ## States
@@ -91,6 +92,41 @@ Do the work on the procedure by the tasks of `verification`; the steps below add
 |---|---|
 | Early forming | You may form the procedure during the analysis of the software requirements, the detailed design or the construction of the software, before its test item can be run |
 | State | Where the means the project keeps the procedure in do not show the state of a version, record the state with it, such as in its change |
+| Project rules | Where a rule of the project on tests disagrees with a rule of this skill, follow the rule of the project |
+| Existing tests | Reuse what the existing tests provide, such as suites, fixtures, helpers and test doubles |
+| Patterns not to copy | Report, rather than copy, a pattern of the existing tests that breaks a rule of this skill |
+| Behaviour | Give each behaviour a test case of its own, with as many evaluations as the behaviour needs |
+| Name | You should name a test case by the condition and the outcome expected under it |
+| Order | You should set up the preconditions, act and evaluate the result in this order, apart from each other |
+| Same steps | You should write test cases that differ only in their values as the same steps over a table of values |
+| Interface | Reach the test item through the interface its requirement describes, and through its internals only where that interface shows no result, reporting it |
+| Evaluated result | Evaluate the whole expected result, not a sign of it, such as that a value is present or differs from the earlier value |
+| Unspecified results | Evaluate nothing the requirement, the language or the platform leaves unspecified, such as the order of an unordered collection or the wording of a library's message |
+| Test doubles | Replace a collaborator of the test item by a test double only where the real one keeps the test from being run, repeated or evaluated, or has an effect the test must not have, such as one that is slow, not deterministic or sends a message |
+| Kinds of doubles | Choose the test double by the need: a dummy fills a parameter that is not used, a stub gives inputs, a spy records outputs for the evaluation, a mock checks the calls expected, a fake works in a simpler way |
+| Place of doubles | Put a test double behind an interface the project owns |
+| Passing a double | Pass a test double to the test item as a parameter |
+| No such parameter | Where the test item takes no test double as a parameter, report it and propose one |
+| Faithful doubles | Have a test double give only the results and the failures the real collaborator can give |
+| Verified calls | Evaluate a call the test item makes only where the requirement names that call as the outcome |
+| Varying inputs | Give each input that varies between runs and affects the result a known value, such as the clock, the random seed or the locale, or evaluate what holds for every value of it |
+| Independence | Where a tool runs the test cases, have each give the same result alone, in any order and in parallel |
+| Own state | Where a tool runs the test cases, have each set up the state it needs |
+| Shared resources | Where a tool runs the test cases, have none change a resource another may use at the same time |
+| Restoring | Where a tool runs the test cases, have each restore what it changes, even where it fails |
+| Waiting | Where a test waits for a result, wait by its condition with a time limit that holds in the slowest environment supported, never for a fixed time |
+| Proof of absence | Where a test shows that something does not happen, you should replace the clock rather than wait for a fixed time |
+| Test item unchanged | Add to the test item no logic that only its tests need, except a parameter or an interface through which a test supplies an input or observes an output |
+| Skipped tests | Where a tool runs the test case, skip it in an environment it cannot run in by the means of the tool, on a check at run time of what is missing, stating the reason |
+| Disabled tests | Where disabling a test case is decided, disable it by the means of the tool, with the reason, never by turning it into a comment |
+| Seen failing | Where a tool runs the test case, see each new test case, and each with a change that can alter its result, such as of its inputs, preconditions or evaluation, fail in its evaluation for the defect it is to detect |
+| Way to the failure | Reach that failure by a run on the test item before the change or with a small part of it changed, such as a condition, a value or a call, not with the whole function removed, as a weak evaluation fails then too |
+| Seen passing | After that failure, see the test case pass on the test item restored |
+| Failing on arrival | Where a new test case fails on the test item unchanged, and the work makes no change that is to make it pass, check its expected result against the test basis |
+| Confirmed failure | Where the basis confirms that expected result, keep it and report the defect with any assumption it rests on |
+| Baseline of the failure | Where a new test case fails on the test item unchanged and the test basis confirms its expected result, leave to a decision how it enters the baseline |
+| Seen by the user | Tell the user how each new or changed test case was seen failing, or that it was not run |
+| Test first | Where the project has chosen test-driven development, write each test case and see it fail before writing the code that makes it pass |
 
 ## Checks
 
@@ -101,6 +137,8 @@ Check the procedure by the criteria below, whatever process forms it.
 | Content | Check that each element whose condition holds stands in the procedure, complete as Content states |
 | Coverage | Check that each requirement, design property and interface the procedure names under Requirements tested is tested by a test case of it |
 | Expected results | Check that each expected result follows from the requirement, the design property or the interface its test case tests, and none from the behaviour the test item shows, except in a test named as keeping its current behaviour |
+| Work | Check that the test cases the change writes or changes follow the steps of Work |
+| Failure seen | Where a tool runs the test cases, check that it is reported how each test case the step Seen failing names was seen failing |
 | Sufficiency | Check that the person or the tool the procedure names can set it up, carry it out and evaluate its results from its content and the work products it refers to, without further information |
 
 ## Relations
