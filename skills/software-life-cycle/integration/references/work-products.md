@@ -18,7 +18,7 @@ at the level below in the system hierarchy.
 | the test design specification | approach defined | the design definition process |
 | the system element | system integrated, internal interfaces checked, traceability established | the implementation process |
 | the software element | system integrated | the implementation process |
-| the software unit | system integrated, internal interfaces checked | the implementation process |
+| the source code: the software units | system integrated, internal interfaces checked | the implementation process |
 | the software item | system integrated, traceability established | the implementation process |
 | the customer manual | system integrated | the implementation process |
 | the test data | approach defined, internal interfaces checked, external interfaces checked | the implementation process |
