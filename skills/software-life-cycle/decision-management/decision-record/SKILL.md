@@ -10,7 +10,7 @@ metadata:
 
 Force: a bare imperative is a duty - the work is wrong or harmful without it; "you should" lets you depart with a stated reason; "you may" grants a permitted option, not a duty.
 
-This skill refines `decision-management` for its work product, the decision record - "the record" below: the record of a decision the step Record of `decision-management` requires, in the form the project keeps its decisions in, such as a document, a file of its own beside the work, a comment on the change request that opened the work or an entry of the tracker.
+This skill refines `decision-management` for its work product, the decision record - "the record" below: the record of a decision `decision-management` requires, in the form the project keeps its decisions in, such as a document, a file of its own beside the work, a comment on the change request that opened the work or an entry of the tracker.
 The terms and the tasks of `decision-management` apply to it; the rules below add what concerns the record itself, in whatever form it takes.
 
 ## Purpose
@@ -27,12 +27,12 @@ Hold in the record each element below whose condition holds, complete as its las
 |---|---|---|
 | Identification | always | an identifier no other decision record of the project carries, and a title naming the decision and what it concerns |
 | Circumstances | always | the problem, the adverse trend or the opportunity that requires the decision, with its category where the strategy sets one, as the step Circumstances of `decision-management` names them, and how it was resolved once the step Tracking reports on the decision |
-| Criteria | always | the criteria the alternatives are evaluated against, each with its acceptable values and with the desired value and the weight the step Desired values and weights gives it; or a reference to the decision making criteria where they are recorded apart |
-| Alternatives | always | each alternative considered, with its evaluation against each criterion; where no other alternative is real, the reason the step Other alternatives gives |
-| Recommendation | the step Recommendation determines a preferred alternative | the alternative recommended, with its grounds |
+| Criteria | the decision needs an analysis of alternatives | the criteria the alternatives are evaluated against, each with its acceptable values and with the desired value and the weight the step Desired values and weights gives it; or a reference to the decision making criteria where they are recorded apart |
+| Alternatives | the decision needs an analysis of alternatives | each alternative considered, with its evaluation against each criterion; where no other alternative is real, the reason the step Other alternatives gives |
+| Recommendation | an alternative is recommended | the alternative recommended, with its grounds |
 | Decision | the decision is taken | the alternative selected and the course of action it sets |
 | Decision maker | the decision is taken | who selected the alternative |
-| Rationale | the decision is taken | why the alternative selected is preferred, by the criteria and the evaluation |
+| Rationale | the decision is taken | why the alternative selected is preferred, by the criteria and the evaluation where the alternatives are analysed |
 | Assumptions | the evaluation or the decision rests on an assumption | each assumption, each criterion value the step Estimates presents as an estimate or an assumption among them, with its basis |
 | Unresolved actions | the decision leaves an action unresolved, such as a change request passed to another process or an analysis still due | each such action, marked resolved once it is resolved |
 | Earlier decision | the decision changes a decision taken | a reference to the record of the decision it changes |
