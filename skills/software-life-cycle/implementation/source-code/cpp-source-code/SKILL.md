@@ -15,9 +15,15 @@ Force: a bare imperative is a duty - the work is wrong or harmful without it; "y
 This skill refines `source-code` for code in C++: it holds what the language changes in the content, the work and the checks of the code.
 A facility named below without a namespace is that of the standard library, or its equivalent in a library or a framework the project uses.
 
-## Where the other situations stand
+## Before the work
 
-Apply the rules of a file below wherever its situation holds, in addition to those of this file.
+1. Where the rules of `source-code` are not in the conversation, load that skill first.
+2. Before your next edit or other act that changes or judges something, such as a commit, a finding of a review or an assessment, decide for each file this skill names under a condition whether that condition holds, by what you have read and what you will do.
+3. Write the decisions in a message to the user before that act, not in your final message: a line for each file with its skill, its name, yes or no, and the reason.
+4. Read each file with yes.
+5. Do not edit, change or judge anything until you have written these lines and read these files.
+6. Where the condition of a file you have not read comes to hold later, or a rule you carry out refers to that file, read it before going on.
+7. Where the condition of a file holds, apply its rules in addition to those of this file.
 
 | Situation | File | Enters at |
 |---|---|---|

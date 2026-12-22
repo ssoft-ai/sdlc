@@ -39,7 +39,15 @@ Record each such review.
 Setting, changing or cancelling a rule on how work is done is an act of the life cycle model management process.
 Delivering or publishing a product to whoever obtains it is an act of the supply process.
 
-## Where the other situations stand
+## Before the work
+
+1. Where the rules of `software-life-cycle` are not in the conversation, load that skill first.
+2. Before your next edit or other act that changes or judges something, such as a commit, a finding of a review or an assessment, decide for each file this skill names under a condition whether that condition holds, by what you have read and what you will do.
+3. Write the decisions in a message to the user before that act, not in your final message: a line for each file with its skill, its name, yes or no, and the reason.
+4. Read each file with yes.
+5. Do not edit, change or judge anything until you have written these lines and read these files.
+6. Where the condition of a file you have not read comes to hold later, or a rule you carry out refers to that file, read it before going on.
+7. Where the condition of a file holds, apply its rules in addition to those of this file.
 
 | Situation | File | Enters at |
 |---|---|---|
@@ -52,8 +60,6 @@ Delivering or publishing a product to whoever obtains it is an act of the supply
 | the system is an AI system or includes one, as `software-life-cycle` defines one | `references/ai-system.md` | Identification; Record |
 | the process is assessed or reported on | `references/process.md` | none: the file is consulted |
 | the source of an input or the receiver of an output is named | `references/work-products.md` | any step |
-
-Apply the rules of a file wherever its situation holds, in addition to those of this file.
 
 ## Knowledge met in the work
 

@@ -13,6 +13,16 @@ Force: a bare imperative is a duty - the work is wrong or harmful without it; "y
 This skill refines `decision-management` for its work product, the decision record - "the record" below: the record of a decision `decision-management` requires, in the form the project keeps its decisions in, such as a document, a file of its own beside the work, a comment on the change request that opened the work or an entry of the tracker.
 The terms and the tasks of `decision-management` apply to it; the rules below add what concerns the record itself, in whatever form it takes.
 
+## Before the work
+
+1. Where the rules of `decision-management` are not in the conversation, load that skill first.
+2. Before your next edit or other act that changes or judges something, such as a commit, a finding of a review or an assessment, decide for each file this skill names under a condition whether that condition holds, by what you have read and what you will do.
+3. Write the decisions in a message to the user before that act, not in your final message: a line for each file with its skill, its name, yes or no, and the reason.
+4. Read each file with yes.
+5. Do not edit, change or judge anything until you have written these lines and read these files.
+6. Where the condition of a file you have not read comes to hold later, or a rule you carry out refers to that file, read it before going on.
+7. Where the condition of a file holds, apply its rules in addition to those of this file.
+
 ## Purpose
 
 The record keeps a decision with the grounds it was taken on, so that the work the decision opens is done to it, a later decision on its subject builds on it or changes it knowingly, and an audit or a lesson can be drawn from it.

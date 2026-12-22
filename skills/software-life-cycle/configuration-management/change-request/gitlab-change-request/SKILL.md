@@ -14,6 +14,10 @@ Force: a bare imperative is a duty - the work is wrong or harmful without it; "y
 
 This skill refines `change-request` for a change request kept on GitLab as a merge request or an issue, worked on by the command `glab`.
 
+## Before the work
+
+Where the rules of `change-request` are not in the conversation, load that skill first.
+
 ## Content
 
 | Element | Carried by |

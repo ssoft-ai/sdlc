@@ -33,6 +33,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
+- [catalog] Had the agent load, before the work, the skills and the files that apply
 - [software-life-cycle] Named a possible breach of a law or of rights; the user's answer decides
 - [software-life-cycle] Held each act committing the project for the user's decision, in every process
 - [maintenance] Analysed each modification for its resources, costs, benefits, risks and documents

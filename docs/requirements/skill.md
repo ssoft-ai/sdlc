@@ -61,7 +61,7 @@ metadata:
   is a particular work product, language or tool stands in the skill of that subject, and in no
   other skill. The `description` may still use any word a request for the skill's work carries.
 - A narrower skill builds on the statements of the skills above it without restating them, the
-  convention of force excepted.
+  convention of force and the section "Before the work" excepted.
 - A skill holds no item bound to the regulation of a particular jurisdiction.
 - An item stands in a skill where every element of it can be restored from the skill's lines:
   who acts, what is done, to what, under which condition, with which criterion or result, each
@@ -148,6 +148,13 @@ work product stands in its own documentation and in no skill.
 - `SKILL.md` holds what applies whenever the skill is active. Material that applies only under a
   condition, and data consulted rather than followed, stand in reference files that `SKILL.md`
   names together with the condition under which the agent reads each.
+- A skill holds the section "Before the work" ahead of every other `##` section stating rules,
+  where it refines a skill or names a file under a condition. The section has the agent:
+  - load first the skill it refines, where the rules of that skill are not in the conversation;
+  - decide on each file named under a condition, in a message to the user and not in the final one,
+    and read each file whose condition holds, before the agent changes or judges anything;
+  - read a file whose condition comes to hold later, or that a rule carried out refers to, before
+    going on.
 - A file of the skill, outside the folders of the skills it holds, is reached through
   `SKILL.md`, which names it by its path from the skill's folder, `<directory>/<file>`, alone in
   backticks, the directory standing directly inside the skill's folder.
