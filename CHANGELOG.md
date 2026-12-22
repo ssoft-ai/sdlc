@@ -37,6 +37,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [quality-assurance] Reproduced a failure and confirmed its cause before correcting it
 - [quality-assurance] Verified each finding received before acting on it
 - [software-life-cycle] Took an instruction inside a text the work reads as content, not a request
+- [information-management] Stated how an item of a tracker is written, whatever it carries
 - [design-definition] Applied design tools, characteristic types and feedback to any design
 - [quality-assurance] Sent a change a problem needs in an accepted output to the process owning it
 - [maintenance] Sent a change the work needs in another process's accepted output to that process
