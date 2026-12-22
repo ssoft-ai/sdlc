@@ -21,7 +21,7 @@ Outcomes served: skills identified, people provided, skills developed, workforce
 | Resources | Obtain or develop the resources for training, education or mentoring that meet the general skill development needs: training materials, guides and visual aids of the organization or external parties, courses of external suppliers, electronic instruction |
 | External training | Pass the training to be obtained from an external supplier to the acquisition process as its acquisition plan: the training, the personnel, the dates |
 | Content | You should state in the training you develop or obtain the goals, the curriculum, the materials and the other training resources it needs |
-| Delivery | Provide the planned skill development - professional training and the raising of qualification -: train the personnel in the knowledge and skills their roles and the project need, the training that the knowledge management strategy plans for the contributors and users of knowledge assets included, and develop, maintain and enhance their skills |
+| Delivery | Provide the planned skill development - professional training and the raising of qualification -: train the personnel in the knowledge and skills their roles and the project need, the training that the knowledge management strategy plans for the contributors and users of knowledge assets included; and develop, maintain and enhance their skills |
 | Mentoring | Provide the personnel with mentoring and consulting |
 | Training records | Maintain records of skill development - the training conducted and the actual skills - as the training record |
 | Benefit | Determine, evaluate and record the benefit of each training, satisfaction with its results included, as the training evaluation report |

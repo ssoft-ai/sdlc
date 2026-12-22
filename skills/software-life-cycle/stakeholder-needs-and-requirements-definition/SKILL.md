@@ -61,7 +61,7 @@ The common situation is a need arriving in a request - "I need the export in CSV
 | Quality needs | You should elicit the implicit non-functional quality requirements through quality characteristics and models |
 | What it weighs | You should take into account the needs of society, the constraints from the acquirer, and the capabilities and abilities of users and personnel |
 | Minimum protection | You should understand the needs for the minimum security and privacy protection the operational environment requires |
-| Interpretations | Confirm with its owner, before transforming it into a requirement, a need open to interpretations differing in cost, dates or acceptance |
+| Interpretations | Present for its owner's confirmation, before transforming it into a requirement, a need open to interpretations differing in cost, dates or acceptance, and record the answer |
 | Source of a need | You should name with each need the legitimacy and rationale of its source, the stakeholder's assumptions and the importance given it |
 | Justification | Define and record the needs, each with its source - a request, the agreement -, and justify them by the goals of the system |
 | Goals and behaviour | You should derive the needs from the system's goals and behaviour, in the context of its operational environment and conditions |
@@ -77,8 +77,8 @@ The common situation is a need arriving in a request - "I need the export in CSV
 | Analysis | Analyse the complete set of elicited requirements, identify and prioritize those conflicting, missing, incomplete, ambiguous, inconsistent, incongruous or unverifiable, and record the results |
 | Characteristics | You should check each requirement and the set as necessary, implementation-independent, unambiguous, consistent, complete, singular, feasible, traceable, verifiable, affordable and bounded |
 | Confirmation | Communicate the analysed requirements to the stakeholders concerned, to confirm that their needs and expectations are captured and expressed correctly |
-| Agreement | Obtain the full agreement of the stakeholders concerned |
-| Its content | You should confirm in the agreement that the requirements are expressed comprehensively and understood by their authors |
+| Agreement | Present the requirements for the full agreement of the stakeholders concerned, and record the answer |
+| Its content | You should ask in the agreement for the confirmation that the requirements are expressed comprehensively and understood by their authors |
 | Not on their behalf | Do not declare agreement on a stakeholder's behalf |
 | Communication record | Record the communication and the confirmations, agreements and approvals with the requirement, in the place the project keeps it |
 | Basis | Establish the agreed requirements as the project's basis and check them against the needs |

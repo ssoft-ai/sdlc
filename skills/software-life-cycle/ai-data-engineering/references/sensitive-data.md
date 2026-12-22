@@ -9,8 +9,8 @@ Outcomes served: personal data compliant, data deleted.
 
 | Step | What the agent does |
 |---|---|
-| Compliance | Record and use the personal data within the data only as the applicable laws and regulations permit |
-| Removal or de-identification | Remove by filtering, or de-identify by anonymisation, the data whose holding breaches the requirements of personal data protection |
+| Compliance | Record and use the personal data within the data only as the laws and regulations the request, the requirements or the records state permit |
+| Removal or de-identification | Remove by filtering, or de-identify by anonymisation, the data whose holding breaches the personal data protection the request, the requirements or the records state |
 
 ## Protecting sensitive data
 

@@ -14,8 +14,8 @@ you depart with a stated reason; "you may" grants a permitted option, not a duty
 This skill refines `software-life-cycle` for the validation process: objective evidence is
 provided that the system, when in use, fulfils the stakeholder requirements, achieving its intended
 use in its intended operational environment, and that the requirements for the specific intended
-use of a software work product are fulfilled. Validation gives confidence that the system can
-achieve its intended use in its operational conditions; it is accepted by the stakeholders; and the
+use of a software work product are fulfilled. Validation gives evidence that the system can
+achieve its intended use in its operational conditions; its acceptance by the stakeholders is recorded; and the
 process provides the information by which the anomalies it finds are resolved by the technical
 process where they were introduced. Carry out its tasks under the organization's policy and
 procedures, where set.
@@ -114,7 +114,7 @@ Outcomes served: validation performed, suitability confirmed, evidence provided.
 | Test material | Prepare the selected test requirements, test cases and specifications for analysing the test results, so that they reflect the particular requirements of the specific intended use |
 | Performance | Perform the validation procedures in the defined environment, carrying out the validation plan, by the defined methods, processes and test cases, against the requirements and the quality standards |
 | Conditions | You should validate at the time the schedule sets, in the defined environment - as close to the operational environment, or to its representation, as possible - with the defined enabling systems and resources |
-| Users' tasks | Where the item validated is one its users can operate, such as the system, a software product, a feature or a prototype, have representative users perform their intended tasks with the product, and observe whether they achieve them |
+| Users' tasks | Where the item validated is one its users can operate, such as the system, a software product, a feature or a prototype, have representative users perform their intended tasks with the product, and record whether they achieve them, as their reports or a check shows |
 | Evidence | Conclude on the suitability of an item from objective evidence alone, whatever a request names: capture the results of the procedures performed, compare them with the expected results, and conclude the degree of conformance of the item; your own judgement that the item suits is no evidence |
 | Not performed | Report an action not performed, not completed or whose result cannot be observed as not performed, with its reason, never as passed, and count a result not known to have passed as not passed |
 | Uncertainty | Where uncertainty remains in the degree of conformance an item reaches, name it and wait for the decision on whether that degree is acceptable, unless the request, or an accepted decision, already names that uncertainty |

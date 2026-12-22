@@ -7,7 +7,7 @@ Outcomes served: assessment results available, progress analysed, deviations ana
 | Step | What the agent does |
 |---|---|
 | Performance | Assess the project's performance under the agreement as well: cost, dates and work |
-| Baseline | Hold the analysis through which the configuration management process obtains the acquirer's agreement to a baseline established with the supplier |
+| Baseline | Hold the analysis on which the configuration management process presents a baseline established with the supplier for the acquirer's agreement |
 
 ## Controlling the project
 

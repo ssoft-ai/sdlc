@@ -18,7 +18,7 @@ Outcomes served: validation performed.
 | Who validates | You may have the supplier, the acquirer or the acquirer's agent perform validation or take part in it |
 | Responsibility | You should take from the agreement who is responsible for validation |
 | Independence | Where the validation work needs a degree of organizational independence, define the conditions for performing the process with that degree |
-| Independent validation | Where the project provides for independent validation, select a qualified organization responsible for it, and ensure its independence and its authority in the validation tasks |
+| Independent validation | Where the project provides for independent validation, select an organization responsible for it, with its qualification shown by the records, and check by the records its independence and its authority in the validation tasks |
 
 ## Performing validation
 

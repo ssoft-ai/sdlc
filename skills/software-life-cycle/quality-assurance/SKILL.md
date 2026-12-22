@@ -55,7 +55,7 @@ The tasks apply whenever a product, a service or a process of the project is eva
 | Own work | Call your evaluation of a product you created or changed your own, never an independent one |
 | Independent evaluation | Leave the independent evaluation the strategy requires, such as another participant's review or an audit, to the party the strategy names |
 | Quality record | Create and maintain the evidence of each evaluation as a quality record in the form the project defines, and record the assessment data and the process performance data it yields, and a review in the review minutes |
-| Records and reports | Create and maintain records and reports on the quality assurance activities, their performance, the problems and their resolutions, as the organization, the regulatory bodies and the project require |
+| Records and reports | Create and maintain records and reports on the quality assurance activities, their performance, the problems and their resolutions, as the organization and the project require, and as the request, the requirements or the records state the requirements of the regulatory bodies |
 | Information management | You should create and keep those records and reports through the information management process |
 | Results | Keep the records and reports safe and distribute them only to those authorized, and provide the evaluation results, consistent with the quality policy, procedures and requirements, to the relevant stakeholders, the owners of what was evaluated and quality management included |
 | Other receivers | Leave to the information management process the passing of a record or a result to a receiver outside the project that neither this skill, the strategy nor the agreement designates |

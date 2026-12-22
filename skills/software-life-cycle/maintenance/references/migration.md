@@ -9,7 +9,7 @@ Outcomes served: elements available, needs reported.
 | Step | What the agent does |
 |---|---|
 | Products of a migration | Produce each product and all data produced or modified during the migration by the processes of the life cycle |
-| Migration plan | Develop, record and carry out a migration plan, the users taking part in its actions, covering the analysis of the requirements and the definition of the migration, the development of the migration tools, the conversion of the product and the data, the execution and the verification of the migration, and the support of the old environment in the future |
+| Migration plan | Develop, record and carry out a migration plan, the users invited to take part in its actions, covering the analysis of the requirements and the definition of the migration, the development of the migration tools, the conversion of the product and the data, the execution and the verification of the migration, and the support of the old environment in the future |
 | Notification | Notify the users and all concerned of the migration plans and activities - why the old environment is no longer to be supported, a description of the new environment with the date it becomes available, and the other support options available, where there are any, once the support of the old environment ends -, recording each notification in the communication record |
 | Parallel operation | You may run the old and the new environment in parallel for a smooth transition to the new one |
 | Training | During the parallel operation, provide the training the agreement requires |

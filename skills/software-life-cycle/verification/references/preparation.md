@@ -17,13 +17,13 @@ Outcomes served: approach defined, enabling inputs identified, enabling systems 
 | Feasibility constraints | You should consider among them technical feasibility, cost, time, the availability of verification means or of qualified personnel, and the contractual constraints, such as the criticality of the mission |
 | Methods | Select for each work product the verification tasks that suit it, those `references/criteria.md` sets for its kind among them, and for each action its methods or techniques, its tools and its criteria, by the goals of the action and the work products verified |
 | Method kinds | You should select each method by the type of the system, the goals of the project and the acceptable risks |
-| Method agreement | You should agree the methods selected with the stakeholders, so that the approach to verification is acceptable to them |
+| Method agreement | You should present the methods selected for the agreement of the stakeholders, so that the approach to verification is acceptable to them, and record the answer |
 | Trade-off | You should make the strategy a trade-off between the scope, the constraints and the way the actions are performed, ordered by priorities, covering the methods of each action and the enabling systems it needs, such as training simulators, test benches, competent personnel, a location and services |
 | Updates | You should update the strategy and the schedules as the project proceeds, and revise or reschedule the planned actions on unexpected events or an evolution of the system |
 | Regression strategy | Develop the regression strategy for the elements verified, the retesting of the integrated software when its software items change among them |
 | Independence | Where the project provides for verification work that needs a degree of organizational independence, define the conditions for performing it with that degree |
 | Verification process | Where the project provides for verification work, establish a verification process for the software product |
-| Independent verification | Where the project provides for independent verification, select a qualified organization responsible for it, and ensure its independence and its authority for the work |
+| Independent verification | Where the project provides for independent verification, select an organization responsible for it, with its qualification shown by the records, and check by the records its independence and its authority for the work |
 | Plan | Develop and record the verification plan from the tasks selected: the life cycle activities and the software products verified, the verification tasks for each activity and product, their resources, the responsibilities and the schedule, and the procedure for forwarding the verification reports to the acquirer and the other stakeholders |
 | Infrastructure requirements | Pass the inputs for the requirements of the enabling systems as infrastructure requirements to the infrastructure management process |
 | Access ways | You may lease, buy, develop, reuse or subcontract an enabling system or a service, or obtain it by a combination of these |

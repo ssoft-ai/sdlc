@@ -19,7 +19,7 @@ includes.
 | Negotiation | You should discuss each problem found during negotiation and have the changes made before signing |
 | Signature | Have the agreement, where it is signed, signed only by a person authorized to sign it |
 | Oral understanding | Record an oral understanding in writing |
-| Confirmation | Have the agreement approved by those concerned on both sides, as the agreement or the organization's procedures name them, and formally confirmed |
+| Confirmation | Present the agreement for the approval of those concerned on both sides, as the agreement or the organization's procedures name them, and for its formal confirmation, and record the answer |
 
 | The agreement carries |
 |---|

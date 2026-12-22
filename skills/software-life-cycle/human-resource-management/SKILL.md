@@ -12,7 +12,7 @@ Force: a bare imperative is a duty - the work is wrong or harmful without it; "y
 you depart with a stated reason; "you may" grants a permitted option, not a duty.
 
 This skill refines `software-life-cycle` for the human resource management process: the
-organization is provided in time with the people its projects need, and their competence is kept at
+organization is provided in time with the people its projects need, and their competence, as the records show it, is kept at
 the level of its business needs, so that the risks of the human factor are reduced. Carry out its tasks under the organization's policy and procedures, where set.
 
 The organization is whoever disposes of the project's people: the owner, the maintainers.
@@ -67,9 +67,9 @@ The common situation is a role or task to be staffed - "make the new contributor
 | Obtaining | Obtain qualified personnel by the plans once a skill shortfall is identified: by hiring, by reassignment or from outside the organization |
 | Assignment | Meet the projects' needs for people by assignments based on the needs of the project and of personnel development, each defining the role's responsibility and the authority delegated to the person, and record each where the project keeps its roles and tasks, as the person's commitment to the project |
 | Agreement | Record, for a person brought into the project, the employment contract under which they work, where the organization concludes one |
-| Security awareness | See that a person given a role, and each stakeholder of the system the organization engages, is aware of the information security threats and problems that bear on their role and on the system, and of their own responsibility, and has what they need to keep the organization's security policy |
-| Leaving | See that a person, or a stakeholder the organization engages, who leaves a role or the project - removed, dismissed or on their own - leaves properly: their tasks handed over, and the revocation of the access rights the role carried passed to the information management and the infrastructure management processes |
-| Personnel mix | You should see that the mix and the categories of appropriately trained personnel that the planned activities and tasks need are available, so that they are performed in time |
+| Security awareness | Inform a person given a role, and each stakeholder of the system the organization engages, of the information security threats and problems that bear on their role and on the system, and of their own responsibility, provide what they need to keep the organization's security policy, and record what they were informed of and given |
+| Leaving | Where a person, or a stakeholder the organization engages, leaves a role or the project - removed, dismissed or on their own -, see that a record shows their tasks handed over, and pass the revocation of the access rights the role carried to the information management and the infrastructure management processes |
+| Personnel mix | You should check against the records that the mix and the categories of trained personnel the planned activities and tasks need are available, so that they are performed in time |
 | Records | Keep personnel records with each person's skills, training completed and evaluations of work |
 | Place of records | Keep these records, which are personal data, only in the place and open only to the people that the organization's policy allows, or, where the policy sets none, that the decision on the place of the records names |
 | Public artifacts | Do not put personnel records or evaluations of work into an information item of the project open to the public |

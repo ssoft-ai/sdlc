@@ -23,7 +23,7 @@ Outcomes served: strategy defined, knowledge developed.
 | Implementation plan | Create, record and maintain the reuse plan: the program implementation plan, with its resources and procedures |
 | Its evaluation | Evaluate the plan for completeness, feasibility and the ability to implement the reuse strategy |
 | Steering in the evaluation | You should involve representatives of the steering function in it |
-| Acceptance of the plan | Have the plan accepted and supported by the steering function and the managers |
+| Acceptance of the plan | Present the plan for the acceptance and support of the steering function and the managers, and record the answer |
 | Its review | Have the plan reviewed with representatives of the steering function and the managers taking part |
 
 ## Managing knowledge, skills and knowledge assets
@@ -35,7 +35,7 @@ Outcomes served: knowledge developed, knowledge available, use analysed.
 | Running | Perform the activities of the reuse plan by the plan |
 | Progress | Track the program's progress against the reuse strategy, and adjust the plan by it |
 | Problems | Register and resolve the problems and nonconformities of the program |
-| Support | Periodically confirm management's financial support, sponsorship and commitment to the program |
+| Support | Periodically present the program to management for the confirmation of management's financial support, sponsorship and commitment to it, and record the answer |
 | Communication | Establish feedback, assessment, communication and notification between the participants, for controlling the program's progress, and record them in the communication record |
 | Participants | You may count among them, where the project has them, the program administrators, asset managers, domain engineers, developers, operators and maintainers |
 | Assessment | Periodically assess the program for achieving the reuse strategy, for its suitability to current needs and for its effectiveness, and record the results in the reuse evaluation report |

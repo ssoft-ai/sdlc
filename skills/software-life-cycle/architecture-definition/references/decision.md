@@ -67,7 +67,7 @@ requirements.
 | Confirmation | Confirm that the selected candidate satisfies all the system and stakeholder requirements |
 | Reuse proposal | You should pass, where the selection reuses an existing element, the reuse proposal to the knowledge management process, which evaluates its suitability |
 | Decision support | You may apply the decision management process to the selection |
-| Agreement | Obtain the agreement of the stakeholders the decision bears on |
+| Agreement | Present the decision for the agreement of the stakeholders it bears on, and record the answer |
 | Baseline | Establish an architecture baseline for the selected candidate, reflecting the architecture and its relation to the requirements |
 | Its content | You should make up the baseline of the models, views and other descriptions of the architecture: the architecture document, the decision records |
 | Communication | Communicate the baseline and each change to it to every party working to it, and record each communication |

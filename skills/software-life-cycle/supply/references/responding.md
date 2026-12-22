@@ -28,7 +28,7 @@ Outcomes served: response given, obligations satisfied.
 | Feasibility results | Base what the response offers, its price and its date on the initial results of the feasibility study, where one is held, and name those results among the assumptions of the response |
 | Earlier requirements | You should resolve each difference between a requirement of the request and an earlier one |
 | Review results | You should record the results of the review |
-| Unclear requirement | Confirm with the acquirer, and record as confirmed, each requirement that is unwritten or unclear: one admitting readings that differ in cost, date or acceptance |
+| Unclear requirement | Present for the acquirer's confirmation each requirement that is unwritten or unclear - one admitting readings that differ in cost, date or acceptance -, and record the answer |
 | Asking in the response | You may ask for that confirmation in the response itself, carrying the project's own reading as "Own reading" states |
 | Own reading | Place the project's own reading of an unwritten or unclear requirement, where the response answers with it, among the assumptions to be confirmed, not in the agreed scope of work |
 | Criteria | Establish criteria for evaluating a request from the organization's business goals; for a published product, from the supply strategy the project has recorded |
@@ -40,4 +40,4 @@ Outcomes served: response given, obligations satisfied.
 | Price and date | Give in the response a price and a date with the assumptions they rest on |
 | Unmet requirement | Name in the response each requirement the project cannot meet |
 | Published product | Give in the response of a published product, in place of the price and the date, a date only where the project binds itself to one |
-| Regulations | Cover in the response the regulatory and legal requirements that apply to what it offers |
+| Regulations | Cover in the response the regulatory and legal requirements that the request, the requirements or the records state for what it offers |

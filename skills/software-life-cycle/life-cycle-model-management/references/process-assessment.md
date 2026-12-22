@@ -13,7 +13,7 @@ Outcomes served: processes maintained.
 | Goals | Define the assessment goals and check them against the organization's business goals |
 | Criteria | Define criteria for checking that the assessment goals are achieved |
 | Plan | Develop and record the assessment plan |
-| Commitment | Obtain, before the assessment, the commitment of the assessment sponsor and of those assessed to the assessment plan, the agreed schedule and resources included |
+| Commitment | Present, before the assessment, the assessment plan, the agreed schedule and resources included, for the commitment of the assessment sponsor and of those assessed, and record the answer |
 | Data | Perform the assessment by collecting the data within its scope |
 | Sufficiency | Check that the collected data covers the purpose of the assessment sufficiently |
 | Analysis | Analyse the checked data, name the strengths and weaknesses of the processes, and state to what extent the standard processes contribute to the organization's business goals |

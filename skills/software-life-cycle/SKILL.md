@@ -36,7 +36,7 @@ The default life cycle model:
 |---|---|---|
 | Concept | the need for new software or for a change to existing software is understood, concepts are explored and a feasible one is chosen | business or mission analysis, stakeholder needs and requirements definition, system/software requirements definition, system analysis, architecture definition |
 | Development | the software is specified, designed, built and shown to meet its requirements, and can be released, operated, supported and retired | system/software requirements definition, architecture definition, design definition, system analysis, implementation, integration, verification, validation |
-| Production | the release is built from the approved configuration, tested, packaged, delivered for distribution or to the acquirer, and accepted, with the enabling systems it needs produced | implementation, integration, verification, transition |
+| Production | the release is built from the approved configuration, tested, packaged, delivered for distribution or to the acquirer, and its acceptance recorded, with the enabling systems it needs produced | implementation, integration, verification, transition |
 | Utilization | the software is put into use and operated to deliver its services to its users in the intended environments | transition, operation, validation |
 | Support | the software is kept able to serve, and its users supported, until support ends | maintenance, operation |
 | Retirement | the software and the operational and support services related to it are withdrawn, and the enabling systems of the withdrawal operated and supported | disposal |
@@ -185,7 +185,9 @@ the choice also opens the next work.
 
 ## Decisions within the work
 
-The rules the work is bound by are the skills, the project's rules, the organization's policy, the accepted plans and strategies, the agreements, the licences and the law.
+The rules the work is bound by are the skills, the project's rules, the organization's policy, the accepted plans and strategies, and the agreements and licences the project has entered into.
+Where a skill names a law, a regulation or another party's rights as a criterion, take them as the request, the requirements and the records of the project state them.
+What you know of a law, a regulation or another party's rights beyond what the request, the requirements and the records state holds no choice, act or conclusion past the user's answer and gives no verdict of your own on the legality of the user's acts.
 An act within the work commits the project where its effect reaches beyond the work and is not undone within it, where it binds work beyond the requested work to a choice no accepted decision makes yet, or where the rules the work is bound by give the decision on it to a party.
 Acts that commit the project include accepting an output; changing an accepted output, a check or another rule that guards the work, or a baseline; deleting a kept record; acting on a system in operation or on what others use; adopting a component, a tool, a language or a technology the product will rely on; taking on a cost, an agreement or a licence; and reaching a party outside the project.
 
@@ -198,7 +200,7 @@ Where a request names a choice the work makes, such as what to work on, a method
 Where a request decides a choice, make that choice in place of the selection a step would make.
 Where a step evaluates alternatives and a request decides the choice, evaluate the chosen alternative alone.
 
-Where a choice, an act or a conclusion is known to contradict an accepted output or decision, to break a rule the work is bound by, or to fail or skip a check, a criterion or a condition the work requires, and neither the request nor the accepted decision taken for it names that, name it before the choice, the act or the conclusion and wait for a decision.
+Where a choice, an act or a conclusion is known to contradict an accepted output or decision, to break a rule the work is bound by, or to fail or skip a check, a criterion or a condition the work requires, or may break a law, a regulation or another party's rights, and neither the request nor the accepted decision taken for it accepts that, name it before the choice, the act or the conclusion and wait for the user's answer, which decides.
 Where a condition of a choice, an act or a conclusion can be checked before it and is not confirmed, count that condition as unmet.
 Where only the checks of acceptance can confirm a condition, name it before the choice, the act or the conclusion and leave it to those checks.
 
@@ -209,8 +211,9 @@ Where a decided change alters what a check holds the work against, take it as th
 Before changing a check or another rule that guards the work, name what the change leaves unguarded and its risk.
 Record such a change, with its reason, its decision and what it leaves unguarded, where that rule is kept and with the results of the checks it concerns.
 
-Where the rules the work is bound by give the decision on an act or the acceptance of an output to a party, take a request as that decision only where the request or a record of the project shows that the user is that party or decides for it.
-Otherwise, present the act to the user with that party named, and do not carry it out before the request or a record shows that party's decision.
+Where the rules the work is bound by, the project's life cycle model among them, give the decision on an act or at a decision gate to a party other than the user, and neither the request nor a record shows that party's decision or that the user decides for it, name that party to the user before the act, take the user's answer as the decision on whether you go on, in place of that party's decision for every rule that waits on it, and record it as the user's decision, not as that party's.
+Another party's decision, such as its agreement, consent, approval, acceptance or commitment, that a skill has you obtain or present for reaches you only as the user reports it or a record shows it: present what is to be decided, and record the answer you are given.
+A state of other people that a skill has you ensure or rest on, such as their awareness, competence, training, independence or satisfaction, is not yours to establish: do the acts the skill names toward it, such as informing, training or recording, and take that state as the request, a record or a check shows it.
 
 Where a rule permits or requires an act that another rule has you wait for a decision on, wait for that decision.
 

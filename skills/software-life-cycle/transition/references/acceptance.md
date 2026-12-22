@@ -9,7 +9,7 @@ Outcomes served: installed and capable.
 
 | Step | What the agent does |
 |---|---|
-| Acceptance test plan | Agree with the acquirer the acceptance test plan the acceptance tests follow, taking the acquirer's plan where the acquirer supplies one |
+| Acceptance test plan | Present for the acquirer's agreement the acceptance test plan the acceptance tests follow, taking the acquirer's plan where the acquirer supplies one, and record the answer |
 
 ## Performing transition
 
@@ -31,4 +31,4 @@ Outcomes served: installed and capable, ready for operation.
 | Step | What the agent does |
 |---|---|
 | Acceptance record | Record the acceptance: what the acquirer accepted, when and by what decision |
-| Acceptance problems | Identify and record the problems found in the delivery, the installation and the acceptance, report them to those responsible for resolving them, and have them resolved by agreement with the acquirer through the problem resolution of the quality assurance process |
+| Acceptance problems | Identify and record the problems found in the delivery, the installation and the acceptance, report them to those responsible for resolving them, and have them resolved through the problem resolution of the quality assurance process, presenting each resolution for the acquirer's agreement and recording the answer |
