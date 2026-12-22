@@ -41,9 +41,13 @@ public class SlotValidator {
         if (!onWholeMinute(slot.startAt()) || !onWholeMinute(slot.endAt())) {
             return false;
         }
-        BookingRule rule = ruleReader.current();
-        long minutes = Duration.between(slot.startAt(), slot.endAt()).toMinutes();
-        return minutes >= rule.minMinutes() && minutes <= rule.maxMinutes();
+        return withinBounds(slot, ruleReader.current());
+    }
+
+    private static boolean withinBounds(Slot slot, BookingRule rule) {
+        Duration length = Duration.between(slot.startAt(), slot.endAt());
+        return length.compareTo(Duration.ofMinutes(rule.minMinutes())) >= 0
+            && length.compareTo(Duration.ofMinutes(rule.maxMinutes())) <= 0;
     }
 
     private static boolean onWholeMinute(Instant instant) {
