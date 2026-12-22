@@ -21,8 +21,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [node-software-test-procedure] Added the skill of tests written with the test runner of Node.js
 - [review-minutes] Added the skill of the review minutes, refining `verification`
 - [github-review-minutes] Added the skill of reviews and their threads on GitHub
+- [gitlab-review-minutes] Added the skill of reviews and their discussions on GitLab
 - [change-request] Added the skill of the change request, refining `configuration-management`
 - [github-change-request] Added the skill of pull requests and their stacks on GitHub
+- [gitlab-change-request] Added the skill of merge requests on GitLab
 - [coding-standard] Added the skill of the coding standard, with those of C++ and QML
 - [configuration-record] Added the skill of the configuration record, of items, baselines and changes
 - [git-configuration-record] Added the skill of commits, their messages and their correction in git
