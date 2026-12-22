@@ -41,7 +41,7 @@ Hold in the minutes each element below whose condition holds, complete as its la
 | Discussion | always | the main topics discussed, with the alternatives the review examined or recommends |
 | Assumptions | an evaluation or a decision of the review rests on an assumption | each assumption, with its basis |
 | Evaluation | always | the evaluation the review makes of the status and the conformance of each product or service reviewed against the criteria, and, where the review covers them, of the activities, the plans and the schedule, such as the progress against them, the requirements confirmed or the effectiveness of the management approaches, with the evidence presented for it |
-| Findings | always | each deviation, problem and anomaly found, in the order of their priority, with where it lies, the criterion it departs from, and its resolution, or its intended resolution - the remedial or investigative action determined for it -, referring to the problem report that carries it, where a problem report does; or the finding that none was found |
+| Findings | always | each deviation, problem and anomaly found, in the order of their priority, with where it lies, the criterion it departs from, its consequence, its severity, and its resolution, or its intended resolution - the remedial or investigative action determined for it - or the grounds of its rejection, referring to the problem report that carries it, where a problem report does; or the finding that none was found |
 | Risks | always | each risk the review identifies, referring to where it is passed to risk management; or the finding that none was identified |
 | Decisions | the review takes a decision | each decision taken, such as on resources, on the improvement of a product, a service or a process, or on the next activity, with who took it |
 | Approvals | the review gives an approval | each approval given, such as of a product, a plan or the readiness for the next planned activity, with who gave it |
@@ -102,7 +102,7 @@ Check the minutes by the criteria below.
 | Criterion | What the agent does |
 |---|---|
 | Content | Check that each element whose condition holds stands in the minutes, complete as Content states |
-| Fidelity | Check that each evaluation, finding, decision, approval and action item stands in the minutes as the review made or agreed it, and that the minutes hold none the review did not make |
+| Fidelity | Check that all the review made or agreed, such as an evaluation, a finding, a decision or an action item, stands in the minutes as it was made or agreed, and that they hold nothing else |
 
 ## Relations
 

@@ -1,6 +1,6 @@
 # Technical reviews
 
-A technical review is a verification action by inspection.
+A technical review is a review of the products or services of the project by the parties taking part.
 Technical reviews, held at the technical level throughout the life of the project, inform the stakeholders of the progress against the goals of the agreement and of what is to be done to develop a product that satisfies them, for a common understanding of it.
 Management reviews belong to the project assessment and control process, joint reviews with the other party to an agreement to the acquisition and supply processes.
 

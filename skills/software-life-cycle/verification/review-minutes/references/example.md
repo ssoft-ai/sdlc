@@ -69,9 +69,9 @@ Version 4 at commit `8c41e07`:
 
 ## Findings
 
-| Id | Priority | Where | Departs from | Resolution |
-|---|---|---|---|---|
-| 1 | major | the preconditions at commit `3d9a5f2` | sufficiency: TC-7 and TC-8 cross midnight in the office time zone, which the preconditions did not set; a browser in UTC enters slots that do not cross it | reported in problem report #229, closed on 2026-12-17; resolved by A-1 at commit `8c41e07` |
+| Id | Severity | Where | Departs from | Consequence | Resolution |
+|---|---|---|---|---|---|
+| 1 | major | the preconditions at commit `3d9a5f2` | sufficiency: TC-7 and TC-8 cross midnight in the office time zone, which the preconditions did not set | in a browser in UTC the slots do not cross midnight, and the cases pass without testing #214 | reported in problem report #229, closed on 2026-12-17; resolved by A-1 at commit `8c41e07` |
 
 ## Risks
 
