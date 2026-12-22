@@ -42,14 +42,15 @@ Hold in the request each element below whose condition holds, complete as its la
 | Criticality | always | how critical the request is to the requester, such as for the performance, the safety or the security of their work, and why |
 | Expected response | always | the response the requester expects and the requirements for closing the request, such as the date the modification is needed by or the condition under which the requester accepts it |
 | Requirements | always | the requirements and the standards the modification is to meet, each referred to where it is recorded, and, once the request is analysed, the firm requirements the analysis sets for the modification |
-| Attachments | information on the request stands outside it, such as a request for proposal, a dump, a log or a sketch | each item, attached or referred to |
+| Attachments | information on the request stands outside it, such as a request for proposal, a log or a sketch | each item, attached or referred to |
 | Related | the request relates to a problem report, another request or a change request | a reference to each, such as the problem report the request relates to, the related modification requests and the change requests passed for the modification |
 | Workaround | the request is a correction | the means of working around the problem until the modification is in use, provided to the operator or the users, or the finding that none exists; or a reference to the problem report that holds it |
 | Analysis | the request is analysed | the results of the steps Analysis and Options of `maintenance`, as the step Record of analysis records them, the options evaluated among them; or a reference to the analysis report where it holds them |
 | Recommendation | the request is analysed | the approval of an option or the rejection of the request recommended, with its grounds |
 | Decision | a decision on the request is taken | each decision taken on it, such as the option approved, the rejection of the request or the stop of its modification, with who decided, when and why; or a reference to the configuration record or the decision record that holds it |
+| Planned release | the modification is planned for a release | the release |
 | Confirmation | the modification is confirmed | the date of the confirmation, and a reference to the test results it rests on |
-| Closure | the request is closed | the date, and how the request was closed: completed, with a reference to the acceptance record and the release or the version that carries the modification; or by the decision the Decision records |
+| Closure | the request is closed | the date, and how the request was closed: completed, with a reference to the acceptance record and the release or the version that carries the modification; by the decision the Decision records; or consolidated, with a reference to the request kept |
 
 ## States
 
@@ -67,6 +68,8 @@ stateDiagram-v2
     Analysed --> Closed: Reject
     Approved --> Closed: Reject
     Confirmed --> Closed: Reject
+    Open --> Closed: Consolidate
+    Analysed --> Closed: Consolidate
     Closed --> [*]
 ```
 
@@ -76,7 +79,7 @@ stateDiagram-v2
 | Analysed | holds the analysis, the options and the recommendation; no approval of an option of its current analysis is recorded |
 | Approved | holds the option approved; its modification is not confirmed |
 | Confirmed | holds a modification carried out and confirmed; the approval of its completion is not obtained |
-| Closed | is no longer worked on: the modification is completed, or the request rejected or its modification stopped; kept as a record |
+| Closed | is no longer worked on: the modification is completed, or the request rejected or its modification stopped, or another request carries it; kept as a record |
 
 ## Transitions
 
@@ -92,6 +95,7 @@ Move the request between its states only by the transitions below, recording wit
 | Complete | the party that approves the completion of the modification; the agent, who records it | the approval of the satisfactory completion of the modification is obtained, as the step Completion of `maintenance` requires | the Closure recorded |
 | Rework | the agent | a decision returns the request to analysis or makes the option approved no longer hold, such as the rejection of a change request the modification needs; or, before an option is approved, the analysis no longer holds | the reason recorded in the Analysis as its revision, and the analysis, the options and the recommendation open to revision; a Decision recorded earlier kept |
 | Reject | the party that decides on the options of the request; the agent, who records the decision | a decision rejects the request, approving none of its options, or stops the modification approved for it before its completion is approved, such as where its need is to be met by a new project of development | the Decision and the Closure recorded |
+| Consolidate | the agent | the request is found to ask for the modification another request that is not closed asks for, and that request is kept | what the request holds and the other lacks recorded in the other, which refers to the request, and the Closure recorded |
 
 ## Work
 

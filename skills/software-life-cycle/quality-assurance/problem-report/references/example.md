@@ -46,6 +46,7 @@ The browser plays no part: the call `POST /bookings` returns the rejection.
 | Item | Value |
 |---|---|
 | Step of the procedure | "Book a room", step 3: confirm the slot |
+| Steps | 1. open room R-305; 2. enter the slot; 3. confirm it |
 | Inputs | room R-305, 2026-12-09 from 23:00 to 01:00, office time zone Europe/Berlin |
 | Expected result | the booking stored and confirmed |
 | Actual result | `400` with `INVALID_SLOT`; nothing stored |
@@ -68,6 +69,7 @@ The browser plays no part: the call `POST /bookings` returns the rejection.
 ## Analysis
 
 Cause: C2.1 computes the length of a slot from the times of the day of its start and its end in the office's time zone, so a slot that crosses midnight gets a negative length and fails the minimum of 15 minutes.
+Confirmed by a run of C2.1 with the slot of 23:30 to 00:30: it gives a length of -1380 minutes, and the slot of 22:30 to 23:30 a length of 60.
 The fix of #198 added the end at 00:00 as a case of its own; the tests of the slot limits hold no slot that crosses midnight.
 
 Impact: every booking across midnight is refused.

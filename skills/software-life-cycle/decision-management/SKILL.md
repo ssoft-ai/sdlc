@@ -36,6 +36,7 @@ Apply the rules of a file below wherever its situation holds, in addition to tho
 | Situation | File | Enters at |
 |---|---|---|
 | the project records no decision management strategy, or none covering the decision at hand, or the strategy is defined or changed | `references/strategy.md` | Circumstances |
+| a plan or an idea is to be questioned, or the decisions it leaves open are to be settled with the user | `references/questioning.md` | before Naming |
 | the system is an AI system or includes one, as `software-life-cycle` defines one | `references/ai-system.md` | Naming; Criteria |
 | the outcomes of the process are checked, assessed or reported on | `references/process.md` | none: the file is consulted |
 | the source of an input or the receiver of an output is named | `references/work-products.md` | any step |

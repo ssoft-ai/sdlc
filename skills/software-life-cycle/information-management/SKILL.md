@@ -1,6 +1,6 @@
 ---
 name: information-management
-description: Keeps a project's information - documents, records, wiki pages, issues, changelogs - approved, current, available to its readers and disposed of when unneeded. Use when a document, README, changelog or wiki page is written, changed, approved, published or deleted; when a change makes a document out of date; when credentials or personal data could enter a document; when records are archived.
+description: Keeps a project's information - documents, records, wiki pages, issues, changelogs - approved, current, available to its readers and disposed of when unneeded. Use when a document, README, changelog or wiki page is written, changed, approved, published or deleted; when an issue or a ticket of a tracker is written, split, labelled or closed; when a change makes a document out of date; when credentials or personal data could enter a document; when records are archived.
 metadata:
   sdlc-refines: software-life-cycle
   sdlc-level: process
@@ -36,6 +36,7 @@ becomes one only once placed where the project keeps information.
 | information is delivered or distributed to its receivers, or leaves the place or the circle of access the project keeps it in - a publication beyond the designated receivers, official documentation, restricted information disclosed, changed access rights | `references/distribution.md` | Development; Availability |
 | stored information is reviewed, migrated, archived, made obsolete or disposed of - a document superseded or deleted, a record rewritten | `references/storage.md` | Out-of-date items; Storage |
 | the system is an AI system or includes one, as `software-life-cycle` defines one, or its information is declassified or used to assess an AI system | `references/ai-system.md` | Development; Restricted information |
+| an item of a tracker, such as an issue or a ticket, is written or changed | `references/tracker-items.md` | Development |
 | the process is assessed or reported on | `references/process.md` | none: the file is consulted |
 | the source of an input or the receiver of an output is named | `references/work-products.md` | any step |
 

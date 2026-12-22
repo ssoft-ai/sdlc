@@ -1,7 +1,7 @@
 # A typical modification request
 
 The example below is a request to enhance a small web service in use, filed by an agent as an issue of the project's tracker at a user's request, analysed and approved since.
-Follow its form: the title of the issue naming the modification asked for and what it concerns; a table of fields for the identification, the requester, the dates, the state, the classification, the priority and the person responsible, which a tracker keeps as fields of an issue; a heading per other element of Content in its order; an element whose condition does not hold kept with the reason.
+Follow its form: the title of the issue naming the modification asked for and what it concerns; a table of fields for the identification, the requester, the dates, the state, the classification, the priority, the planned release and the person responsible, which a tracker keeps as fields of an issue; a heading per other element of Content in its order; an element whose condition does not hold kept with the reason.
 Replace the content with that of the request at hand.
 
 ````markdown
@@ -16,6 +16,7 @@ Replace the content with that of the request at hand.
 | State | Approved |
 | Classification | enhancement; perfective; concerns the software and its requirements; set at the submission, confirmed by the analysis |
 | Priority | P3: in the next minor release; set at the submission, confirmed by the analysis |
+| Planned release | 1.5.0 |
 | Responsible | Ivan Petrov, Booking API team |
 
 ## Description
