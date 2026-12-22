@@ -58,7 +58,7 @@ Feat(verification): Add the verification process skill
 |---|---|---|
 | `main` | released versions; the default branch, from which the catalog is installed | a pull request from `dev` at a release |
 | `dev` | everything done and not yet released | a pull request from a working branch |
-| working branch | an issue | branched from `dev` |
+| working branch | an issue | branched from `dev`, or from a working branch of the project with an open pull request the work builds on |
 
 No commit shall land on `main` or `dev` directly.
 
@@ -67,10 +67,10 @@ No commit shall land on `main` or `dev` directly.
 | Step | Force | Rule |
 |---|---|---|
 | Issue | should | a change starts from an issue |
-| Branch | shall | from `dev`, named as the Commits and branches section states |
+| Branch | shall | from `dev`, or from a working branch of the project with an open pull request the work builds on; named as the Commits and branches section states |
 | Changelog | shall | a key change has an entry in `CHANGELOG.md`, new or corrected, as the Changelog section states |
-| Pull request | shall | targets `dev`; titled `SDLC-<n>: Subject`, where `<n>` is the number of the issue, or in the form of a commit subject where the request has no issue; the description carries the sections `Problem`, `Summary`, `Implementation` and `Test plan` |
-| Merge | shall | the request is merged into `dev` once its checks have passed, its review is given and every acceptance criterion of its issue is checked |
+| Pull request | shall | targets `dev`, or the working branch it was started from while the request of that branch is open; titled `SDLC-<n>: Subject`, where `<n>` is the number of the issue, or in the form of a commit subject where the request has no issue; the description carries the sections `Problem`, `Summary`, `Implementation` and `Test plan` |
+| Merge | shall | the request is merged into `dev` once its checks have passed, its review is given and every acceptance criterion of its issue is checked; a maintainer gives the review of their own request as the comment `LGTM`; a request built on an open request merges after it |
 | Close | shall | the issue is closed once its request merges into `dev`: GitHub closes an issue by itself only on a merge into the default branch, `main` |
 
 ### From a clone to a pull request
@@ -78,16 +78,16 @@ No commit shall land on `main` or `dev` directly.
 | Step | Force | Rule |
 |---|---|---|
 | Clone | shall | a member clones the project: `git clone https://github.com/ssoft-ai/sdlc.git`; a person who is not a member forks it on GitHub, clones the fork and adds the project as the remote `upstream`: `git remote add upstream https://github.com/ssoft-ai/sdlc.git` |
-| Branch | shall | from the current branch `dev` of the project: `git fetch origin` and `git switch -c <branch> --no-track origin/dev` in a clone of the project, `git fetch upstream` and `git switch -c <branch> --no-track upstream/dev` in a clone of a fork |
+| Branch | shall | from the current branch `dev` of the project, or from the working branch the work builds on, named in place of `dev`: `git fetch origin` and `git switch -c <branch> --no-track origin/dev` in a clone of the project, `git fetch upstream` and `git switch -c <branch> --no-track upstream/dev` in a clone of a fork |
 | Check | shall | the commands of the Checks section pass |
 | Commits | shall | as the Commits and branches section states |
 | Push | shall | `git push -u origin HEAD` |
-| Pull request | shall | into `dev` of [ssoft-ai/sdlc](https://github.com/ssoft-ai/sdlc), also from a fork |
+| Pull request | shall | into the target the Workflow section states, in [ssoft-ai/sdlc](https://github.com/ssoft-ai/sdlc), also from a fork |
 
 ### Pull requests from a fork
 
 The author of a pull request from a fork should allow edits by maintainers, so a maintainer
-can rebase the branch onto `dev`.
+can rebase the branch.
 
 ## Licence
 
