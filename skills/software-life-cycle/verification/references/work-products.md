@@ -39,7 +39,7 @@ The acquirer, the other stakeholders and the participating parties of a technica
 | the build list | element verified, readiness confirmed | the implementation process; the integration process |
 | the test item transmittal report | element verified | the integration process |
 | the customer manual | element verified | the implementation process; the integration process |
-| the review record | element verified, technical reviews held | the implementation process, for the code reviews of unit testing; the integration process, for the technical review of the integrated software item; this process, for the previous technical reviews |
+| the review minutes | element verified, technical reviews held | the implementation process, for the code reviews of unit testing; the integration process, for the technical review of the integrated software item; this process, for the previous technical reviews |
 | the verification results | element verified | the architecture definition process, for the verification of the architecture |
 | the test log | element verified, evidence provided | the implementation process; the integration process |
 | the test incident report | element verified, report made | the implementation process; the integration process |
@@ -83,7 +83,7 @@ The acquirer, the other stakeholders and the participating parties of a technica
 | the change request: a change the work needs in an accepted output of another process, a defect found in it included | report made | the configuration management process; the system/software requirements definition process; the architecture definition process; the design definition process; the process whose accepted output the work changes |
 | the corrective action register | report made, technical reviews held | the quality assurance process; the project assessment and control process |
 | the communication record | report made, readiness confirmed, technical reviews held | the acquirer and the other stakeholders; the participating parties of the review |
-| the review record | technical reviews held | the project assessment and control process, for the results of the technical reviews; the participating parties of the review |
+| the review minutes | technical reviews held | the project assessment and control process, for the results of the technical reviews; the participating parties of the review |
 | the analysis report | technical reviews held | the participating parties of the review |
 | the acceptance record: the evaluation of the adequacy of a technical review | technical reviews held | the participating parties of the review |
 | the contract review record: of a technical review an agreement provides for | technical reviews held | the participating parties of the review |

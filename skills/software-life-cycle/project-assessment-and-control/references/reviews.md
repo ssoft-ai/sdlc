@@ -36,9 +36,9 @@ Apply the rows below to a management review, not to an informal analysis.
 | Material | Collect, prepare and distribute the review material |
 | Holding | Evaluate at a management review the state of the project against the plans, schedules, standards and guidelines |
 | Outcome to management | Present the outcome to management for its decisions: activating the work under the plan, keeping the project under management by allocating resources, changing its direction or planning further, and evaluating and guiding the resolution of the risks that threaten its success |
-| Review report | Analyse the results of the review: identify the risks and problems and record them in the analysis report, propose solutions on the results and set the priority of the actions |
+| Analysis | Analyse the results of the review: identify the risks and problems and record them in the analysis report, propose solutions on the results and set the priority of the actions |
 | Problem resolution | Pass the problems, where required, to problem resolution, which quality assurance carries |
-| Results | Record the results, as planned, in the review record, with the evaluation of the review's adequacy - acceptance, non-acceptance or conditional acceptance - in the acceptance record, and distribute them |
+| Results | Record the results, as planned, in the review minutes, with the evaluation of the review's adequacy - acceptance, non-acceptance or conditional acceptance - in the acceptance record, and distribute them |
 | Access to results | Keep the results available to all participating and interested parties |
 | Action items | Have the participants agree on the outcome of the review, the responsibility for the action items and the criteria for closing them |
 | Closure | Track the actions on the problems found to closure in the corrective action register, and report and record the changes of work products and processes |

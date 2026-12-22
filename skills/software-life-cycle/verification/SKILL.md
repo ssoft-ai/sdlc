@@ -26,7 +26,7 @@ Carry out its tasks under the organization's policy and procedures, where set.
 | verification strategy | the verification actions with their methods, techniques and tools, the work products or processes verified, the degree of independence and the schedule of the actions |
 | verification plan | how the verification actions the strategy sets are carried out |
 | regression strategy | the verification actions to be repeated on a verified element, and when, after a change of it or of what it rests on |
-| objective evidence | the record of an action performed and of its result, such as a test log, an analysis output or a review record |
+| objective evidence | the record of an action performed and of its result, such as a test log, an analysis output or the review minutes |
 | anomaly | a condition the work meets that departs from what was expected |
 | defect | an imperfection of a work product that keeps it from meeting its requirements or its specification |
 | nonconformity | a requirement not fulfilled |

@@ -24,7 +24,7 @@ The outcomes are those `references/process.md` names.
 | the data and the open items of the acquirer | obligations satisfied | the acquirer |
 | the progress status record | obligations satisfied | the project assessment and control process |
 | the customer satisfaction data: feedback and complaints | obligations satisfied | the acquirer |
-| the review record: of the acceptance reviews the transition process supports | product provided, obligations satisfied | the transition process |
+| the review minutes: of the acceptance reviews the transition process supports | product provided, obligations satisfied | the transition process |
 | the product release strategy | product provided | the project planning process; the maintenance process |
 | the configuration item | product provided | the configuration management process |
 | the product | product provided | the implementation process; the integration process |

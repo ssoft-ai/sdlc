@@ -23,7 +23,7 @@ party whose accountability and authority this process defines.
 | the project status report | projects sustained | the project assessment and control process |
 | the process performance data | projects redirected or terminated | the measurement process |
 | the process repository | projects sustained, projects redirected or terminated | the life cycle model management process |
-| the review record | projects sustained, projects redirected or terminated | the project assessment and control process, from the management and technical reviews of the project |
+| the review minutes | projects sustained, projects redirected or terminated | the project assessment and control process, from the management and technical reviews of the project |
 | the record of closure of the agreement | projects closed | the acquisition process; the supply process |
 | the decision declaring the project complete | projects closed | the project assessment and control process |
 | the evaluation of the process: of knowledge management, its competitive advantages and innovations | opportunities qualified | the knowledge management process |
@@ -47,6 +47,6 @@ party whose accountability and authority this process defines.
 | the corrective actions for the deviations of a project's indicators from the planned ones | projects sustained, projects redirected or terminated | the project assessment and control process |
 | the change request of the portfolio | projects redirected or terminated | organization management, for decision |
 | the process repository | projects redirected or terminated | the life cycle model management process |
-| the review record | projects sustained, projects redirected or terminated | the project assessment and control process, for a redirection |
+| the review minutes | projects sustained, projects redirected or terminated | the project assessment and control process, for a redirection |
 | the change request: for an agreement that a redirection, a suspension or a cancellation requires | projects redirected or terminated | the acquisition process; the supply process |
 | the record of the portfolio decision: an authorization, a continuation, a redirection, a suspension, a cancellation, a change of the portfolio, a closure or a removal | projects defined, projects sustained, projects redirected or terminated, projects closed | the project planning process; the project assessment and control process |
