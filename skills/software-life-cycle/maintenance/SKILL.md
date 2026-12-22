@@ -28,7 +28,6 @@ Carry out its tasks under the organization's policy and procedures, where set, a
 | maintenance element | what the traceability of maintenance links: a maintenance action, a system element it concerned, a life cycle artifact it used or changed |
 | anomaly | a condition the work meets that departs from what was expected |
 | operational incident | an event in operation that disrupts or can disrupt the services, such as a failure of the system or an error in its data |
-| change history | the record of the changes of the software and its documentation, such as the version control history with the changelog |
 | acquirer | the other party to the agreement under which the system is maintained; a party, not a process |
 
 ## Where the other situations stand
@@ -69,7 +68,7 @@ The tasks apply whenever the system in use is maintained, whatever process found
 | Record of analysis | Check that each document of the system the analysis needs is current, having each missing or outdated one developed or updated, and that the estimates of the analysis, of the levels of test, the schedules and the resources among them, are sound; then record the request, the results of its analysis, the options and the chosen solution in the analysis report |
 | Need | Report the need for each corrective, perfective or adaptive change to those who decide on it, passing its problem report and its analysis report to the decision management process |
 | Approval | Obtain, before the modification starts, the approval of the chosen option, as the agreement defines it where one covers the maintenance: approving the option opens its development |
-| Decision record | Record the decision on the option in the change control record, and pass it to the configuration management process |
+| Decision record | Record the decision on the option in the configuration record, and pass it to the configuration management process |
 | What changes | Analyse and record, in the change request, which documents, software units and versions need modification, and pass it to the configuration management process and, where the modification changes a reusable asset, to the knowledge management process |
 | Tests | Define and record, in the system test plan, building on the system test plan the integration process provides, the tests and the evaluation criteria for the modified and the unmodified parts of the system - software units, components, configuration items -, and pass it to the verification process |
 | Acceptance tests | Where the acceptance of the modification rests on tests, record them in an acceptance test plan, and give it to the party that accepts the modification, such as the acquirer where the agreement has it accept |
@@ -78,7 +77,7 @@ The tasks apply whenever the system in use is maintained, whatever process found
 | Confirmation | Ensure that the new and the changed requirements are implemented completely and correctly, that the original unmodified requirements are not affected, and that the update breaks neither the system, nor the software requirements, nor its integrity |
 | Test results | Record the test results, and each test incident in a test incident report passed to the problem resolution of the quality assurance process |
 | Documentation | Have the system and the software documentation the changes concern updated as needed, the customer manual among them, by the documentation requirements the information management process provides |
-| Change history | Record each change of the system, the software and its documentation in the change history, and pass it to the configuration management and the information management processes |
+| Configuration record | Record each change of the system, the software and its documentation in the configuration record, and pass it to the configuration management and the information management processes |
 | Integrity review | Review the integrity of the modified system together with the party that authorized the modification by approving its option |
 | Completion | Obtain the approval of the satisfactory completion of the modification, as the agreement defines it where one covers the maintenance, and record it in the acceptance record, passed to the configuration management process |
 | Into use | Pass the updated system and software, as a product release package with the installation and servicing plan of the modification, to the transition process, which installs it in the users' environment, and, where the product is supplied under an agreement, to the acquirer |

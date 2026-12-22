@@ -41,7 +41,7 @@ The acquirer is the other party to the agreement, from which the customer's requ
 | the analysis question: the problem, its goals and the fidelity required | requirements analysed | the system analysis process |
 | the analysis report | requirements analysed | the architecture definition process |
 | the communication record | requirements defined | the stakeholders |
-| the change control record | requirements analysed | the configuration management process |
+| the configuration record | requirements analysed | the configuration management process |
 | the traceability record | traceability established | the quality assurance process; the architecture definition process; the design definition process; the verification process; the validation process |
 | the infrastructure requirements: for the enabling systems of the process | enabling inputs defined | the infrastructure management process |
 | the configuration item: the baseline of the requirements | requirements defined | the configuration management process |

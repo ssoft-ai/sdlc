@@ -46,14 +46,13 @@ The acquirer, the users, the personnel of operation and maintenance, and the oth
 | the number and proficiency of the operators | enabling systems available, elements available | the human resource management process |
 | the problem report | needs reported, data recorded | the quality assurance process, for problem resolution; the project assessment and control process, for the problems and for the analysis of the anomalies; the decision management process, for the decision on a modification option |
 | the change request | elements available, needs reported | the configuration management process; the knowledge management process, for a change to a reusable asset; the AI data engineering process, for new training data or a changed data preparation; the process whose accepted output the work changes |
-| the change control record | needs reported | the configuration management process |
 | the system: modified, or repaired after a failure | elements available | the transition process, for the modified system; the verification process |
 | the system test plan | elements available | the verification process |
 | the test incident report | elements available | the quality assurance process, for problem resolution |
 | the traceability record | elements available | the verification process; the quality assurance process |
 | the acceptance test plan | elements available | the party that accepts the modification: the acquirer, where the agreement has it accept |
 | the acceptance record | elements available, needs reported | the configuration management process |
-| the change history | elements available, needs reported | the configuration management process; the information management process |
+| the configuration record | elements available, needs reported | the configuration management process; the information management process |
 | the product release package | elements available, needs reported | the transition process; the acquirer, where the product is supplied under an agreement |
 | the product release information | needs reported | the operation process; the acquirer and the users; the disposal process |
 | the communication record | needs reported | the users and the other parties a modification or a migration affects |

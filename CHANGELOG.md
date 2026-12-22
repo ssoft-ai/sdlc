@@ -17,6 +17,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [software-test-procedure] Added the skill of the software test procedure, refining `verification`
 - [review-minutes] Added the skill of the review minutes, refining `verification`
 - [change-request] Added the skill of the change request, refining `configuration-management`
+- [configuration-record] Added the skill of the configuration record, of items, baselines and changes
 
 ### Changed
 
@@ -28,6 +29,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [quality-assurance] Sent a change a problem needs in an accepted output to the process owning it
 - [maintenance] Sent a change the work needs in another process's accepted output to that process
 - [configuration-management] Referred a change to the request carrying it, not only a change request
+- [catalog] Named the change history and the change control record the configuration record
 - [implementation] Sent a change the work needs in another process's accepted output to that process
 - [verification] Sent a change the work needs in another process's accepted output to that process
 - [configuration-management] Sent a change the work needs in another process's accepted output to it
