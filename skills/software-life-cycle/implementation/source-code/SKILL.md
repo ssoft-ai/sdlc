@@ -133,6 +133,7 @@ A module below is a part of the program the other parts use only through its int
 | Identifiers | You should give the identifier of a domain entity a type of its own that the translator or an analysis tool tells apart from a plain value |
 | Related values | You should pass values that describe a concept together, such as the ends of a range, as a structure |
 | Swapped arguments | Where a call takes values of the same type whose order matters, make a swap visible to the translator or the reader, such as by types of their own or by naming the arguments in the call |
+| Arguments that say nothing | Where a call does not show what an argument means, such as `true` for a mode, you should make it visible in the call, such as by a type with named values or by naming the argument |
 | Early checks | You should choose a construct the translator or an analysis tool checks over a construct checked only at run time |
 | Checks at run time | Check at run time what no tool checks before it, such as whether a value has the type it is cast to |
 | Reported errors | Do not turn off a check of the translator or an analysis tool to hide an error it reports |
