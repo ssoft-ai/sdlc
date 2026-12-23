@@ -8,7 +8,7 @@ cycle, not processes.
 
 | Work product | Outcomes it serves | Source |
 |---|---|---|
-| the system requirements: the requirements of the model and of its data, the protection of the data among them | data identified, personal data compliant | the system/software requirements definition process |
+| the system requirements specification: the requirements of the model and of its data, the protection of the data among them | data identified, personal data compliant | the system/software requirements definition process |
 | the acquired knowledge | data identified, training data prepared, test data prepared | the knowledge acquisition process, for selecting and preparing the data of a machine learning model |
 | the data set: the data acquired from a supplier, accepted | data identified | the acquisition process |
 | the operational data: the data the system meets in operation | data identified, test data prepared | the operation process |
@@ -29,4 +29,4 @@ cycle, not processes.
 | the configuration item: the data sets, the data preparation scripts and their metadata | artifacts prepared | the configuration management process |
 | the reusable object: a data set, a data preparation script | artifacts prepared | the knowledge management process, as a knowledge asset |
 | the quality record: the results of the analysis of the data quality | data identified, training data prepared, test data prepared | the quality assurance process, which evaluates the data as products |
-| the risks the data raise: bias, data poisoning, security and personal data | data identified, personal data compliant | the risk management process |
+| the risk record: the risks the data raise, such as bias, data poisoning, security and personal data | data identified, personal data compliant | the risk management process |

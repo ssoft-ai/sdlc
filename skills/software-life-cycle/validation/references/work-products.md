@@ -10,7 +10,7 @@ accept the validation.
 
 | Work product | Outcomes it serves | Source |
 |---|---|---|
-| the requirement specification | evidence provided | the stakeholder needs and requirements definition process; the system/software requirements definition process |
+| the software requirements specification, the system requirements specification: as what the system is validated against | evidence provided | the system/software requirements definition process |
 | the stakeholder requirements | criteria defined, evidence provided | the stakeholder needs and requirements definition process |
 | the acceptance criteria | criteria defined | the stakeholder needs and requirements definition process |
 | the contract | validation performed | the acquisition process; the supply process, for who performs the validation and the duties the agreement sets |
@@ -26,6 +26,7 @@ accept the validation.
 | the validation procedure | validation performed, evidence provided | this process |
 | the problem report | results recorded | this process, for the problems it follows to their resolution |
 | the test data | validation performed, evidence provided | the AI data engineering process, for validating the system a model is part of |
+| the operational concept | criteria defined | the stakeholder needs and requirements definition process |
 
 ## Outputs
 

@@ -25,7 +25,7 @@ Outcomes served: evaluations performed, results provided.
 | Testing audited | auditing | Confirm by the audit of software that the acceptance conditions and the testing requirements are adequate for acceptance, and that the test data conform to the specifications |
 | Results audited | auditing | Confirm by the audit of software that the products are successfully tested and satisfy the specifications, that the test reports are correct, and that the discrepancies between actual and expected results are eliminated |
 | Conduct audited | auditing | Confirm by the audit of software that the user documentation conforms to the standards, that the activities are carried out under the approved requirements, plans and agreement, and that the costs and the schedules are consistent with the plans |
-| Report | auditing | Record the results in an audit report and distribute and present it to the audited party |
+| Report | auditing | Record the results in the evaluation report of the audit and distribute and present it to the audited party |
 | Answer | audited | Confirm to the auditing party the problems found and report to it the resolutions it plans |
 | Result agreed | auditing and audited | Present the result of the audit, the obligations on the action items and the criteria for closing them for the agreement of the parties, and record the answer |
 | Communication record | auditing and audited | Record what the parties agreed and make the record available to the audited party |

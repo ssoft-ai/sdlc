@@ -11,8 +11,8 @@ The outcomes are those `references/process.md` names.
 | the software item | characteristics defined | the architecture definition process |
 | the database design | characteristics defined, artifacts developed | the architecture definition process |
 | the user documentation: preliminary | artifacts developed | the architecture definition process |
-| the software integration test plan: the preliminary test requirements and the software integration schedule | artifacts developed | the architecture definition process |
-| the system requirements | requirements allocated | the system/software requirements definition process |
+| the verification plan: the software integration test plan, with the preliminary test requirements and the software integration schedule | artifacts developed | the architecture definition process |
+| the system requirements specification | requirements allocated | the system/software requirements definition process |
 | the software requirements specification | characteristics defined, artifacts developed, traceability established | the system/software requirements definition process |
 | the interface requirements | interfaces defined | the system/software requirements definition process |
 | the reusable object | characteristics defined, enablers selected | the knowledge management process |
@@ -28,7 +28,7 @@ The outcomes are those `references/process.md` names.
 | the change request: a change of an accepted output | characteristics defined, artifacts developed | the implementation process; the integration process; the transition process |
 | the change request | characteristics defined, artifacts developed | the verification process; the validation process |
 | the traceability record | traceability established | the architecture definition process; the system/software requirements definition process |
-| the decision: the decision record | characteristics defined | the decision management process, for a selection among design alternatives |
+| the decision record | characteristics defined | the decision management process, for a selection among design alternatives |
 
 ## Outputs
 
@@ -39,12 +39,12 @@ The outcomes are those `references/process.md` names.
 | the alternative solution: the design alternatives and the non-developmental items | characteristics defined | the system analysis process; the decision management process |
 | the infrastructure requirements, for the enabling systems of the process | enabling systems available | the infrastructure management process |
 | the change request: a change of an accepted output the design needs | characteristics defined, artifacts developed | the architecture definition process; the system/software requirements definition process |
-| the software design description | characteristics defined, requirements allocated, interfaces defined, artifacts developed, traceability established | the implementation process; the verification process |
+| the software design description | characteristics defined, requirements allocated, interfaces defined, artifacts developed, traceability established | the implementation process; the verification process; the maintenance process |
 | the system element description | characteristics defined, requirements allocated, interfaces defined | the implementation process; the integration process; the verification process |
-| the interface description | interfaces defined | the implementation process; the integration process; the verification process |
+| the interface description | interfaces defined | the implementation process; the integration process; the verification process; the maintenance process |
 | the database design | characteristics defined, artifacts developed | the implementation process; the verification process; the operation process |
 | the user documentation | artifacts developed | the implementation process |
 | the test design specification | traceability established | the implementation process; the integration process; the verification process |
-| the software integration test plan: the updated test requirements and software integration schedule | artifacts developed | the integration process; the verification process; the implementation process, which updates it |
+| the verification plan: the software integration test plan, with the updated test requirements and software integration schedule | artifacts developed | the integration process; the verification process; the implementation process, which updates it |
 | the traceability record | traceability established | the verification process; the quality assurance process |
 | the configuration item: the design baseline | artifacts developed | the configuration management process |

@@ -85,8 +85,11 @@ only as a review remark until a check holds it.
 - A work product passed between processes appears under the same name on the side of each: an
   output naming a process as its receiver is an input of that process naming the producing
   process as its source, and the converse. A table names each process apart, as "the <title>
-  process", and each work product apart, products sharing a cell separated by a semicolon or by
-  a comma before "the", a name ending before the first colon or comma.
+  process". Where the processes change with the project, or every process is meant, it names them
+  by what they share, such as "every process that produces documents" or "all life cycle
+  processes"; the inputs of those processes need not name the product.
+- A table names each work product apart, products sharing a cell separated by a semicolon or by a
+  comma before "the", a name ending before the first colon or comma.
 
 ## Eval cases
 

@@ -43,7 +43,7 @@ An element the project records for its procedures together, such as in the plan 
 | Description | always | the test item - the software element tested, such as a software unit, a software item or the software product -, the level of testing, such as unit, integration or qualification testing, where the folder, the name or the plan of the tests does not show it, and the objective of the test |
 | Requirements tested | always | each requirement, design property or interface the procedure tests, referred to where it is recorded |
 | Approach | always | how the test item is checked within its requirements, such as the test design technique the test cases are derived by and the coverage items they cover, or the ground they are selected on, such as the risks or the regression strategy; and whether the procedure is run by hand or by a tool, and which |
-| Schedule | always | when the procedure is run, such as at each build or before each release, and the date by which the testing it carries is to be completed; or a reference to where the project records them, such as the software test plan |
+| Schedule | always | when the procedure is run, such as at each build or before each release, and the date by which the testing it carries is to be completed; or a reference to where the project records them, such as the verification plan |
 | Responsible | always | who carries out and completes the procedure, a person or a role, or the tool that runs it with whoever answers for its runs; or a reference to where the project names them |
 | Preconditions | always | what holds before the first step, such as the environment, the configuration of the test item, the enabling systems, the test data and the state of the test item, and the actions that set up each of them |
 | Test cases | always | each test case the procedure runs, in its order of execution, with an identifier and what it tests, as Requirements tested names it, and its preconditions where they add to those of the procedure; its input values and its expected results held in the procedure, or referred to in the test case specification that holds them |
@@ -155,7 +155,7 @@ Check the procedure by the criteria below, whatever process forms it.
 
 | Work product | Relation to the procedure |
 |---|---|
-| the software requirements specification; the system requirements; the interface requirements | hold the requirements the procedure tests, which its test cases trace to |
+| the software requirements specification; the system requirements specification; the interface requirements | hold the requirements the procedure tests, which its test cases trace to |
 | the software design description | holds the design properties and the interfaces a procedure of unit or integration testing tests |
 | the source code | holds the software units a procedure of unit testing tests |
 | the software item; the software product | are the test items of the procedures of integration and qualification testing |

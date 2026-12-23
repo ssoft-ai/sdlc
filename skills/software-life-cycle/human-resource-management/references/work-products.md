@@ -46,6 +46,6 @@ The party that leads the organization, the personnel and the project teams with 
 | the employment contract | people provided | the person; the party that leads the organization |
 | the revocation of a leaving person's access rights | people provided | the information management process; the infrastructure management process |
 | the report on the project's execution: the evaluation of the process and of how the personnel bear on the system | people provided, skills developed | the party that leads the organization; the project assessment and control process |
-| the risks of the human factor found | people provided | the risk management process |
+| the risk record: the risks of the human factor found | people provided | the risk management process |
 | the personnel performance criteria | skills developed | the project assessment and control process, as objective indicators |
 | the personnel performance evaluation | skills developed | the project assessment and control process, for the adequacy of competence |

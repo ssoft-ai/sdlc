@@ -15,10 +15,10 @@ The stakeholders are the individuals and organizations with an interest in the d
 | the alternative solution | alternatives evaluated, course selected | the system analysis process; the business or mission analysis process; the architecture definition process; the design definition process |
 | the analysis report | decisions identified, alternatives evaluated, course selected | the acquisition process, for supplier selection; the system analysis process, for the values of the criteria and the feasibility of the alternatives; the stakeholder needs and requirements definition process, for the priorities of the needs; the architecture definition process, for the selection of the architecture; the maintenance process, for the trade-offs of maintenance and logistics and the decision on a modification option |
 | the product need assessment | alternatives evaluated, course selected | the business or mission analysis process, for the selection of the class of solution; the acquisition process, for supplier selection |
-| the supplier selection criteria, the proposal, the assessment report, the audit report, the supplier evaluation report | alternatives evaluated, course selected | the acquisition process, for supplier selection |
+| the supplier selection criteria, the proposal, the assessment report, the supplier evaluation report, the evaluation report: of an audit of the supplier | alternatives evaluated, course selected | the acquisition process, for supplier selection |
 | the analysis question | alternatives evaluated | this process |
-| the decision: the decision record | alternatives evaluated, course selected, rationale recorded | this process, for a decision taken earlier; the process whose decision it is, for a decision taken that it brings back |
-| the selected solution class: the decision record | course selected, rationale recorded | this process |
+| the decision record | alternatives evaluated, course selected, rationale recorded | this process, for a decision taken earlier; the process whose decision it is, for a decision taken that it brings back |
+| the decision record: the selected solution class | course selected, rationale recorded | this process |
 | the proposal review record | course selected | the supply process |
 
 ## Outputs
@@ -30,6 +30,6 @@ The stakeholders are the individuals and organizations with an interest in the d
 | the decision making criteria | alternatives evaluated, course selected | the stakeholders: the decision maker |
 | the alternative solution | alternatives evaluated, course selected | the stakeholders: the decision maker |
 | the analysis question | alternatives evaluated | the system analysis process |
-| the decision: the decision record | course selected, rationale recorded | the process whose decision it is; the design definition process, for a selection among design alternatives; the architecture definition process, for the selection of the architecture; the stakeholders |
-| the selected solution class: the decision record | course selected, rationale recorded | the business or mission analysis process |
+| the decision record | alternatives evaluated, course selected, rationale recorded | the process whose decision it is; the design definition process, for a selection among design alternatives; the architecture definition process, for the selection of the architecture; the stakeholders |
+| the decision record: the selected solution class | course selected, rationale recorded | the business or mission analysis process |
 | the proposal review record | course selected | the supply process; the acquisition process |

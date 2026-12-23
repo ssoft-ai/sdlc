@@ -10,7 +10,7 @@ The supplier, the potential suppliers and the stakeholders are parties, not proc
 |---|---|---|
 | the business goals | request prepared, supplier selected | the portfolio management process |
 | the market analysis report | request prepared | the business or mission analysis process |
-| the selected solution class: the decision record | request prepared | the business or mission analysis process |
+| the decision record: the selected solution class | request prepared | the business or mission analysis process |
 | the product need assessment | request prepared | the business or mission analysis process; the stakeholder needs and requirements definition process |
 | the stakeholder requirements | request prepared, product accepted | the stakeholder needs and requirements definition process |
 | the product requirements and the service requirements | request prepared, agreement established | the system/software requirements definition process; the supplier, for the requirements it developed |
@@ -27,7 +27,7 @@ The supplier, the potential suppliers and the stakeholders are parties, not proc
 | the request for proposal | request prepared, supplier selected | this process, from the preparation for the acquisition |
 | the proposal | supplier selected | the supplier |
 | the assessment report: of the supplier's processes | supplier selected | the supplier |
-| the audit report: of an audit held at the supplier | supplier selected | the supplier |
+| the evaluation report: of an audit held at the supplier | supplier selected | the supplier |
 | the proposal review record | supplier selected | the decision management process |
 | the contract, the commitment / agreement: a draft, the licence, the terms of service | agreement established, obligations satisfied | the supplier |
 | the service level agreement: of a service the supplier runs | agreement established, product accepted | the supplier |
@@ -54,10 +54,10 @@ The supplier, the potential suppliers and the stakeholders are parties, not proc
 | the supplier management procedure | request prepared, supplier selected, obligations satisfied | this process, for the selection criteria; the infrastructure management process, for the selection of the supplier of an infrastructure element |
 | the supplier selection criteria | request prepared, supplier selected | the potential suppliers, in the request for proposal; the decision management process |
 | the request for proposal | request prepared, supplier selected | the potential suppliers |
-| the proposal, the assessment report, the audit report | supplier selected | the decision management process |
+| the proposal, the assessment report, the evaluation report: of an audit of the supplier | supplier selected | the decision management process |
 | the supplier evaluation report | supplier selected, product accepted | the decision management process; the project assessment and control process; the risk management process |
 | the preferred suppliers register | supplier selected | this process, for later supplier selection |
-| the contract review record: of each joint review with the supplier | agreement established | the project assessment and control process |
+| the review minutes: of each joint review with the supplier | agreement established | the project assessment and control process |
 | the contract | agreement established, obligations satisfied | the supplier; the project assessment and control process; the project planning process; the quality management process; the transition process; the operation process; the verification process, for the technical reviews; the validation process, for who performs the validation and the duties the agreement sets |
 | the commitment / agreement: a commitment or the accepted licence and terms of service | agreement established | the supplier; the project assessment and control process; the stakeholder needs and requirements definition process; the implementation process |
 | the change request | agreement established | the supplier; the configuration management process; the project planning process |
@@ -70,11 +70,11 @@ The supplier, the potential suppliers and the stakeholders are parties, not proc
 | the reusable object: a knowledge asset accepted | product accepted | the knowledge management process |
 | the data set: the data acquired for AI data engineering, accepted | product accepted | the AI data engineering process |
 | the training documentation: for training from an external supplier | product accepted | the human resource management process |
-| the risks of an acquisition: those to meeting the agreement and those the data acquired raise | product accepted, obligations satisfied | the risk management process |
+| the risk record: the risks of an acquisition, those to meeting the agreement and those the data acquired raise | product accepted, obligations satisfied | the risk management process |
 | the problem report | product accepted | the supplier; the quality assurance process; the decision management process; the project assessment and control process |
 | the test incident report | product accepted | the supplier; the quality assurance process |
 | the acceptance plan | product accepted | the supplier |
-| the acceptance record | supplier selected, product accepted | the supplier; the configuration management process |
+| the acceptance record | product accepted | the supplier; the configuration management process |
 | the payment or the other agreed action | obligations satisfied | the supplier |
 | the record of meeting the licence conditions | obligations satisfied | the supply process, where the product the accepted one is built into is distributed |
 | the record of closure of the agreement | obligations satisfied | the supplier; the portfolio management process |

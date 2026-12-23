@@ -27,7 +27,7 @@ The terms and the tasks of `requirements-definition` apply to it; the rules belo
 
 The specification states what the software is to do and how well, so that the software is designed, built, verified and accepted to the same requirements.
 It serves the outcomes system described, requirements defined, requirements analysed and traceability established.
-It is read by the receivers `requirements-definition` names for it, by the validation process where the software is the system, which takes it as the requirement specification, and by the stakeholders who agree it.
+It is read by the receivers `requirements-definition` names for it, by the validation process where the software is the system, which validates the system against it, and by the stakeholders who agree it.
 
 ## Content
 
@@ -128,7 +128,7 @@ Check the specification by the criteria below, in addition to the steps Analysis
 | Work product | Relation to the specification |
 |---|---|
 | the stakeholder requirements | its requirements trace to them; where the software is the system, it answers them |
-| the system requirements | where the software is an element of a larger system, it refines those allocated to the element and traces to them; where the software is the system, it holds them |
+| the system requirements specification | where the software is an element of a larger system, it refines those allocated to the element and traces to them; where the software is the system, it holds them |
 | the architecture description, of the larger system | identifies the software elements and allocates to each the requirements its specification takes |
 | the interface requirements | it holds the requirements of the interfaces of the software, or refers to them where they are recorded apart |
 | the acceptance criteria for testing the software product | are defined from it |
@@ -139,7 +139,6 @@ Check the specification by the criteria below, in addition to the steps Analysis
 | the configuration record | records each change of it with its decision |
 | the communication record | records the communication of each baselined version and the feedback on it |
 | the configuration item: the baseline of the requirements | holds each baselined version of it |
-| the requirement specification | where the software is the system, the role in which the validation process takes it |
 
 ## Example
 
