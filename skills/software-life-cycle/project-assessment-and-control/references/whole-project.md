@@ -6,7 +6,9 @@ Outcomes served: assessment results available, roles assessed, resources assesse
 
 | Step | What the agent does |
 |---|---|
-| Plans | Assess the management and technical plans for adequacy, comprehensiveness, balance, effectiveness and feasibility against the goals, forecasting the risks and analysing the process as a system |
+| Plans | Assess the management and technical plans for adequacy, comprehensiveness, balance, effectiveness and feasibility against the goals |
+| Risks forecast | Forecast the risks to the plans |
+| Process as a system | Analyse the process as a system |
 | Requirements | Have the plans and the software products evaluated for meeting the established requirements |
 | Interfaces | Track continuously the status and changes of the interfaces between the project's elements and with other projects and organizational units |
 | Monitoring | Monitor the project's performance as a whole |

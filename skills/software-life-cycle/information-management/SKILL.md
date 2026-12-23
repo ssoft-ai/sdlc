@@ -59,7 +59,9 @@ The common situation is an information item written or changed in the work - "up
 | Out-of-date items | Name each item its work makes out of date, such as a document describing changed code |
 | Their update | Update such an item in the same work where the project's rules assign the update to the change |
 | Update proposed | Present the update of such an item for a decision where the project's rules do not assign it to the change |
-| Development | Obtain, develop or transform and use the items the strategy and any documentation plan define, forecasting risks and analysing the process as a system |
+| Development | Obtain, develop or transform and use the items the strategy and any documentation plan define |
+| Risks forecast | Forecast the risks to these items and of their use |
+| Process as a system | Analyse the process as a system |
 | Documents | Develop each document when a process needs it, by the documentation standards: media, format, content, numbering, figures and tables, markings of rights and secrecy, packaging and other elements of presentation |
 | Preparation | You should gather data, information or information items from their sources, prepare correspondence, illustrate or transform the data for the stakeholders, and examine, agree and edit them by the documentation standards |
 | Means | You may generate or gather information in any form, on any medium, with automated documentation tools |

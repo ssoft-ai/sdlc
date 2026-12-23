@@ -250,7 +250,9 @@ Where a decided change alters what a check holds the work against, take it as th
 Before changing a check or another rule that guards the work, name what the change leaves unguarded and its risk.
 Record such a change, with its reason, its decision and what it leaves unguarded, where that rule is kept and with the results of the checks it concerns.
 
-Where the rules the work is bound by, the project's life cycle model among them, give the decision on an act or at a decision gate to a party other than the user, and neither the request nor a record shows that party's decision or that the user decides for it, name that party to the user before the act, take the user's answer as the decision on whether you go on, in place of that party's decision for every rule that waits on it, and record it as the user's decision, not as that party's.
+Where the rules the work is bound by, the project's life cycle model among them, give the decision on an act or at a decision gate to a party other than the user, and neither the request nor a record shows that party's decision or that the user decides for it, name that party to the user before the act.
+Take the user's answer as the decision on whether you go on, in place of that party's decision for every rule that waits on it.
+Record that answer as the user's decision, not as that party's.
 Another party's decision, such as its agreement, consent, approval, acceptance or commitment, that a skill has you obtain or present for reaches you only as the user reports it or a record shows it: present what is to be decided, and record the answer you are given.
 A state of other people that a skill has you ensure or rest on, such as their awareness, competence, training, independence or satisfaction, is not yours to establish: do the acts the skill names toward it, such as informing, training or recording, and take that state as the request, a record or a check shows it.
 

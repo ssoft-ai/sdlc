@@ -12,7 +12,8 @@ Outcomes served: product provided, obligations satisfied.
 | Checks | Check each deliverable's technical characteristics, costs, dates, progress and quality against the agreement continually, and keep the progress report |
 | Deviations | Record each deviation or problem, analyse it and resolve it by an action named for it |
 | Duties | Check that every party meets its duties under the agreement, what the acquirer owes included |
-| Risks | Forecast, as the agreement is carried out, the risks to meeting it, analyse the supply process as a system, and pass the risks to the risk management process |
+| Risks | As the agreement is carried out, forecast the risks to meeting it. Pass them to the risk management process |
+| Supply process | Analyse the supply process as a system |
 | Informing | Inform the acquirer of the progress, the changes and the risks as the agreement defines |
 | Communication | You should communicate to the acquirer each deviation and risk, with its impact, that the agreement does not require it to report |
 | Feedback | Receive, record and consider the acquirer's feedback and complaints |

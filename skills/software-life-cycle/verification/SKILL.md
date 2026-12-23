@@ -73,7 +73,8 @@ The tasks apply whenever a work product is verified, whatever process produced o
 | Enabling kinds | You should count among them verification equipment, simulators, test tools and facilities |
 | Enabling inputs | Identify the inputs for the requirements of the enabling systems and of the system elements that serve verification |
 | Access | Obtain or acquire access to the enabling systems and services to be used |
-| Criteria | Develop, for each work product verified, the verification criteria it lacks - the criteria of each requirement, architectural characteristic and design property in the scope, with the expected results of each action -, and change them and the actions where a decided change alters what the actions check a work product against |
+| Criteria | Develop, for each work product verified, the verification criteria it lacks: the criteria of each requirement, architectural characteristic and design property in the scope, with the expected results of each action |
+| Changed criteria | Where a decided change alters what the actions check a work product against, change the criteria and the actions |
 | Procedures | Define the verification procedures the actions lack, a procedure supporting any number of actions |
 | Procedure content | You should define in a procedure its expected results, the verification techniques applied, the enabling systems it needs, such as services and equipment, and the conditions of its performance, such as the environment, the resources and the qualified personnel |
 | Performance | Perform the verification procedures, verifying the work products the strategy defines |
@@ -83,10 +84,13 @@ The tasks apply whenever a work product is verified, whatever process produced o
 | Regression | Where a verified work product, or the requirements, the design or the code it rests on, change, repeat the verification actions the change affects, under the regression strategy |
 | Others' outputs | Where the work needs a change in an accepted output of another process, such as a requirement, the architecture, the design, the project plan or a rule on quality the organization sets, such as the coding standard, or the correction of a defect found in it, and no decision opening an act of this skill, such as an agreed change request, carries that change, pass a change request to that process, which decides it, rather than changing that output |
 | Results | Record the verification results, the test logs among them, as a quality record, and each anomaly met in a problem report, as the information management process has the project keep its information items |
-| Anomalies | Look for anomalies in the verification itself, the enabling systems, the execution of verification and the definition of the system, and name the source of each |
+| Anomalies | Look for anomalies in all that the results rest on, such as the verification itself, the enabling systems, the execution of verification and the definition of the system |
+| Source of an anomaly | Name the source of each anomaly found |
 | Anomaly analysis | You should have the project assessment and control process analyse the data of the anomalies, passed in a problem report, for their root cause, corrective actions, improvements and lessons learned |
 | Defects | Identify and record each defect found in a defect report, and pass it to the problem resolution of the quality assurance process and, for a defect in an element, to the implementation process with the element |
-| Problems | Record the incidents and problems met, each test incident in a test incident report and each problem in a problem report, pass them and the nonconformities found to the problem resolution of the quality assurance process, so that each problem is resolved and each nonconformity eliminated, and follow each to its resolution before concluding that the work product has passed verification |
+| Problems | Record the incidents and problems met, each test incident in a test incident report and each problem in a problem report |
+| Problems passed on | Pass the incidents, the problems and the nonconformities found to the problem resolution of the quality assurance process, so that each problem is resolved and each nonconformity eliminated |
+| Problems resolved | Follow each of them to its resolution before concluding that the work product has passed verification |
 | Resolution | You should leave the resolution of the problems to the quality assurance and project assessment and control processes, and the changes of the requirements, the architecture, the design or the elements to the other technical processes |
 | Report | Make the verification results available to the acquirer and the other stakeholders, customers included, by the procedure for forwarding reports the verification plan sets, and record what was made available, to whom and when, in the communication record |
 | Traceability | Maintain and record the traceability of the verified elements in the traceability record |

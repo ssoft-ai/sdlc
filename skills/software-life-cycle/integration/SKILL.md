@@ -95,7 +95,7 @@ systems available.
 |---|---|
 | Coordination | You should coordinate integration with the other processes and their checks, so that each interface the architecture definition and design definition processes define is achieved and adequate and takes the needs of integration into account |
 | Checkpoints | Define the checkpoints for the correct operation and the integrity of the assembled interfaces and of the selected functions of the system |
-| Their considerations | You should consider, in defining the checkpoints, anti-counterfeiting, protection against tampering, the assurance of the system and of the software, and the interoperability of the elements |
+| Their considerations | You should consider, in defining the checkpoints, what can make the assembled system unfit or unsafe to rely on, such as counterfeit elements, tampering, a lack of assurance of the system or of the software, and elements that do not interoperate |
 | Strategies | Where the project has recorded an integration strategy or a regression strategy that covers the elements integrated, follow it |
 | Integration strategy | Where no recorded integration strategy covers the elements, define it: the elements the architecture identifies, and the order of their combining and testing, such as top-down, bottom-up, critical elements first, by function, a complete skeleton first, or as the elements become available, set by the priorities of the system and software requirements and consistent with the architecture and the software design |
 | Its aim | You should have the integration strategy order the combining of the elements by the priorities of the requirements and by the architecture, focus on the interfaces, and minimise the time, the cost and the risks of integration |
@@ -146,7 +146,8 @@ established.
 | Step | What the agent does |
 |---|---|
 | Results | Record the integration and test results and each anomaly met |
-| Anomalies | Look for anomalies in the integration strategy, the enabling systems, the execution of integration and the definition of the system, and name the source of each |
+| Anomalies | Look for anomalies in all that the results rest on, such as the integration strategy, the enabling systems, the execution of integration and the definition of the system |
+| Source of an anomaly | Name the source of each anomaly found |
 | Divergence | Where the interaction between the system, its operational environment and the systems enabling its use diverges from the requirements, take corrective actions, have the requirements changed through a change request, or do these together |
 | Anomaly analysis | You should have the project assessment and control process analyse the data of the anomalies for their root cause, corrective actions, improvements and lessons learned |
 | Defects | Where an anomaly is a defect of an accepted requirement, architecture or design, such as interfaces defined that do not fit one another or a requirement not achievable in the configuration assembled, pass the correction you propose for it as a change request to the process that owns that output: the system/software requirements definition, the architecture definition or the design definition process |

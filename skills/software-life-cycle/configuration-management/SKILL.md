@@ -59,7 +59,9 @@ The tasks apply whenever a change of a configuration item is proposed, decided, 
 | Strategy in force | Follow the configuration management strategy and plan the project records, and carry out the plan |
 | Request | Define and record each change request and each request for variance, whatever process or party raises it and whatever configuration item it concerns, such as the correction a corrective action or a diagnosed error needs, a change of an infrastructure element, a knowledge asset or a controlled document, or a proposal of the acquirer or a supplier under an agreement |
 | Evaluation | Coordinate, analyse, evaluate and categorize each request, and have it decided - accepted and implemented, or rejected and closed -, recording the evaluation and the decision with the request |
-| Impact | Evaluate for each request the impact of the change on the project's plans, costs, benefits, risks, quality and dates, stating "none" for each it does not affect, forecasting the risks and analysing the process as a system |
+| Impact | Evaluate for each request the impact of the change on the project's plans, costs, benefits, risks, quality and dates, stating "none" for each it does not affect |
+| Risks forecast | Forecast the risks of the change |
+| Process as a system | Analyse the process as a system |
 | Need against impact | You should compare in the evaluation the need for the change with its impact |
 | Performer | Assign for each change the performer responsible for presenting and implementing it |
 | Approval | Submit each request for analysis and approval to the party that decides it, such as a configuration control board the strategy names |

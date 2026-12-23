@@ -104,7 +104,14 @@ delivered, performance monitored, customer supported.
 | Missing parts | Add to a recorded strategy the parts operation needs and it lacks |
 | Strategy decision | Before you follow a strategy you defined, or a part you added to a recorded one, have it decided |
 | Strategy content | You should define in the strategy the approaches, the work schedules, the resources and what operation specifically requires |
-| Strategy scope | You may include in the strategy the suitability of the services as they are put in place, perform as intended and are withdrawn, with their coordination with the earlier, parallel or continuing services of other systems; the staffing and the work schedules of the operators; the release and re-acceptance criteria and the schedules of the modifications that sustain or enhance the services; the approach to the modes of operation in the concept of operations, normal and for the contingencies foreseen; the performance measures that give insight into its levels; the operational and occupational safety of the operators and of the other persons using the system or in contact with it, under the safety rules; the protection of the environment and the sustainability of operation; and the monitoring of changes in the threats, with the results of the monitoring of operation |
+| Strategy scope | You may include in the strategy the suitability of the services as they are put in place, perform as intended and are withdrawn, with their coordination with the earlier, parallel or continuing services of other systems |
+| Operators planned | You may include in the strategy the staffing and the work schedules of the operators |
+| Modifications planned | You may include in the strategy the release and re-acceptance criteria and the schedules of the modifications that sustain or enhance the services |
+| Modes planned | You may include in the strategy the approach to the modes of operation in the concept of operations, normal and for the contingencies foreseen |
+| Measures planned | You may include in the strategy the performance measures that give insight into the levels of performance |
+| Safety planned | You may include in the strategy the operational and occupational safety of the operators and of the other persons using the system or in contact with it, under the safety rules |
+| Environment planned | You may include in the strategy the protection of the environment and the sustainability of operation |
+| Threats monitored | You may include in the strategy the monitoring of changes in the threats, with the results of the monitoring of operation |
 | Service requirements | Where the acquirer sets the service requirements, record those the strategy serves |
 | Added service requirements | Where the strategy adds service requirements to those the acquirer sets, give them to the acquirer |
 | Constraints | Identify and record the constraints operation places on the system that are to enter the system requirements, the architecture or the design |
@@ -151,7 +158,7 @@ Outcomes served: enabling systems available, services delivered, performance mon
 | Operators' suggestions | You should use the operators' feedback and suggestions to improve operation |
 | Cost | You should monitor, at the period the strategy sets, or, where it sets none, at a period you propose with the strategy, the cost of operation against its goals and constraints, and identify the potential for improvement |
 | Limits | Identify and record each case where a performance parameter falls outside its permissible limits |
-| Their causes | You should look for the cause of unacceptable performance in the elements worn past their service life and in the effect of the operational environment on the system and on the personnel, such as turnover, stress and operator fatigue |
+| Their causes | You should look for the cause of unacceptable performance in all that bears on it, such as an error in the software, its configuration, its load, the elements worn past their service life, and the effect of the operational environment on the system and on the personnel, turnover, stress and operator fatigue included |
 | Contingency | Where necessary, perform contingency operations |
 | Contingency conduct | Perform a contingency operation by the pre-established procedures, such as the recovery plan the risk management process provides, often together with the continuity plan, its steps and the shutdown of system elements where it requires them included |
 | Incident | Where an operational incident arises, take the actions the approved operating procedures prescribe for it, to restore normal operation |
@@ -163,9 +170,10 @@ Outcomes served: services delivered, performance monitored, customer supported.
 | Step | What the agent does |
 |---|---|
 | Results | Record the operation results and each anomaly |
-| Anomalies | Look for anomalies in the operation strategy, the enabling systems, the execution of operation and the definition of the system, and name the source of each |
+| Anomalies | Look for anomalies in all that the results rest on, such as the operation strategy, the enabling systems, the execution of operation and the definition of the system |
+| Source of an anomaly | Name the source of each anomaly found |
 | Anomaly analysis | You should have the project assessment and control process analyse the data of the anomalies for their root cause, corrective actions, improvements and lessons learned |
-| Problems | Record each operational incident and problem, pass it to the problem resolution of the quality assurance process, and ensure that it is resolved |
+| Problems | Record each operational incident and problem. Pass them to the problem resolution of the quality assurance process. Ensure that each is resolved |
 | Resolution | You should leave the resolution of the problems to the quality assurance and project assessment and control processes, and the changes of the requirements, the architecture, the design or the system elements to the other technical processes |
 | Changes | Pass to the maintenance process each problem report that calls for a correction, a function or a feature omitted before, or an improvement of the system |
 | Temporary solution | Where a reported problem has a temporary solution until its permanent correction is released, make that solution available to whoever reported the problem, with the conditions of its use |

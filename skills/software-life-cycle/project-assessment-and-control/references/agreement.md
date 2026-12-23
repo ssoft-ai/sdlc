@@ -17,4 +17,4 @@ Outcomes served: actions defined.
 |---|---|
 | Change of the agreement | Define the action to change the agreement when changes in cost, time or quality of the product affect what the acquirer or the supplier requires |
 | Interaction | Interact with the acquirer or the supplier to resolve the problem behind such a change |
-| Its content | You should consider in that action changed delivery dates and terms, or the selection of a new supplier |
+| Its content | You should consider in that action each way of restoring the balance of cost, time and quality, such as changed delivery dates and terms, or the selection of a new supplier |

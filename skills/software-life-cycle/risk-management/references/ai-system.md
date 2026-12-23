@@ -9,7 +9,7 @@ Outcomes served: risks identified.
 
 | Subject | What the agent does |
 |---|---|
-| Objectives | You should take as objectives of risk management fairness, privacy, reliability, transparency, explainability, accountability, availability, integrity and maintainability |
+| Objectives | You should take as objectives of risk management the qualities that make an AI system trustworthy, such as fairness, privacy, reliability, transparency, explainability, accountability, availability, integrity and maintainability |
 | Organization's goals | Include in the risk mitigation plan, beside the usual risks such as safety and privacy, the risks to the goals the organization has set for the AI system |
 | Purpose and regulation | Take into account the further requirements on risk management that the purpose of the AI system and the regulations of its use impose, as the request, the requirements or the records state them |
 | Safety and security use | Apply, where the organization uses AI for safety or security, the risk management rules of that area as well |

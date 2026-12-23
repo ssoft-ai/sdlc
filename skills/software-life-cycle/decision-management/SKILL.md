@@ -71,7 +71,9 @@ The tasks apply whenever the work meets a decision that needs analysis of altern
 | Alternatives | Identify, classify and define the alternatives and the trade space and the constraints of the decision |
 | Other alternatives | Consider alternatives, more than the first one found, or name with its reason that no other alternative is real |
 | Screening | Where the alternatives are too many to analyse each in detail, you should screen them qualitatively, such as by the impact of risks, the cost, the dates and the regulations the request, the requirements or the records state, down to a number that can be analysed in detail |
-| Evaluation | Evaluate, under the strategy of the decision, each alternative against the criteria and the balance of consequences of the alternative actions, so as to optimize or improve the situation the decision is made for, forecasting the risks and analysing the process as a system |
+| Evaluation | Evaluate, under the strategy of the decision, each alternative against the criteria and the balance of consequences of the alternative actions, so as to optimize or improve the situation the decision is made for |
+| Risks forecast | Forecast the risks of each alternative |
+| Process as a system | Analyse the process as a system |
 | System analysis | Pass the system analysis of the alternatives to the system analysis process, at the rigor of the decision, as an analysis question naming the problem, the goals and the fidelity required |
 | Its content | You should include in the analysis question, where the decision needs them, the quantification of the criteria for each trade-off - new project parameters, characteristics of the architecture -, the detailed evaluation of a parameter against a criterion, and the analysis of the sensitivity of each alternative over the range of the critical parameters |
 | Feasibility | You should establish the feasibility of the alternatives from the results of the system analysis |

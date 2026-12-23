@@ -15,5 +15,7 @@ Outcomes served: knowledge developed, knowledge available.
 | Review | Have each asset reviewed with developers and asset managers |
 | Handover | Hand each asset over to the asset manager for use in products |
 | Submission | Evaluate an asset submitted for storage against the acceptance and certification criteria |
-| Acceptance | Certify an accepted asset, classify it, baseline it, enter it in the software assets register or, for hardware, the hardware resources register, and make it available through the storage and retrieval mechanism |
+| Acceptance | Certify an accepted asset, classify it and baseline it |
+| Register | Enter an accepted asset in the software assets register or, for hardware, the hardware resources register |
+| Availability | Make an accepted asset available through the storage and retrieval mechanism |
 | Proposal | Evaluate each proposal to take an asset into a product for the asset's suitability to that use, and return it with the evaluation to the process applying the asset - architecture definition, implementation -, whose decision it is |

@@ -76,7 +76,9 @@ The tasks apply whenever a system element is implemented or an implemented eleme
 | Procedures | Implement or adapt the element under the implementation procedures defined, with the enabling systems and the resources specified |
 | Care | Implement or adapt it with regard to the safety and security standards, the guidelines or the legislation protecting privacy and the environment, as the request, the requirements or the records state them, and the methods of the technology |
 | Units | For each software item, or each configuration item where the project defines them, develop each software unit and database as an executable representation that properly reflects the software design, and record it in the source code |
-| Unit tests | Develop and record, for each software unit and database, the verification criteria against its requirements and the procedures that check it satisfies its design requirements - the unit test cases, the unit test data and the code review -, in the unit test plan, the test case specification, the software test procedure and the test data |
+| Unit tests | Develop, for each software unit and database, the verification criteria against its requirements |
+| Unit test procedures | Develop, for each software unit and database, the procedures that check it satisfies its design requirements: the unit test cases, the unit test data and the code review |
+| Unit test records | Record these criteria and procedures in the unit test plan, the test case specification, the software test procedure and the test data |
 | Testing | Test each software unit and database by those procedures, so that it satisfies its requirements and its design |
 | Test results | Record the results of testing each software unit and database in the test log, the code review in the review minutes, and each test incident in a test incident report passed to the problem resolution of the quality assurance process |
 | User documentation | Update the user documentation as necessary |
@@ -93,7 +95,8 @@ The tasks apply whenever a system element is implemented or an implemented eleme
 | Evidence conformance | Make the evidence conform to the agreements of supply, the legislation the request, the requirements or the records state and the organization's policy |
 | Evidence kept | You should make the evidence part of the element, such as of its implemented baseline |
 | Results | Record the implementation results, as the information management process has the project keep its information items, and each anomaly met in a problem report |
-| Anomalies | Look for anomalies in the implementation strategy, the enabling systems, the execution of the implementation and the definition of the system, and name the source of each |
+| Anomalies | Look for anomalies in all that the results rest on, such as the implementation strategy, the enabling systems, the execution of the implementation and the definition of the system |
+| Source of an anomaly | Name the source of each anomaly found |
 | Anomaly analysis | You should have the project assessment and control process analyse the data of the anomalies, passed in a problem report, for their root cause, corrective actions, improvements and lessons learned |
 | Problems | Record each problem and nonconformity found in the software products and in the tasks of this process in a problem report, and have each problem resolved and each nonconformity removed through the problem resolution of the quality assurance process |
 | Evaluation | Evaluate the source code and the test results for traceability to the requirements and the design of the software item, external consistency with them, internal consistency between the requirements of the software units, test coverage of the software units, appropriateness of the coding methods and standards used, feasibility of software integration and testing, and feasibility of operation and maintenance, and record the results |

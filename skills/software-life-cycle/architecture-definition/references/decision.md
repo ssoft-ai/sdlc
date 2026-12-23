@@ -15,7 +15,9 @@ Outcomes served: concerns addressed, candidates evaluated.
 | Step | What the agent does |
 |---|---|
 | Concerns | Identify the stakeholder concerns the decision bears on |
-| Their content | You should take the stakeholders from the stakeholder needs and requirements definition process, add those this work finds, and include for each life cycle stage its concerns and qualities - operation: suitability, safety, effectiveness, usability; support: recoverability, obsolescence; evolution of the system and its environment: adaptability, scalability, viability; production: producibility, controllability; disposal: environmental impact, transportability -, and the intentional, unintentional and accidental threats, safety threats included |
+| Their stakeholders | You should take the stakeholders from the stakeholder needs and requirements definition process, and add those this work finds |
+| Content of the concerns | You should include for each life cycle stage its concerns and qualities, such as suitability, safety, effectiveness and usability in operation; recoverability and obsolescence in support; adaptability, scalability and viability in the evolution of the system and its environment; producibility and controllability in production; and environmental impact and transportability in disposal |
+| Threats | You should include among the concerns the intentional, unintentional and accidental threats, safety threats included |
 | Architecture-related requirements | Refine the stakeholder requirements the decision bears on that concern the architecture - operation, such as reliability, safety and effectiveness, maintenance, evolution of the system and its environment, production |
 | Refinement request | Pass the refined architecture-related stakeholder requirements as a change request to the stakeholder needs and requirements definition process, which decides it |
 | Criteria | Define the evaluation criteria from the stakeholder concerns and the key requirements before the candidates are evaluated |
@@ -32,7 +34,8 @@ Outcomes served: context defined, concerns addressed, concepts allocated.
 | Driving requirements | You should let only the requirements that drive the architecture shape the architectural entities; the step Requirements still allocates every system requirement |
 | Uncovered concern | Address a key concern no requirement covers yet |
 | Requirement defect | Name a system requirement the work shows unaffordable, impossible or not to be a system requirement as a defect of an accepted output, with the outputs it affects, and pass a change request to the system/software requirements definition process, which decides it |
-| Allocation | Allocate to the architectural entities, and record, the concepts, properties, characteristics, behaviours, functions and constraints significant to the decision, and record an implementation decision allocated here as a constraint on the requirements of the next level |
+| Allocation | Allocate to the architectural entities, and record, the concepts, properties, characteristics, behaviours, functions and constraints significant to the decision |
+| Implementation decision | Record an implementation decision allocated to an entity as a constraint on the requirements of the next level |
 | Objects allocated | You should treat physical, logical and conceptual objects alike as objects of allocation |
 
 ## Relating the architecture to design
@@ -58,7 +61,9 @@ requirements.
 
 | Step | What the agent does |
 |---|---|
-| Evaluation | Evaluate each candidate, and the requirements allocated to the system elements, against the constraints and the requirements - traceability to and consistency with the system requirements, appropriateness of the design standards and methods, feasibility of the software items fully meeting their allocated requirements, feasibility of operation and maintenance -, and forecast the risks, analysing the process as a system |
+| Evaluation | Evaluate each candidate, and the requirements allocated to the system elements, against the constraints and the requirements - traceability to and consistency with the system requirements, appropriateness of the design standards and methods, feasibility of the software items fully meeting their allocated requirements, feasibility of operation and maintenance |
+| Risks forecast | Forecast the risks of each candidate |
+| Process as a system | Analyse the process as a system |
 | Against concerns | Evaluate each candidate against the stakeholder concerns by the criteria |
 | Results | Record the results of the evaluations against the requirements and against the concerns |
 | Analysis | You may state the analysis question to the system analysis process and pass the risks found to the risk management process |
@@ -82,4 +87,5 @@ developed.
 | Information items | Maintain the key information items selected for baselines |
 | Configuration | You should have the configuration management process establish and maintain the baselines and the configuration items |
 | Evolution | Organize, evaluate and manage the evolution of the models and views, a change to the accepted architecture included |
-| Traceability | Maintain the traceability of the architecture elements to the stakeholder and system requirements, and of the requirements allocated to the elements and their interfaces to the customer's requirements baseline, keeping the system requirements consistent with the architecture and the software requirements with the software design |
+| Traceability | Maintain the traceability of the architecture elements to the stakeholder and system requirements, and of the requirements allocated to the elements and their interfaces to the customer's requirements baseline |
+| Consistency kept | Keep the system requirements consistent with the architecture, and the software requirements with the software design |

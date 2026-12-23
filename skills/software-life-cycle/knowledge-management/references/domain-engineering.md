@@ -23,8 +23,9 @@ Outcomes served: taxonomy defined, knowledge developed.
 | Models evaluated | Evaluate the models and the vocabulary by the selected modelling technique and the asset acceptance and certification procedures |
 | Models reviewed | Have the models reviewed with developers, asset managers, domain experts and users |
 | Models handed over | Hand the domain models over to the asset manager |
-| Domain architecture | Create and record the domain architecture - the family of systems of the domain, their commonality and variability -, consistent with the domain model and the organization's standards, its technical interfaces with other domains recorded in the domain interface specification |
-| Architecture evaluated | Evaluate it by the selected architecture design technique and the acceptance and certification procedures |
+| Domain architecture | Create and record the domain architecture - the family of systems of the domain, their commonality and variability -, consistent with the domain model and the organization's standards |
+| Interfaces with other domains | Record the technical interfaces of the domain architecture with other domains in the domain interface specification |
+| Architecture evaluated | Evaluate the domain architecture by the selected architecture design technique and the acceptance and certification procedures |
 | Architecture reviewed | Have the domain design reviewed with developers, domain experts and asset managers |
 | Architecture handed over | Hand the domain architecture over to the asset manager |
 | Asset specifications | Develop and record an asset specification for each object selected for reuse, and maintain it as the domain design changes |
