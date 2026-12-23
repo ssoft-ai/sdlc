@@ -67,6 +67,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [acceptance-record] Added the skill of the acceptance record
 - [supplier-management-procedure] Added the skill of the supplier management procedure
 - [proposal] Added the skill of the proposal
+- [service-level-agreement] Added the skill of the service level agreement
 
 ### Changed
 
