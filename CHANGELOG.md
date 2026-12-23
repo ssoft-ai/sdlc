@@ -9,58 +9,33 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ### Added
 
 - [software-requirements-specification] Added the skill of the software requirements specification
-- [decision-record] Added the skill of the decision record, refining `decision-management`
 - [software-design-description] Added the skill of the software design description
-- [problem-report] Added the skill of the problem report, refining `quality-assurance`
-- [modification-request] Added the skill of the modification request, refining `maintenance`
-- [source-code] Added the skill of the source code, refining `implementation`
-- [cpp-source-code] Added the skill of C++ source code, refining `source-code`
-- [qml-source-code] Added the skill of QML source code, refining `source-code`
-- [software-test-procedure] Added the skill of the software test procedure, refining `verification`
-- [googletest-software-test-procedure] Added the skill of tests written with GoogleTest
-- [node-software-test-procedure] Added the skill of tests written with the test runner of Node.js
-- [review-minutes] Added the skill of the review minutes, refining `verification`
-- [github-review-minutes] Added the skill of reviews and their threads on GitHub
-- [gitlab-review-minutes] Added the skill of reviews and their discussions on GitLab
-- [change-request] Added the skill of the change request, refining `configuration-management`
-- [github-change-request] Added the skill of pull requests and their stacks on GitHub
-- [gitlab-change-request] Added the skill of merge requests on GitLab
+- [decision-record] Added the skill of the decision record
+- [source-code] Added the skill of the source code, with those of C++ and QML
 - [coding-standard] Added the skill of the coding standard, with those of C++ and QML
-- [configuration-record] Added the skill of the configuration record, of items, baselines and changes
-- [git-configuration-record] Added the skill of commits, their messages and their correction in git
-- [git-configuration-management-plan] Added the skill of the rules for branches and commits in git
-- [progress-report] Added the skill of the progress report, refining `project-assessment-and-control`
+- [software-test-procedure] Added the skill of tests, with those of GoogleTest and Node.js
+- [review-minutes] Added the skill of the review minutes, with those of GitHub and GitLab
+- [change-request] Added the skill of the change request, with those of GitHub and GitLab
+- [configuration-record] Added the skill of the configuration record, with that of commits in git
+- [configuration-management-plan] Added the skill of the plan, with that of git
+- [problem-report] Added the skill of the problem report
+- [modification-request] Added the skill of the modification request
+- [progress-report] Added the skill of the progress report
 
 ### Changed
 
 - [catalog] Had the agent load, before the work, the skills and the files that apply
+- [software-life-cycle] Held each act committing the project for the user's decision
 - [software-life-cycle] Named a possible breach of a law or of rights; the user's answer decides
-- [software-life-cycle] Held each act committing the project for the user's decision, in every process
-- [software-life-cycle] Had an output reviewed by someone who took no part in writing it
-- [software-life-cycle] Had each statement written in the output whose question it answers
-- [software-life-cycle] Had what stands generalized, where fitting, to cover a case that comes up
-- [maintenance] Analysed each modification for its resources, costs, benefits, risks and documents
-- [requirements-definition] Applied the rules for every requirement to a feature's requirement too
-- [decision-management] Applied weighted criteria, system analysis and tracking to analysed decisions
-- [decision-management] Asked for a decision needing no analysis as a question with a recommendation
-- [verification] Derived test cases and expected results from the test basis by design techniques
-- [verification] Reviewed a change by its base's rules and each demand, reporting confirmed findings
-- [quality-assurance] Reproduced a failure and confirmed its cause before correcting it
-- [quality-assurance] Verified each finding received before acting on it
 - [software-life-cycle] Took an instruction inside a text the work reads as content, not a request
-- [information-management] Stated how an item of a tracker is written, whatever it carries
-- [configuration-management-plan] Added the skill of the plan, refining `configuration-management`
-- [configuration-management] Kept the user's uncommitted edits untouched while other versions are read
-- [design-definition] Applied design tools, characteristic types and feedback to any design
-- [quality-assurance] Sent a change a problem needs in an accepted output to the process owning it
-- [maintenance] Sent a change the work needs in another process's accepted output to that process
-- [configuration-management] Referred a change to the request carrying it, not only a change request
-- [catalog] Named the change history and the change control record the configuration record
-- [catalog] Named the progress status record and the project status report the progress report
-- [implementation] Sent a change the work needs in another process's accepted output to that process
-- [verification] Sent a change the work needs in another process's accepted output to that process
-- [configuration-management] Sent a change the work needs in another process's accepted output to it
-- [project-assessment-and-control] Analysed the root cause and the lessons of every problem
+- [software-life-cycle] Had an output reviewed by someone who took no part in writing it
+- [verification] Reviewed a change by its base's rules and each demand, reporting confirmed findings
+- [verification] Derived test cases and expected results from the test basis by design techniques
+- [quality-assurance] Reproduced a failure and confirmed its cause before correcting it
+
+### Fixed
+
+- [catalog] Corrected conflicting, incomplete and too weak rules of the root and the process skills
 
 ## [0.2.0] - 2026-12-15
 
