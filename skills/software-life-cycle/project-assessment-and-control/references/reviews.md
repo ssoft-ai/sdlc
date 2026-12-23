@@ -16,7 +16,7 @@ Outcomes served: progress analysed, deviations analysed, actions defined.
 | Analyses required | Direct the management and technical analyses, audits and inspections the project requires, each audit with its audit report |
 | Who holds them | Leave the technical reviews and inspections of the project's own products to the verification process, the audits to the quality assurance process and the joint reviews with the other party to an agreement to the acquisition or the supply process, and hold the management reviews |
 | Use of an analysis | You should use an analysis, formal or informal, to determine readiness for the next stage or milestone, to help meet the project and technical goals, and to obtain feedback from the stakeholders |
-| Within a stage | Where the project's life cycle model sets points of decision within a stage, such as before the go-ahead or before the decision to produce, you should have the reviews those points need, such as of the plans, of the progress, of the concepts and the potential of the preferred concept, or of the functional baseline, held as the step Who holds them states |
+| Within a stage | Where the project's life cycle model sets points of decision within a stage, such as before the go-ahead or before the decision to produce, have the reviews those points need, such as of the plans, of the progress, of the concepts and the potential of the preferred concept, or of the functional baseline, held as the step Who holds them states |
 | Goal not achieved | Define the corrective and preventive actions a review needs when it finds a goal of the project not achieved |
 
 ## Holding a management review

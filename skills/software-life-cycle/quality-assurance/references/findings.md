@@ -20,7 +20,7 @@ Outcomes served: evaluations performed, results provided.
 | Doubts | Tell the user a doubt about a finding rather than carry the finding out in silence |
 | Order | You should correct first what bars the acceptance, then what is simple, then what needs a larger change |
 | Corrections apart | You should correct the findings apart from each other |
-| Check of a correction | You should check each correction |
+| Check of a correction | Check each correction |
 | Answer | Answer each finding by the correction made or by the grounds for making none, and by nothing else |
 | Shown first | Where an answer goes to other participants in the user's name, show it to the user and wait for the confirmation |
 | Answer found wrong | Withdraw an answer of your own that proves wrong, with the fact that shows it |

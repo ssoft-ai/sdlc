@@ -94,7 +94,7 @@ available.
 | Trade-off | You should make the strategy a trade-off between the scope, the constraints and the way the actions are performed, ordered by priorities, covering the methods selected for each action and the enabling systems it needs, such as training simulators, test benches, competent personnel, a location and services |
 | Removal | You should evaluate by its risks an action considered for removal from the strategy |
 | Updates | You should update the strategy and its dates as the project proceeds, and revise or reschedule the planned actions on unexpected events or an evolution of the system |
-| Missing parts | You should add to a recorded strategy the parts the validation needs and it lacks |
+| Missing parts | Add to a recorded strategy the parts the validation needs and it lacks |
 | Strategy decision | You should present a strategy you defined, or a part you added to a recorded one, with the output of the work for a decision |
 | Plan | Develop and record the validation plan, building on the plan the project has recorded: the items validated; the validation tasks; their resources, the responsibilities and the schedule; and the procedure for forwarding the validation reports to the acquirer and the other parties |
 | Project plan | Where the validation plan would change the order or the dates the project plan sets, pass it to the project planning process |
@@ -136,7 +136,7 @@ Outcomes served: results recorded, evidence provided, traceability established.
 | Step | What the agent does |
 |---|---|
 | Results | Record the validation results, each anomaly met and the uncertainty that remains |
-| Anomalies | You should look for anomalies in the validation strategy, the enabling systems, the execution of validation and the definition of the system, and name the source of each |
+| Anomalies | Look for anomalies in the validation strategy, the enabling systems, the execution of validation and the definition of the system, and name the source of each |
 | Anomaly analysis | You should have the project assessment and control process analyse the data of the anomalies for their root cause, corrective actions, improvements and lessons learned |
 | Problems | Identify and record the problems validation detects and the operational incidents met, pass them and the nonconformities found to the problem resolution of the quality assurance process, so that each problem is resolved and each nonconformity eliminated, and follow each to its resolution before concluding that the item has passed validation |
 | Resolution | You should leave the resolution of the problems to the quality assurance and project assessment and control processes, and the changes of the requirements, the architecture, the design or the system elements to the other technical processes |
@@ -145,6 +145,6 @@ Outcomes served: results recorded, evidence provided, traceability established.
 | Repetition | After a correction, repeat the validation actions it affects |
 | Report | Make the validation results available to the acquirer, the customer and the other stakeholders, by the procedure for forwarding reports the validation plan sets, and record what was made available, to whom and when |
 | Traceability | Maintain and record the traceability of the validated elements |
-| Traceability extent | You should keep it bidirectional throughout the life cycle, between the validated elements and the stakeholder needs and requirements each confirms, the validation strategy, the architecture, the design and the system requirements |
+| Traceability extent | Keep it bidirectional throughout the life cycle, between the validated elements and the stakeholder needs and requirements each confirms, the validation strategy, the architecture, the design and the system requirements |
 | Baseline | Maintain the key information items selected for baselines |
 | Baseline candidates | You should offer the validation strategy, the typical baseline item of this process, and the other information items of validation, such as the validated revision and its validation results, to the configuration management process as candidates for the baseline, which that process identifies, establishes and maintains |

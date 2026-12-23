@@ -74,12 +74,12 @@ The common situation is an off-the-shelf product added to the project - "add lib
 | Check | Check the requirements against the need |
 | What is missing | You should propose the acquisition strategy, with the items of the strategy table of `references/procurement.md` that apply, or what the recorded one lacks, and present it with the output of the work for a decision |
 | Named option | Name the risks, the cost and the benefit of the option a request names, instead of comparing options |
-| Integrity | You should keep a delivery apart from the product until its integrity and its source are confirmed, to the extent the project decides |
+| Integrity | Keep a delivery apart from the product until its integrity and its source are confirmed, to the extent the project decides |
 | Licence obligations | Name, with the act that accepts the licence or the terms of service, their conditions that oblige the project - payment, keeping notices, attribution, disclosure of source code |
 | Off-the-shelf check | Ensure, before an off-the-shelf product is taken in, that it meets the requirements and the acceptance criteria, that its documentation is available, that its proprietary, usage, ownership, warranty and licensing rights, and those of each component it brings into the project, as its licence and its terms state them, admit the project's use, and that its support is provided for |
 | Unshown condition | Count a condition you cannot show met at the acceptance checks as unmet |
 | Unmet criterion | Do not accept a delivery with an unmet criterion without a decision naming that criterion: under a negotiated agreement, an exception under its procedure or a change to it; for an off-the-shelf product, the user's decision naming it |
 | Presenting it | Do not present a delivery with an unmet criterion as acceptable without a decision naming that criterion, as "Unmet criterion" defines it |
 | Acceptance record | Record what was accepted - the product and its version -, its source, when, and by what decision |
-| Configuration | You should place what was accepted under configuration management, for which the project is responsible from acceptance |
+| Configuration | Place what was accepted under configuration management, for which the project is responsible from acceptance |
 | Meeting them | Meet the conditions of the licence or the terms of service that oblige the project while the product is used or distributed, and record how they are met |

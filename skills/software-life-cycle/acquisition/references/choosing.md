@@ -18,7 +18,7 @@ off-the-shelf product.
 |---|---|
 | Source | Establish them, before candidates are evaluated, from the organization's business goals and the acquisition strategy, under the organization's supplier selection policy where one exists |
 | Evaluation | Give each criterion the way it is evaluated |
-| Compliance | You should include in them the compliance requirements a candidate is to meet |
+| Compliance | Include in them the compliance requirements a candidate is to meet |
 | Agreement | Have them agreed before you evaluate the candidates: criteria the user's request or the project's rules state are agreed, criteria the agent derives once the user accepts them |
 
 ## Selecting the supplier

@@ -63,18 +63,20 @@ The common situation is a new release of the product delivered to its acquirer o
 | Step | What the agent does |
 |---|---|
 | Content | Define the release content by the agreement or by the product release strategy |
-| Composition | You should compose the release of what the agreement covers: the software and hardware products of a system, a software product alone, or a service, and programming tools where the agreement states them |
+| Composition | Compose the release of what the agreement covers, such as the software and hardware products of a system, a software product alone, or a service |
+| Programming tools | Where the agreement states programming tools, include them in the release |
 | Baseline | Build the release from the baselines of the product, its user documentation and its designs |
 | Documentation | Include in the release the user documentation, the release notes and the configuration status report: the items and versions it is built from |
 | Support terms | Define the type, the level and the duration of support for the release, taking those the agreement or an earlier release set, and communicate them |
 | Channel | Define the delivery mechanism and channel - a public distribution place, a medium, a server - by the needs of the receiver and of the end user |
 | Packaging | Prepare the packaging of the release for its delivery channel and write the delivery instructions for the receiver |
-| Parts | You should assemble each part complete, where the product is delivered in parts |
+| Parts | Assemble each part complete, where the product is delivered in parts |
 | No acceptance | Count a condition of a published product that only acceptance checks could confirm as unmet, since it has none |
 | Check | Check the release, its documentation and packaging included, against the acceptance and release criteria before delivery, and check that the licence of each third-party component it includes permits its distribution under the release's terms, against the record of meeting the licence conditions where the project keeps one |
 | Unshown criterion | Count a criterion whose fulfilment you cannot show at "Check" as unmet |
 | Approval record | Record the result, with the criteria checked, in the product release approval record, in the place the project keeps it, as the input of the release the configuration management process approves |
-| Integrity | You should keep the product unchanged on its way to the acquirer: protected against unauthorized change, such as by a checksum or a signature, and checked for malicious code, before it is delivered |
+| Integrity | Keep the product unchanged on its way to the acquirer, protected against unauthorized change, such as by a checksum or a signature |
+| Malicious code | Check the product for malicious code before it is delivered |
 | Delivery | Deliver by the agreed delivery terms |
 | Delivery record | Record the delivery, with the confirmation of receipt, in the delivery record, such as the release page |
 | Publication | Confirm a publication by the version visible in its channel, in place of a confirmation of receipt |

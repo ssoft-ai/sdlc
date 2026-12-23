@@ -15,7 +15,7 @@ Outcomes served: product provided, obligations satisfied.
 | Risks | Forecast, as the agreement is carried out, the risks to meeting it, analyse the supply process as a system, and pass the risks to the risk management process |
 | Informing | Inform the acquirer of the progress, the changes and the risks as the agreement defines |
 | Communication | You should communicate to the acquirer each deviation and risk, with its impact, that the agreement does not require it to report |
-| Feedback | You should receive, record and consider the acquirer's feedback and complaints |
+| Feedback | Receive, record and consider the acquirer's feedback and complaints |
 
 ### What the agreement defines
 
@@ -28,10 +28,11 @@ Outcomes served: obligations satisfied.
 | Meetings and audits | Take part in the meetings, the analysis of acceptance conditions and the audits - conducted by quality assurance - that the agreement and the project's plans define, and keep the agenda and the minutes of each meeting |
 | Joint reviews | Hold the joint reviews with the acquirer the agreement defines and record each |
 | Other parties | Work with an independent verification, validation or testing organization and the other parties as the agreement and the project's plans define |
-| Coordination | You should coordinate with the acquirer the review of the activities, the relationships and the communications the agreement provides for |
+| Coordination | Coordinate with the acquirer the review of the activities, the relationships and the communications the agreement provides for |
 | Reports | Make the reports on assessments, reviews, audits, tests and problem resolution available to the acquirer as the agreement defines |
 | Access | Give the acquirer access to the facilities of the project and of its subcontractors for reviews of the product or the service, as the agreement and the project's plans define |
-| Acquirer's property | You should identify the data, tools and software the acquirer provides, check them for suitability and protect them |
+| Acquirer's property | Identify the data, tools and software the acquirer provides, and check them for suitability |
+| Its protection | Protect the data, tools and software the acquirer provides |
 | Loss or damage | Report a loss of or damage to what the acquirer provided to the acquirer and record it |
 | Use | Use what the acquirer provided only as the agreement allows |
 

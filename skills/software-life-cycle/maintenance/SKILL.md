@@ -63,7 +63,7 @@ The tasks apply whenever the system in use is maintained, whatever process found
 | Access | Obtain or acquire access to the enabling systems and services to be used |
 | Record | Record each incident and problem of maintenance, and each operational incident and problem that reaches maintenance, each problem in a problem report, enter them into the problem resolution of the quality assurance process, and ensure that they are resolved |
 | Resolution | You should leave the identification and the resolution of the problems to the quality assurance and the project assessment and control processes, passing the problem report to each |
-| Incident | Where an incident arises during maintenance, you should take the actions the approved maintenance procedures prescribe for it |
+| Incident | Where an incident arises during maintenance, take the actions the approved maintenance procedures prescribe for it |
 | Future needs | Analyse the incidents and the problems, those the operation process passes included, to identify the future needs for corrective, adaptive, perfective and preventive actions |
 | Adaptation | Determine when adaptive or perfective maintenance is required |
 | Its reach | You should expect such maintenance to change the system requirements, the architecture or the design |
@@ -91,14 +91,14 @@ The tasks apply whenever the system in use is maintained, whatever process found
 | Impact review | Have a review assess the impact of the change once it is in use |
 | Notice | Establish the means of bringing the information on the modifications of the system and the software to every party they affect, bring it to them - in the product release information to the operation process, the acquirer and the users, and the disposal process -, and record what reached whom in the communication record |
 | Results | Record the results of maintenance and logistics, and record in a problem report each anomaly met |
-| Anomalies | You should look for anomalies in the maintenance strategy, the enabling systems of maintenance, the execution of maintenance and logistics and the definition of the system, and name the source of each |
+| Anomalies | Look for anomalies in the maintenance strategy, the enabling systems of maintenance, the execution of maintenance and logistics and the definition of the system, and name the source of each |
 | Anomaly analysis | You should have the project assessment and control process analyse the data of the anomalies, passed in a problem report, for their root cause, corrective actions, improvements and lessons learned |
 | Trends | Identify and record the trends in the incidents, the problems and the maintenance and logistics actions |
 | Data | Record the failure data and the other operational data, the costs included, with the trends, as field measures, and pass them to the measurement process |
 | Their audience | You should communicate the trends to the operation and maintenance personnel and, through the knowledge management process, to the other projects that create or use similar systems |
 | Tracking | You should have the reporting of the incidents and the problems, with the actions taken, tracked by incident management under the quality assurance process |
 | Traceability | Maintain and record the traceability of the maintenance elements, and pass the traceability record to the verification and the quality assurance processes |
-| Traceability extent | You should keep it bidirectional throughout the life cycle, between the maintenance actions, the system elements and the life cycle artifacts |
+| Traceability extent | Keep it bidirectional throughout the life cycle, between the maintenance actions, the system elements and the life cycle artifacts |
 | Baseline | Maintain the key information items selected for baselines |
 | Baseline candidates | You should offer the maintenance plans, the life cycle support plans and the other information items of maintenance to the configuration management process as candidates for the baseline, which that process identifies, establishes and maintains |
 | Satisfaction | Monitor the customer's satisfaction with the support and the maintenance of the system, and record the customer satisfaction data |

@@ -10,7 +10,7 @@ Outcomes served: items managed, status maintained.
 | Model with its data | You should manage the configuration of a machine learning model together with the data it was trained on, for traceability, such as for an audit or a regulation, and for reproducing experiments |
 | Building and testing data | You should manage the data that build and test the model as configuration information, through the configuration management in which the operability of the AI system is continuously controlled and kept |
 | Large artifacts | You should provide for AI artifacts, data sets above all, that are large and stored apart from the code and the configuration files, deciding their retention apart from the practice of traditional software where their size calls for it, such as by a shorter retention of versions |
-| Older data | Where the system needs it, you should keep an older data store intact for reverting a version of the application |
+| Older data | Where the system needs it, keep an older data store intact for reverting a version of the application |
 | Behaviour beyond versions | You should not take the versions of the configuration items as a sufficient picture of the configuration: they no longer show the assured behaviour of the configuration in operation, and instances in the same configuration can behave differently |
 
 ## Configuration change management

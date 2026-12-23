@@ -45,7 +45,7 @@ Outcomes served: element verified, evidence provided.
 | Remarks | Give a point that departs from no criterion apart from the findings, as needing no correction |
 | Severity | Give each finding its severity by its consequence, on the scale of the project, or else say whether it must be corrected before the work product is accepted |
 | Record | Take the findings or the review minutes as the record of the defects of a version not yet accepted, in place of a report of its own for each, which the steps on recording a defect or a problem require |
-| Address | You should write a finding about the work product, never about its author |
+| Address | Write a finding about the work product, never about its author |
 | Unread parts | Report what was not reviewed |
 | No finding | Report a review with no finding as such |
 | Work product unchanged | Change nothing in the work product under review, unless the request asks for the corrections too |

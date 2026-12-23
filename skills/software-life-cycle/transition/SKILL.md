@@ -88,9 +88,10 @@ capable, people trained.
 |---|---|
 | Strategy | Where the project has recorded a transition strategy that covers the system and its operational environment, follow it |
 | New strategy | Where no recorded strategy covers them, define and record the transition strategy, the plan of installing the software product into its target environment as the agreement defines it included |
-| Missing parts | You should add to a recorded strategy the parts the transition needs and it lacks, such as the way back |
+| Missing parts | Add to a recorded strategy the parts the transition needs and it lacks, such as the way back |
 | Strategy content | You should cover in the strategy every activity from the delivery to the site and the installation, through the deployment, to putting the system into service under the agreements; the mechanisms helping to preserve the integrity of the system; the involvement of every stakeholder, the human operator included; the roles and the responsibilities; the accounting of the facilities; the shipping and the receiving; the plans for reverting in contingencies; the training; the demonstration of the installation at acceptance; the operational readiness reviews; the start of operation; the criteria of a successful transition; and its integration with the other plans |
-| Way back | You should have the strategy provide for the way back, and make a full backup of the system before the installation starts, from which its last working version can be installed again |
+| Way back | Have the strategy provide for the way back |
+| Full backup | Where the installation changes a system already in place, make before it starts a full backup of the system, from which its last working version can be installed again |
 | Strategy agreement | Before you follow a strategy, or a part added to a recorded one, present it for the agreement of the customer and the operating organization, and record the answer |
 | Project plan | Where a strategy you define would change the order or the dates the project plan sets, pass it to the project planning process |
 | Resources | Identify, and have available before the installation starts, the resources and the information it needs, such as the release, the access to the enabling systems, the parameters of the environment and the operational data |
@@ -116,27 +117,30 @@ Outcomes served: site prepared, installed and capable, people trained, ready for
 | Step | What the agent does |
 |---|---|
 | Site | Prepare the site for operation under the installation requirements and the criteria for the environment |
-| Site conduct | You should prepare the site under the requirements of health, safety and security and the environmental instructions |
+| Site conduct | Prepare the site under the requirements of health, safety and security and the environmental instructions |
 | Delivery | Package and deliver the system for installation, to the place and at the time defined, as the agreement defines where there is one: the product that has passed qualification, its release approved by the configuration management process, with its detailed configuration and its technical and operational documentation |
 | Interim storage | Where the delivery needs interim storage, you should keep the product in it until the delivery |
-| Staged delivery | Where the delivery is staged, you should deliver in complete parts |
-| Disruption | Where the system is upgraded in operation, you should carry out its transition with the least disruption of its continuing operation, presenting the interruption and its time beforehand for the agreement of the users of the system, and recording the answer |
+| Staged delivery | Where the delivery is staged, deliver in complete parts |
+| Disruption | Where the system is upgraded in operation, carry out its transition with the least disruption of its continuing operation |
+| Interruption | Where the transition interrupts the operation, present the interruption and its time beforehand for the agreement of the users of the system, and record the answer |
 | Installation | Install the system in its operational location, interfaced with its environment, under the transition strategy, and record the events of the installation and their results |
 | Configuration | Configure the system, as you install it, with the operational data it needs and with the changes of the environment or of the business process |
-| Data migration | Where the installation requires the migration of data, you should account for that migration in it |
+| Data migration | Where the installation requires the migration of data, account for that migration in it |
 | Adaptation | Adapt the system to satisfy the operational requirements |
 | Initialization | Ensure that the databases and the code initialize, execute and terminate as the agreement sets, or, where it sets nothing, as the project's requirements set |
 | Parallel operation | Where the installed product replaces an existing system, such as one whose retirement the disposal process has notified, support the parallel activities the agreement requires: the product evaluated in its environment in parallel with the existing systems or processes until it passes the acceptance test |
 | Installation guide | Supply the installation guide by which the system is installed, to the party that installs it where another party does, such as the acquirer, and to the operation and the maintenance processes |
 | Installed | Demonstrate the proper installation of the system - the installation criteria met - by a test procedure you record |
-| Demonstration means | You should demonstrate the installation by the acceptance tests the agreement of supply defines, where it defines them; select a representative example where the exact location or operational environment is not available; and give special attention to the physical interfaces, for software its connections with the environment and the other systems |
+| Demonstration means | Where the agreement of supply defines acceptance tests, demonstrate the installation by them |
+| Representative example | Where the exact location or operational environment is not available, demonstrate the installation on a representative example |
+| Physical interfaces | You should give special attention in the demonstration to the physical interfaces, for software its connections with the environment and the other systems |
 | Training | Provide the training of the operators, the users and the other parties needed to use and support the system, initial and continuing, as the agreement defines it where there is one, and record the training given against the training defined |
 | Start of use | Support those who receive the system - the acquirer, the users and the operators - in preparing for its use and in starting it in their working environment, and while the system is put into service, initially and continuing, as the agreement defines it where there is one |
 | Activation | Activate the system and check it out, bringing it into its operational state under the operational procedures and the organization's policy and instructions |
 | Activation steps | You should include every step of bringing the system into its operational state, such as connecting it to its resources, checking the tools, evaluating the environmental conditions and the other evaluations of readiness |
 | Operational environment | You should have the validation process confirm by objective evidence, as you activate the system, that the operational environment meets the stakeholder requirements |
 | Capability | Demonstrate that the installed system is capable of the required operation |
-| Capability criteria | Where the agreements define acceptance tests, you should take from them the criteria for demonstrating that the system can perform the required functions and services once installed in its operational location and staffed with its operators |
+| Capability criteria | Where the agreements define acceptance tests, take from them the criteria for demonstrating that the system can perform the required functions and services once installed in its operational location and staffed with its operators |
 | Capability focus | You should give the demonstration, a check of the readiness of the functional capabilities for the operational state, special attention to the main functions and the logical interfaces |
 | Needs | You should leave to the validation process the evaluation of whether the system satisfies the stakeholders' needs |
 | Sustained | Demonstrate with the enabling systems that the system performs its functions sustainably, checking the readiness of the enabling systems for the operational state |
@@ -151,14 +155,14 @@ Outcomes served: ready for operation, traceability established.
 | Step | What the agent does |
 |---|---|
 | Results | Record the transition results - the delivery, the installation, the demonstrations, the readiness conclusion and the commissioning - and each anomaly met |
-| Anomalies | You should look for anomalies in the transition strategy, the enabling systems, the execution of transition and the definition of the system, and name the source of each |
-| Divergence | Where the interaction between the system, its operational environment and the systems enabling its use diverges from what was expected, you should take corrective actions, have the requirements changed through a change request, or do these together |
+| Anomalies | Look for anomalies in the transition strategy, the enabling systems, the execution of transition and the definition of the system, and name the source of each |
+| Divergence | Where the interaction between the system, its operational environment and the systems enabling its use diverges from what was expected, take corrective actions, have the requirements changed through a change request, or do these together |
 | Anomaly analysis | You should have the project assessment and control process analyse the data of the anomalies for their root cause, corrective actions, improvements and lessons learned |
 | Defects | Where an anomaly is a defect of an accepted requirement, architecture or design, pass the correction you propose for it as a change request to the process that owns that output: the system/software requirements definition, the architecture definition or the design definition process |
 | Problems | Record the operational incidents and the problems met, pass them to the problem resolution of the quality assurance process, and follow each to its resolution |
 | Resolution | You should leave the resolution of the problems to the quality assurance and project assessment and control processes, and the changes of the requirements, the architecture, the design or the system elements to the other technical processes |
 | Repetition | After a correction, repeat the steps of transition it affects |
 | Traceability | Maintain and record the traceability of the transitioned elements: which version of which element is installed in which environment, and when |
-| Traceability extent | You should keep it bidirectional throughout the life cycle, between the transitioned elements and the transition strategy, the architecture, the design and the system requirements |
+| Traceability extent | Keep it bidirectional throughout the life cycle, between the transitioned elements and the transition strategy, the architecture, the design and the system requirements |
 | Baseline | Maintain the key information items selected for baselines |
 | Baseline candidates | You should offer the transition strategy, the typical baseline item of this process, and the other information items of transition to the configuration management process as candidates for the baseline, which that process identifies, establishes and maintains |

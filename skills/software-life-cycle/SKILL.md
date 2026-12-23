@@ -140,8 +140,9 @@ work without proposing a life cycle model first.
 In proposing a life cycle model, fit it to what bears on the order of the project's work, such as its scope, its size, its complexity, how firm its requirements are, which capabilities are needed at which time, and the resources at hand.
 Name in it how the software passes through the stages, such as once, in increments, or repeatedly as the requirements become known.
 
-In proposing a life cycle model, you should drop, merge or add the stages the project needs,
-naming each change, and you should give each stage its entry and exit criteria, the outputs
+In proposing a life cycle model, you should drop, merge or add the stages the project needs.
+Name each such change to the user.
+Give each stage its entry and exit criteria, the outputs
 that mark it complete, the decision gates that separate it from the others, and its relation to
 them: in sequence, in parallel, or merged in whole or in part. You may set decision gates
 within a stage, not only at its end, where they reduce a risk, and may pass the risks of the
@@ -287,5 +288,5 @@ A small change is a change of wording or layout alone that keeps the meaning, su
 For a small change you may work without proposing a life cycle model first, and without producing requirements or a design.
 For a change of wording or layout alone that keeps the meaning, you may also work without following the section "Review before presenting".
 A small change a request names, you may make at once in
-the working copy; one no request names, you should name and propose rather than make. Do not bring a small change into a baseline before the decision configuration
+the working copy; one the requested work does not need, name and propose rather than make. Do not bring a small change into a baseline before the decision configuration
 management requires.

@@ -60,7 +60,7 @@ The tasks apply whenever the work meets a decision that needs analysis of altern
 | Problems and opportunities | You should record, classify and communicate, in time and objectively, the problems, opportunities and the alternative courses of action that can resolve them and predetermine the outcome |
 | Other work | You may go on, until the decision, with the work it does not affect |
 | Stakeholders | Name the stakeholders whose experience and knowledge the decision needs - the owner of the affected part, a domain expert - and involve them |
-| Expert evaluation | You should obtain from the stakeholders involved the expert evaluation that the analysis and the decision require |
+| Expert evaluation | Obtain from the stakeholders involved the expert evaluation that the analysis and the decision require |
 | Strategy of the decision | Select and announce for each decision who decides, how and with what rigor |
 | Rigor | You should make the rigor of the analysis proportionate to the decision's significance - its cost, reversibility and risks - where the organization's or project's guidelines do not set it |
 | Analysis needed | You should define for each decision the system analysis and the data needed to evaluate its alternatives, by trade studies or engineering analysis where they fit |
@@ -69,13 +69,13 @@ The tasks apply whenever the work meets a decision that needs analysis of altern
 | Scope of the criteria | You should cover by the criteria the matters that apply to the decision, such as the cost, the dates, the programmatic constraints, the regulations the request, the requirements or the records state, the technical performance characteristics, the critical quality characteristics and the risks |
 | Data | Collect and process the data the decision needs, and analyse their quality with the information management process |
 | Alternatives | Identify, classify and define the alternatives and the trade space and the constraints of the decision |
-| Other alternatives | You should consider alternatives, more than the first one found, or name with its reason that no other alternative is real |
+| Other alternatives | Consider alternatives, more than the first one found, or name with its reason that no other alternative is real |
 | Screening | Where the alternatives are too many to analyse each in detail, you should screen them qualitatively, such as by the impact of risks, the cost, the dates and the regulations the request, the requirements or the records state, down to a number that can be analysed in detail |
 | Evaluation | Evaluate, under the strategy of the decision, each alternative against the criteria and the balance of consequences of the alternative actions, so as to optimize or improve the situation the decision is made for, forecasting the risks and analysing the process as a system |
 | System analysis | Pass the system analysis of the alternatives to the system analysis process, at the rigor of the decision, as an analysis question naming the problem, the goals and the fidelity required |
 | Its content | You should include in the analysis question, where the decision needs them, the quantification of the criteria for each trade-off - new project parameters, characteristics of the architecture -, the detailed evaluation of a parameter against a criterion, and the analysis of the sensitivity of each alternative over the range of the critical parameters |
 | Feasibility | You should establish the feasibility of the alternatives from the results of the system analysis |
-| Estimates | You should present a criterion value no check has established as an estimate or an assumption with its basis, never as a fact |
+| Estimates | Present a criterion value no check has established as an estimate or an assumption with its basis, never as a fact |
 | Comparison | You should compare the alternatives against the criteria quantitatively, through a selection model such as a weighted sum |
 | Optimization | Where the decision is formalized as an optimization problem, solve that problem for the alternatives |
 | Recommendation | Determine the preferred alternative by the criteria and recommend it, in real time where the work needs the decision so |

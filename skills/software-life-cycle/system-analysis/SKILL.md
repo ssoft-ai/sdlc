@@ -97,6 +97,6 @@ Outcomes served: results provided.
 | Step | What the agent does |
 |---|---|
 | Traceability | Maintain the traceability of the analysis results |
-| Its extent | You should keep it bidirectional throughout the life cycle, between the results and each item of the system for which the analysis supports a decision or gives a rationale, such as a value of a requirement or an architecture alternative, in the place the project keeps its traces, such as a data store, or in a place you propose where none is named |
+| Its extent | Keep it bidirectional throughout the life cycle, between the results and each item of the system for which the analysis supports a decision or gives a rationale, such as a value of a requirement or an architecture alternative, in the place the project keeps its traces, such as a data store, or in a place you propose where none is named |
 | Baseline | Maintain the key information items selected for baselines |
 | Its candidates | You should offer the analysis results and reports to the configuration management process as candidates for the baseline, which that process identifies, establishes and maintains |

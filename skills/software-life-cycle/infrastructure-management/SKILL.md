@@ -80,7 +80,7 @@ the pipeline".
 |---|---|
 | Requirements | Define and record, under the infrastructure strategy in force or, where none is recorded, the strategy proposed, the project's infrastructure requirements: the processes the infrastructure supports, the procedures, standards, environments, tools and techniques it needs to support them, what it takes from and gives to the system it serves, and how the acceptance of an element is shown; an explicit request states its own |
 | Requirement change | Propose for decision a change of the project's requirements where a change or an improvement of the infrastructure calls for it |
-| Scope | You should cover in them, where the project's processes need it, security, throughput and data exchange, backup and recovery by `references/planning.md`, remote access, workspace and equipment, user support and technical servicing |
+| Scope | Cover in them, where the project's processes need it, security, throughput and data exchange, backup and recovery by `references/planning.md`, remote access, workspace and equipment, user support and technical servicing |
 | What is missing | You should propose what a recorded infrastructure strategy lacks, and present it with the output of the work for decision |
 | Constraints on the system | Pass the requirements and design constraints the infrastructure places on the system - functional, operational, process -, and the requirements on their interaction, to the system/software requirements definition process as a change request, which that process decides, where the infrastructure sets any |
 | Specification | Identify and specify the infrastructure elements: tools, software, hardware, services and standards |

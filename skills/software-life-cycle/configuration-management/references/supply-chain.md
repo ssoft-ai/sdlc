@@ -18,4 +18,4 @@ Outcomes served: baselines established.
 |---|---|
 | Acquirer's agreement | Before a baseline is established with the supplier, present it for the acquirer's agreement and record the answer |
 | Analyses | You should base that presentation on the analyses of the project assessment and control process |
-| Formal baselines | You should present the selected baselines for the acquirer to formalize with you, following the practice of the industry, as far as the agreement involves the acquirer, and record the answer |
+| Formal baselines | Present the selected baselines for the acquirer to formalize with you, following the practice of the industry, as far as the agreement involves the acquirer, and record the answer |

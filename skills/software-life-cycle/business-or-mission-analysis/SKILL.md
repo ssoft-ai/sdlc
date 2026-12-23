@@ -71,7 +71,7 @@ rather than a solution - "users complain about slow reports: what should be done
 | Gaps | Name what the organization's strategy lacks for analysing the problem or the opportunity |
 | Factors | Identify and analyse the problems, challenges and opportunities in the context of the trade-space factors |
 | Problem | Define the problem or the opportunity and record it as the problem or opportunity space |
-| No solution in it | You should define the problem or the opportunity with its context and key parameters, tied to no given solution while the solution can still be a change in operation, a change to an existing product or service, or a new system |
+| No solution in it | Define the problem or the opportunity with its context and key parameters, tied to no given solution while the solution can still be a change in operation, a change to an existing product or service, or a new system |
 | Concepts | Define and record the preliminary life cycle concepts for every stage of the life cycle, the operational concept included |
 | Classes | Identify and record the alternative solution classes that cover the possible solutions |
 | Services | You should determine for each class the expected services that can be in demand |

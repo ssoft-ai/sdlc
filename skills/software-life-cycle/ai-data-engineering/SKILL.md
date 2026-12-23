@@ -76,7 +76,7 @@ Outcomes served: data identified, data prepared for analysis.
 |---|---|
 | Preparing for analysis | Prepare data for manual analysis, so that it gives a deeper understanding of the data in support of this process and of the building of the model |
 | Exploration | Analyse and explore the data to understand the domain, the problem and the questions the data raise |
-| New needs | You should take into the work of this process the other data and the other processing that the exploration shows a machine learning model needs |
+| New needs | Take into the work of this process the other data and the other processing that the exploration shows a machine learning model needs |
 | Analysis results | Record the data analysis results and pass them to the implementation process, which builds the model, and pass them, with the data sets they analyse, to the knowledge acquisition process, which can draw on them in collecting and refining knowledge |
 
 ## Analysing the quality of the data
