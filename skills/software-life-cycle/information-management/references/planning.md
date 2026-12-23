@@ -1,24 +1,30 @@
 # Planning information management
 
-## Preparing for information management
+## Writing or changing an item
 
-Outcomes served: information defined, representations defined, information handled.
+Outcomes served: information defined, representations defined.
 
 | Subject | What the agent does |
 |---|---|
-| Strategy | Define the information management strategy - what is documented, in which part of the organization and at which stages of the life cycle of the product or the service -, taking it from the project's rules, naming what is missing and proposing a place for it |
-| Views of a subject | You should provide in the strategy for information on the same subject being developed differently, at different stages and for different users, such as an interface description for a developer and for a user |
-| Items | Define the items managed during the life cycle and those retained, by the organization's policy or the legislation as the request, the requirements or the records state it, for a defined period after its end, and the documents the life cycle of the product produces, and record them in the work product list |
-| Retention | Where an agreement covers an item, set its retention period after the end of the system's life by the agreement |
-| Documentation plan | Develop, record and carry out a documentation plan naming for each document its title, its purpose and content, its users, the procedures and the responsibility for its source data, development, review, change, approval, production, storage, distribution, maintenance and configuration management, and the schedule of its intermediate and final versions |
-| Configuration controls | Establish for documents the controls the configuration management process requires |
-| Source data under control | You should place the source data and the transformation tools of a document, with the documentation they produce, under configuration management |
-| Authority | Assign the authority and the duties for the origination, creation, accumulation, distribution, archiving, use and disposal of the items |
-| Rights | Define the rights, duties and obligations for the storage, transfer and access of the items |
-| Duties under the law | You should inform those who work with information of their duties under the legislation on data, security and privacy, as the request, the requirements or the records state them: ownership, the restrictions of an agreement, access rights, the protection of confidential, proprietary and personal information, intellectual property and patents |
-| Representation | Define the content, semantics, formats and structure of the items and the means of their representation, storage, transfer and retrieval |
-| Standards | Establish the standards for developing, changing and keeping documents, and the requirements for a document: format, title, date, identifier, version history, authors, reviewer, approver, content, purpose, distribution list |
-| Constraints | You should take into account the forms of information, such as audiovisual, textual, graphic and numeric, its media, such as electronic, magnetic, optical and paper, and the constraints of the organization, such as its infrastructure, the links between organizations and distributed work |
-| Information standards | Apply information standards and conventions on storage, transformation, transmission and presentation by the policy, the agreements and the legislation the request, the requirements or the records state |
-| Maintenance actions | Define the information maintenance actions, the analysis of the status of stored information for its completeness, integrity, validity, availability, security and suitability included |
-| Content of maintenance | You should include in them, where needed, the copying or migration to another medium or format when technologies change, or the preservation of the tools that read the archive |
+| What exists | Find the items the project has, who uses them, and what is missing, kept twice or wrong |
+| Need | Begin with what the readers need to know and when, not with the documents a project usually has |
+| Items | Define the items kept during the life cycle, and those kept after it with the time |
+| Obligations | Take into them what an agreement, the policy of the organization or a law requires, as the request, the requirements or the records state it |
+| Purpose of each | Define for each kind of item its purpose, its content and its readers |
+| Same subject | You should provide for a subject described for different readers, such as an interface for those who use it and for those who build it, and keep apart only what differs |
+| Form | Define the form of each kind of item, such as its format, its structure and the template it follows |
+| Identification | Define what identifies an item of each kind, such as its title, its date, its author and its version |
+| Place | Define where each kind of item is kept, so that its readers find it and it can be restored |
+| Duties | Define who writes, checks, approves, keeps and removes each kind of item |
+| Access | Define who may read and who may change what, and which information is restricted |
+| Distribution | Define who receives an item without asking for it, and on what schedule or event |
+| Upkeep | Define when an item is reviewed for whether it is still complete, true, available, protected and of use, such as with each release |
+| Lasting | You should provide for an item that outlives its tool or its medium, such as by a format others can read |
+| Schedule | Where items are due by a date, have their dates taken into the project plan |
+| Under configuration management | Define which items, with their source material and their tools, are placed under configuration management |
+| Risks | Forecast the risks to the information and of its use |
+| Process as a system | Analyse the planned handling of the information as a system: how the items, the people who write and read them, the tools and the restrictions act on each other |
+| Extent | You should set no more than the project is going to keep to |
+| Plan recorded | Record what is defined in the information management plan |
+| Its decision | Present the plan, or its change, for the decision of the party that decides on the project's rules |
+| Those it binds | Inform those who handle the information of their duties by the plan, those under an agreement or a law that the records name included |
