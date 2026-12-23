@@ -13,7 +13,7 @@ Force: a bare imperative is a duty - the work is wrong or harmful without it; "y
 This skill refines `design-definition` for its work product, the interface description - "the description" below: the record of what the sides of an interface may rely on.
 It takes the form the interface calls for, such as a definition a tool can read, a page, a drawing or a list of the steps between two teams.
 Where the sides are built and changed together, such as two modules of a program, the design of the part they belong to describes the interface.
-The interface requirements, the architecture description, the software design description and the customer manual are other work products.
+The interface requirements, the architecture description, the software design description and the user documentation are other work products.
 The terms and the tasks of `design-definition` apply to it; the rules below add what concerns the description itself.
 
 ## Before the work

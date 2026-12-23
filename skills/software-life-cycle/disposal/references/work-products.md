@@ -12,7 +12,7 @@ the other parties concerned are parties outside the life cycle.
 | the maintenance strategy | elements disposed, environment restored | the maintenance process |
 | the product release strategy | elements disposed | the maintenance process; the project planning process |
 | the product release information | constraints provided, elements disposed | the maintenance process |
-| the customer manual: updated during qualification testing | elements disposed | the verification process |
+| the user documentation: updated during qualification testing | elements disposed | the verification process |
 | the system requirements | constraints provided, elements disposed | the system/software requirements definition process |
 | the system: installed and in operation | elements disposed, reports available | the transition process |
 

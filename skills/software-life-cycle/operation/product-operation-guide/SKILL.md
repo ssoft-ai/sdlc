@@ -14,7 +14,7 @@ This skill refines `operation` for its work product, the product operation guide
 It takes the form its operators use, such as a file in the repository, a page or a document.
 The instructions it holds for a case of operation are operating procedures.
 A script or a job that carries out a step is a part of the guide.
-The installation guide, the customer manual, the problem management plan, the customer support procedure, the recovery plan and the incident report are other work products.
+The installation guide, the user documentation, the problem management plan, the customer support procedure, the recovery plan and the incident report are other work products.
 The terms and the tasks of `operation` apply to it; the rules below add what concerns the guide itself.
 
 ## Before the work
@@ -133,7 +133,7 @@ Check the guide by the criteria below.
 | Work product | Relation to the guide |
 |---|---|
 | the installation guide | ends where the product works; the guide refers to it for installing and upgrading |
-| the customer manual | tells how the product is used |
+| the user documentation | tells how the product is used |
 | the maintenance procedure | holds the steps of recurring work the guide does not hold itself |
 | the problem management plan | says who is called, how fast and who decides |
 | the operation strategy | sets the duties of the operators and the limits of the performance parameters |
