@@ -58,6 +58,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [quality-management-policy-and-procedure] Added the skill of the quality policy and manual
 - [knowledge-management-record] Added the skill of lessons learned and other know-how
 - [training-plan] Added the skill of the training plan
+- [training-documentation] Added the skill of the training documentation
 
 ### Changed
 
