@@ -29,7 +29,8 @@ organization's policy and procedures.
 | the quality record | policy improved | the quality assurance process |
 | the audit report | policy improved | the quality assurance process; the project assessment and control process, from audits |
 | the assessment report | policy improved | the life cycle model management process, from process assessment |
-| the evaluation report | results analysed, policy improved | the quality assurance process; the life cycle model management process, for the results of process improvements |
+| the evaluation report | results analysed, policy improved | the quality assurance process |
+| the process improvement report | results analysed, policy improved | the life cycle model management process |
 | the review minutes | policy improved | this process, from earlier reviews; the project assessment and control process, from the reviews of the project |
 | the benchmarking data | policy improved | other organizations and the industry |
 | the process performance data | policy improved | the measurement process |

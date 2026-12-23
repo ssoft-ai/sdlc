@@ -20,7 +20,7 @@ later one.
 | the acceptance criteria | request prepared, agreement established, product accepted | the stakeholder needs and requirements definition process |
 | the risk management plan | request prepared | the risk management process |
 | the acquisition plan | request prepared | the project planning process; the human resource management process, for training from an external supplier |
-| the policy | every outcome | the life cycle model management process |
+| the life cycle policy and procedure | every outcome | the life cycle model management process |
 | the supplier selection policy in force | request prepared, supplier selected | this process |
 | the supplier selection criteria | request prepared, supplier selected | this process, under the supplier selection policy |
 | the request for proposal: the request for supply | request prepared | this process, from the preparation for the acquisition |
