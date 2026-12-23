@@ -104,8 +104,9 @@ learnt from data, not explicitly programmed. Stakeholders can find such a system
 explainable, transparent, robust and understandable than programmed software, which lowers their
 trust; you should name this to them and pass it to risk management.
 
-At every stage, you should give attention to fairness, safety, security, privacy and personal
-data, reliability, transparency and explainability, accountability, availability, integrity and
+At every stage, you should give attention to the qualities that make an AI system trustworthy, such
+as fairness, safety, security, privacy and personal data, reliability, transparency and
+explainability, accountability, availability, integrity and
 maintainability - the more attention, the likelier the system is to cause harm - and you should pass
 the risks they raise to risk management.
 

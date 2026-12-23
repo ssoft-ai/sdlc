@@ -70,7 +70,9 @@ The tasks apply whenever a system element is designed or its accepted design is 
 | Evaluation of alternatives | Evaluate each non-developmental item and each new design alternative, for the element and for the system as a whole, against criteria derived from the expected design characteristics or the requirements of the element, for its suitability for the intended application under the constraints |
 | Preferred | Determine the preferred alternative for the element |
 | Support | You should apply the system analysis process or evaluations, and the decision management process, to the selection and the studies |
-| Achievability | Evaluate whether the design characteristics are achievable, forecasting the risks and analysing the process as a system |
+| Achievability | Evaluate whether the design characteristics are achievable |
+| Risks forecast | Forecast the risks to achieving them |
+| Process as a system | Analyse the process as a system |
 | Others' outputs | Where the design needs a change to an accepted output of another process - the architecture with its entities, their relationships, the allocation of requirements to them and its principles of design and evolution, or a requirement -, such as where a design characteristic cannot be achieved without it, pass a change request to that process, which decides it |
 | Enablers | Define or select the design enablers the design characteristics need |
 | Choice of enablers | In defining or selecting them, you should weigh compatibility, affordability, safety and the other critical properties in the planned operational environment, and human-centred design |

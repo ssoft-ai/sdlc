@@ -28,7 +28,7 @@ mission analysis, where set.
 | life cycle concepts | the operational concept - modes or states, scenarios, use cases - and the concepts of acquisition, support and withdrawal from operation |
 | organization's strategy | the goals, the vision, the roadmap and the product description the organization and the project have recorded |
 | business or mission analysis strategy | what the project has recorded - a proposal template, a roadmap review |
-| enabling systems | the product's usage data, the users' recorded requests, the organization's business systems and stores of information, market information, open to the agent |
+| enabling systems | the sources and the tools the analysis draws on, open to the agent, such as the product's usage data, the users' recorded requests, the organization's business systems and stores of information, and market information |
 
 Treat a request that names a solution or its class - "make feature X" - as the
 explicit request for the selection of that class.
@@ -67,7 +67,9 @@ rather than a solution - "users complain about slow reports: what should be done
 | Enabling systems | Identify and plan the enabling systems and services the analysis needs, with the requirements for them and the interactions with them |
 | Access | Obtain or acquire access to the enabling systems and services |
 | Their record | Record the enabling systems and services the analysis uses, with the documentation that comes with each |
-| Goals | Analyse the problem or the opportunity the request names, and those the organization's strategy identifies, against the goals and objectives that strategy sets, forecasting the risks and analysing the process as a system |
+| Goals | Analyse the problem or the opportunity the request names, and those the organization's strategy identifies, against the goals and objectives that strategy sets |
+| Risks forecast | Forecast the risks of each problem and opportunity analysed |
+| Process as a system | Analyse the process as a system |
 | Gaps | Name what the organization's strategy lacks for analysing the problem or the opportunity |
 | Factors | Identify and analyse the problems, challenges and opportunities in the context of the trade-space factors |
 | Problem | Define the problem or the opportunity and record it as the problem or opportunity space |

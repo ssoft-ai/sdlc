@@ -135,7 +135,8 @@ Outcomes served: product accepted, obligations satisfied.
 | Technical progress | Exchange information with the supplier regularly on the technical progress of the deliveries, the risks to their successful completion included |
 | Performance | Check the supplier's progress against the agreement regularly - technical characteristics, quality, cost, dates - so that the constraints on them are met |
 | Deviations | Name each deviation and risk and discuss it with the supplier |
-| Risks | Forecast, as the agreement is carried out, the risks to meeting it, analyse the course of the acquisition as a whole, and pass the risks to the risk management process |
+| Risks | As the agreement is carried out, forecast the risks to meeting it. Pass them to the risk management process |
+| Course of the acquisition | Analyse the course of the acquisition as a whole |
 | Duties | Check that every party meets its duties under the agreement, the acquirer included |
 | Reviews and audits | Monitor the supplier's progress through the reviews and audits the agreement and the acquisition plan define |
 | Joint reviews | Hold the joint reviews with the supplier on the acquirer's side and record each |

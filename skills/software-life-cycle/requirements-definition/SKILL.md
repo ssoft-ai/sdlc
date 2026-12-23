@@ -65,7 +65,8 @@ The tasks apply whenever requirements are defined or changed, from a requirement
 | Constraints | Define the necessary implementation constraints, those following from existing agreements and from management and technical capabilities included |
 | Content of the constraints | You should include in the constraints the implementation decisions that the architecture definition process allocates at a higher level, those that stakeholder requirements introduce, and those that constrain the solution, such as an accepted platform, a language or a mandatory component |
 | Source of a constraint | Name for each constraint its source: the process, the requirement or the decision that introduced it |
-| Requirement | Define the requirements with their rationale, consistent with the scenarios, interactions, constraints and critical characteristics of quality, safety and effectiveness of the system over its life cycle, and record them in the specification, a new or changed requirement once Its decision has approved it |
+| Requirement | Define the requirements with their rationale, consistent with the scenarios, interactions, constraints and critical characteristics of quality, safety and effectiveness of the system over its life cycle |
+| Recording | Record the requirements in the specification, a new or changed requirement once Its decision has approved it |
 | Record form | You should record the requirements in a form fit for management throughout the life cycle, with their rationale, decisions and assumptions |
 | No implementation | Keep a requirement from dictating a specific implementation, as far as the constraints allow |
 | Acceptance criteria | Define from the requirements the acceptance criteria for testing the software product, whose tests are to show the requirements met |

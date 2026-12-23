@@ -65,7 +65,9 @@ The common situation is a role or task to be staffed - "make the new contributor
 
 | Step | What the agent does |
 |---|---|
-| Need | Identify, collect, analyse and record the needs for human resources and skills - of management and technical personnel - from the current and expected projects and the organization's requirements and goals, and the requirements for the personnel to be recruited, as the human resource needs analysis, passing the staffing and the skill development each project needs to the project planning process for its project plan; an explicit request states its own |
+| Need | Identify, collect, analyse and record, as the human resource needs analysis, the needs for human resources and skills, of management and technical personnel, from the current and expected projects and the organization's requirements and goals; an explicit request states its own |
+| Recruited personnel | Identify, analyse and record in that analysis the requirements for the personnel to be recruited |
+| Need passed on | Pass the staffing and the skill development each project needs to the project planning process for its project plan |
 | Skills of personnel | Identify and record the skills of the personnel |
 | Skill register | Pass the skills recorded to the knowledge management process for its knowledge repository, within the limits of Place of records |
 | Means | You may meet a new need by training, hiring or another mechanism of personnel development |

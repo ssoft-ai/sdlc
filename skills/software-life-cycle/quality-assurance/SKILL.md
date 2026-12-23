@@ -58,7 +58,9 @@ The tasks apply whenever a product, a service or a process of the project is eva
 |---|---|
 | Planned activities | Carry out the quality assurance activities the strategy or the plan sets for the product or the process |
 | Criteria and methods | Define, before an evaluation, its criteria and methods - the criteria from the organization's quality criteria, the agreement's acceptance criteria and the project's rules, the methods such as review, inspection, testing, audit and analysis -, and record them as the quality criteria and, for a release, the product release criteria |
-| Evaluation | Evaluate quantitatively the system itself and the products and services supplied or produced for it, within it and for stakeholders outside it, with their documentation, for conformance to the criteria, the agreement, the standards and the instructions, and for having been carried out under the plans, to the confidence the quality requirements need, forecasting the risks and analysing the process as a system |
+| Evaluation | Evaluate quantitatively the system itself and the products and services supplied or produced for it, within it and for stakeholders outside it, with their documentation, for conformance to the criteria, the agreement, the standards and the instructions, and for having been carried out under the plans, to the confidence the quality requirements need |
+| Risks forecast | Forecast the risks this evaluation shows |
+| Process as a system | Analyse the process as a system |
 | Verification and validation | Check that the verification and the validation of the life cycle processes' outputs are performed to determine their conformance to the specified requirements |
 | Own work | Call your evaluation of a product you created or changed your own, never an independent one |
 | Independent evaluation | Leave the independent evaluation the strategy requires, such as another participant's review or an audit, to the party the strategy names |

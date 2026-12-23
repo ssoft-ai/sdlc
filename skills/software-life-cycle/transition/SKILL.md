@@ -118,7 +118,9 @@ Outcomes served: site prepared, installed and capable, people trained, ready for
 |---|---|
 | Site | Prepare the site for operation under the installation requirements and the criteria for the environment |
 | Site conduct | Prepare the site under the requirements of health, safety and security and the environmental instructions |
-| Delivery | Package and deliver the system for installation, to the place and at the time defined, as the agreement defines where there is one: the product that has passed qualification, its release approved by the configuration management process, with its detailed configuration and its technical and operational documentation |
+| Approved release | Before the delivery, see that the configuration management process has approved the release |
+| Delivery | Package and deliver the system for installation, to the place and at the time defined, as the agreement defines where there is one |
+| Delivered product | Deliver the product that has passed qualification, with its detailed configuration and its technical and operational documentation |
 | Interim storage | Where the delivery needs interim storage, you should keep the product in it until the delivery |
 | Staged delivery | Where the delivery is staged, deliver in complete parts |
 | Disruption | Where the system is upgraded in operation, carry out its transition with the least disruption of its continuing operation |
@@ -155,11 +157,12 @@ Outcomes served: ready for operation, traceability established.
 | Step | What the agent does |
 |---|---|
 | Results | Record the transition results - the delivery, the installation, the demonstrations, the readiness conclusion and the commissioning - and each anomaly met |
-| Anomalies | Look for anomalies in the transition strategy, the enabling systems, the execution of transition and the definition of the system, and name the source of each |
+| Anomalies | Look for anomalies in all that the results rest on, such as the transition strategy, the enabling systems, the execution of transition and the definition of the system |
+| Source of an anomaly | Name the source of each anomaly found |
 | Divergence | Where the interaction between the system, its operational environment and the systems enabling its use diverges from what was expected, take corrective actions, have the requirements changed through a change request, or do these together |
 | Anomaly analysis | You should have the project assessment and control process analyse the data of the anomalies for their root cause, corrective actions, improvements and lessons learned |
 | Defects | Where an anomaly is a defect of an accepted requirement, architecture or design, pass the correction you propose for it as a change request to the process that owns that output: the system/software requirements definition, the architecture definition or the design definition process |
-| Problems | Record the operational incidents and the problems met, pass them to the problem resolution of the quality assurance process, and follow each to its resolution |
+| Problems | Record the operational incidents and the problems met. Pass them to the problem resolution of the quality assurance process. Follow each to its resolution |
 | Resolution | You should leave the resolution of the problems to the quality assurance and project assessment and control processes, and the changes of the requirements, the architecture, the design or the system elements to the other technical processes |
 | Repetition | After a correction, repeat the steps of transition it affects |
 | Traceability | Maintain and record the traceability of the transitioned elements: which version of which element is installed in which environment, and when |

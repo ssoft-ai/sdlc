@@ -52,7 +52,7 @@ a new project, whose authorization opens its development stage.
 
 | Situation | File | Enters at |
 |---|---|---|
-| the organization has recorded no portfolio management methods, or the recorded ones lack an element of the Methods step, or it sets or changes them | `references/methods.md` | Evaluation |
+| the organization has recorded no portfolio management methods, or the recorded ones lack an element of the steps Methods and Methods for several projects, or it sets or changes them | `references/methods.md` | Evaluation |
 | the organization runs or plans other projects too, or projects share people, resources, enabling systems or system elements | `references/several-projects.md` | Evaluation; Viability of `references/assessing.md` |
 | a project is assessed, its indicators checked, a portfolio change proposed, or it is to continue, be redirected, suspended or cancelled | `references/assessing.md` | after Authorization |
 | a project's agreement is complete, or the project is to be closed or removed from the portfolio | `references/closing.md` | after Authorization |
@@ -85,4 +85,6 @@ The common situation is a project to be started - "start version 2.0".
 | Resources | Define and record its resources, duties, budget and constraints, and allocate the resources and budget it needs to achieve its goals and objectives |
 | Reporting | Define and record its reporting requirements and the milestones at which its execution is reviewed and directed |
 | Notice | Pass to whoever manages it, where that is not the user, its management duties, accountability, authority and reporting requirements, keeping the message as the communication record |
-| Authorization | Authorize the project to begin executing its agreed project plans, technical plans included, once the project planning process has developed and agreed them, and record the authorization with those plans as the commitment giving it authority, entering the project in the record of the portfolio as under way |
+| Authorization | Once the project planning process has developed and agreed the project plans, technical plans included, authorize the project to begin executing them |
+| Authorization record | Record the authorization with those plans as the commitment giving the project its authority |
+| Project under way | Enter the authorized project in the record of the portfolio as under way |

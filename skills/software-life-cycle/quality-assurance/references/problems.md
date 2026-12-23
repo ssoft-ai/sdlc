@@ -21,7 +21,9 @@ Outcomes served: evaluations performed, results provided.
 | Other attributes | You may classify a problem also by other attributes, such as criticality, urgency and relevance |
 | Incident resolved or raised | Resolve an incident or raise it to a problem |
 | Urgent correction | Obtain authorization for an urgent correction of a problem that needs resolution before the actual change, and have the process that owns what changes apply it once authorized |
-| Analysis | Analyse and classify each problem - investigate and diagnose its cause, evaluate its impact, determine and agree the actions and the resolution -, the deviations from the agreed requirements and from the organization's quality goals included, and record the analysis as the analysis report |
+| Analysis | Analyse and classify each problem, the deviations from the agreed requirements and from the organization's quality goals included: investigate and diagnose its cause, and evaluate its impact |
+| Agreed resolution | Determine and agree the actions on each problem and its resolution |
+| Record of the analysis | Record the analysis, with the actions and the resolution agreed, as the analysis report |
 | Options | You should name the possible response options in the results of the analysis |
 | Known error | You may consider in the analysis whether the problem is a known error and whether it affects applications on more than a platform |
 | Response | Set the priority of the responses to problems and carry them out, having the process that owns what changes carry out the actions that eliminate a problem, and check their implementation by a review |
