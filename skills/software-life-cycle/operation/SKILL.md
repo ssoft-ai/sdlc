@@ -180,7 +180,7 @@ Outcomes served: services delivered, performance monitored, customer supported.
 | Changes | Pass to the maintenance process each problem report that calls for a correction, a function or a feature omitted before, or an improvement of the system |
 | Temporary solution | Where a reported problem has a temporary solution until its permanent correction is released, make that solution available to whoever reported the problem, with the conditions of its use |
 | Traceability | Maintain and record the traceability of the operated elements |
-| Traceability extent | Keep it bidirectional throughout the life cycle, between the operated elements and the business or mission needs, the operational concept, the concept of operations of the system and the stakeholder requirements |
+| Traceability extent | Keep it bidirectional throughout the life cycle, between the operated elements and the business or mission needs, the operational concept and the stakeholder requirements |
 | Baseline | Maintain the key information items selected for baselines |
 | Baseline candidates | You should offer the operation strategy and the other information items of operation to the configuration management process as candidates for the baseline, which that process identifies, establishes and maintains |
 

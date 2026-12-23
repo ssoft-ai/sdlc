@@ -1,29 +1,23 @@
-# Conflicting and problematic requirements
+# Conflicts
 
-## Preparing for needs and requirements definition
+## Understanding the need
+
+Outcomes served: stakeholders identified.
+
+| Subject | What the agent does |
+|---|---|
+| Against the system | Do not take the aims of someone who acts against the system, such as an attacker, as needs |
+| Where they go | Pass such aims to the risk management process, and to the requirements for security |
+
+## Turning needs into requirements
 
 Outcomes served: requirements defined, agreement achieved.
 
 | Subject | What the agent does |
 |---|---|
-| Conflicting classes | Present a common set of acceptable requirements for the agreement of classes of stakeholders whose interests conflict with each other but not with the system, and record the answer |
-| Parties against the system | Leave unsatisfied the intentions of a stakeholder acting against the system, such as an adversary, and pass them to the risk management process, threat analysis, the system analysis process or the system requirements for security, adaptability and resilience |
-| Their agreement | Do not present anything, under Agreement of `SKILL.md`, for the agreement of a party acting against the system; for such a party this row governs over that step |
-
-## Analysing needs and requirements
-
-Outcomes served: requirements defined, agreement achieved.
-
-| Subject | What the agent does |
-|---|---|
-| Problems | Resolve the problems of the requirements, those breaking a characteristic of a requirement or of the set included |
-| Their kind | You should treat as such problems also the requirements that cannot be implemented or are impractical |
-| Agreed resolution | Present a resolution that changes or rejects a stakeholder's requirement for that stakeholder's agreement, and record the answer |
-| Explanations | Explain conflicting, impractical and unrealizable requirements and present the proposals for them for agreement, recording the answer |
-
-## Managing needs and requirements definition
-
-Outcomes served: agreement achieved.
-
-You should ask in the agreement for the confirmation that resolving conflicts has not distorted the
-stakeholders' intentions.
+| Conflict | Resolve requirements that conflict, or that cannot be met or are not worth their cost, by a proposal |
+| Explanation | Explain to the stakeholders concerned what conflicts or cannot be met, and why |
+| Common set | Where the interests of stakeholders are against each other, present a set of requirements all of them can accept |
+| Changed or rejected | Present a resolution that changes or rejects a requirement to the stakeholder it comes from, and record the answer |
+| No agreement | Where they do not agree, present the matter for the decision of the party that decides on the requirements of the project |
+| Intent kept | You should have the stakeholders confirm that the resolution keeps what they meant |

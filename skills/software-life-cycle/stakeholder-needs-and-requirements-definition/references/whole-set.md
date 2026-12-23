@@ -1,48 +1,27 @@
-# Requirements defined whole
+# The requirements of a whole system or a release
 
-## Preparing for needs and requirements definition
+## Understanding the need
 
-Outcomes served: stakeholders identified.
-
-| Subject | What the agent does |
-|---|---|
-| Roles | You should check the list of stakeholders against the roles: users, operators, supporters and maintainers, developers, producers, trainers and disposers, the acquirer and the supplier, those responsible for external interacting entities, regulatory bodies, representatives of the public |
-
-## Defining stakeholder needs
-
-Outcomes served: requirements defined.
+Outcomes served: stakeholders identified, needs defined.
 
 | Subject | What the agent does |
 |---|---|
-| Down-selection | Prioritize the selected needs and down-select them |
-| Support | You should set the priorities with the help of the decision management process, and have the system analysis process evaluate the feasibility of the needs and the impact of other factors |
+| Roles | You should check the stakeholders against the roles there can be, such as users, operators, support, maintainers, developers, trainers, those who dispose of the system, the acquirer, the supplier, those who run the systems it works with, regulators and the public |
+| Selection | Select by their priority the needs the system or the release is to meet |
+| Help with priorities | You should have the decision management process weigh priorities that are in question, and the system analysis process the feasibility and the effects of the needs |
 
-## Transforming needs into stakeholder requirements
-
-Outcomes served: requirements defined, traceability established.
-
-| Subject | What the agent does |
-|---|---|
-| What the records keep | You should keep in the records of the requirements the baseline and the changes of the needs with their origin, so that the records ground the traceability to the decisions of business or mission analysis, to the system requirements and to the requirements for elements, serve as a source of knowledge for later systems, and answer stakeholders on the status of their requirements |
-
-## Analysing needs and requirements
-
-Outcomes served: requirements defined.
-
-| Subject | What the agent does |
-|---|---|
-| Question | You should state to the system analysis process the analysis question: the problem, the goals, the fidelity required |
-| Feasibility | You should have the system analysis process evaluate the feasibility and the affordability of the requirements |
-| Verification and validation | You should apply the verification and validation processes in the analysis |
-
-## Managing needs and requirements definition
+## Turning needs into requirements
 
 Outcomes served: requirements defined, agreement achieved, traceability established.
 
 | Subject | What the agent does |
 |---|---|
-| Approvals | Present the requirements for the agreement, with the necessary approvals, of the representatives of all teams working to them and of the other parties bound to them by a contract, and record the answers |
-| Supply | Take the agreed set, where the project supplies under an agreement, as the basis for negotiating and agreeing supply |
-| Review | Review the requirements at the points of key decisions of the life cycle to take account of changed needs |
-| Candidates | You should propose the needs, the stakeholder requirements and the operational concepts as the candidates for the baseline, which the configuration management process establishes and maintains |
-| Traceability over the life cycle | Keep the traceability in each direction throughout the life cycle - needs and requirements, stakeholders and sources, the organization's strategy, the business or mission problems and opportunities - and to the system solutions, in the place the project keeps the requirements |
+| Feasibility | You should pass to the system analysis process the question whether the requirements can be met and paid for |
+| Checks | You should have the verification and validation processes take part in the analysis |
+| Understood | You should have the stakeholders confirm that they understand the requirements as these are meant |
+| Approval | Obtain the approval of each party that works to the requirements or is bound to them by an agreement |
+| Supply | Where the project supplies under an agreement, take the agreed set as the basis of negotiating it |
+| Baseline | You should propose the needs, the requirements and the operational concept for a baseline, which the configuration management process establishes |
+| History | You should keep the changes of the needs with where they came from, so that stakeholders can be told how their requirements stand and later systems can learn from them |
+| Review | Review the requirements at each key decision of the life cycle for needs that have changed |
+| Traces kept | Keep the traces from the goals of the organization and the problems, through the needs and the requirements, to the system requirements and the solution, in both directions throughout the life cycle |

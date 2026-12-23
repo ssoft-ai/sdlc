@@ -8,7 +8,9 @@ The processes that work to the architecture receive it as the architecture descr
 
 | Work product | Outcomes it serves | Source |
 |---|---|---|
-| the life cycle concepts: the operational concept and others | concerns addressed, context defined | the business or mission analysis process; the stakeholder needs and requirements definition process |
+| the life cycle concepts: the operational concept and others | concerns addressed, context defined | the business or mission analysis process |
+| the life cycle concepts: those beside the operational concept | concerns addressed, context defined | the stakeholder needs and requirements definition process |
+| the operational concept | concerns addressed, context defined | the stakeholder needs and requirements definition process |
 | the selected solution class: the decision record | concerns addressed | the business or mission analysis process |
 | the stakeholder requirements | concerns addressed, traceability developed | the stakeholder needs and requirements definition process |
 | the system requirements | concerns addressed, views developed, concepts allocated, elements defined, candidates evaluated, aligned with the requirements, traceability developed | the system/software requirements definition process |
