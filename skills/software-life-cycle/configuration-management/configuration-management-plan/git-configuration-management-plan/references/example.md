@@ -7,7 +7,7 @@ Replace the names with those of the project at hand.
 ````markdown
 ## Branches
 
-A branch is named `<author>/<goal>` in lowercase, the words joined by hyphens: `petrov/keep-slot-across-midnight`.
+A branch is named `<author>/<goal>` in lowercase, the words joined by hyphens: `ivanov/free-slot-after-timeout`.
 
 - `<author>` is the surname or the login of whoever owns the work, the same in all their branches.
 - `<goal>` says what is true once the work is done; for a change of structure alone, what the structure becomes.
