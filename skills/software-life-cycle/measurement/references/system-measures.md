@@ -1,15 +1,14 @@
 # Measuring the system
 
-## Performing measurement
+## Measuring and reporting a value
 
 Outcomes served: data collected, data analysed, information provided.
 
-The measures and their units are those recorded under the step Measure of `SKILL.md` or in
-`references/planning.md`.
-
 | Subject | What the agent does |
 |---|---|
-| Calculated values | Estimate, where an information need asks for the possible operation of the system, the values of its measures by direct calculation or by modelling, hypothetical operating conditions included, analyse them, and report them as estimates with the model they rest on |
-| Resilience | Measure, where an information need or a requirement concerns the system's resilience to unauthorized information and technical impacts, its effectiveness and stability under such impacts, by test benches or test ranges where the project has them |
-| Analytical report | Report to the stakeholders, in an analysis report for the management of the project and the system, the results that bear on the quality or safety of the product and forecast the risks, the effectiveness and the capabilities of the system |
-| Retirement | Assess, at the retirement of the system, whether the requirements and the constraints of its withdrawal and disposal are met |
+| Before operation | Where a value of the system in operation cannot be measured yet, estimate it, such as by a measurement in a like environment, a calculation or a model |
+| Conditions assumed | State the conditions the estimate assumes, the operating conditions included |
+| Check of the model | You should check the model against values already measured, such as those of an earlier version |
+| Resistance | Where a need or a requirement concerns the resistance of the system to attacks or disturbances, measure how it works under them, such as on a test bench |
+| Quality and safety | Report to those who answer for the project and the system the results that bear on the quality or the safety of the product, with the risks, the effectiveness and the abilities of the system they let one expect |
+| Retirement | At the retirement of the system, assess whether the requirements and the constraints of its withdrawal and disposal are met |
