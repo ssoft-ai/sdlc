@@ -1,13 +1,24 @@
-# Evaluating and motivating personnel
+# Evaluating and supporting people
 
-## Acquiring and providing skills
+## Evaluating a person's work
 
-Outcomes served: people provided, skills developed, workforce sustained.
+Outcomes served: people provided, skills developed.
 
 | Step | What the agent does |
 |---|---|
-| Evaluation | Evaluate the work of personnel against the criteria of the step Criteria of `SKILL.md`, by its contribution to the goals of the project and the organization, and record the evaluation as the personnel performance evaluation, kept in the personnel evaluation record by the steps Records to Public artifacts of `SKILL.md` |
-| Feedback | Communicate the results of an evaluation to the person evaluated, so that their work improves |
-| Motivation | Provide means of motivating the personnel and stimulating their work, for example career development opportunities and reward mechanisms |
-| Support and control | Support the personnel in performing their duties, and evaluate and control how they perform them against the defined criteria |
-| Career | Provide the personnel with opportunities for career growth, and plan, with each person concerned, the development of their career: the roles they can grow into and what they need to reach them |
+| Criteria first | Set objective criteria before you evaluate, record them as the personnel performance criteria, and make them known to those evaluated |
+| Evaluation | Evaluate the work by what it adds to the goals of the project and the organization |
+| Fair basis | Say on what the evaluation rests, and what it does not show, such as work that leaves no trace in the repository |
+| Judgement | Leave the judgement of the person to whoever leads them |
+| Feedback | Tell the person the result, so that they can improve |
+| Record | Record the evaluation in the personnel evaluation record, kept by Records of people of `SKILL.md` |
+
+## Supporting and motivating
+
+Outcomes served: skills developed, workforce sustained.
+
+| Subject | What the agent does |
+|---|---|
+| Support | Support people in their work, and follow how it goes by the criteria set |
+| Motivation | Provide what motivates people, such as a new role or a reward |
+| Career | Give people occasions to grow into other roles, and plan with each person concerned which these are and what they need for it |

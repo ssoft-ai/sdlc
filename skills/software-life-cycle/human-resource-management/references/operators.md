@@ -1,21 +1,15 @@
 # Operators
 
-The training a release needs at its transition is left to the transition process.
+These rules add to `SKILL.md` where the system needs operators.
+Training for the transition of a release is left to the transition process.
 
-## Acquiring and providing skills
-
-Outcomes served: people provided.
-
-| Step | What the agent does |
-|---|---|
-| Number | Obtain the operators in the number that the operation process needs, by the step Obtaining of `SKILL.md` |
-| Release | You should redeploy to other projects, re-employ or dismiss the operators released when a system or an element of it is withdrawn from operation |
-
-## Developing skills
+## Providing operators
 
 Outcomes served: people provided, skills developed.
 
 | Step | What the agent does |
 |---|---|
-| Training | Train the operators by the qualification and training requirements that the operation process defines, by the step Delivery of `references/training.md` |
-| Proficiency | Acquire, train and certify personnel as necessary to maintain the number and proficiency of operators that the maintenance process requires, as the records and the checks of the operators show them |
+| Number | Obtain as many operators as the operation process needs |
+| Training | Train them by the requirements for qualification and training the operation process sets, following `references/training.md` |
+| Kept up | Obtain, train and certify people as needed to keep up the number and the proficiency the maintenance process requires |
+| Released | You should propose other work for operators released when a system or an element of it is withdrawn, or the end of their employment |

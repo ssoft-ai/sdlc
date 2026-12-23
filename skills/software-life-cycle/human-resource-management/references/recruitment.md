@@ -1,21 +1,18 @@
-# Planning the staff
+# Planning for people
 
-## Identifying skills
+These rules add to Filling a role of `SKILL.md`.
 
-Outcomes served: skills identified.
+## Filling a role
 
-| Step | What the agent does |
-|---|---|
-| Review | Review regularly the requirements of the projects and the organization for the human resources and skills of management and technical personnel, so that they are acquired or developed in time |
-
-## Acquiring and providing skills
-
-Outcomes served: people provided, skills developed.
+Outcomes served: skills identified, people provided, skills developed.
 
 | Step | What the agent does |
 |---|---|
-| Recruitment and retention | You should recruit personnel with the experience and skills the projects need, as the records of their experience and skills show, and provide for retaining them |
-| Staff composition | You should evaluate and analyse the staff composition: mastery, motivation, the ability to work in a team, the need for retraining, reassignment or redeployment |
-| Human resource plan | Draw up, record and keep up to date the human resource management plan: the staffing and the skill development of the projects and the organization |
-| Recruitment plan | Draw up and record a systematically updated recruitment plan for personnel competent for the needs of the projects and the organization, as part of the human resource management plan |
-| Pool | Maintain and manage the pool of personnel, qualified as the records show, needed to staff the ongoing projects |
+| Review | Review at set intervals which people and skills the projects and the organization need, those of managers included, so that they are obtained or developed in time |
+| Requirements | Record what is required of the people to be recruited |
+| Staff as it is | You should look at how the staff is made up, such as what people master, what drives them, how they work together, and who needs training or another role |
+| Plan | Draw up and keep up to date the human resource management plan, with the staffing and the skill development of the projects and the organization |
+| Recruitment plan | Include in it a recruitment plan, brought up to date regularly |
+| Recruitment | You should recruit people whose experience and skills, by what they can show, fit the needs |
+| Retention | You should provide for keeping them |
+| Pool | Maintain a pool of qualified personnel from which the projects are staffed |

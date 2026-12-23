@@ -9,7 +9,7 @@ Outcomes served: knowledge developed, knowledge available.
 
 | Step | What the agent does |
 |---|---|
-| Obtaining | Develop the asset or acquire it, such as a library, a training material, a pattern or a reference architecture |
+| Obtaining | Develop the asset or acquire it, such as a library, training documentation, a pattern or a reference architecture |
 | From outside | Leave the acquisition from outside the organization to the acquisition process |
 | Fit for others | Remove from the asset what ties it to the product it comes from, or say what the tie is |
 | Record | Record what the asset does, how it is used, and where it is not fit to be used |

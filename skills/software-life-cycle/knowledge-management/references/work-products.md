@@ -25,7 +25,7 @@ The users of an asset, those who know or need something, the participants of the
 | the asset specification in force | strategy defined, taxonomy defined, knowledge developed | this process |
 | the acquisition plan | knowledge developed | the project planning process |
 | the project plan | knowledge developed | the project planning process |
-| the training material in force | knowledge developed | this process |
+| the training documentation in force | knowledge developed | this process |
 | the reusable object | knowledge developed, knowledge available | the implementation process; the acquisition process, for an asset obtained; this process; the AI data engineering process, for the data sets and the data preparation scripts |
 | the hardware resources register | strategy defined, knowledge developed, knowledge available, use analysed | the infrastructure management process |
 | the software assets register | strategy defined, knowledge developed, knowledge available, use analysed | the infrastructure management process |
@@ -61,7 +61,7 @@ The users of an asset, those who know or need something, the participants of the
 | the domain architecture | strategy defined, taxonomy defined | the architecture definition process, for the architecture of a product of the domain |
 | the domain interface specification | taxonomy defined, knowledge developed | the architecture definition process |
 | the asset specification | strategy defined, taxonomy defined, knowledge developed | the implementation process; the acquisition process, for an asset to be obtained |
-| the training material | knowledge developed | the human resource management process, as a resource for training |
+| the training documentation | knowledge developed | the human resource management process, as a resource for training |
 | the reusable object | knowledge developed, knowledge available | the design definition process; the implementation process, each applying the asset in products |
 | the hardware resources register | strategy defined, knowledge developed, knowledge available, use analysed | the infrastructure management process, for the assets registered |
 | the software assets register | strategy defined, knowledge developed, knowledge available, use analysed | the infrastructure management process, for the assets registered |
