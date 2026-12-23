@@ -13,7 +13,7 @@ and the supplier organization are parties outside the life cycle.
 | the stakeholder requirements | services delivered, performance monitored | the stakeholder needs and requirements definition process |
 | the service requirements | services delivered, customer supported | the acquirer |
 | the product operation guide: the criteria for operational use | services delivered, performance monitored, customer supported | this process |
-| the acceptance test plan | services delivered | this process |
+| the acceptance plan | services delivered | this process |
 | the installation plan | services delivered | the transition process |
 | the installation guide | services delivered | the transition process |
 | the system: the installed system | services delivered | the transition process |
@@ -44,7 +44,7 @@ and the supplier organization are parties outside the life cycle.
 | the service requirements: those the operation strategy adds | services delivered, customer supported | the acquirer |
 | the operation strategy | services delivered | the configuration management process, for the baseline |
 | the product operation guide | services delivered, performance monitored, customer supported | the operators and the users; the maintenance process; the transition process, for the criteria for operational use |
-| the acceptance test plan | services delivered | this process, for the operational testing of releases |
+| the acceptance plan | services delivered | this process, for the operational testing of releases |
 | the quality criteria: the criteria for operational use | services delivered, performance monitored | the quality assurance process |
 | the acceptance record: the result of the operational testing and the admission | services delivered | the configuration management process; the transition process, for its readiness review |
 | the delivery record | services delivered | the configuration management process |

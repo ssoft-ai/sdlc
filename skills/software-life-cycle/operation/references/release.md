@@ -9,7 +9,7 @@ Outcomes served: services delivered.
 
 | Step | What the agent does |
 |---|---|
-| Acceptance test plan | Record the acceptance test plan each release is tested by |
+| Acceptance plan | Record the acceptance plan each release is tested by |
 | Operational testing | Test each release operationally, configured in the operational environment by the product configuration the transition process provides, for conformance to the functional requirements, evaluating it by the criteria for operational use and taking from the product release information what the release changes |
 | Admission | Admit the release to operational use only when the criteria for operational use are met |
 | Acceptance record | Record the result of the operational testing and the admission in the acceptance record, and pass it to the transition process, for its readiness review, and to the configuration management process |

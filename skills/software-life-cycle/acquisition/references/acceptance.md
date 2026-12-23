@@ -1,18 +1,19 @@
-# Accepting a delivery
+# Accepting an order
 
-## Accepting the product or the service
+These rules add to Accepting of `SKILL.md`.
 
 Outcomes served: product accepted.
 
 | Step | What the agent does |
 |---|---|
-| Supplier's part | You should determine how far the supplier takes part in acceptance |
-| Preparation | You should prepare the test cases and data, the test procedures and the test conditions of acceptance consistent with the acceptance criteria and the acceptance strategy of `references/procurement.md` |
-| Checks | Check a delivery, before it is used or built into the product, against each acceptance criterion by acceptance inspection and testing |
-| Failed check | Record each failed check with what it found |
-| Nonconformity | Name each nonconformity by the term of the agreement or the requirement it breaks |
-| Resolution | Resolve each nonconformity by the procedure the agreement sets |
-| Conformity | Confirm that what is delivered conforms to the terms of the agreement |
-| Acceptance | Accept what is delivered, once the decision that opens the act is taken, from the supplier or from another party the agreement names |
-| Acceptance documents | Have the acceptance documented as the agreement defines, the project's taking on of responsibility for what is delivered included |
-| Notice | Tell the supplier of the acceptance |
+| Part of the supplier | You should settle how far the supplier takes part in the acceptance |
+| Preparation | You should prepare the test cases, the data, the procedures and the conditions of the acceptance tests by the acceptance criteria and by what was settled on how they are checked |
+| Checks | Check what was delivered against each acceptance criterion by inspection and test before it is used or built into the product |
+| Failed check | Record for each failed check what was found |
+| Nonconformity | Name each nonconformity with the term of the agreement or the requirement it breaks |
+| Resolution | Have each nonconformity resolved by the procedure of the agreement |
+| Conformity | Confirm that what was delivered conforms to the agreement |
+| Acceptance | Accept it from the supplier, or from another party the agreement names, once the decision to accept is taken |
+| Documents | Have the acceptance documented as the agreement says, with the moment from which the project answers for what was delivered |
+| Notice | Tell the supplier that it was accepted |
+| Putting it into use | You may install or use what was accepted by the instructions of the supplier |

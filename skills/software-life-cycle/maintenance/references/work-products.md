@@ -54,7 +54,7 @@ The acquirer, the users, the personnel of operation and maintenance, and the oth
 | the system test plan | elements available | the verification process |
 | the test incident report | elements available | the quality assurance process, for problem resolution |
 | the traceability record | elements available | the verification process; the quality assurance process |
-| the acceptance test plan | elements available | the party that accepts the modification: the acquirer, where the agreement has it accept |
+| the acceptance plan | elements available | the party that accepts the modification: the acquirer, where the agreement has it accept |
 | the acceptance record | elements available, needs reported | the configuration management process |
 | the configuration record | elements available, needs reported | the configuration management process; the information management process |
 | the product release package | elements available, needs reported | the transition process; the acquirer, where the product is supplied under an agreement |
