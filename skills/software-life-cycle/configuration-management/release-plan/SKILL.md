@@ -103,7 +103,7 @@ Do the work on the plan by the tasks of `configuration-management`; the steps be
 
 | Step | What the agent does |
 |---|---|
-| Project's rules | Establish first what the project already sets for its releases, such as its support policy, its calendar, its product operation guide and the plans of its earlier releases |
+| Project's rules | Establish first what the project already sets for its releases, such as its maintenance strategy, its calendar, its product operation guide and the plans of its earlier releases |
 | Difference | Before the release is approved, name each change the baseline holds since the release before it and the plan does not, and each the plan holds and the baseline does not |
 | Date | Check the date asked for against the calendar of the project, the dependencies and the time the steps take |
 | Date that does not hold | Where the date asked for does not hold, present what stands against it and the nearest date that holds |
@@ -131,6 +131,7 @@ Check the plan by the criteria below.
 |---|---|
 | the configuration management plan | sets the scheme of versions, the criteria and the steps of a release that the plan follows |
 | the project plan; the product release strategy, where it stands apart | set the dates of delivery and the order of the releases the plan details |
+| the maintenance strategy | says which versions receive corrections |
 | the change request; the problem report; the modification request | are assigned to a release the plan holds, referred to under Release content |
 | the product release criteria | are met before the release is approved, referred to under Release criteria |
 | the product release approval record | records the approval of the release prepared by the plan |

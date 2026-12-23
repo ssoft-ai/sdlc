@@ -1,6 +1,6 @@
 ---
 name: customer-support-procedure
-description: Forms and keeps the customer support procedure - how the users of a product get help, from whom, by which channel and how fast, and how their questions, requests and complaints are answered -, such as a support page, a help section of a readme or the handbook of a support team, what it holds, its states, how it is checked, and an example. Use when it is to be said where users ask for help, what is supported and until when; when a support channel, its hours or its answers are set up or changed; when requests go unanswered or it is unclear who answers; when complaints need a way of their own. Not for answering a particular request, the way of a bug inside the project, nor for how the product is used.
+description: Forms and keeps the customer support procedure - how the users of a product get help, from whom, by which channel and how fast, and how their questions, requests and complaints are answered -, such as a support page, a help section of a readme or the handbook of a support team, what it holds, its states, how it is checked, and an example. Use when it is to be said where users ask for help and what they get help with; when a support channel, its hours or its answers are set up or changed; when requests go unanswered or it is unclear who answers; when complaints need a way of their own. Not for answering a particular request, the way of a bug inside the project, nor for how the product is used.
 metadata:
   sdlc-refines: operation
   sdlc-level: work-product
@@ -55,7 +55,7 @@ An element recorded elsewhere, such as in the contract, needs only a reference.
 | Answers often needed | the same questions come again | where their answers are found |
 | Languages | users write in different languages | in which they are answered |
 | Personal data | a request can carry data of persons or secrets | what is not to be sent, and who sees what is sent |
-| End of support | the support of a version or a product ends | when, and what the user can do then |
+| End of support | the support of a version or a product ends | when, as the maintenance strategy sets where there is one, and what the user can do then |
 | Looking back | the requests show what the product lacks | how often they are looked at together, by whom, and where the result goes |
 
 ## States
@@ -131,6 +131,7 @@ Check the procedure by the criteria below.
 | the customer request | is received and answered by the procedure |
 | the modification request | carries a request that needs a change of the product |
 | the contract | sets the level of support owed, where there is one |
+| the maintenance strategy | says which versions are supported and until when |
 | the customer manual | answers how the product is used |
 | the product release information | names the versions supported |
 | the customer satisfaction survey | asks how well the support served |
