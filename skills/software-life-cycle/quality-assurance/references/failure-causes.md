@@ -47,10 +47,13 @@ Where a rule of the project on defects and their correction disagrees with a rul
 | Failed correction | Where the failure remains after a correction, undo the correction and take the cause as not found |
 | Stop | Where a second correction has failed or no possible cause is left, leave the product as it was, and ask how to go on |
 | Moving failure | Where each correction moved the failure elsewhere, name the design as a possible cause |
-| Same defect | Search the product for the same defect elsewhere |
+| Same defect | Search for the same defect elsewhere in the product and in its other versions in use |
 | Defect elsewhere | Correct the same defect found elsewhere where the work covers it, and otherwise report it |
+| Versions not checked | Name to the user the versions that are or may be in use and that you did not check for the defect |
+| What the defect left | Look for what the defect has left wrong that its correction does not put right, such as a wrong record in use or a wrong message sent |
+| Correcting what it left | Where the defect has left something wrong, tell the user a way to find and correct it that the product allows, or that none is known |
 | Clean-up | Undo all that the experiments altered, such as added output, changed settings and disabled code |
-| Answer | Tell the user what failed, how it was reproduced and what the run showed, the cause with the experiment that confirms it, the correction and why it stands at that place, the test with its failure before and its pass after, and the other places with the same defect or that none was found |
+| Answer | Tell the user what failed, how it was reproduced and what the run showed, the cause with the experiment that confirms it, the correction and why it stands at that place, the test with its failure before and its pass after, the other places and versions in use with the same defect or that none was found, and what the defect left wrong or that nothing was found |
 | Answer without a correction | Where the work ends without a correction, tell the user what was run and seen, what was ruled out and how, what each correction tried showed, what is not checked yet, and that the product is unchanged |
 
 | A failure that comes and goes may depend on conditions such as | Experiment |
