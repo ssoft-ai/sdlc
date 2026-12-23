@@ -1,34 +1,29 @@
-# Beyond the product: the business, the mission and the organization
+# Beyond the product
 
-## Preparing for business or mission analysis
-
-Outcomes served: problem space defined.
-
-| Subject | What the agent does |
-|---|---|
-| Scope | You should cover in the analysis of the step Goals of `SKILL.md` the business or mission, the vision, the concept of operations and the other strategic goals of the organization, the deficiencies and bottlenecks in the existing capabilities of a system, product or service included |
-| Strategy as context | You should take the organization's strategy - its concept of operations, that is the intended ways of leadership in managing the organization, its strategic goals and plans, its new markets or mission elements, its known problems and opportunities - as the context of the analysis, and not define it |
-| Assumptions | You should name the organization's assumptions about the use of the system being developed and of the existing and future systems in support of its operations |
-| The organization as the system | You should treat the organization's strategy as part of the definition of the system where the system of interest is the organization itself |
-
-## Defining the problem and opportunity space
+## Finding the problem
 
 Outcomes served: problem space defined.
 
 | Subject | What the agent does |
 |---|---|
-| Range of factors | You should aim the analysis at understanding the space, the basis and the direction of the solution, considering, beyond the trade-space factors, changes in mission requirements, business opportunities and capabilities, and the improvements or the needs of the existing systems beyond the product |
-| Market report | You should record an analysis of a market in the market analysis report |
-| Methods | You may carry out the analysis as an external or an internal analysis, or as an analysis of strengths, weaknesses, opportunities and threats |
-| Portfolio | You should pass the results of the analysis to the portfolio management process as part of its decisions, presented for a decision where the analysis strategy does not provide for it |
-| Capabilities | Where the domain speaks of the capabilities of the organization, you should focus the analysis on the capabilities needed, determine the place in the trade space together with the portfolio management process, translate the problems and opportunities into target aspects of the system, and include the target capabilities in the problem or opportunity space |
+| Scope | You should cover the goals of the organization, its vision, its way of operating, and the deficiencies and the bottlenecks of what it has |
+| Problems of the strategy | Analyse also the problems and the opportunities the organization's strategy names against its goals |
+| Strategy as given | You should take the organization's strategy as the frame of the analysis, and not define it |
+| The organization as the system | Where the organization itself is what is to change, you should take its strategy as a part of the definition of the system |
+| Assumptions | You should name what the organization assumes about the use of the system in its operations, beside its existing and future systems |
+| Range of factors | You should look also at changes of the mission, new business opportunities and the needs of the other systems of the organization |
+| Methods | You may use a method of analysis, such as one of strengths, weaknesses, opportunities and threats |
+| Market | You should record an analysis of a market in the market analysis report |
+| Capabilities | Where the organization plans by its capabilities, you should state in the problem which ones it needs, and derive from them what the system has to do |
+| Place among the projects | You should settle with the portfolio management process where such a capability stands among those the organization develops |
 
-## Evaluating alternative classes
+## Finding and comparing the solutions
 
 Outcomes served: classes analysed, class selected.
 
 | Subject | What the agent does |
 |---|---|
-| Portfolio criteria | You should take the portfolio's criteria among the evaluation criteria from the portfolio management process |
-| Alignment | You should align the selected classes with the organization's strategy |
-| Feedback | You should pass the feedback on the risks, the feasibility, the market factors and the alternatives for updating the organization's strategy, presented for a decision where the analysis strategy does not provide for it |
+| Criteria of the portfolio | You should take from the portfolio management process its criteria for the evaluation |
+| Alignment | You should check that the recommended class agrees with the organization's strategy |
+| Receivers | You should pass the product need assessment to the portfolio management process for its decisions |
+| Feedback | You should pass to those who decide on the organization's strategy what the analysis found that bears on it, such as risks, market conditions and alternatives |
