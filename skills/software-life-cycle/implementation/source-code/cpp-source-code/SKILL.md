@@ -69,6 +69,7 @@ A facility named below without a namespace is that of the standard library, or i
 | Choice from a number | Convert a number to an `enum class` that represents a closed set of choices only after checking the value |
 | Underlying type | Fix the underlying type of an `enum class` that represents a closed set of choices only where something outside the program sets it, such as storage, a protocol or a C interface |
 | Alternatives | Hold a value of alternative types in a `variant`, never in a `union` with a field that names the type |
+| Values of any type | Take a value whose type is left open by a template, or by an `any` where the type is known only at run time, never by `void*`, except at the boundary with C |
 | Visitors | Where a visitor of a `variant` handles each type by an overload of its own, make it a class at namespace scope and give it a generic overload that takes `const T&` and is declared `= delete`, as an implicit conversion otherwise picks another handler for a type added later |
 | Handled cases | Where a `switch` handles every enumerator, leave out `default`, so that the compiler reports an enumerator added later |
 | End after a switch | Where each case of such a `switch` returns, end the function after it by a failure, or by `unreachable()` where no other value can come |
