@@ -41,6 +41,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [architecture-description] Added the skill of describing how a system or its software is built
 - [interface-description] Added the skill of describing an API, a file exchange or another interface
 - [project-plan] Added the skill of planning a project, a release or a feature and its tasks
+- [risk-record] Added the skill of recording a risk, its decision and its course
 
 ### Changed
 
