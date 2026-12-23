@@ -10,7 +10,7 @@ Outcomes served: installed and capable, ready for operation.
 | Step | What the agent does |
 |---|---|
 | Deployment format | You should take into account, in the transition strategy and the installation, that the operational requirements can have a model deployed in a format other than the one it was developed in |
-| Updates provided | Provide in the transition strategy, and in the installation and servicing plan, for updating the models in use - by retraining, or by knowledge engineering - and for monitoring continuously the metrics set for the use of the AI system |
+| Updates provided | Provide in the transition strategy, and in the installation plan, for updating the models in use - by retraining, or by knowledge engineering - and for monitoring continuously the metrics set for the use of the AI system |
 
 ## Performing transition
 

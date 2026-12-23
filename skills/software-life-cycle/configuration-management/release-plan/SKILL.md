@@ -14,7 +14,7 @@ This skill refines `configuration-management` for its work product, the release 
 It takes the form the project plans its releases in, such as the milestones of the tracker with their descriptions, a roadmap, a page for each rollout, a document or a section of the project plan.
 A deployment plan and a rollout plan of a release are this work product under other names.
 The product release strategy, which says why the releases are made in this way, is a part of it or stands apart.
-The configuration management plan, the project plan, the installation and servicing plan, the transition strategy, the product release approval record and the configuration status report are other work products.
+The configuration management plan, the project plan, the installation plan, the transition strategy, the product release approval record and the configuration status report are other work products.
 The terms and the tasks of `configuration-management` apply to the plan; the rules below add what concerns the plan itself, in whatever form it takes.
 
 ## Before the work
@@ -134,7 +134,7 @@ Check the plan by the criteria below.
 | the change request; the problem report; the modification request | are assigned to a release the plan holds, referred to under Release content |
 | the product release criteria | are met before the release is approved, referred to under Release criteria |
 | the product release approval record | records the approval of the release prepared by the plan |
-| the transition strategy; the installation and servicing plan | set how the release is installed and put into operation, referred to where they hold a step of the plan |
+| the transition strategy; the installation plan | set how the release is installed and put into operation, referred to where they hold a step of the plan |
 | the configuration record; the delivery record | record the release and its delivery once made |
 | the configuration status report | states what the release holds against the releases before it |
 | the product release information | tells the readers of the release what it changes for them, from the content and the known errors of the plan |

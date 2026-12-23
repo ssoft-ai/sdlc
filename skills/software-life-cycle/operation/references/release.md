@@ -15,5 +15,5 @@ Outcomes served: services delivered.
 | Acceptance record | Record the result of the operational testing and the admission in the acceptance record, and pass it to the transition process, for its readiness review, and to the configuration management process |
 | Release records | Where the transition process has not recorded the delivery and the installation of the release, record them in the delivery record and the installation record, and pass them to the configuration management process |
 | Initialization | Ensure that the code and the database initialize, execute and terminate as the plan of operation and the installation guide specify |
-| Activation | Activate the system in its operational environment, under the installation and servicing plan, to present samples of its services or to show the continuity of their delivery |
+| Activation | Activate the system in its operational environment, under the installation plan, to present samples of its services or to show the continuity of their delivery |
 | Replacement | Where the system replaces an existing one being retired and this is agreed, maintain the quality and the continuity of the services, managing the changeover or the parallel operation during the agreed period, under the software retirement plan the disposal process provides, so that the continuing needs of the stakeholders are satisfied |
