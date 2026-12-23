@@ -72,7 +72,7 @@ The tasks apply whenever a system element is designed or its accepted design is 
 | Support | You should apply the system analysis process or evaluations, and the decision management process, to the selection and the studies |
 | Achievability | Evaluate whether the design characteristics are achievable |
 | Risks forecast | Forecast the risks to achieving them |
-| Process as a system | Analyse the process as a system |
+| Process as a system | Analyse how the choices for an element and the work on it act on the other elements and on those who build, use and maintain them, and record it with the design |
 | Others' outputs | Where the design needs a change to an accepted output of another process - the architecture with its entities, their relationships, the allocation of requirements to them and its principles of design and evolution, or a requirement -, such as where a design characteristic cannot be achieved without it, pass a change request to that process, which decides it |
 | Enablers | Define or select the design enablers the design characteristics need |
 | Choice of enablers | In defining or selecting them, you should weigh compatibility, affordability, safety and the other critical properties in the planned operational environment, and human-centred design |
@@ -97,5 +97,5 @@ The tasks apply whenever a system element is designed or its accepted design is 
 | Feedback | You should give the architecture definition process the feedback that confirms or consolidates the partitioning, alignment and allocation of the architectural entities to the system elements, and, through that traceability, the feedback for changing a system element to obtain the architectural characteristics, such as modularity, usability, interoperability and protection, that meet the expectations of the architecture for the stakeholders' concerns |
 | Evaluation | Evaluate the design decisions, the detailed design and the test requirements for consistency with the system requirements and the architecture, traceability to the requirements of the software item, internal consistency between the components and the units, correctness and feasibility of testing, so that the units can be built and tested, appropriateness of the design methods and standards, and feasibility of operation and maintenance, and record the results |
 | Reviews | Have the detailed design pass a technical review, which the verification process conducts, and a management review, which the project assessment and control process conducts |
-| Baseline | Maintain the key information items selected for baselines |
+| Baseline | Change an information item of this process that stands in a baseline only through change control, and do so when what it describes changes |
 | Configuration | You should have the configuration management process identify the candidates for the baselines, provide the information items, and establish and maintain the baselines and the configuration items |
