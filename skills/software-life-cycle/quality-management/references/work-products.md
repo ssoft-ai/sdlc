@@ -17,7 +17,7 @@ organization's policy and procedures.
 | the improvement plan | quality policy implemented, policy improved | the life cycle model management process |
 | the quality criteria in force | evaluation criteria established | this process |
 | the acceptance criteria | evaluation criteria established, results analysed, policy improved | the acquisition process, for the acceptance criteria of the agreement |
-| the quality plan | quality policy implemented, policy improved | the quality assurance process: the project's quality assurance plan |
+| the quality plan | quality policy implemented, policy improved | the quality assurance process |
 | the project plan | results analysed, policy improved | the project planning process |
 | the review plan in force | policy improved | this process |
 | the contract | results analysed | the acquisition process; the supply process |
