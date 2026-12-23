@@ -12,10 +12,10 @@ Replace the content with that of the review at hand.
 | Identifier | RM-12 |
 | Review | technical review of the procedure of a system test, held in merge request !87 from 2026-12-16 to 2026-12-17, as the verification plan requires for the procedures of system tests |
 | Product reviewed | TP-3 Book a room, version 4, file `tests/system/tp-3-book-a-room.md`: first pass at commit `3d9a5f2`, second pass at commit `8c41e07` |
-| Participants | Ivan Petrov, maintainer of the Booking API, for the Booking API team: reviewer, expert in F-1, F-2 and the Booking API; Olga Smirnova, quality lead, for quality assurance: leader of the review, expert in the test procedures of the project; the coding agent, for the Booking API team: author of version 4 and recorder, expert in its change |
+| Participants | Ivan Petrov, maintainer of the Reservation API, for the Reservation API team: reviewer, expert in F-1, F-2 and the Reservation API; Anna Kuznetsova, quality lead, for quality assurance: leader of the review, expert in the test procedures of the project; the coding agent, for the Reservation API team: author of version 4 and recorder, expert in its change |
 | Time spent | preparation 30 minutes, by Ivan Petrov; review 50 minutes over 2 passes |
 | State | Closed |
-| Recording | recorded by the coding agent; approved by Ivan Petrov and Olga Smirnova on 2026-12-17; distributed on 2026-12-17 as a comment of !87 to its participants, the Booking API team and Elena Volkova, product owner, for the assessment and control of the project, and linked from #214 |
+| Recording | recorded by the coding agent; approved by Ivan Petrov and Anna Kuznetsova on 2026-12-17; distributed on 2026-12-17 as a comment of !87 to its participants, the Reservation API team and Maria Sokolova, product owner, for the assessment and control of the project, and linked from #214 |
 
 ## Objectives
 
@@ -23,7 +23,7 @@ Establish that version 4 tests the closure criteria of #214 within F-1, changes 
 
 ## Agenda
 
-Agreed by Ivan Petrov and Olga Smirnova in the description of !87:
+Agreed by Ivan Petrov and Anna Kuznetsova in the description of !87:
 
 1. TC-7 and TC-8 against the closure criteria of #214.
 2. The rest of version 4 against version 3, baselined for release 1.4.0.
@@ -80,7 +80,7 @@ None identified: the dependence on the time zone of the browser, finding 1, is r
 ## Decisions
 
 TP-3 version 4 is ready for the next planned activity: its runs on the release candidates of 1.4.1.
-Taken by Ivan Petrov and Olga Smirnova.
+Taken by Ivan Petrov and Anna Kuznetsova.
 
 ## Approvals
 
@@ -98,5 +98,5 @@ Tracked in this table, the project's corrective action register for the actions 
 
 Exit criteria, met: each finding resolved, and version 4 approved by the reviewer.
 Completed on 2026-12-17.
-Outcome agreed by Ivan Petrov and Olga Smirnova: the results accepted.
+Outcome agreed by Ivan Petrov and Anna Kuznetsova: the results accepted.
 ````

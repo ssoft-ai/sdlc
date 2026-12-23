@@ -16,7 +16,8 @@ Build outputs, local settings and credentials are kept out by `.gitignore`.
 
 ## Responsibility
 
-- A maintainer approves each change of `main` and each release.
+- Someone other than the author approves each change of `main`.
+- A maintainer approves each release.
 - A maintainer grants write access to the repository.
 
 ## Identification
@@ -28,7 +29,7 @@ A release is the tag `v<major>.<minor>.<patch>` on `main`, by semantic versionin
 | Line | Purpose | Starts from | Enters |
 |---|---|---|---|
 | `main` | the line releases are made from | - | - |
-| `<author>/<goal>`, such as `petrov/keep-slot-across-midnight` | the work on an issue | `main` | `main` |
+| `<author>/<goal>`, such as `ivanov/free-slot-after-timeout` | the work on an issue | `main` | `main` |
 
 A line of work is deleted once it is merged and no open request targets it.
 
@@ -51,7 +52,7 @@ A line of work is deleted once it is merged and no open request targets it.
 
 1. The change has an issue with the criteria it is to meet.
 2. A merge request carries the change; the pipeline builds and tests it.
-3. A maintainer other than the author approves it.
+3. Someone other than the author approves it.
 4. It is merged by a merge commit.
 
 ## Urgent changes

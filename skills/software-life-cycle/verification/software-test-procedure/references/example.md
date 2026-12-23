@@ -11,13 +11,13 @@ Replace the content with that of the test at hand.
 |---|---|
 | Identifier | TP-3 Book a room |
 | Version | 4, file `tests/system/tp-3-book-a-room.md` at commit `8c41e07`, merge request !87 |
-| Test item | the Room booking service, the software product, which is the system, exercised through the web client SI-1 and the Booking API SI-2 on staging, in the release candidate under test |
+| Test item | the Room booking service, the software product, which is the system, exercised through the web client SI-1 and the Reservation API SI-2 on staging, in the release candidate under test |
 | Level and objective | qualification testing of the software product: a room is booked within the slot limits of F-1, and an overlapping booking is rejected |
 | State | Checked |
 | Schedule | on staging for each release candidate, after its deployment and before the decision to release it, and for each problem report whose closure criteria name it; for release 1.4.1, completed by 2026-12-21 |
-| Responsible | Olga Smirnova, quality lead: runs the procedure, or has a tester of the Booking API team run it, and completes each run |
+| Responsible | Anna Kuznetsova, quality lead: runs the procedure, or has a tester of the Reservation API team run it, and completes each run |
 | Change | revises version 3, baselined for release 1.4.0: adds TC-7 and TC-8, the closure criteria of #214; no test case, step or expected result of version 3 changed or removed |
-| Checked | 2026-12-17: the checks of content, coverage, expected results and sufficiency passed; reviewed by Ivan Petrov, maintainer of the Booking API, in !87, as the verification plan requires for the procedures of system tests |
+| Checked | 2026-12-17: the checks of content, coverage, expected results and sufficiency passed; reviewed by Ivan Petrov, maintainer of the Reservation API, in !87, as the verification plan requires for the procedures of system tests |
 
 ## Requirements tested
 
@@ -75,7 +75,7 @@ Run the job `load-staging-data` again, which removes the bookings the run stored
 
 ## Problem resolution
 
-Where a result departs from the expected one, record it in the test log, report it in a test incident report in the tracker with the label `test-incident`, assigned to the Booking API team for problem resolution, and go on with the next test case.
+Where a result departs from the expected one, record it in the test log, report it in a test incident report in the tracker with the label `test-incident`, assigned to the Reservation API team for problem resolution, and go on with the next test case.
 Where a precondition fails, or step 1 or 2 cannot be carried out, stop the run and record the test cases left as not run.
 Once an incident is resolved, run again the test cases it concerns, and the whole procedure before the decision to release.
 ````

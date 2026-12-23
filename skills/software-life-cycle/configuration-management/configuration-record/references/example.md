@@ -11,8 +11,8 @@ Replace the content with that of the record at hand.
 |---|---|
 | Covers | the Room booking service, the software product, which is the system: every item of Items |
 | Kept in | `docs/configuration-record.md` of the repository of the service; the versions in the history of the branch `main`, the tags and the merge requests of the repository |
-| Kept by | Ivan Petrov, maintainer of the Booking API; entries written by the coding agent |
-| Owner of the items | Elena Volkova, product owner of the Room booking service |
+| Kept by | Ivan Petrov, maintainer of the Reservation API; entries written by the coding agent |
+| Owner of the items | Maria Sokolova, product owner of the Room booking service |
 | Earlier entries | before baseline 1.4.0, the versions, the baselines, the changes, the approvals, the releases and the related records: in the history of `main`, the tags, such as `v1.3.2`, and the merge requests of the repository |
 | State | Kept; last entry 2026-12-17 |
 
@@ -21,7 +21,7 @@ Replace the content with that of the record at hand.
 | Id | Item | Kind and use | Characteristics in | Criticality | Location; source |
 |---|---|---|---|---|---|
 | SI-1 | Web client | software item: the pages the employees book from | its software design description | high: F-4 | `web-client/` |
-| SI-2 | Booking API | software item: books the rooms, lists the bookings | software design description 2.1 | high: F-1, F-2 | `booking-api/` |
+| SI-2 | Reservation API | software item: books the rooms, lists the bookings | software design description 2.1 | high: F-1, F-2 | `booking-api/` |
 | SI-3 | Administration | software item: the rooms and the booking rule | its software design description | low: O-1, Q-2 | `administration/` |
 | SI-4 | Calendar feed | software item: the iCalendar feed | its software design description | low: I-2 | `calendar-feed/` |
 | SI-5 | Sign-in | software item: the sessions | its software design description | high: I-1 | `sign-in/` |
@@ -58,14 +58,14 @@ Replace the content with that of the record at hand.
 
 | Entry | Date | Change and reason | Items and versions | Requested by; made by | Authority | Request | Status |
 |---|---|---|---|---|---|---|---|
-| CC-18 | 2026-12-12 | C2.1 SlotValidator computes the length of a slot from its full timestamps: a booking across midnight is rejected against F-1, #214 | SI-2 and TP-3 version 3 of `v1.4.0`, into `8c41e07` | the problem resolution of #214; filed by the coding agent for Ivan Petrov; made by the coding agent for Ivan Petrov | approved by Elena Volkova on 2026-12-12, on the evaluation of CR-44 | CR-44 | verified 2026-12-17 in !87; to enter `main` and release 1.4.1 |
-| CC-19 | 2026-12-15 | option 1 of #221, a maximum per room for shift work, at most 720 minutes: the night shift needs R-410 for 510 minutes | F-1 and O-1 of SRS 1.3; IF-3, IF-4, IF-7 and IF-8 of SDD-2 2.1; C2.1, C2.2, C3.2 of SI-2, after CC-18; the table `room` of DBD-1 and SI-3, of `v1.4.0`; not yet made | Pavel Orlov, lead of the night shift, by #221; to be made by the coding agent for Ivan Petrov | option 1 approved by Elena Volkova on 2026-12-15, on the analysis of #221 | #221; CR-47, Submitted on 2026-12-15 | option approved; CR-47 Submitted; for release 1.5.0 |
+| CC-18 | 2026-12-12 | C2.1 SlotValidator computes the length of a slot from its full timestamps: a booking across midnight is rejected against F-1, #214 | SI-2 and TP-3 version 3 of `v1.4.0`, into `8c41e07` | the problem resolution of #214; filed by the coding agent for Ivan Petrov; made by the coding agent for Ivan Petrov | approved by Maria Sokolova on 2026-12-12, on the evaluation of CR-44 | CR-44 | verified 2026-12-17 in !87; to enter `main` and release 1.4.1 |
+| CC-19 | 2026-12-15 | option 1 of #221, a maximum per room for shift work, at most 720 minutes: the night shift needs R-410 for 510 minutes | F-1 and O-1 of SRS 1.3; IF-3, IF-4, IF-7 and IF-8 of SDD-2 2.1; C2.1, C2.2, C3.2 of SI-2, after CC-18; the table `room` of DBD-1 and SI-3, of `v1.4.0`; not yet made | Pavel Orlov, lead of the night shift, by #221; to be made by the coding agent for Ivan Petrov | option 1 approved by Maria Sokolova on 2026-12-15, on the analysis of #221 | #221; CR-47, Submitted on 2026-12-15 | option approved; CR-47 Submitted; for release 1.5.0 |
 
 ## Approvals and authorizations
 
 | What | By | When | Rationale |
 |---|---|---|---|
-| Release 1.4.0 from baseline 1.4.0 | Elena Volkova | 2026-12-01 | the release criteria checked, among them TP-3 version 3 passed on the release candidate and the configuration audit of 1.4.0; the product release approval record of 1.4.0 |
+| Release 1.4.0 from baseline 1.4.0 | Maria Sokolova | 2026-12-01 | the release criteria checked, among them TP-3 version 3 passed on the release candidate and the configuration audit of 1.4.0; the product release approval record of 1.4.0 |
 
 ## Releases
 
@@ -87,7 +87,7 @@ The service is built and delivered as the container image IMG.
 
 | Record | Concerns | State |
 |---|---|---|
-| #214 Booking API rejects a booking that crosses midnight | SI-2 of `v1.4.0`, release 1.4.0; a known error with a temporary solution since 2026-12-11 | Analysed; CR-44 and CC-18 carry its fix |
+| #214 Reservation API rejects a booking that crosses midnight | SI-2 of `v1.4.0`, release 1.4.0; a known error with a temporary solution since 2026-12-11 | Analysed; CR-44 and CC-18 carry its fix |
 | #229 Test cases of TP-3 do not cross midnight in the office time zone | TP-3 version 4 at commit `3d9a5f2` | Closed on 2026-12-17, resolved at `8c41e07` |
 | #198 A booking ending at 00:00 is rejected | SI-2 before release 1.3.2 | Closed, resolved in release 1.3.2 |
 | #221 Book a room for a whole night shift | SRS 1.3, SI-2, SI-3 of release 1.4.0 | Approved; CR-47 and CC-19 carry it |
@@ -95,7 +95,7 @@ The service is built and delivered as the container image IMG.
 ## Conformance
 
 - Baseline 1.4.0: the requirements of SRS 1.3 traced to the items and the tests in the tracker; TP-3 version 3 passed on the release candidate; F-1 not met for a slot across midnight, #214.
-- Configuration audit of 1.4.0, on 2026-12-01 by Olga Smirnova, quality lead: the image rebuilt from tag `v1.4.0` has the digest recorded, and each item stands at the version the baseline lists; no disposition.
+- Configuration audit of 1.4.0, on 2026-12-01 by Anna Kuznetsova, quality lead: the image rebuilt from tag `v1.4.0` has the digest recorded, and each item stands at the version the baseline lists; no disposition.
 - SI-2 and TP-3 version 4 at `8c41e07`: the unit tests and the code review passed and RM-12 approved, on 2026-12-17 in !87.
 
 ## Operation

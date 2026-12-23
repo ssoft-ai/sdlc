@@ -5,11 +5,11 @@ Follow its form: a table of fields for the identification and the state, a headi
 Replace the content with that of the software at hand.
 
 ````markdown
-# Software design description: Booking API
+# Software design description: Reservation API
 
 | Field | Value |
 |---|---|
-| Software item | Booking API, the software item SI-2 of the Room booking service: the calls that book a room and list the bookings of a room |
+| Software item | Reservation API, the software item SI-2 of the Room booking service: the calls that book a room and list the bookings of a room |
 | Version | 2.1 |
 | State | Baselined |
 | Built to | software requirements specification 1.3; architecture description 1.2 |
