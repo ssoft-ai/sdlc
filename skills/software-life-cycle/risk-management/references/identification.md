@@ -1,4 +1,4 @@
-# Analysing risks on purpose
+# Looking for the risks of a whole
 
 ## Analysing risks
 
@@ -6,11 +6,9 @@ Outcomes served: risks identified, risks analysed.
 
 | Step | What the agent does |
 |---|---|
-| Start and course | Identify the risks at the start of the project, within the project's strategy, and again as they develop, those found by the analysis of operation risks and by technical reviews included |
-| Report | Give the result as a risk analysis report: the risks identified, with their likelihood, their consequences and their priority |
-| System studies | Look for risks, where they are made, in the studies of reliability, safety, performance, quality, effectiveness and operation of the system |
-| Assessments | Look for risks, where they are made, in the assessments of technology and architecture and in the analyses of alternative solutions |
-| Readiness | You should look for risks in the assessments of readiness |
-| Measures | You should look for risks in the analysis of the system's measures |
-| Life cycle | You should look for risks at every stage, from the early ones to utilization, support and retirement |
-| Project level | You should cover at the level of the project the risks of cost, schedule, effort, resources and the technical risks |
+| What has been studied | Look for risks in what has been studied, assessed or reviewed of the system, such as its reliability, safety, performance and quality, its technology and architecture, the alternatives compared and its operation |
+| Readiness and measures | You should look for risks in the assessments of readiness and in the analysis of the system's measures too |
+| Stages | You should look for the risks of every stage ahead, utilization, support and retirement included |
+| The project's own risks | You should look for the risks of the project itself, such as those of its cost, schedule, effort, resources and technology |
+| Result | Where the result is to be kept, give it as risk records in the register |
+| Its limits | Name the assumptions and the limits of the analysis |

@@ -131,7 +131,7 @@ Check the plan by the criteria below.
 | the analysis report | gives the capacity a load experiment found |
 | the product operation guide | holds the steps of adding capacity by hand, and what to do in an overload |
 | the service report | shows the trend of the use |
-| the risk analysis report | holds the risk that the capacity does not suffice |
+| the risk record | holds the risk that the capacity does not suffice |
 
 ## Example
 

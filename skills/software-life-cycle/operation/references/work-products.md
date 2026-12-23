@@ -50,8 +50,7 @@ and the supplier organization are parties outside the life cycle.
 | the delivery record | services delivered | the configuration management process |
 | the installation record | services delivered | the configuration management process |
 | the traceability record | services delivered | the quality assurance process |
-| the risk analysis report | performance monitored | the risk management process |
-| the risk category report | performance monitored | the risk management process |
+| the risk record: the risks of use | performance monitored | the risk management process |
 | the field measure: the operational characteristics monitored, each case out of limits included | services delivered, performance monitored | the measurement process |
 | the service level measure | services delivered, performance monitored, customer supported | the measurement process |
 | the monitoring metrics: the measures of an AI model in use, developed from the factors found to affect its performance in operation | performance monitored | the continuous validation process |
