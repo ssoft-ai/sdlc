@@ -43,6 +43,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [project-plan] Added the skill of planning a project, a release or a feature and its tasks
 - [risk-record] Added the skill of recording a risk, its decision and its course
 - [risk-management-plan] Added the skill of how a project handles its risks
+- [recovery-plan] Added the skill of bringing a lost service or data back
 
 ### Changed
 
