@@ -24,7 +24,7 @@ Outcomes served: approach defined, enabling inputs identified, enabling systems 
 | Independence | Where the project provides for verification work that needs a degree of organizational independence, define the conditions for performing it with that degree |
 | Verification process | Where the project provides for verification work, establish a verification process for the software product |
 | Independent verification | Where the project provides for independent verification, select an organization responsible for it, with its qualification shown by the records, and check by the records its independence and its authority for the work |
-| Plan | Develop and record the verification plan from the tasks selected: the life cycle activities and the software products verified, the verification tasks for each activity and product, their resources, the responsibilities and the schedule, and the procedure for forwarding the verification reports to the acquirer and the other stakeholders |
+| Plan | Develop and record the verification plan from the tasks selected |
 | Infrastructure requirements | Pass the inputs for the requirements of the enabling systems as infrastructure requirements to the infrastructure management process |
 | Access ways | You may lease, buy, develop, reuse or subcontract an enabling system or a service, or obtain it by a combination of these |
 | Enabling system fitness | You should have the validation process confirm, by objective evidence, that an enabling system achieves its intended use |

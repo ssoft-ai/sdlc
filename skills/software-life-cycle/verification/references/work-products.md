@@ -53,6 +53,7 @@ The acquirer, the other stakeholders and the participating parties of a technica
 | the risk management plan | technical reviews held | the risk management process |
 | the risk mitigation plan | technical reviews held | the risk management process |
 | the customer request | technical reviews held | the acquirer |
+| the verification plan | element verified, report made | this process, for the plan in force |
 
 ## Outputs
 
@@ -62,7 +63,7 @@ The acquirer, the other stakeholders and the participating parties of a technica
 | the verification constraints | constraints identified | the system/software requirements definition process; the architecture definition process; the design definition process |
 | the infrastructure requirements: for the enabling systems of the process | enabling inputs identified | the infrastructure management process |
 | the verification strategy | approach defined | the project planning process; the configuration management process, for the baseline |
-| the verification plan | approach defined | the project planning process |
+| the verification plan | approach defined | the project planning process; this process, which carries it out |
 | the quality criteria: the criteria of the quality characteristics verified | approach defined | the quality assurance process |
 | the system test plan | approach defined | this process |
 | the software test plan | approach defined | this process |
