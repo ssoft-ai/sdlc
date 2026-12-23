@@ -1,21 +1,30 @@
 # Making an asset reusable
 
-The asset criteria, the asset classification scheme and the storage and retrieval mechanism are those of `references/strategy.md`.
+The criteria for assets, their classification and their store are those of `references/strategy.md`.
+Where the organization has set none, agree with the maintainers on what makes the asset fit to be reused and on where others find it.
 
-## Distributing knowledge assets
+## Taking in an asset
 
 Outcomes served: knowledge developed, knowledge available.
 
 | Step | What the agent does |
 |---|---|
-| Development | Develop or acquire knowledge assets, the training materials and the architecture and design patterns, artifacts, reference architectures and standards that architecture and design definition give for reuse included |
-| Way of obtaining | You may obtain an asset by acquisition or by development; acquiring one from outside the organization is carried by the acquisition process |
-| Record | Record and classify each asset |
-| Evaluation | Evaluate each asset by the acceptance and certification procedures |
-| Review | Have each asset reviewed with developers and asset managers |
-| Handover | Hand each asset over to the asset manager for use in products |
-| Submission | Evaluate an asset submitted for storage against the acceptance and certification criteria |
-| Acceptance | Certify an accepted asset, classify it and baseline it |
-| Register | Enter an accepted asset in the software assets register or, for hardware, the hardware resources register |
-| Availability | Make an accepted asset available through the storage and retrieval mechanism |
-| Proposal | Evaluate each proposal to take an asset into a product for the asset's suitability to that use, and return it with the evaluation to the process applying the asset - architecture definition, implementation -, whose decision it is |
+| Obtaining | Develop the asset or acquire it, such as a library, a training material, a pattern or a reference architecture |
+| From outside | Leave the acquisition from outside the organization to the acquisition process |
+| Fit for others | Remove from the asset what ties it to the product it comes from, or say what the tie is |
+| Record | Record what the asset does, how it is used, and where it is not fit to be used |
+| Classification | Sort the asset by the classification of assets |
+| Evaluation | Evaluate the asset against the criteria for acceptance and certification |
+| Review | Have the asset reviewed with developers and the asset manager |
+| Acceptance | Certify the accepted asset, and set a baseline of it |
+| Register | Enter it in the software assets register, or a device in the hardware resources register |
+| Availability | Hand it over to the asset manager, and make it available in the store |
+
+## An asset proposed for a product
+
+Outcomes served: knowledge available.
+
+| Step | What the agent does |
+|---|---|
+| Suitability | Evaluate whether the asset suits the use it is proposed for |
+| Answer | Return the evaluation to the process that proposed it, such as architecture definition or implementation, which decides |

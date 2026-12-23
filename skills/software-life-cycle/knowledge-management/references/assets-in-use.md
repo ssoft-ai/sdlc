@@ -1,23 +1,38 @@
 # Assets in use
 
-The domain models and architectures are those of `references/domain-engineering.md`.
+## Requests and changes
 
-## Managing knowledge, skills and knowledge assets
+Outcomes served: knowledge developed, knowledge available.
 
-Outcomes served: taxonomy defined, knowledge developed, knowledge available, use analysed.
+| Step | What the agent does |
+|---|---|
+| Requests | Register each request for a change and each problem report of the users of an asset, and follow it to its end |
+| Analysis | Pass it for analysis to the one who engineers the domain, or to the maintainers of the asset |
+| Options | Weigh in choosing a change what it does to the products that use the asset, to its future users and to its fitness for reuse |
+| Domain | Where there is a model or an architecture of the domain, weigh also whether the change conforms to it |
+| Domain models | Handle a change request for the models and the architecture of a domain in the same way |
+| Change | Have each part of the asset changed by the process that changes it in any product, then integrated and verified |
+| Support | You may support an asset by the maintenance process, and settle its problems by quality assurance |
+| Notification | Tell all users of an asset, and those who engineer the domain, of each problem found, each change, and each new version |
+| Record | Record what was notified, and pass the state of the configuration with it |
+
+## Use and value
+
+Outcomes served: knowledge available, use analysed.
 
 | Subject | What the agent does |
 |---|---|
-| Requests of users | Pass the modification requests and problem reports of an asset's users to the domain engineer, for analysis and for adjusting plans and actions |
-| Their tracking | Continuously register and track each such request and report, and take the action that follows on it |
-| Change requests for assets | Analyse them, track them in the configuration record, and make the changes needed through the processes the row The change names |
-| Change requests for domain models | Analyse those for domain models and domain architectures, track them in the configuration record, and make the changes needed |
-| Options | Consider, in analysing a modification request for an asset and selecting an option, the conformance to the domain models and architecture, where the project has them, the impact on the systems and products using the asset, on its future users and on its reusability |
-| The change | Have each changed part of an asset - a requirement, the architecture, the design, a system element - changed by the process that changes it in any product: system/software requirements definition, architecture definition, design definition or implementation, then integration and verification |
-| Support | You may support an asset by the work of maintenance and of problem resolution, which quality assurance carries |
-| Retirement | Once its users and the domain engineer are notified of its removal, retire an asset from the asset repository and the retrieval mechanism by the procedures and criteria for ending its use and by the asset management strategy |
-| Notification | Notify all users of an asset and the domain engineer of each problem found in it, each modification, each new version and its removal, with its configuration status report, and record each notification in the communication record |
-| Use | Monitor the use of knowledge, skills and assets and record it in the asset use data |
-| Each reuse | Track each reuse of an asset - record it, gather feedback on the actual use - and report it to the domain engineer |
-| Analysis | Analyse the usage data gathered |
-| Value | Periodically reassess the technological and market value of the knowledge assets |
+| Use | Follow and record how knowledge, skills and assets are used |
+| Each reuse | Record each reuse of an asset, ask how it went, and tell those who engineer the domain |
+| Analysis | Analyse what was gathered on the use |
+| Value | At set intervals assess anew what the assets are worth, technically and on the market |
+
+## Retirement
+
+Outcomes served: knowledge available.
+
+| Step | What the agent does |
+|---|---|
+| Criteria | Retire an asset by the criteria and the procedure set for it, or, where there are none, on a decision of its maintainers |
+| Users first | Tell its users and those who engineer the domain before you remove it |
+| Removal | Remove it from the store and from what it is found by |

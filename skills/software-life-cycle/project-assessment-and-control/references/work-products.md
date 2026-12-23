@@ -51,7 +51,7 @@ None of them is a process.
 | the unacceptable risks found, with the information to respond to them | deviations analysed, actions defined | the risk management process |
 | the recommendations for improving the system | assessment results available | organization management |
 | the decision declaring the project complete | goals achieved | the portfolio management process |
-| the lessons learned: of the project, with its data | goals achieved | the knowledge management process; the life cycle model management process |
+| the knowledge management record: the lessons learned of the project, with its data | goals achieved | the knowledge management process; the life cycle model management process |
 | the communication record | assessment results available, deviations analysed, status communicated, actions defined | the project's stakeholders |
 | the analysis report | assessment results available, deviations analysed, status communicated, actions defined | the participating parties of a review |
 | the review plan | assessment results available, progress analysed | the verification process, for the technical reviews this process assigns |
