@@ -60,6 +60,7 @@ The acquirer, the users, the personnel of operation and maintenance, and the oth
 | the product release package | elements available, needs reported | the transition process; the acquirer, where the product is supplied under an agreement |
 | the product release information | needs reported | the operation process; the acquirer and the users; the disposal process; the configuration management process |
 | the communication record | needs reported | the users and the other parties a modification or a migration affects |
+| the user notification | needs reported | the users and the other parties a modification or a migration affects |
 | the field measure: the failure data, the other operational data, the costs and the trends | data recorded | the measurement process; the personnel of operation and maintenance, for the trends; the knowledge management process, for sharing the trends with the other projects that create or use similar systems |
 | the customer satisfaction data | data recorded | the quality management process |
 | the monitoring metrics: the measures of an AI model in use, developed from the factors found to affect its performance once in use | needs reported | the continuous validation process |

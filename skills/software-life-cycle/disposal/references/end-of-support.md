@@ -28,8 +28,10 @@ Outcomes served: constraints provided, elements disposed, environment restored, 
 
 | Step | What the agent does |
 |---|---|
-| Notification | Notify the customers of the plans and the activities for retiring the software products and services in the retirement notification - each replacement or upgrade with the date it becomes available, why the product is no longer to be supported, and the other support options available once its support ends -, and record what reached whom, and when, in the communication record, which you make available to them |
-| Notification passed | Where a system replacing the withdrawn element is to be installed, give the retirement notification to the transition process |
+| Notification | Notify the customers of the plans and the activities for retiring the software products and services in a user notification |
+| Notification recorded | Record what reached whom, and when, in the communication record, which you make available to the customers |
+| Notification passed | Where a system replacing the withdrawn element is to be installed, give the user notification to the transition process |
 | Parallel operation | Where a new product replaces the withdrawn element, conduct the parallel operation of the old and the new product while the old is removed and the new comes into use, for a smooth transition |
 | Its support | During the parallel operation, support the users' move to the new product, and provide the training of the users the agreement defines |
-| Retirement notice | When the retirement arrives, notify all concerned, and record what reached whom, and when, in the communication record, which you make available to them |
+| Retirement notice | When the retirement arrives, notify all concerned in a user notification |
+| Retirement notice recorded | Record what reached whom, and when, in the communication record, which you make available to those concerned |
