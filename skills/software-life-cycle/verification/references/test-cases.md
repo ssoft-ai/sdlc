@@ -42,6 +42,6 @@ Outcomes served: approach defined, element verified, evidence provided.
 | Whole result | Set the whole result the oracle gives, such as the exact value, the kind of error, the state changed and the output sent, or the constraint where it gives one |
 | Tolerance | Take the tolerance of an inexact result from the test basis, equality up to rounding where it asks for equality, or ask for it as for a missing basis |
 | Stored output | Use a stored output as the expected result only after checking its content against the test basis |
-| Current behaviour | Where a test is to keep the current behaviour and no requirement states it, take the behaviour the test item shows as the expected result, in place of asking and of a test oracle |
+| Current behaviour | Where a test is to keep the current behaviour and no requirement states it, write into it as the expected result what a run of the test item gives, in place of asking and of the steps Oracle, Independence and Stored output |
 | Name of such a test | Name such a test as keeping the current behaviour |
 | Defects it keeps | Report each defect seen in the behaviour such a test keeps |

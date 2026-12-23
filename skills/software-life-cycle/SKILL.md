@@ -137,7 +137,8 @@ records of the work are kept - and ask the user to accept it. Where the user dec
 again unless the user asks. For a small change, as Scaling to the change states, you may
 work without proposing a life cycle model first.
 
-In proposing a life cycle model, fit it to the scope, the size and the complexity of the project.
+In proposing a life cycle model, fit it to what bears on the order of the project's work, such as its scope, its size, its complexity, how firm its requirements are, which capabilities are needed at which time, and the resources at hand.
+Name in it how the software passes through the stages, such as once, in increments, or repeatedly as the requirements become known.
 
 In proposing a life cycle model, you should drop, merge or add the stages the project needs,
 naming each change, and you should give each stage its entry and exit criteria, the outputs
@@ -217,7 +218,7 @@ Correct each finding of that review that proves right.
 After that review, have reviewed only a correction that goes beyond what its finding names, not the whole output.
 With the output, name to the user each finding you did not correct.
 Where no such reviewer is at hand, review the output yourself and say so with the output.
-Hold each review another rule requires as well.
+Hold each review another rule requires as well; a review that meets both rules counts for both.
 
 ## Decisions within the work
 
@@ -282,7 +283,9 @@ Where the request has the work change that output and cannot be carried out corr
 
 ## Scaling to the change
 
-For a small change, one of wording or layout alone that keeps the meaning, such as a typo or a comment, you may work without proposing a life cycle model
-first, producing requirements or a design, or following the section "Review before presenting". A small change a request names, you may make at once in
+A small change is a change of wording or layout alone that keeps the meaning, such as of a typo or a comment, or a correction that restores what the accepted requirements ask and changes no design.
+For a small change you may work without proposing a life cycle model first, and without producing requirements or a design.
+For a change of wording or layout alone that keeps the meaning, you may also work without following the section "Review before presenting".
+A small change a request names, you may make at once in
 the working copy; one no request names, you should name and propose rather than make. Do not bring a small change into a baseline before the decision configuration
 management requires.

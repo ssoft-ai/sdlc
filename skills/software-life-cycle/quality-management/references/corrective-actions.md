@@ -13,7 +13,7 @@ Outcomes served: policy improved.
 | Content of a corrective action | You may include in a corrective action the correction of a product created in the project, a change to the planned actions, or the correction and the change together |
 | Content of a preventive action | You may include in a preventive action a change to the product specification, to the process definition, or the changes together, so that the failure does not recur |
 | Carrying out | Carry out a corrective or preventive action adopted by a decision at the level of the organization |
-| Rule changed | Carry out an action that changes a rule on quality by the steps Satisfaction strategy, Goal, Criteria, Consistency and Information of `SKILL.md` |
+| Rule changed | Carry out an action that changes a rule on quality by the steps Satisfaction strategy, Goal, Criteria, Consistency, Into effect and Information of `SKILL.md` |
 | Within a project | Pass a corrective or preventive action within a project to the project assessment and control process, which carries it out, and follow it to completion |
 | Communication | Communicate the action and its results to the relevant stakeholders, within the organization included |
 | Proportion | You should keep a corrective or preventive action proportionate to the consequences of the nonconformity or of its risk |
