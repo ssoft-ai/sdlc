@@ -83,7 +83,7 @@ The tasks apply whenever a work product is verified, whatever process produced o
 | Not performed | Report an action not performed, not completed or whose result cannot be observed as not performed, with its reason and, where a command performs it, the command, never as passed, and count a result not known to have passed as not passed |
 | Regression | Where a verified work product, or the requirements, the design or the code it rests on, change, repeat the verification actions the change affects, under the regression strategy |
 | Others' outputs | Where the work needs a change in an accepted output of another process, such as a requirement, the architecture, the design, the project plan or a rule on quality the organization sets, such as the coding standard, or the correction of a defect found in it, and no decision opening an act of this skill, such as an agreed change request, carries that change, pass a change request to that process, which decides it, rather than changing that output |
-| Results | Record the verification results, the test logs among them, as a quality record, and each anomaly met in a problem report, as the information management process has the project keep its information items |
+| Results | Record the results of verification, the test logs among them, as a quality record, and each anomaly met in a problem report, as the information management process has the project keep its information items |
 | Anomalies | Look for anomalies in all that the results rest on, such as the verification itself, the enabling systems, the execution of verification and the definition of the system |
 | Source of an anomaly | Name the source of each anomaly found |
 | Anomaly analysis | You should have the project assessment and control process analyse the data of the anomalies, passed in a problem report, for their root cause, corrective actions, improvements and lessons learned |
@@ -92,7 +92,7 @@ The tasks apply whenever a work product is verified, whatever process produced o
 | Problems passed on | Pass the incidents, the problems and the nonconformities found to the problem resolution of the quality assurance process, so that each problem is resolved and each nonconformity eliminated |
 | Problems resolved | Follow each of them to its resolution before concluding that the work product has passed verification |
 | Resolution | You should leave the resolution of the problems to the quality assurance and project assessment and control processes, and the changes of the requirements, the architecture, the design or the elements to the other technical processes |
-| Report | Make the verification results available to the acquirer and the other stakeholders, customers included, by the procedure for forwarding reports the verification plan sets, and record what was made available, to whom and when, in the communication record |
+| Report | Make the verification report available to the acquirer and the other stakeholders, customers included, by the procedure for forwarding reports the verification plan sets, and record what was made available, to whom and when, in the communication record |
 | Traceability | Maintain and record the traceability of the verified elements in the traceability record |
 | Traceability extent | Keep it bidirectional throughout the life cycle, between the verified elements and the verification strategy, the architecture, the design and the system requirements |
 | Baseline | Maintain the key information items selected for baselines |
