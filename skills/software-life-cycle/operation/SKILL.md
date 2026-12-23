@@ -130,7 +130,7 @@ delivered, performance monitored, customer supported.
 | Certification of operators | Where a regulation the request, the requirements or the records state calls for it, have the operators certified, and record the certification |
 | Effect of the training | You should consider how the methods of training affect the readiness of the services |
 | Working environment | Define, evaluate and establish the conditions and the working environment for the correct operation of the software |
-| Problem procedures | Define and record the procedures for receiving, recording, resolving and tracking problems and for providing feedback |
+| Problem procedures | Define and record, as far as the problem management plan does not hold them, the procedures for receiving, recording, resolving and tracking problems and for providing feedback |
 | Testing procedures | Establish and record the procedures for testing the software product in its operational environment, for entering problem reports and modification requests into the maintenance process, and for releasing the product for operational use |
 | Criteria | Develop and record, in the product operation guide, the criteria for operational use |
 | Criteria passed | Give the product operation guide, with the criteria for operational use, to the operators and the users, to the maintenance process, and to the transition process for its readiness review, and pass the criteria to the quality assurance process as quality criteria |
