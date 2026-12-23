@@ -1,31 +1,27 @@
 # Planning measurement
 
-## Preparing for measurement
+## Measuring and reporting a value
 
-Outcomes served: needs defined, measures defined, data collected, data analysed, information
-provided.
+Outcomes served: needs defined, measures defined, data collected, data analysed, information provided.
 
 | Subject | What the agent does |
 |---|---|
-| Strategy | Define the measurement strategy - how the measurement activities and results are defined, performed and evaluated, on the needs of the organization and of the project -, taking it from the project's rules, such as the measures its enabling systems collect |
-| What is missing | You should propose what a recorded strategy lacks, and present it with the output of the work for a decision |
-| Planning | Plan the measurement activities |
-| Organization | Describe, with the strategy, the characteristics of the organization that bear on measurement, such as its processes, tools, data sources and constraints |
-| Information needs | Define, with the strategy, the information needs of the technical, organizational and management processes and set their priority |
-| Grounds of the needs | Base the information needs on the business goals of the organization, the goals of the project, the risks identified and the other factors of the project's and the system's decisions |
-| Set of measures | Select or develop the measures that satisfy those needs and record them with their units, the measures for evaluating the architecture included |
-| Procedures | Define the procedures for data collection, analysis, access and reporting, and, where customer satisfaction is measured, the customer satisfaction survey |
-| Evaluation criteria | Define, with the strategy, the criteria for evaluating the measurement results, the information products and the measurement process, which `references/evaluation.md` applies |
-| Resources | Define and consider the resources for the measurement tasks, and provide them once approved |
-| Supporting tools | Define and plan the enabling systems, services or technologies the measurement needs - tools for collecting, storing and analysing data -, and provide for their acquisition and putting into service once the decision on them is taken |
-| Infrastructure requirements | Pass the requirements of those enabling systems to the infrastructure management process |
-
-## Performing measurement
-
-Outcomes served: data collected, data analysed, information provided.
-
-Integrate the procedures for generating, collecting and analysing the data and for
-reporting into the relevant processes, such as collection during build and testing or in the place
-the project keeps its problem reports. Collect with them the data of process and
-project measures that life cycle model management and project assessment and control analyse. You should have the life cycle processes those procedures are integrated into perform part of the
-measurement activities themselves.
+| Decisions first | Begin with the decisions the measures are to serve, and with who takes them |
+| Information needs | Define the information needs from the goals of the project and the organization, the risks and the requirements |
+| Priority | Set the priority of the information needs |
+| Circumstances | Describe what of the organization or the project bears on the measuring, such as its tools, its sources of data and its constraints |
+| Set of measures | Select or define the measures that answer the needs, those for evaluating the architecture included where it is evaluated |
+| Effect of measuring | Consider how people will change their work to please a measure, and choose measures that such a change does not spoil |
+| Procedures | Define how the data are collected, checked, kept, analysed and reported, and who has access to them |
+| Customer satisfaction | Where the satisfaction of customers is measured, define the customer satisfaction survey |
+| Part of the work | Build the collection, the analysis and the reporting into the work they belong to, such as the build, the tests or the closing of an issue |
+| Data of other processes | Collect with them the data on processes and on the project that the life cycle model management and the project assessment and control processes analyse |
+| Criteria | Define by what one will tell whether the reports answer the needs and whether the measuring is worth its effort |
+| Resources | Define the people, the tools and the time the measuring takes, and present them for a decision where the project does not hold them |
+| Resources approved | Have the resources provided once they are decided on |
+| Tools | Have the tools and services the measuring needs provided by the infrastructure management process, and pass it the requirements for them |
+| Those who give data | Inform those whose work gives the data of what is collected and what for |
+| Extent | You should begin with the fewest measures the decisions need |
+| Plan recorded | Record what is defined in the measurement plan |
+| Its decision | Present the plan, or its change, for the decision of the party that decides on the project's rules |
+| Ending a measure | Where nobody decides by a measure any more, propose to end its collection |
