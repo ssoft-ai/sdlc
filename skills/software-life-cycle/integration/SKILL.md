@@ -155,5 +155,5 @@ established.
 | Incidents | Pass each test incident and each defect of an element to the problem resolution of the quality assurance process |
 | Traceability | Maintain and record the traceability of the integrated elements, establishing consistency and traceability between the system design and the software design and the integrated elements |
 | Traceability extent | Keep it bidirectional throughout the life cycle, between the integrated elements and the integration strategy, the architecture, the design and the system requirements, the interface requirements and the definitions integration needs included |
-| Baseline | Maintain the key information items selected for baselines |
+| Baseline | Change an information item of this process that stands in a baseline only through change control, and do so when what it describes changes |
 | Baseline candidates | You should offer the integration strategy, the typical baseline item of this process, and the other information items of integration to the configuration management process as candidates for the baseline, which that process identifies, establishes and maintains |

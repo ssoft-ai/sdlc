@@ -167,5 +167,5 @@ Outcomes served: ready for operation, traceability established.
 | Repetition | After a correction, repeat the steps of transition it affects |
 | Traceability | Maintain and record the traceability of the transitioned elements: which version of which element is installed in which environment, and when |
 | Traceability extent | Keep it bidirectional throughout the life cycle, between the transitioned elements and the transition strategy, the architecture, the design and the system requirements |
-| Baseline | Maintain the key information items selected for baselines |
+| Baseline | Change an information item of this process that stands in a baseline only through change control, and do so when what it describes changes |
 | Baseline candidates | You should offer the transition strategy, the typical baseline item of this process, and the other information items of transition to the configuration management process as candidates for the baseline, which that process identifies, establishes and maintains |

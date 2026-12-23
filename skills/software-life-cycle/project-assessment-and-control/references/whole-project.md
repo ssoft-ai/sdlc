@@ -8,7 +8,7 @@ Outcomes served: assessment results available, roles assessed, resources assesse
 |---|---|
 | Plans | Assess the management and technical plans for adequacy, comprehensiveness, balance, effectiveness and feasibility against the goals |
 | Risks forecast | Forecast the risks to the plans |
-| Process as a system | Analyse the process as a system |
+| Process as a system | Analyse how the plans, the people and the resources of the project act on each other, and record what of it puts its goals at risk |
 | Requirements | Have the plans and the software products evaluated for meeting the established requirements |
 | Interfaces | Track continuously the status and changes of the interfaces between the project's elements and with other projects and organizational units |
 | Monitoring | Monitor the project's performance as a whole |
