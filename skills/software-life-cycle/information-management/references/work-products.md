@@ -11,7 +11,7 @@ The stakeholders are those information is provided to; the acquirer is the other
 | the information items | information defined, information handled, status recorded, information available | every process whose information items are managed; the stakeholder needs and requirements definition process |
 | the information management plan | every outcome | this process, for the plan in force |
 | the documentation requirements | information defined, representations defined | the project planning process |
-| the policy | information defined | the life cycle model management process |
+| the life cycle policy and procedure | information defined | the life cycle model management process |
 | the process description | information defined, representations defined | the life cycle model management process |
 | the life cycle model | information defined | the project planning process |
 | the customer request | information defined, representations defined, information handled | the acquirer |

@@ -20,9 +20,8 @@ The project's stakeholders are parties outside the project or within the organiz
 | the life cycle model | plans defined, resources requested | the life cycle model management process, for the organization's models; the implementation process, for the implementation model; this process |
 | the process description | plans defined | the life cycle model management process |
 | the process repository | plans defined | the life cycle model management process |
-| the tailoring guideline | plans defined | the life cycle model management process |
-| the software development methodology | plans defined | the life cycle model management process |
-| the analysis report | plans defined | the life cycle model management process, for the analysis of processes |
+| the life cycle policy and procedure | plans defined | the life cycle model management process |
+| the process improvement report | plans defined | the life cycle model management process |
 | the improvement plan | plans defined | the life cycle model management process |
 | the work breakdown structure | plans defined, resources requested | this process |
 | the project network diagram | plans defined | this process |

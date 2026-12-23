@@ -1,6 +1,6 @@
 ---
 name: life-cycle-model-management
-description: Establishes and improves the organization's rules on how work is done - contributor guide, agent instructions, process descriptions, life cycle models, templates. Use when such a rule is added, changed, tailored or cancelled, not work done under it; when a rule fails in practice; when processes are assessed or a finished project's lessons come in. Not for a project's plans or rules on quality.
+description: Establishes and improves the rules on how work is done - contributor guide, agent instructions, process descriptions, life cycle models, templates. Use when such a rule is added, changed or cancelled, or one fails in practice; when a way of working is set up, described, tailored, compared with a standard or improved; when lessons of finished work are to change how the next is done; when processes are reviewed or assessed. Not for work done under these rules, for the plan of a project, or for rules on quality.
 metadata:
   sdlc-refines: software-life-cycle
   sdlc-level: process
@@ -8,36 +8,25 @@ metadata:
 
 # Life cycle model management
 
-Force: a bare imperative is a duty - the work is wrong or harmful without it; "you should" lets
-you depart with a stated reason; "you may" grants a permitted option, not a duty.
+Force: a bare imperative is a duty - the work is wrong or harmful without it; "you should" lets you depart with a stated reason; "you may" grants a permitted option, not a duty.
 
-This skill refines `software-life-cycle` for the life cycle model management process: the
-organization's policy, life cycle processes, life cycle models and procedures are defined,
-maintained and improved. This process establishes the life cycle models the organization sets for
-its projects - the one `software-life-cycle` has the agent propose where the project describes
-none - and the processes from which project planning selects the project's own. Carry out its tasks under the organization's policy and procedures, where set.
+This skill refines `software-life-cycle` for the life cycle model management process: the rules on how work is done are set, kept fit for use and improved.
+Follow the organization's policy and procedures for this process, where the organization has set them.
 
-The organization is whoever sets the project's rules: the owner, the maintainers; in a
-single-owner project, the project itself. The policy, the processes, the life cycle model and the
-procedures are the project's rules on how work is done, wherever recorded: a guide for
-contributors, instructions to the agent, a process description, a development methodology, a coding
-standard, templates of information items. An improvement is a change to such a rule, a new rule or a
-cancelled one included. A reference process set is a set of life cycle processes the organization
-adopts from outside, in an agreement or for its own use.
-
-| Term of the process | For a change to a project rule |
+| Term | Meaning |
 |---|---|
-| process strategy | what the project has recorded - how its rules are established and changed, in the information item where the project keeps its rules |
-| improvement opportunity | the case that calls for the change, a rule that did not work in practice included |
-| improvement goal | what the change is to achieve |
-| process change | the new wording of the rule |
-| implementing an improvement | putting the rule into effect where those who apply it read it |
-| commitment of resources | the decision that opens the change |
-| confirming the effect | naming how the effect will show, and checking it when the rule next applies |
+| organization | whoever sets the rules a project works by, such as its owner or its maintainers; for a project that stands by itself, the project |
+| project rule | a rule on how work is done that holds for all the work of a project, wherever it is recorded, such as in a guide for contributors, the instructions to the agent, a process description, a coding standard or a template |
+| improvement | a change of the project rules or of the tools for them, a new rule or a cancelled one included |
+| reference process set | a set of life cycle processes taken over from outside the organization, such as from a standard |
 
-A rule recorded for all the work of the project - a contributor guide, instructions to the agent, a process description - is a rule of this process rather than of project planning, also where the organization is the project itself; of those rules, setting, changing or cancelling a rule on quality, and assigning duties and authority for quality, is an act of the quality management process, and setting or changing the recorded strategy of a particular process is an act of that process.
-Selecting, tailoring or changing, from those rules, the life cycle model, the gate criteria, the processes or the roles of a project, a release or a stage, recorded in its plans, is an act of the project planning process.
-Tailoring a reference process set the project applies directly follows `references/tailoring.md`.
+Leave these to another process:
+
+| Act | Process |
+|---|---|
+| a rule on quality is set, changed or cancelled, or duties and authority for quality are assigned | quality management |
+| the recorded strategy or plan of another process is set or changed, such as that of testing | that process |
+| a life cycle model, processes, roles or gate criteria are selected or tailored from the project rules for a project, a release or a stage | project planning |
 
 ## Before the work
 
@@ -51,34 +40,31 @@ Tailoring a reference process set the project applies directly follows `referenc
 
 | Situation | File | Enters at |
 |---|---|---|
-| the project's rules are set up as a whole, a reference process set is adopted, or a policy, processes, a life cycle model, roles, business criteria or a tailoring guideline is established where the project has none | `references/establishing.md` | "Change" |
-| a reference process set the organization adopts, or a project applies directly, is tailored | `references/tailoring.md` | "Change" |
-| the processes are monitored or reviewed: their execution, their use data, historical data, the cost of quality | `references/monitoring-and-review.md` | before "Opportunity"; "Effect" |
-| a process assessment is planned, performed or reported | `references/process-assessment.md` | before "Opportunity" |
-| the life cycle model management process itself is assessed or reported on | `references/process.md` | none: the file is consulted |
+| a way of working is set up where the project has none, or a part of it that other rules rest on is established or changed, such as a process, a life cycle model, a role, the criteria of a decision gate, the rules on tailoring or the way the rules themselves are changed | `references/establishing.md` | Wording |
+| a reference process set is taken over or tailored, or the work is said to conform to one | `references/tailoring.md` | Wording |
+| a way of working is to become better and not only a rule changed, such as after a retrospective or an assessment, or an improvement costs people, time or money of its own | `references/improving.md` | Reason; Putting into effect; Effect |
+| it is looked at how the processes work in practice, such as at the end of a project or at a set interval | `references/monitoring-and-review.md` | Reason |
+| processes are assessed for how well they are performed, or such an assessment is planned or reported | `references/process-assessment.md` | Reason |
+| the outcomes of the process are checked, assessed or reported on | `references/process.md` | none: the file is consulted |
 | the source of an input or the receiver of an output is named | `references/work-products.md` | any step |
-
-Where the rule being changed is of the kind a row of `references/establishing.md` establishes - the policy and procedures for managing the rules, a standard process, a role, a business criterion, a life cycle model, the tailoring guideline -, apply that row to the change.
 
 ## Changing a project rule
 
 Outcomes served: processes maintained, improvements implemented.
 
-The common situation is a project rule added, changed or cancelled -
-"add to the agent instructions that the agent states its plan before acting".
-
 | Step | What the agent does |
 |---|---|
-| Opportunity | Identify an improvement opportunity, with a justified reason for the change, from the assessment results and from matters arising inside or outside the organization, such as assessment and audit results, customer satisfaction, organizational effectiveness measures, costs, quality, the lessons a completed project passes on; an explicit request states its own |
-| Rule that failed | Name, where a project rule did not work in practice, that rule - it contradicts another rule or a decision, does not fit the case, or caused rework - as an improvement opportunity with the rule, the case and the consequence, and propose a correction |
-| Goals | Analyse the current state of the processes where an incentive for improvement or a process risk has arisen, such as an assessment finding, and establish improvement goals aligned with the business needs, for the organization's effectiveness and efficiency; an explicit request states its own |
-| Priority | Prioritize the improvement goals and opportunities with a justification |
-| Change | Define and plan the process changes |
-| Consistency | Check the new wording against the other rules of the project and the decisions taken, and name each contradiction found for a decision |
-| Resources | Obtain, before improvement actions, a commitment of resources for them from whoever controls the resources |
-| Implementation | Implement an improvement adopted by a decision and communicate it to those it concerns |
-| Documentation | Update the process documentation held apart from the rule to reflect the improvement |
-| Availability | Support the use of the standard processes by the purpose of each: a rule put into effect is available to those who apply it |
-| Effect | Monitor, measure and confirm the effects of the change against the improvement goals, recording the measures used as the process measures |
-| Lessons | Generalize the lessons learned and the positive experience from improvements and from the projects that pass their lessons on, and communicate them, and the effects once confirmed, to the parts of the organization and the stakeholders they concern |
-| Wider use | Evaluate whether the solution of an improvement can be applied in other processes and parts of the organization, and record the evaluation |
+| Reason | Find out from the request or the case what the rule is to achieve, or what went wrong without it |
+| Rule that failed | Where a project rule does not do what it is for, such as where it is not followed, contradicts another rule, does not fit the case or causes rework, name the rule, the case and the consequence, and propose a correction |
+| Rules at hand | Look for a rule that covers the case |
+| Case covered | Where a rule covers the case already, leave the rule and say so |
+| Case nearly covered | Where a rule nearly covers the case, change it rather than add another beside it |
+| Extent | You should make a rule no wider than the reason for it calls for |
+| Wording | Word the rule so that whoever applies it can tell when it applies and what to do |
+| Consistency | Check the new wording against the other project rules and the decisions taken, and name each contradiction for a decision |
+| Place | Put the rule where those who apply it read it before they need it |
+| What rests on it | Bring in line with the rule what rests on it, such as a template, a check in the pipeline or a description held elsewhere |
+| Putting into effect | Put the change into effect once it is decided |
+| Communication | Tell those the change concerns what is different for them, and from when |
+| Sign of success | Say how it will show whether the rule does what it is for |
+| Effect | Once the rule has been applied, look whether it does |
