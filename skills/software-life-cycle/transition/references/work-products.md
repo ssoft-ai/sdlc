@@ -27,7 +27,7 @@ defines it, is a party outside the life cycle.
 | the product release package | installed and capable | the supply process; the maintenance process, for the release of a modification |
 | the product release approval record | installed and capable | the configuration management process |
 | the acceptance test plan | installed and capable | the acquirer |
-| the validation results | ready for operation | the validation process |
+| the validation report | ready for operation | the validation process |
 | the customer support procedure | people trained, ready for operation | the operation process |
 | the product operation guide: the criteria for operational use | ready for operation | the operation process |
 | the acceptance record: the result of the operational testing | ready for operation | the operation process |

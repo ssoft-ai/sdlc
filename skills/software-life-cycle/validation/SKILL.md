@@ -126,7 +126,7 @@ Outcomes served: validation performed, suitability confirmed, evidence provided.
 | Examination | Examine the validation results, to confirm that the product satisfies its intended use, that the system is functionally ready with respect to the stakeholder needs and requirements, and that the services the stakeholders require are suitable |
 | Issues raised | Resolve the issues the validation results raise |
 | Validation data | Provide the validation data the validation actions yield |
-| Acceptance | Present the validation results and the conclusion to the stakeholders for their acceptance |
+| Acceptance | Present the validation report to the stakeholders for their acceptance of its conclusion |
 | Not on their behalf | Do not declare the validation accepted on behalf of the stakeholders |
 
 ## Managing validation results
@@ -146,8 +146,8 @@ Outcomes served: results recorded, evidence provided, traceability established.
 | Nonconformity | Name each nonconformity with the stakeholder need or requirement it leaves unconfirmed, the outputs it affects and the technical process where it was introduced |
 | Accepted outputs | Where a nonconformity lies in an accepted output, pass the correction you propose for it as a change request to the process that owns that output: the stakeholder needs and requirements definition, the system/software requirements definition, the architecture definition or the design definition process |
 | Repetition | After a correction, repeat the validation actions it affects |
-| Report | Make the validation results available to the acquirer, the customer and the other stakeholders, by the procedure for forwarding reports the validation plan sets, and record what was made available, to whom and when |
+| Report | Make the validation results available in the validation report to the acquirer, the customer and the other stakeholders, by the procedure for forwarding reports the validation plan sets, and record what was made available, to whom and when |
 | Traceability | Maintain and record the traceability of the validated elements |
 | Traceability extent | Keep it bidirectional throughout the life cycle, between the validated elements and the stakeholder needs and requirements each confirms, the validation strategy, the architecture, the design and the system requirements |
 | Baseline | Maintain the key information items selected for baselines |
-| Baseline candidates | You should offer the validation strategy, the typical baseline item of this process, and the other information items of validation, such as the validated revision and its validation results, to the configuration management process as candidates for the baseline, which that process identifies, establishes and maintains |
+| Baseline candidates | You should offer the validation strategy, the typical baseline item of this process, and the other information items of validation, such as the validated revision and its validation report, to the configuration management process as candidates for the baseline, which that process identifies, establishes and maintains |

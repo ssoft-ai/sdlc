@@ -21,6 +21,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [installation-record] Added the skill of the record of an installation or a rollout
 - [validation-plan] Added the skill of the validation plan
 - [validation-procedure] Added the skill of the scripts by which a product is tried with its users
+- [validation-report] Added the skill of the validation report
 
 ## [0.3.0] - 2026-12-23
 

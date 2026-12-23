@@ -39,7 +39,7 @@ accept the validation.
 | the validation constraints | constraints identified | the stakeholder needs and requirements definition process |
 | the infrastructure requirements: for the enabling systems of the process | enabling systems available | the infrastructure management process |
 | the quality record | criteria defined, validation performed | the quality assurance process |
-| the validation results: the validation checklist | validation performed, results recorded, evidence provided | the acquirer and the other stakeholders; the quality assurance process; the transition process, for the readiness review; the configuration management process, for the baseline |
+| the validation report | validation performed, suitability confirmed, results recorded, evidence provided | the acquirer and the other stakeholders; the quality assurance process; the transition process, for the readiness review; the configuration management process, for the baseline |
 | the problem report | results recorded | the quality assurance process, for problem resolution |
 | the problem report: the anomalies met in validation, with their source | results recorded | the project assessment and control process, for the analysis of their root cause, corrective actions, improvements and lessons learned |
 | the change request: the correction proposed for a nonconformity of an accepted output | validation performed, results recorded | the configuration management process; the stakeholder needs and requirements definition process; the system/software requirements definition process; the architecture definition process; the design definition process |
