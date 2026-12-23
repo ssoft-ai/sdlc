@@ -1,13 +1,16 @@
-# Planning quality management
+# The rules on quality as a whole
 
-## Planning quality management
+## Setting a rule on quality
 
 Outcomes served: quality policy implemented, resources provided.
 
-| Step | What the agent does |
+| Subject | What the agent does |
 |---|---|
-| Policy | Establish and record the organization's quality policy, standards and procedures, and its quality goals by the step Goal of `SKILL.md` |
-| Procedures | Define and record the quality procedures at the level of the organization, with the resources and duties they need, and pass them to the life cycle model management process for its process repository |
-| Duties | Define and record the duties and authority for implementing quality management, for example who establishes and changes the rules on quality, who evaluates, and who decides on a corrective action |
-| Resources | Provide resources - people, time, means - and information to quality management, to support and control its actions, and to the projects, to perform and monitor their quality assurance activities |
-| Quality plan | Pass the information given to the projects - the policy, goals, criteria and methods of quality - to the quality assurance process for its quality plan |
+| Policy | Establish the policy of the organization on quality, with the standards and the procedures that carry it out |
+| Procedures | Define in the procedures how the goals are reached, with the means and the duties this needs |
+| Goals and policy | Set the quality goals for the processes and the projects within the frame of the policy |
+| Duties | Define the duties and the authority for managing quality, such as who sets and changes the rules, who checks, and who decides when a goal is missed |
+| Means of the management | Provide what managing quality needs, such as people, time, tools and information |
+| Means of the projects | Provide the projects with what they need to assure their quality and to follow it |
+| Passing on | Pass the policy, the goals and the criteria to the quality assurance process for the quality plans, and the procedures to the life cycle model management process |
+| Standard | You should follow a standard for quality management systems where a whole organization sets up such a system |

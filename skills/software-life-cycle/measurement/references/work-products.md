@@ -8,7 +8,7 @@ The acquirer is the other party to the agreement; the users of the product are t
 
 | Work product | Outcomes it serves | Source |
 |---|---|---|
-| the quality policy | needs defined | the quality management process |
+| the quality management policy and procedure | needs defined | the quality management process |
 | the customer request | needs defined, measures defined | the acquirer |
 | the measurement plan | every outcome | this process, for the plan in force |
 | the process description | needs defined, data collected, information provided | the life cycle model management process |
