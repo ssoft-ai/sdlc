@@ -1,6 +1,6 @@
 ---
 name: github-change-request
-description: Opens, updates, merges and closes change requests on GitHub - pull requests, and issues that carry a change -, with the `gh` commands and their traps, pull requests stacked on each other, and how an approval is recorded where the author cannot approve. Use when a pull request is opened, described, retargeted, merged or closed on GitHub; when a stack of pull requests is built or merged; when an issue on GitHub is linked to a pull request or closed. Not for leaving review comments on GitHub, nor for commits and branches in git.
+description: Opens, updates, merges and closes change requests on GitHub - pull requests, and issues that carry a change -, with the `gh` commands and their traps, pull requests stacked on each other, and how an approval is recorded where the author cannot approve. Use when a pull request is opened, described, retargeted, merged or closed on GitHub; when a stack of pull requests is built or merged; when an issue on GitHub that asks for a change is created, linked to a pull request or closed. Not for bug reports, for leaving review comments on GitHub, nor for commits and branches in git.
 metadata:
   sdlc-refines: change-request
   sdlc-level: language-or-tool
@@ -58,6 +58,7 @@ The commands are written for a POSIX shell.
 | Transition | Command | Completed when |
 |---|---|---|
 | Submit | `gh pr create --base <target> --title '<title>' --body-file <file>`, with `--draft` for a change not finished | the command prints the address |
+| Submit, as an issue | `gh issue create --title '<title>' --body-file <file> --label <label>` | the command prints the address |
 | Complete | `gh pr merge <n> --merge --match-head-commit <hash> -t '<subject>' --body-file <file>`; `--squash` or `--rebase` in place of `--merge` where the project merges so; `--rebase` keeps the messages of the commits and takes no other | `state` is `MERGED` |
 | Complete, for an issue the merge does not close | `gh issue close <n> --reason completed` | `stateReason` is `COMPLETED` |
 | Reject | `gh pr close <n>`, or `gh issue close <n> --reason 'not planned'` | `state` is `CLOSED` |
