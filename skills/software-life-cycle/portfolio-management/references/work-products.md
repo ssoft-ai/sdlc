@@ -19,6 +19,7 @@ party whose accountability and authority this process defines.
 | the reuse evaluation report; the assessment report: of the reuse program; the audit report: of the reuse program | opportunities qualified, projects sustained, projects redirected or terminated | the knowledge management process |
 | the stakeholder requirements | opportunities qualified, projects sustained, projects redirected or terminated | the stakeholder needs and requirements definition process |
 | the project plan | resources allocated, authority defined, projects sustained, projects redirected or terminated | the project planning process |
+| the resource requests: a project's need for funds | resources allocated | the project planning process |
 | the risk management plan | resources allocated, projects sustained, projects redirected or terminated | the risk management process |
 | the progress report | projects sustained | the project assessment and control process |
 | the process performance data | projects redirected or terminated | the measurement process |

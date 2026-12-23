@@ -10,7 +10,7 @@ The acquirer, the users, the personnel of operation and maintenance, and the oth
 |---|---|---|
 | the maintenance strategy in force | elements available, needs reported | this process |
 | the product release strategy | elements available | the project planning process |
-| the release plan | elements available | the project planning process |
+| the project plan: the dates of delivery | elements available | the project planning process |
 | the installation plan | elements available | the transition process, for the servicing it leaves to be done |
 | the installation guide | needs reported | the transition process, for replicating a problem on an environment set up as the system in use is |
 | the implementation procedure | elements available | the implementation process, for building the system in use again |

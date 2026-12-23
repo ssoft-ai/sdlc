@@ -43,7 +43,7 @@ The stakeholders are those informed of the results of the evaluations and of the
 | Work product | Outcomes it serves | Receiver |
 |---|---|---|
 | the quality goals | procedures implemented, evaluations performed | every process whose work is evaluated, for the project's quality goals in the strategy |
-| the quality plan | procedures implemented | the quality management process; the verification process; the validation process; the project assessment and control process, for the management review |
+| the quality plan | procedures implemented | the quality management process; the project planning process; the verification process; the validation process; the project assessment and control process, for the management review |
 | the process description | procedures implemented, evaluations performed | every process whose work is evaluated, for the description of the quality assurance process |
 | the quality record | evaluations performed | the quality management process; the life cycle model management process; the verification process |
 | the quality criteria | criteria defined, evaluations performed | the information management process, for the criteria of documents; the verification process; the validation process |
