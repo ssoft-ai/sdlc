@@ -16,7 +16,7 @@ later one.
 | the infrastructure requirements, for an infrastructure element acquired | request prepared | the infrastructure management process |
 | the asset specification, for a knowledge asset acquired | request prepared | the knowledge management process |
 | the data requirements: the data the AI data engineering process requires that the project does not hold | request prepared | the AI data engineering process |
-| the element specification, for a system element the implementation strategy acquires | request prepared | the implementation process |
+| the system element description, for a system element the implementation strategy acquires that has one | request prepared | the implementation process |
 | the acceptance criteria | request prepared, agreement established, product accepted | the stakeholder needs and requirements definition process |
 | the risk management plan | request prepared | the risk management process |
 | the acquisition plan | request prepared | the project planning process; the human resource management process, for training from an external supplier |
@@ -45,7 +45,7 @@ later one.
 | Work product | Outcomes it serves | Receiver |
 |---|---|---|
 | the product needs assessment | request prepared | the decision management process |
-| the stakeholder requirements, the product and service requirements, the infrastructure requirements, the asset specification | request prepared, agreement established | the supplier, in the request for supply and in the agreement |
+| the stakeholder requirements, the product and service requirements, the infrastructure requirements, the system element description, the asset specification | request prepared, agreement established | the supplier, in the request for supply and in the agreement |
 | the acceptance criteria | request prepared, agreement established, product accepted | the supplier, in the request for supply and in the agreement; the quality management process |
 | the analysis report: the options compared and the analysis of the supplier's progress | request prepared, product accepted | the decision management process; the project assessment and control process |
 | the acquisition plan, with the acquisition strategy | request prepared | the project planning process; the infrastructure management process |

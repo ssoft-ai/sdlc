@@ -16,6 +16,7 @@ Where this process is the source, the work product is the previous version the p
 | the software item | element implemented, element packaged or stored | the architecture definition process; the integration process, for the integrated software to be packaged and stored |
 | the software element: an existing item for reuse | element implemented | this process |
 | the software design description | element implemented, traceability established | the design definition process |
+| the system element description | element implemented | the design definition process |
 | the database design | element implemented | the design definition process |
 | the test design specification | element implemented | the design definition process |
 | the customer manual: the user documentation | element implemented | the design definition process |
@@ -49,7 +50,7 @@ Where this process is the source, the work product is the previous version the p
 |---|---|---|
 | the system: an enabling system of the implementation | enabling systems available | the validation process, for the enabling system to be confirmed fit for its intended use |
 | the problem report: the anomalies met in the implementation, with their source, and the problems and nonconformities found in its products and tasks | element implemented | the project assessment and control process; the quality assurance process, for problem resolution |
-| the element specification, for an element the implementation strategy acquires | element implemented | the acquisition process |
+| the system element description, for an element the implementation strategy acquires that has one | element implemented | the acquisition process |
 | the implementation constraints | constraints identified | the system/software requirements definition process; the architecture definition process; the design definition process |
 | the change request: a change the work needs in an accepted output of another process, a defect found in it included | constraints identified, element implemented | the system/software requirements definition process; the architecture definition process; the design definition process; the process whose accepted output the work changes |
 | the infrastructure requirements: for the enabling systems of the process | enabling inputs identified | the infrastructure management process |
