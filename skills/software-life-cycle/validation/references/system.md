@@ -29,4 +29,4 @@ Outcomes served: evidence provided.
 
 | Step | What the agent does |
 |---|---|
-| Readiness review | Where the transition process reviews the system for operational readiness, pass it the validation results |
+| Readiness review | Where the transition process reviews the system for operational readiness, pass it the validation report |

@@ -14,7 +14,7 @@ This skill refines `verification` for its work product, the verification report 
 It takes the form its receivers need, such as an answer to the user after a change, a section in the request for a change, a summary produced by the pipeline or a document for the acquirer.
 An answer to a question takes the rules below without becoming an output of the project.
 A test report of any level, such as a unit, an integration or a system test report, and the report of a trial of the continuity or the availability of a service are this work product for what they cover.
-The verification plan, the test log, the test incident report, the problem report, the review minutes, the progress report, the validation results and the acceptance record are other work products.
+The verification plan, the test log, the test incident report, the problem report, the review minutes, the progress report, the validation report and the acceptance record are other work products.
 The terms and the tasks of `verification` apply to the report; the rules below add what concerns the report itself, in whatever form it takes.
 
 ## Before the work
