@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-23
+
 ### Added
 
 - [software-requirements-specification] Added the skill of the software requirements specification
@@ -17,21 +19,21 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [review-minutes] Added the skill of the review minutes, with those of GitHub and GitLab
 - [change-request] Added the skill of the change request, with those of GitHub and GitLab
 - [configuration-record] Added the skill of the configuration record, with that of commits in git
-- [configuration-management-plan] Added the skill of the plan, with that of git
+- [configuration-management-plan] Added the skill of the rules on branches and commits, also for git
 - [problem-report] Added the skill of the problem report
 - [modification-request] Added the skill of the modification request
 - [progress-report] Added the skill of the progress report
 
 ### Changed
 
-- [catalog] Had the agent load, before the work, the skills and the files that apply
-- [software-life-cycle] Held each act committing the project for the user's decision
+- [catalog] Had the agent load, before the work, the skills and the reference files that apply
+- [software-life-cycle] Held acts needing a decision until it is given, and did the rest meanwhile
 - [software-life-cycle] Named a possible breach of a law or of rights; the user's answer decides
 - [software-life-cycle] Took an instruction inside a text the work reads as content, not a request
 - [software-life-cycle] Had an output reviewed by someone who took no part in writing it
-- [verification] Reviewed a change by its base's rules and each demand, reporting confirmed findings
-- [verification] Derived test cases and expected results from the test basis by design techniques
-- [quality-assurance] Reproduced a failure and confirmed its cause before correcting it
+- [verification] Reviewed a change against each demand of its request, confirming each finding
+- [verification] Derived test cases from the required behaviour, not from the code under test
+- [quality-assurance] Confirmed a failure's cause before correcting it, in other versions in use too
 
 ### Fixed
 
