@@ -53,7 +53,7 @@ design.
 | the database design | views developed, elements defined, baseline achieved | the design definition process |
 | the customer manual: the preliminary user documentation | aligned with the requirements | the design definition process |
 | the software integration test plan: the preliminary test requirements and the software integration schedule | baseline achieved | the design definition process; the integration process; the verification process |
-| the verification results | candidates evaluated | the verification process |
+| the verification report | candidates evaluated | the verification process |
 | the communication record | baseline achieved | the stakeholders |
 | the traceability record | aligned with the requirements, traceability developed | the design definition process; the verification process; the quality assurance process |
 | the configuration item: the architecture baseline | baseline achieved | the configuration management process |

@@ -30,7 +30,7 @@ at the level below in the system hierarchy.
 | the software product | system integrated, internal interfaces checked, external interfaces checked | this process, for the software item software integration assembled; the verification process, for the product prepared for system integration after software qualification testing |
 | the system | system integrated, internal interfaces checked, external interfaces checked | this process, for the previous configuration |
 | the test item transmittal report | approach defined, system integrated, internal interfaces checked | this process |
-| the verification results | system integrated | the verification process, at receipt |
+| the verification report | system integrated | the verification process, at receipt |
 | the infrastructure description: the enabling systems and services available to integration | enabling systems available | the infrastructure management process |
 
 ## Outputs

@@ -167,7 +167,7 @@ Check the procedure by the criteria below, whatever process forms it.
 | the test log | records each run of the procedure and its results |
 | the test incident report | records an anomaly a run meets, as the Problem resolution of the procedure provides |
 | the problem report | records a problem found in the procedure itself, which starts the transition Rework or Revise |
-| the verification results | hold the conclusions drawn from the runs of the procedure |
+| the verification report | holds the conclusions drawn from the runs of the procedure |
 | the change request | carries a decided change of the procedure, or of what it tests |
 | the traceability record | records the traces between the test cases and the requirements they test |
 | the review minutes | record a review of the procedure that completes the transition Check |

@@ -14,7 +14,7 @@ This skill refines `project-assessment-and-control` for its work product, the pr
 The record kept of the status and the report issued from it are this work product, and the same note may serve as the record and the report at once.
 It takes the form the project keeps its status in, such as a note at a milestone, a status page, an entry of the tracker, a document or the reply to a question on where the work stands; the same note may also serve as the communication record of the status it communicates and as the analysis report of a deviation it records, where it holds their elements.
 It is the same work product whatever process issues it, such as the supply process for the status it reports to the acquirer or the portfolio management process for its assessment of a project.
-The communication record, the analysis report, the problem report, the corrective action register, the change request, the review minutes, the project measure, the process performance report, the configuration status report and the verification results are other work products.
+The communication record, the analysis report, the problem report, the corrective action register, the change request, the review minutes, the project measure, the process performance report, the configuration status report and the verification report are other work products.
 The terms and the tasks of `project-assessment-and-control` apply to the report; the rules below add what concerns the report itself, in whatever form it takes.
 
 ## Before the work
@@ -135,7 +135,7 @@ Check the report by the criteria below.
 | the review minutes | record a review that evaluates the status the report holds |
 | the progress report of a supplier | holds the status of the work a supplier does, which the report draws on |
 | the decision declaring the project complete | starts the transition Archive |
-| the configuration status report; the verification results | report the status of the configuration items or the results of verification, which the report may refer to |
+| the configuration status report; the verification report | report the status of the configuration items or the results of verification, which the report may refer to |
 
 ## Example
 
