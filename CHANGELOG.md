@@ -24,6 +24,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [validation-report] Added the skill of the validation report
 - [quality-plan] Added the skill of the quality plan, with quality gates and a definition of done
 - [problem-management-plan] Added the skill of the rules by which problems are sorted and closed
+- [evaluation-report] Added the skill of the evaluation report and the audit report
 
 ## [0.3.0] - 2026-12-23
 

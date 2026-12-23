@@ -57,7 +57,7 @@ The stakeholders are those informed of the results of the evaluations and of the
 | the change request: a change the response to a problem needs | evaluations performed | the configuration management process, for the record and control of the fix of a diagnosed error; the project planning process, for a change of the project plan; the process whose accepted output the response changes |
 | the corrective action register | evaluations performed, results provided | the project assessment and control process; the quality management process; the verification process; the validation process |
 | the analysis report | evaluations performed, results provided | the audited party; those responsible for resolving the problem |
-| the evaluation report | evaluations performed | the quality management process; the life cycle model management process |
+| the evaluation report | evaluations performed, results provided | the quality management process; the life cycle model management process |
 | the problem status report | results provided | the stakeholders |
 | the problem management plan | procedures implemented | every process whose work is evaluated |
 | the improvement opportunity | evaluations performed | the life cycle model management process |
