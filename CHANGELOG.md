@@ -37,6 +37,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [software-retirement-plan] Added the skill of the plan to shut down or withdraw software
 - [system-requirements-specification] Added the skill of the requirements of a whole system
 - [database-design] Added the skill of the design of a database and its schema
+- [system-element-description] Added the skill of describing a device, a service or work of people
 
 ## [0.3.0] - 2026-12-23
 

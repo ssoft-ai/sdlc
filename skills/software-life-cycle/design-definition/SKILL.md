@@ -1,6 +1,6 @@
 ---
 name: design-definition
-description: Gives a part of the software the detailed design its code is built from - data structures, algorithms, interfaces, schemas -, with its rationale. Use when a module or a schema is designed before coding or its design changes; when a library, pattern or algorithm is chosen in the detailed design of a part; when the design cannot meet the architecture.
+description: Gives a part of the software, or of a system it belongs to, the detailed design it is built from - data structures, algorithms, interfaces, schemas -, with its rationale. Use when a module or a schema is designed before coding or its design changes; when a library, pattern or algorithm is chosen in the detailed design of a part; when the design cannot meet the architecture.
 metadata:
   sdlc-refines: software-life-cycle
   sdlc-level: process
@@ -82,6 +82,7 @@ The tasks apply whenever a system element is designed or its accepted design is 
 | Artifacts | Establish the design artifacts, detailed to the level the implementation is built from, the composite components the element's technology needs included |
 | Database | Develop and record a detailed design of the database, where the element has one |
 | Artifact form | Formalize the design characteristics of the element through the design artifacts its implementation technology requires, such as a layout for electronics, a database for software, documents for an operator role or exported data files for mechanics |
+| Element of another kind | Where the system architecture singles out an element that is neither software the project designs nor a database, record its design in the system element description |
 | Units | Develop a detailed design of each software component, decomposing it down to software units that can be coded, compiled and checked, describing every unit to be produced and tested, and record it |
 | Unit tests | Define and record the test requirements of the software units and their test schedule, the check of the units at the boundary values of the parameters the requirements give included |
 | User documentation | Update the user documentation as necessary |

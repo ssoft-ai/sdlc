@@ -15,7 +15,7 @@ Outcomes served: element implemented.
 
 | Step | What the agent does |
 |---|---|
-| Purchase | Where the strategy acquires an element from a supplier, have it acquired through the acquisition process, passing it the element specification |
+| Purchase | Where the strategy acquires an element from a supplier, have it acquired through the acquisition process, passing it the system element description where the element has one |
 
 ## Managing implementation results
 
