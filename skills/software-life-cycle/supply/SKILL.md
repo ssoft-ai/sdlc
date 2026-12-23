@@ -1,6 +1,6 @@
 ---
 name: supply
-description: Provides what the project makes to whoever obtains it - contract work, a subcontracted part, a package or library it publishes. Use when a release is prepared, checked, delivered or published; when a customer's request, a tender or a feature request is answered; when the project promises a price or a date, or changes its contract, licence or support terms; when payment, handover or closure is due.
+description: Provides what a project makes to those who obtain it - a customer, a principal of contract work, the users of a package or library it publishes -, from their request to the delivery, the support and the end of the agreement. Use when a release is put together, checked, delivered or published; when a customer's request, a tender or a feature request is answered; when a price, a date or a level of service is promised; when the project's contract, licence or terms of support are made or changed; when it is paid, hands over or closes an agreement. Not for obtaining something from others, for planning or approving a release, or for installing it.
 metadata:
   sdlc-refines: software-life-cycle
   sdlc-level: process
@@ -8,30 +8,30 @@ metadata:
 
 # Supply
 
-Force: a bare imperative is a duty - the work is wrong or harmful without it; "you should" lets
-you depart with a stated reason; "you may" grants a permitted option, not a duty.
+Force: a bare imperative is a duty - the work is wrong or harmful without it; "you should" lets you depart with a stated reason; "you may" grants a permitted option, not a duty.
 
-This skill refines `software-life-cycle` for the supply process: the project, the supplier, provides
-a product or a service to an acquirer - an organization or an individual that enters into an
-agreement with the project to obtain it. Carry out its tasks under the
-organization's policy and procedures for supply, where set.
+This skill refines `software-life-cycle` for the supply process: those who obtain a product or a service from the project get what was agreed, in time and in the quality agreed.
+Follow the organization's policy and procedures for this process, where the organization has set them.
 
-An agreement ranges from a written contract to an oral understanding. Treat a
-promise the project makes in correspondence or in a recorded request as an agreement that binds the
-project.
-
-A published product is one the project publishes for anyone: a software component, an open release.
-Supply it by this skill as well, with the terms mapped as follows.
-
-| Term of the process | For a published product |
+| Term | Meaning |
 |---|---|
-| acquirer | whoever in the project speaks for the users of the product, such as a maintainer |
-| request | their request, as the project records it: a feature request, a problem report |
-| response | the decision on the request, told to the one who raised it |
-| communication with the acquirer on a request - its channel, the confirmation of an unclear requirement | with the one who raised the request, in the place the project records requests; the decision stays with whoever speaks for the users |
-| supply strategy | what the project has recorded - the organization's policy, the business goals, the project's plans |
-| agreement | its licence and its published terms of support |
-| delivery by the agreed delivery terms | its publication through its channel: a public distribution place, a release page |
+| supplier | the project, or the organization it belongs to |
+| acquirer | whoever obtains the product or the service; for a published product, whoever in the project speaks for its users, such as a maintainer |
+| agreement | what both sides have agreed, from a written contract to an oral understanding; a promise the project makes, such as in a message or an issue, is one, and binds the project |
+| published product | what the project offers to anyone on the same terms, such as a library or an open release; its agreement is its licence and its published terms of support |
+| negotiated agreement | any other agreement, such as a contract, an order or a subcontract |
+| request | what someone asks the project for, such as a tender, a feature request or a problem report |
+
+Leave these to another process:
+
+| Act | Process |
+|---|---|
+| the project obtains something from others, a part of its own supply included | acquisition |
+| a release is planned, and approved for delivery | configuration management |
+| the product is installed at the acquirer, and its users are trained | transition |
+| users are helped with the running product | operation |
+| a problem in the product is corrected | maintenance |
+| a product or a version is taken out of use | disposal |
 
 ## Before the work
 
@@ -45,40 +45,41 @@ Supply it by this skill as well, with the terms mapped as follows.
 
 | Situation | File | Enters at |
 |---|---|---|
-| a request, such as a tender, is to be answered, a price or a date promised, or the supply strategy set or changed | `references/responding.md` | before "Content" |
-| an agreement is established or changed, a request goes beyond a negotiated agreement, or a published product's licence or support terms change | `references/agreement.md` | before "Content"; a change, at any step |
-| work under a negotiated agreement is under way, or a release goes to such an acquirer for installation and acceptance | `references/carrying-out.md` | before "Content"; installation and acceptance, after "Delivery" |
-| the delivered product is supported, payment or transfer is due, the agreement closes, or a published product's distribution or support ends | `references/support-and-closure.md` | after "Resolution" |
-| the product supplied is an AI system, as `software-life-cycle` defines one, and a request for an agreement the parties negotiate is answered, or such an agreement established | `references/ai-system.md` | before "Content" |
-| the process is assessed or reported on | `references/process.md` | none: the file is consulted |
+| a request is to be answered, a price or a date is promised, or it is settled how the project supplies | `references/responding.md` | none: a task of its own |
+| an agreement is made or changed, or something is asked for beyond it | `references/agreement.md` | none: a task of its own |
+| work under a negotiated agreement is under way, or a release goes to such an acquirer | `references/carrying-out.md` | none: a task of its own; its section The release at the acquirer, after Delivery |
+| a delivered product is supported, a payment or a transfer is due, or an agreement or the support of a product ends | `references/support-and-closure.md` | none: a task of its own |
+| the product is an AI system, as `software-life-cycle` defines one, and a request for it is answered or an agreement on it is negotiated | `references/ai-system.md` | the response; the making of the agreement |
+| the outcomes of the process are checked, assessed or reported on | `references/process.md` | none: the file is consulted |
 | the source of an input or the receiver of an output is named | `references/work-products.md` | any step |
 
 ## Delivering a release
 
-Outcomes served: product provided (`references/process.md`).
+Outcomes served: product provided.
 
-The common situation is a new release of the product delivered to its acquirer or published -
-"publish release 2.4".
+Carry out these steps where a release is delivered to its acquirer or published, such as "publish release 2.4".
+You may leave out a step whose subject the release does not have, such as programming tools.
 
 | Step | What the agent does |
 |---|---|
-| Content | Define the release content by the agreement or by the product release strategy |
-| Composition | Compose the release of what the agreement covers, such as the software and hardware products of a system, a software product alone, or a service |
-| Programming tools | Where the agreement states programming tools, include them in the release |
-| Baseline | Build the release from the baselines of the product, its user documentation and its designs |
-| Documentation | Include in the release the user documentation, the product release information, such as release notes, and the configuration status report |
-| Support terms | Define the type, the level and the duration of support for the release, taking those the agreement or an earlier release set, and communicate them |
-| Channel | Define the delivery mechanism and channel - a public distribution place, a medium, a server - by the needs of the receiver and of the end user |
-| Packaging | Prepare the packaging of the release for its delivery channel and write the delivery instructions for the receiver |
-| Parts | Assemble each part complete, where the product is delivered in parts |
-| No acceptance | Count a condition of a published product that only acceptance checks could confirm as unmet, since it has none |
-| Check | Check the release, its documentation and packaging included, against the acceptance and release criteria before delivery, and check that the licence of each third-party component it includes permits its distribution under the release's terms, against the record of meeting the licence conditions where the project keeps one |
-| Unshown criterion | Count a criterion whose fulfilment you cannot show at "Check" as unmet |
-| Approval record | Record the result, with the criteria checked, in the product release approval record, in the place the project keeps it, as the input of the release the configuration management process approves |
-| Integrity | Keep the product unchanged on its way to the acquirer, protected against unauthorized change, such as by a checksum or a signature |
-| Malicious code | Check the product for malicious code before it is delivered |
-| Delivery | Deliver by the agreed delivery terms |
-| Delivery record | Record the delivery, with the confirmation of receipt, in the delivery record, such as the release page |
-| Publication | Confirm a publication by the version visible in its channel, in place of a confirmation of receipt |
-| Problems | Record each problem found during delivery, publication or acceptance and communicate it to those responsible for resolving it |
-| Resolution | Resolve each problem found during delivery, publication or acceptance by the procedure the agreement sets |
+| Content | Define what the release contains, by the agreement or by the release strategy of the product |
+| All of it | Put together all the agreement covers, such as the software, the hardware or a service |
+| Programming tools | Include the programming tools, where the agreement names them |
+| Baseline | Build the release from the baselines of the product, its user documentation and its design |
+| Documents | Include the user documentation, the product release information, such as release notes, and the configuration status report |
+| Support | Define the kind, the level and the duration of the support of the release by the agreement or an earlier release, and tell the acquirer |
+| Channel | Choose how and on what the release is delivered, such as a package registry, a release page or a medium, by the needs of those who receive and use it |
+| Packaging | Package the release for this channel, and write down how it is delivered and taken into use |
+| Parts | Where the product is delivered in parts, make each part complete in itself |
+| Check | Check the release, with its documentation and its packaging, against the criteria for its acceptance and its release before it is delivered |
+| Licences of others | Check that the licence of each component of others in the release permits its distribution under the terms of the release, by the record of how the conditions are met, where the project keeps one |
+| Unshown criterion | Count a criterion you cannot show met as unmet |
+| No acceptance tests | Count in the same way a criterion only the acceptance tests of an acquirer could show, where the product is published and has none |
+| Unmet | Do not deliver or publish a release with an unmet criterion without a decision that names it |
+| Result | Record the result, with the criteria checked, in the product release approval record, by which the configuration management process approves the release |
+| Malicious code | Check the release for malicious code before it is delivered |
+| Integrity | Protect the release from being changed on its way, such as by a checksum or a signature |
+| Delivery | Deliver the release as agreed, once it is approved |
+| Receipt | Record the delivery in the delivery record, with the confirmation of its receipt; for a published product, this is the version seen in its channel |
+| Problems | Record each problem found in the delivery, the publication or the acceptance, and tell those who have to resolve it |
+| Resolution | Resolve it by the procedure agreed |
