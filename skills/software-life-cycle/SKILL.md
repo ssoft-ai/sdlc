@@ -159,7 +159,7 @@ life cycle model in the work on that part; where the system the software belongs
 follow the project's life cycle model within it. In either case you should align
 the stages of the two.
 
-Where the project's life cycle model requires a decision or a step a request of the user does not carry, name it to the user, and before it do only the work that does not wait for it.
+Where the project's life cycle model requires a decision or a step a request of the user does not carry, name it to the user, and wait for it.
 
 Where a rule has the agent follow the organization's policy and procedures, find
 them in the project's rules on how work is done, wherever they are recorded, such as a contributor
@@ -257,6 +257,11 @@ Another party's decision, such as its agreement, consent, approval, acceptance o
 A state of other people that a skill has you ensure or rest on, such as their awareness, competence, training, independence or satisfaction, is not yours to establish: do the acts the skill names toward it, such as informing, training or recording, and take that state as the request, a record or a check shows it.
 
 Where a rule permits or requires an act that another rule has you wait for a decision on, wait for that decision.
+
+Where a rule has you ask or wait for an answer, a decision or a step, hold back what it concerns and what depends on it.
+Carry out the rest of the work meanwhile.
+Where an option for what is held back needs no answer or decision of its own and can be undone within the work, go on by that option, even where it departs from the request, until the answer or the decision.
+At the end of the work, name to the user what is open, the option you went on by, where it departs from the request, and what you left undone.
 
 Carry out every task and keep every record the skills require for the work, whatever a request names.
 Leave a task out only where the project's life cycle model or Scaling to the change leaves it out, or a decision leaves it out that you record with its reason.
