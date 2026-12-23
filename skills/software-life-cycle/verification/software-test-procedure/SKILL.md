@@ -160,9 +160,7 @@ Check the procedure by the criteria below, whatever process forms it.
 | the source code | holds the software units a procedure of unit testing tests |
 | the software item; the software product | are the test items of the procedures of integration and qualification testing |
 | the test item transmittal report | passes the test item, with its version, to the testing the procedure carries |
-| the verification strategy; the verification plan | set the verification actions the procedure carries out, their methods and their schedule |
-| the software test plan; the unit test plan; the software integration test plan | set the scope, the approach and the schedule of the testing whose tests the procedure carries |
-| the regression test plan | names the test cases of the procedure repeated after a change |
+| the verification strategy; the verification plan, a test plan included | set the actions the procedure carries out, their scope, their methods and their schedule, and what is repeated after a change |
 | the test design specification | holds the test conditions the test cases of the procedure are derived from |
 | the test case specification | holds the test cases the procedure runs, with their input values and expected results, where the project keeps them apart |
 | the test data | holds the data the preconditions and the test cases take, where the project keeps them apart |
