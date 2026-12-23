@@ -4,7 +4,7 @@ The outcomes are those `references/process.md` names. Where this process is the 
 work product passes from a task of human resource management to a later one, or is the
 version in force that the process updates. Organization management, the personnel and the
 project teams with their management are parties within the organization, not processes. The
-knowledge item, the asset use data and the knowledge management strategy belong to the knowledge
+knowledge management record, the asset use data and the knowledge management strategy belong to the knowledge
 management process.
 
 ## Inputs

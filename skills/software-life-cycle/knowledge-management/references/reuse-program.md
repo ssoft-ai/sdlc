@@ -1,44 +1,48 @@
 # The reuse program
 
-## Planning knowledge management
+A reuse program is the effort of an organization to reuse systematically across its projects.
+You may give several of the roles below to the same person.
+Where no one is named for a role, the organization does its work.
+
+## Starting the program
 
 Outcomes served: strategy defined, knowledge developed.
 
 | Step | What the agent does |
 |---|---|
-| Start | Establish and record, for the reuse program, the organization's reuse strategy - its purpose, scope, ultimate and intermediate goals - with the reuse policy the projects follow in applying assets |
-| Program | Define the reuse program and its supporting infrastructure |
-| Sponsor | Name the reuse sponsor |
-| Participants and roles | Identify the participants of the program and their roles |
-| Steering function | Establish a steering function, with authority and duties for the program |
-| Support function | Establish a support function for the program |
-| Domains | Have the program administrator identify and record, with the appropriate manager, the domain engineers, the users and the software developers, the domains in which to explore reuse or carry out the organization's intention to practise it: sets of systems and components with common properties that can be organized into a collection of reusable assets for building systems in the domain |
-| Their evaluation | Evaluate the domains for an accurate reflection of the reuse strategy |
-| Their review | Have them reviewed with software developers, domain engineers and users taking part |
-| Their refinement | You may refine a domain and review its scope when new information on the domains or the organization's plans appears, or a domain analysis is conducted |
-| Readiness | Assess the organization's readiness and capability for systematic reuse, so as to give the program its bases and success criteria, and record the result in the assessment report, or in the audit report where an audit makes the assessment |
-| Domain potential | Assess the reuse potential of each domain considered |
-| Recommendations | Recommend, on those assessments, how to refine the reuse strategy and the reuse plan |
-| Infrastructure | Improve the reuse infrastructure incrementally - skills, technologies, processes, organizational structure, indicators - with the acquirers, suppliers, developers, operators, maintainers, asset managers and domain engineers |
-| Implementation plan | Create, record and maintain the reuse plan: the program implementation plan, with its resources and procedures |
-| Its evaluation | Evaluate the plan for completeness, feasibility and the ability to implement the reuse strategy |
-| Steering in the evaluation | You should involve representatives of the steering function in it |
-| Acceptance of the plan | Present the plan for the acceptance and support of the steering function and the managers, and record the answer |
-| Its review | Have the plan reviewed with representatives of the steering function and the managers taking part |
+| Strategy | Set and record the purpose, the scope, the goals and the goals on the way, and the policy by which projects apply assets |
+| Program | Define the program and what supports it |
+| Sponsor | Name the sponsor |
+| Participants | Identify the participants and their roles |
+| Steering | Set up who steers the program, with authority and duties |
+| Support | Set up who supports the program |
+| Domains | Have the one who runs the program identify and record the domains in which to reuse, with the managers, the users, the developers and those who engineer domains |
+| Domains evaluated | Evaluate whether the domains reflect the strategy, and have them reviewed with the same circle |
+| Domains refined | You may refine a domain when more is known of it or of the plans of the organization |
+| Readiness | Assess whether the organization is ready and able to reuse systematically, and take from it the basis of the program and by what its success is told |
+| Record of the readiness | Record the result in the assessment report, or in the audit report where it is audited |
+| Potential | Assess for each domain what reuse can bring |
+| Recommendations | Recommend from both assessments how to refine the strategy and the plan |
+| Means of reuse | Improve skills, technologies, processes, structure and measures of reuse step by step, together with those concerned, such as acquirers, suppliers, developers, operators and maintainers |
+| Plan | Make, record and keep up a plan of the program with its means and procedures |
+| Plan evaluated | Evaluate whether the plan is complete, feasible and able to carry out the strategy |
+| Steering involved | You should involve those who steer the program in the evaluation |
+| Plan reviewed | Have the plan reviewed with those who steer the program and the managers concerned |
+| Plan accepted | Present the plan to them for acceptance and support, and record the answer |
 
-## Managing knowledge, skills and knowledge assets
+## Running the program
 
 Outcomes served: knowledge developed, knowledge available, use analysed.
 
 | Step | What the agent does |
 |---|---|
-| Running | Perform the activities of the reuse plan by the plan |
-| Progress | Track the program's progress against the reuse strategy, and adjust the plan by it |
-| Problems | Register and resolve the problems and nonconformities of the program |
-| Support | Periodically present the program to management for the confirmation of management's financial support, sponsorship and commitment to it, and record the answer |
-| Communication | Establish feedback, assessment, communication and notification between the participants, for controlling the program's progress, and record them in the communication record |
-| Participants | You may count among them, where the project has them, the program administrators, asset managers, domain engineers, developers, operators and maintainers |
-| Assessment | Periodically assess the program for achieving the reuse strategy, for its suitability to current needs and for its effectiveness, and record the results in the reuse evaluation report |
-| Lessons | Gather and analyse the lessons and the information of projects and related processes, and keep them in the process repository |
-| Results | Present the results of the assessments and the lessons to the steering function and the managers |
-| Changes | Recommend changes to the program on those results, extending and improving it, and make the changes decided |
+| By the plan | Carry out the program by its plan |
+| Progress | Follow the progress against the strategy, and adjust the plan |
+| Problems | Record and settle the problems and nonconformities of the program |
+| Backing | At set intervals have the management confirm its money, its backing and its commitment, and record the answer |
+| Communication | Set up feedback, assessment, communication and notification between the participants, and record them |
+| Who takes part | You may count among the participants, for example, asset managers, those who engineer domains, developers, operators and maintainers |
+| Assessment | At set intervals assess whether the program reaches its strategy, still suits the needs and is effective, and record it in the reuse evaluation report |
+| Lessons | Gather and analyse the lessons of the projects and the processes, and keep them in the process repository |
+| Results | Present the results and the lessons to those who steer the program and the managers concerned |
+| Changes | Recommend changes that extend and improve the program, and make those decided |

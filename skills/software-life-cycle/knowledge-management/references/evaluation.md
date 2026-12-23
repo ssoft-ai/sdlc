@@ -1,13 +1,13 @@
-# Evaluating the process
+# What knowledge management brings
 
-## Managing knowledge, skills and knowledge assets
+## Evaluating knowledge management
 
 Outcomes served: use analysed, knowledge applied.
 
 | Step | What the agent does |
 |---|---|
-| Effectiveness | Evaluate the effectiveness of the knowledge management process |
-| Organization | Evaluate how knowledge management bears on the effectiveness of the organization and on the quality, safety and effectiveness of its systems and the satisfaction of their stakeholders |
-| Risks forecast | Forecast the risks this evaluation shows. Pass them to the risk management process |
-| Process as a system | Analyse the process as a system |
-| Results | Record the results: the competitive advantages the organization's knowledge gives it, the methods and technologies that raise effectiveness, the know-how and innovations found, and the results of the systems analysis |
+| The process | Evaluate how well knowledge is kept, found and used |
+| The organization | Evaluate what this does for the organization, for the quality, the safety and the effectiveness of its systems, and for how satisfied the stakeholders are |
+| Forecast | Say which risks the results let one expect, and pass them to the risk management process |
+| Working together | Look for a weakness also in how the people, the rules, the records and the tools work together |
+| Results | Record the results, such as advantages over competitors, methods and technologies that make work more effective, know-how and innovations |
