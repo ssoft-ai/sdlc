@@ -192,6 +192,24 @@ option, on what grounds and on what assumptions. You may leave unrecorded a requ
 that does no more than accept the output of requested work or name the next work; record a choice among the options presented with the output that completes a stage even where
 the choice also opens the next work.
 
+## What each output states
+
+Each output of the project answers a question of its own, set by what the output is for and by what its skill has it hold.
+For example, a requirement says what is needed, a design how the software is built, and a decision record what was chosen and why.
+Write a statement in the output whose question it answers, and refer to it from the others that need it.
+To check a statement, ask what would have to change for it to become wrong.
+Where that could change while the answer of the output stays the same, reword the statement so that it holds either way, or move it to the output it belongs to.
+For example, "the internal function `parseDate` rejects an empty string" in an acceptance criterion becomes wrong once the function is renamed, while "an empty date is rejected" still holds.
+Likewise, "sessions are kept in Redis" belongs in a design, and "a session survives a restart" in a requirement.
+
+## Particular cases
+
+Where the work has to cover a case that what stands, such as a requirement, a design or a piece of code, does not cover, generalize or simplify what stands to cover it, provided that the result stays within the work, leaves the other cases right and is no harder to follow than an addition for that case alone.
+Where no such result can be had, cover the case by an addition.
+Generalize no further than the cases that have come up need: the goal is what the request asks, not a general form.
+Where a generalization would take a change beyond the work, propose that change to the user.
+Where a list of cases you write is not fixed, state what the cases share and give the cases as examples, such as after "such as".
+
 ## Review before presenting
 
 Before an output of the project your work formed or changed reaches the user or leaves the place you work in, have it reviewed by someone who took no part in forming or changing it, such as another agent.
