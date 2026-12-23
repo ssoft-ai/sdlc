@@ -10,6 +10,7 @@ and the supplier organization are parties outside the life cycle.
 | Work product | Outcomes it serves | Source |
 |---|---|---|
 | the contract | services delivered, customer supported | the supply process; the acquisition process |
+| the service level agreement | services delivered, performance monitored, customer supported | the supply process |
 | the stakeholder requirements | services delivered, performance monitored | the stakeholder needs and requirements definition process |
 | the service requirements | services delivered, customer supported | the acquirer |
 | the product operation guide: the criteria for operational use | services delivered, performance monitored, customer supported | this process |
