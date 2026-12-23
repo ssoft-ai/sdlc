@@ -70,6 +70,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [life-cycle-model-management] Had an existing rule changed before another is added beside it
 - [quality-management] Had what rests on a changed rule on quality brought in line with it
 - [knowledge-management] Had a lesson put where those who need it come past
+- [human-resource-management] Had the steps for a person leaving a role stand by themselves
 
 ## [0.3.0] - 2026-12-23
 

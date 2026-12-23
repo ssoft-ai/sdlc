@@ -1,12 +1,14 @@
-# People shared between projects
+# People several projects need
 
-## Acquiring and providing skills
+These rules add to Filling a role of `SKILL.md`.
+
+## Filling a role
 
 Outcomes served: conflicts resolved.
 
 | Step | What the agent does |
 |---|---|
-| Monitoring | Monitor the interactions in multi-project management |
-| Conflict | Name each conflict in the projects' needs for personnel with its options |
-| Settlement | Record the decision on a conflict as the commitment / agreement of the projects concerned |
-| Sources | You should look for such a conflict also in a mismatch between the capabilities of the organizational infrastructure and supporting services and the resources of ongoing projects, and in competition for the more qualified personnel |
+| Watching | Watch where projects depend on the same people |
+| Hidden conflicts | You should look for a conflict also where the infrastructure and the services of the organization do not match what the projects use, and where projects compete for the more qualified |
+| Conflict | Name each conflict with its options |
+| Settlement | Record the decision as the commitment / agreement of the projects concerned |

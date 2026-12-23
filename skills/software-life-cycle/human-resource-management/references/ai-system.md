@@ -1,16 +1,12 @@
 # An AI system
 
-These rules add to `SKILL.md` where the system is an AI system or includes one, as
-`software-life-cycle` defines one.
+These rules add to `SKILL.md` where the system is an AI system or includes one, as `software-life-cycle` defines one.
 
-An AI system brings roles of its own, such as data scientists and data engineers, who develop machine
-learning models, and knowledge engineers, who develop models by knowledge engineering.
-
-## Identifying skills
+## Filling a role
 
 Outcomes served: skills identified, people provided, skills developed.
 
-| Step | What the agent does |
+| Subject | What the agent does |
 |---|---|
-| AI roles | Take into account the skills and competencies of these roles in every task of this skill: when you identify the skills the projects need and those of the personnel, obtain and assign people, and develop their skills |
-| Staff review | Where the organization is new to AI, you should analyse its staff and evaluate whether their competencies are adequate to the work |
+| Roles | Take into account the skills of the roles an AI system brings, such as data scientists, data engineers and knowledge engineers, wherever you identify, obtain, assign or develop skills |
+| Staff | Where the organization is new to AI, you should analyse whether the skills of its staff are adequate to the work |

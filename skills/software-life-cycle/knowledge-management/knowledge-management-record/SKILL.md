@@ -125,7 +125,7 @@ Check the record by the criteria below.
 | the coding standard; the life cycle policy and procedure | take in what is to be followed by everyone |
 | the process improvement report | tells whether a change of the work has helped |
 | the implementation procedure; the maintenance procedure; the product operation guide | take in what belongs to a step of theirs |
-| the training material | teaches what the record tells |
+| the training documentation | teaches what the record tells |
 
 ## Example
 
