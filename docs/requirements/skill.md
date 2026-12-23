@@ -77,6 +77,8 @@ metadata:
   no skill of its own.
 - A skill states general provisions and holds no rule written for a particular situation that a
   provision can be generalized to cover.
+- Where a list of cases in a skill is not fixed, the skill states what the cases share and gives the
+  cases as examples, such as after "such as".
 - A skill may hold what no standard states, such as a convention, a practice of the field or the
   command of a tool, where its work needs it. It contradicts none of the life cycle standards,
   ISO/IEC/IEEE 15289 and the standards refining its process.

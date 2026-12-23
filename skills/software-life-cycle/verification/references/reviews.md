@@ -31,6 +31,10 @@ Outcomes served: element verified, evidence provided.
 | Description of the change | Check that the title and the description of a change state its reason and what it changes, and agree with the change as it stands |
 | Request met | Decide for each demand of the request, by the words it was made in, whether the change meets it |
 | Nothing beyond | Decide for each part of the change which demand of the request, or which rule the change has to meet, needs it, and report a part none needs as a finding |
+| Place of statements | Decide for each part of the change whether it answers the question of the output it stands in, by the rules of `software-life-cycle` on what each output states |
+| Particular cases | Decide for each part of the change made for a particular case whether the rules of `software-life-cycle` on particular cases allow it |
+| Lists of cases | Decide for each list of cases the change brings whether the list is fixed and, where it is not, whether it shows that |
+| Decisions on each | Where a step has you decide for each item, write the decision on each with the findings |
 | Subject | Report as a finding what the change brings or breaks |
 | Earlier defects | Name a defect that stood before the change apart from the findings |
 | Broken elsewhere | Where the change breaks a part it does not touch, place the finding at the change that causes it, and name the broken part |

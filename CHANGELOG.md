@@ -37,6 +37,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [software-life-cycle] Named a possible breach of a law or of rights; the user's answer decides
 - [software-life-cycle] Held each act committing the project for the user's decision, in every process
 - [software-life-cycle] Had an output reviewed by someone who took no part in writing it
+- [software-life-cycle] Had each statement written in the output whose question it answers
+- [software-life-cycle] Had what stands generalized, where fitting, to cover a case that comes up
 - [maintenance] Analysed each modification for its resources, costs, benefits, risks and documents
 - [requirements-definition] Applied the rules for every requirement to a feature's requirement too
 - [decision-management] Applied weighted criteria, system analysis and tracking to analysed decisions
