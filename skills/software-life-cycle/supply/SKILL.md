@@ -36,9 +36,9 @@ Supply it by this skill as well, with the terms mapped as follows.
 ## Before the work
 
 1. Where the rules of `software-life-cycle` are not in the conversation, load that skill first.
-2. Before your next edit or other act that changes or judges something, such as a commit, a finding of a review or an assessment, decide for each file this skill names under a condition whether that condition holds, by what you have read and what you will do.
-3. Write the decisions in a message to the user before that act, not in your final message: a line for each file with its skill, its name, yes or no, and the reason.
-4. Read each file with yes.
+2. Before your next edit or other act that changes or judges something, such as a commit, a finding of a review or an assessment, decide for each reference file of this skill named under a condition whether that condition holds, by what you have read and what you will do.
+3. Write the decisions in a message to the user before that act, not in your final message: a line for each reference file with its skill, its name, yes or no, and the reason.
+4. Read each file with yes by its path in the folder of its skill, not as a skill.
 5. Do not edit, change or judge anything until you have written these lines and read these files.
 6. Where the condition of a file you have not read comes to hold later, or a rule you carry out refers to that file, read it before going on.
 7. Where the condition of a file holds, apply its rules in addition to those of this file.

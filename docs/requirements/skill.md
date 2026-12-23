@@ -153,8 +153,9 @@ work product stands in its own documentation and in no skill.
 - A skill holds the section "Before the work" ahead of every other `##` section stating rules,
   where it refines a skill or names a file under a condition. The section has the agent:
   - load first the skill it refines, where the rules of that skill are not in the conversation;
-  - decide on each file named under a condition, in a message to the user and not in the final one,
-    and read each file whose condition holds, before the agent changes or judges anything;
+  - decide on each reference file of the skill named under a condition, in a message to the user and
+    not in the final one, and read each one whose condition holds, by its path in the folder of
+    its skill and not as a skill, before the agent changes or judges anything;
   - read a file whose condition comes to hold later, or that a rule carried out refers to, before
     going on.
 - A file of the skill, outside the folders of the skills it holds, is reached through
