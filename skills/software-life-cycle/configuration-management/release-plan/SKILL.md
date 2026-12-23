@@ -40,7 +40,7 @@ It is read by those who build, verify, approve, install, operate and support the
 ## Content
 
 Hold in the plan each element below whose condition holds, complete as its last column states.
-An element may stand as a reference to where the project holds it, such as the tracker, the configuration management plan or the runbook of the operations.
+An element may stand as a reference to where the project holds it, such as the tracker, the configuration management plan or the product operation guide.
 
 | Element | Required where | Complete when it holds |
 |---|---|---|
@@ -103,7 +103,7 @@ Do the work on the plan by the tasks of `configuration-management`; the steps be
 
 | Step | What the agent does |
 |---|---|
-| Project's rules | Establish first what the project already sets for its releases, such as its support policy, its calendar, its runbook and the plans of its earlier releases |
+| Project's rules | Establish first what the project already sets for its releases, such as its support policy, its calendar, its product operation guide and the plans of its earlier releases |
 | Difference | Before the release is approved, name each change the baseline holds since the release before it and the plan does not, and each the plan holds and the baseline does not |
 | Date | Check the date asked for against the calendar of the project, the dependencies and the time the steps take |
 | Date that does not hold | Where the date asked for does not hold, present what stands against it and the nearest date that holds |
