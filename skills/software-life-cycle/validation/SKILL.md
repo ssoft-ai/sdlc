@@ -30,7 +30,7 @@ procedures, where set.
 | validation criteria | what an action confirms an item against: the stakeholder requirements and the acceptance criteria the item serves, and the expected results of the action |
 | validation procedure | the defined way of performing a validation action or several, such as a usage scenario the users follow, with what counts as success |
 | validation strategy | the validation actions with their methods, techniques and tools, the services, software or systems validated, the degree of independence and the schedule of the actions, such as recorded acceptance tests, a beta programme or reviews with users |
-| validation plan | the plan of the validation of the project, its content as the step Plan sets it |
+| validation plan | the plan of the validation of the project |
 | objective evidence | the record of an action performed and of its result, compared with the expected result |
 | enabling system | a system or a service that supports a life cycle process without becoming part of the system that process concerns; for validation, such as the environment, the data and the accounts a usage scenario runs in, provided by the project or by the users |
 | anomaly | a condition the work meets that departs from what was expected |
@@ -96,7 +96,7 @@ available.
 | Updates | You should update the strategy and its dates as the project proceeds, and revise or reschedule the planned actions on unexpected events or an evolution of the system |
 | Missing parts | Add to a recorded strategy the parts the validation needs and it lacks |
 | Strategy decision | You should present a strategy you defined, or a part you added to a recorded one, with the output of the work for a decision |
-| Plan | Develop and record the validation plan, building on the plan the project has recorded: the items validated; the validation tasks; their resources, the responsibilities and the schedule; and the procedure for forwarding the validation reports to the acquirer and the other parties |
+| Plan | Develop and record the validation plan, building on the plan the project has recorded |
 | Project plan | Where the validation plan would change the order or the dates the project plan sets, pass it to the project planning process |
 | Constraints | Identify the constraints the validation strategy places on the system, for their inclusion in the stakeholder requirements |
 | Constraint content | You should include among them the practical constraints of accuracy, uncertainty, repeatability, validation means, measurement methods, suitability, availability and the interactions with the enabling systems |
