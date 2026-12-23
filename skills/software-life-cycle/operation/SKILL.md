@@ -138,7 +138,7 @@ delivered, performance monitored, customer supported.
 | Risk monitoring | Monitor the risks of use continuously while the product is put into service and while it is operated, by the risk measures the risk management process provides |
 | Risks passed | Pass the risks of use to the risk management process in a risk analysis report and a risk category report |
 | Support service | Where no service is established through which the customers report problems, raise questions and receive assistance, establish one |
-| Support procedure | Record in the customer support procedure how the users and the operators get support, from whom and by what channel, and give it to the transition process and, where the product is supplied under an agreement, to the supply process |
+| Support procedure | Record how the users and the operators get support in the customer support procedure, and give it to the transition process and, where the product is supplied under an agreement, to the supply process |
 
 ## Performing operation
 
