@@ -39,6 +39,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [database-design] Added the skill of the design of a database and its schema
 - [system-element-description] Added the skill of describing a device, a service or work of people
 
+### Changed
+
+- [architecture-definition] Had a change to the accepted architecture decided on before it is made
+
 ## [0.3.0] - 2026-12-23
 
 ### Added
