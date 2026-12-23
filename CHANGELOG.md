@@ -44,6 +44,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [risk-record] Added the skill of recording a risk, its decision and its course
 - [risk-management-plan] Added the skill of how a project handles its risks
 - [recovery-plan] Added the skill of bringing a lost service or data back
+- [user-documentation] Added the skill of telling users how a product is used
 
 ### Changed
 

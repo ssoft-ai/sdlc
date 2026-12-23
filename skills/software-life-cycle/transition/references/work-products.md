@@ -23,7 +23,7 @@ defines it, is a party outside the life cycle.
 | the handling and storage guide | installed and capable | the configuration management process |
 | the software product: the product prepared after qualification | installed and capable, ready for operation | the verification process |
 | the system | installed and capable | the verification process; the maintenance process, for the modified system |
-| the customer manual | installed and capable, people trained | the verification process |
+| the user documentation | installed and capable, people trained | the verification process |
 | the product release package | installed and capable | the supply process; the maintenance process, for the release of a modification |
 | the product release approval record | installed and capable | the configuration management process |
 | the acceptance test plan | installed and capable | the acquirer |
@@ -45,7 +45,7 @@ defines it, is a party outside the life cycle.
 | the installation guide | installed and capable | the acquirer; the operation process; the maintenance process |
 | the test procedure: of the installation | installed and capable, ready for operation | this process, for the demonstration of the installation |
 | the system: the installed system | installed and capable, enabling systems available | the operation process; the maintenance process; the disposal process; the validation process, for the installed system in its operational environment and for an enabling system of transition to be confirmed fit for its intended use |
-| the customer manual | installed and capable, people trained | the acquirer; the operation process |
+| the user documentation | installed and capable, people trained | the acquirer; the operation process |
 | the product configuration | installed and capable | the acquirer; the operation process |
 | the delivery record | installed and capable | the acquirer; the configuration management process |
 | the installation record | installed and capable | the acquirer; the configuration management process; the operation process |

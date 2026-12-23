@@ -19,7 +19,7 @@ Where this process is the source, the work product is the previous version the p
 | the interface description | element implemented | the design definition process |
 | the database design | element implemented | the design definition process |
 | the test design specification | element implemented | the design definition process |
-| the customer manual: the user documentation | element implemented | the design definition process |
+| the user documentation | element implemented | the design definition process |
 | the software integration test plan: the updated test requirements and software integration schedule | element implemented | the design definition process |
 | the coding standard | element implemented, traceability established | the life cycle model management process |
 | the commitment / agreement | constraints identified, element implemented, element packaged or stored | the acquisition process; the supply process |
@@ -65,7 +65,7 @@ Where this process is the source, the work product is the previous version the p
 | the product | element implemented, element packaged or stored | the supply process; the integration process, for the implemented elements |
 | the build list | element implemented, element packaged or stored | the integration process; the verification process |
 | the implementation procedure | element implemented, element packaged or stored | the integration process; the verification process; the maintenance process |
-| the customer manual | element implemented | the integration process; the verification process |
+| the user documentation | element implemented | the integration process; the verification process |
 | the software integration test plan: the revised test requirements and software integration schedule | element implemented | the integration process; the verification process |
 | the test data | element implemented | the integration process; the verification process |
 | the test case specification | element implemented | the integration process; the verification process |

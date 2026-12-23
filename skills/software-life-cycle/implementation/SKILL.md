@@ -82,7 +82,7 @@ The tasks apply whenever a system element is implemented or an implemented eleme
 | Testing | Test each software unit and database by those procedures, so that it satisfies its requirements and its design |
 | Test results | Record the results of testing each software unit and database in the test log, the code review in the review minutes, and each test incident in a test incident report passed to the problem resolution of the quality assurance process |
 | User documentation | Update the user documentation as necessary |
-| Documentation content | You should include in the user documentation the preliminary versions of the installation, operation and maintenance documentation |
+| Documentation content | You should form with the user documentation the preliminary versions of the installation, operation and maintenance documentation |
 | Integration tests | Update the test requirements and the software integration schedule, in the software test plan and the software integration test plan |
 | Verification | You should apply the verification process to confirm by objective evidence that the element meets its requirements and quality characteristics, and the validation process to confirm that it is ready for use in its operational environment as the stakeholders require |
 | Own checks | Do not count the steps above as that verification or that validation |

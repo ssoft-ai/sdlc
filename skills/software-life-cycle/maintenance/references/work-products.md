@@ -27,7 +27,7 @@ The acquirer, the users, the personnel of operation and maintenance, and the oth
 | the software requirements specification | elements available, needs reported | the system/software requirements definition process |
 | the system test plan | elements available | the integration process |
 | the information management plan: for the documentation of a product in maintenance | elements available | the information management process |
-| the customer manual: updated during qualification testing | elements available | the verification process |
+| the user documentation: updated during qualification testing | elements available | the verification process |
 | the acquired knowledge | elements available | the knowledge acquisition process, for updating a heuristic model |
 | the training data | elements available | the AI data engineering process, for retraining the model |
 | the test data | elements available | the AI data engineering process, for testing a retrained model |
