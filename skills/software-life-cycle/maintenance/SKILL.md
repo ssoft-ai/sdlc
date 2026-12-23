@@ -20,7 +20,7 @@ Carry out its tasks under the organization's policy and procedures, where set, a
 | modification | a change of the system in use: corrective, removing a defect found; adaptive, to a changed environment; perfective, improving it; preventive, removing the cause of a failure before the failure occurs |
 | modification option | a way of making a modification, such as a correction of the code, an update of an off-the-shelf product the software uses or a workaround, delivered as a correction of the released version or in the next release |
 | maintenance strategy | the approach to maintenance the project records, also called the maintenance plan or the maintenance concept, such as which versions receive corrections and how |
-| maintenance procedure | an approved instruction for a case of maintenance, such as a procedure for correcting a fault, a schedule of preventive servicing or a recovery plan |
+| maintenance procedure | the approved steps of a kind of maintenance work, such as renewing a certificate or replacing a disk |
 | operational environment | the environment the system is used in, such as the servers or the cloud resources that run it, or the users' machines |
 | enabling system | a system or a service that supports maintenance without becoming part of the system, such as the place the project keeps its problem reports, the build and test environment, or the access to the system in use the work needs |
 | replacement element | a system element kept to replace a failed or worn one, such as a spare disk, a licence or a saved image of a server |

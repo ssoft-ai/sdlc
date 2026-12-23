@@ -134,6 +134,7 @@ Check the guide by the criteria below.
 |---|---|
 | the installation guide | ends where the product works; the guide refers to it for installing and upgrading |
 | the customer manual | tells how the product is used |
+| the maintenance procedure | holds the steps of recurring work the guide does not hold itself |
 | the problem management plan | says who is called, how fast and who decides |
 | the operation strategy | sets the duties of the operators and the limits of the performance parameters |
 | the recovery plan | says how the service is brought back after a disaster, and refers to the guide for the steps |

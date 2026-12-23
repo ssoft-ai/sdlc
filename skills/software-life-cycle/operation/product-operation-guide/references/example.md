@@ -61,7 +61,7 @@ Last tried on staging: 2027-01-04, Petr Ivanov, 19 minutes.
 |---|---|---|
 | the backup restored on staging | the first Monday of a month | as above, on staging |
 | errors and lost or doubled bookings of the month written down here | the first Monday of a month | the board "Booking", the list of problems |
-| the key of the calendar renewed | each year in March | "Keys" in the guide of the calendar |
+| the key of the calendar renewed | each year in March | "Renew the key of the calendar" |
 
 ## Who
 
