@@ -15,7 +15,7 @@ defines it, is a party outside the life cycle.
 | the system requirements | constraints identified, installed and capable, ready for operation, traceability established | the system/software requirements definition process |
 | the software requirements specification | installed and capable | the system/software requirements definition process |
 | the system architectural design | installed and capable, traceability established | the architecture definition process |
-| the retirement notification | installed and capable | the disposal process |
+| the user notification: of the retirement | installed and capable | the disposal process |
 | the installation plan | installed and capable | this process; the maintenance process, for the installation of a modification |
 | the installation guide | installed and capable | this process |
 | the test procedure: of the installation | installed and capable, ready for operation | this process |
