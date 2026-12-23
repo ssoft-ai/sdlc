@@ -41,7 +41,7 @@ The outcomes are those `references/process.md` names.
 | the infrastructure requirements, for the enabling systems of the process | enabling systems available | the infrastructure management process |
 | the change request: a change of an accepted output the design needs | characteristics defined, artifacts developed | the architecture definition process; the system/software requirements definition process |
 | the software design description | characteristics defined, requirements allocated, interfaces defined, artifacts developed, traceability established | the implementation process; the verification process |
-| the database design | characteristics defined, artifacts developed | the implementation process |
+| the database design | characteristics defined, artifacts developed | the implementation process; the verification process; the operation process |
 | the customer manual: the user documentation | artifacts developed | the implementation process |
 | the test design specification | traceability established | the implementation process; the integration process; the verification process |
 | the software integration test plan: the updated test requirements and software integration schedule | artifacts developed | the integration process; the verification process; the implementation process, which updates it |

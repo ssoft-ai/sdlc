@@ -18,6 +18,7 @@ and the supplier organization are parties outside the life cycle.
 | the installation guide | services delivered | the transition process |
 | the system: the installed system | services delivered | the transition process |
 | the product configuration | services delivered | the transition process |
+| the database design | services delivered | the design definition process |
 | the installation record | services delivered | the transition process |
 | the customer manual: the user documentation | services delivered | the transition process |
 | the product release information | services delivered, performance monitored | the supply process; the maintenance process, for the release of a modification |
