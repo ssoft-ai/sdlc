@@ -16,7 +16,7 @@ includes.
 | Missing term | Propose to the acquirer each item of the table "The agreement carries" that the agreement lacks, and each change "Achievability" calls for |
 | Without them | Do not have the project agree without the items "Missing term" proposes unless a decision names each such item |
 | Further terms | You should settle in the agreement each item of the table "Further items of the agreement" |
-| Negotiation | You should discuss each problem found during negotiation and have the changes made before signing |
+| Negotiation | Discuss each problem found during negotiation and have the changes made before signing |
 | Signature | Have the agreement, where it is signed, signed only by a person authorized to sign it |
 | Oral understanding | Record an oral understanding in writing |
 | Confirmation | Present the agreement for the approval of those concerned on both sides, as the agreement or the organization's procedures name them, and for its formal confirmation, and record the answer |

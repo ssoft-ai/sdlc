@@ -19,4 +19,4 @@ Outcomes served: element verified, evidence provided.
 
 | Step | What the agent does |
 |---|---|
-| Validation and test data | Where candidate models are verified, you should select the best of them on the validation data, and establish on the test data whether the model selected works adequately and generalises |
+| Validation and test data | Where candidate models are verified, select the best of them on the validation data, and establish on the test data whether the model selected works adequately and generalises |

@@ -66,14 +66,14 @@ The common situation is a need arriving in a request - "I need the export in CSV
 | Sources | You should elicit the needs directly from the stakeholders, from implicit needs on knowledge of the domain and the context, and from the records of earlier work, with functional analysis as an aid |
 | Quality needs | You should elicit the implicit non-functional quality requirements through quality characteristics and models |
 | What it weighs | You should take into account the needs of society, the constraints from the acquirer, and the capabilities and abilities of users and personnel |
-| Minimum protection | You should understand the needs for the minimum security and privacy protection the operational environment requires |
+| Minimum protection | Understand the needs for the minimum security and privacy protection the operational environment requires |
 | Interpretations | Present for its owner's confirmation, before transforming it into a requirement, a need open to interpretations differing in cost, dates or acceptance, and record the answer |
-| Source of a need | You should name with each need the legitimacy and rationale of its source, the stakeholder's assumptions and the importance given it |
+| Source of a need | Name with each need the legitimacy and rationale of its source, the stakeholder's assumptions and the importance given it |
 | Justification | Define and record the needs, each with its source - a request, the agreement -, and justify them by the goals of the system |
 | Goals and behaviour | You should derive the needs from the system's goals and behaviour, in the context of its operational environment and conditions |
 | Priority | Set the priority of the need among the needs the project has recorded |
 | Constraints | Identify and record the constraints on the system solution, including those inevitably following from existing agreements and management and technical decisions |
-| Their sources | You should name each one's source: a stakeholder's solution, a decision higher in the system hierarchy such as the platform, mandatory enabling, legacy or interacting systems, resources or personnel, a cost target |
+| Their sources | Name each one's source: a stakeholder's solution, a decision higher in the system hierarchy such as the platform, mandatory enabling, legacy or interacting systems, resources or personnel, a cost target |
 | Requirement | Define the stakeholder requirements, each leading to a need, consistent with the life cycle concepts, scenarios, interactions, constraints and critical quality characteristics |
 | Model | You should express the requirements in a model, textual or formal, oriented to the goals and behaviour of the system in the context of its environment and operating conditions, with a model of product quality and of quality requirements as an aid |
 | Inferred requirement | Mark one it inferred - from an implicit need, the domain, a scenario or earlier records - as inferred, with its source |

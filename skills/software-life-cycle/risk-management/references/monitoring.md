@@ -9,7 +9,7 @@ Outcomes served: risks identified, risk state measured.
 | Change of state | Monitor the risks and the context over time for changes, and forecast and estimate anew a risk whose state has changed |
 | Profile update | Update the profile on each change of state |
 | Points of reconciliation | You should reconcile the profile with the work at the points the work touches it: a decision gate, a change of a condition an estimate rests on, work on the part a risk concerns |
-| Decisions | You should name, with an output presented at a decision gate or for another decision, the risks of the profile that concern that decision |
+| Decisions | Name, with an output presented at a decision gate or for another decision, the risks of the profile that concern that decision |
 | New risks | Monitor the emergence of new risks and of their sources in the processes planned and carried out throughout the life cycle |
 
 ## Responding to risks

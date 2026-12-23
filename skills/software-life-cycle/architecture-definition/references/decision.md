@@ -30,7 +30,7 @@ Outcomes served: context defined, concerns addressed, concepts allocated.
 | Context | Define and record the context and the boundaries the decision bears on: the interfaces and interactions of the system with external entities |
 | Entities | Define the architectural entities and their relationships that address the key stakeholder concerns and the critical requirements |
 | Driving requirements | You should let only the requirements that drive the architecture shape the architectural entities; the step Requirements still allocates every system requirement |
-| Uncovered concern | You should address a key concern no requirement covers yet |
+| Uncovered concern | Address a key concern no requirement covers yet |
 | Requirement defect | Name a system requirement the work shows unaffordable, impossible or not to be a system requirement as a defect of an accepted output, with the outputs it affects, and pass a change request to the system/software requirements definition process, which decides it |
 | Allocation | Allocate to the architectural entities, and record, the concepts, properties, characteristics, behaviours, functions and constraints significant to the decision, and record an implementation decision allocated here as a constraint on the requirements of the next level |
 | Objects allocated | You should treat physical, logical and conceptual objects alike as objects of allocation |

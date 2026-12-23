@@ -8,7 +8,7 @@ process carries the requirements the prime agreement sets for that part into the
 subcontractor.
 
 The project may have the activities and tasks of acquisition performed by an organization or several
-organizations it selects to perform the acquisition for it. You should inform such an
+organizations it selects to perform the acquisition for it. Inform such an
 organization of the acquisition requirements.
 
 ## Preparing for the acquisition
@@ -154,5 +154,5 @@ Outcomes served: obligations satisfied.
 | Payment | Make the payment or the other agreed action as the agreement defines |
 | Closure | Close the agreement once the payment or the other agreed action is done, the deliveries are accepted and no open item remains, each resolved as the parties agreed |
 | Open items | Name each item that keeps the agreement open |
-| Notice of completion | You should send the supplier a notice of completion, which is the record of closure |
+| Notice of completion | Send the supplier a notice of completion, which is the record of closure |
 | Portfolio | You should pass the record of closure to the portfolio management process, which closes the project |

@@ -101,7 +101,7 @@ delivered, performance monitored, customer supported.
 |---|---|
 | Strategy | Where the project has recorded an operation strategy that covers the system and its operational environment, follow it |
 | New strategy | Where no recorded strategy covers them, define and record the operation strategy - the duties, the environments and the constraints of operation and support -, with the operational standards and the plan of operation, and carry out that plan |
-| Missing parts | You should add to a recorded strategy the parts operation needs and it lacks |
+| Missing parts | Add to a recorded strategy the parts operation needs and it lacks |
 | Strategy decision | Before you follow a strategy you defined, or a part you added to a recorded one, have it decided |
 | Strategy content | You should define in the strategy the approaches, the work schedules, the resources and what operation specifically requires |
 | Strategy scope | You may include in the strategy the suitability of the services as they are put in place, perform as intended and are withdrawn, with their coordination with the earlier, parallel or continuing services of other systems; the staffing and the work schedules of the operators; the release and re-acceptance criteria and the schedules of the modifications that sustain or enhance the services; the approach to the modes of operation in the concept of operations, normal and for the contingencies foreseen; the performance measures that give insight into its levels; the operational and occupational safety of the operators and of the other persons using the system or in contact with it, under the safety rules; the protection of the environment and the sustainability of operation; and the monitoring of changes in the threats, with the results of the monitoring of operation |
@@ -117,7 +117,11 @@ delivered, performance monitored, customer supported.
 | Qualification requirements | Define and record the qualification and training requirements of the personnel operation needs |
 | Requirements passed | Pass the qualification and training requirements, with the number of operators needed, to the human resource management process, which obtains and trains the personnel |
 | Assignment | Have the operator functions assigned to personnel whose training and qualification a record shows |
-| Qualification content | You should include in the training and the qualification the understanding of the system in its operational environment and a programme of learning the methods of fault detection and the instructions for fault isolation, confirm the admission to work by the criteria for selecting the personnel - knowledge, skills, experience -, fit the scope of the qualification to the system and its environment, have the operators certified, and the certification recorded, where a regulation the request, the requirements or the records state calls for it, and consider how the methods of training affect the readiness of the services |
+| Qualification content | Include in the training and the qualification the understanding of the system in its operational environment, and a programme of learning the methods of fault detection and the instructions for fault isolation |
+| Admission to work | Confirm the admission to work by the criteria for selecting the personnel, such as knowledge, skills and experience |
+| Qualification scope | Fit the scope of the qualification to the system and its environment |
+| Certification of operators | Where a regulation the request, the requirements or the records state calls for it, have the operators certified, and record the certification |
+| Effect of the training | You should consider how the methods of training affect the readiness of the services |
 | Working environment | Define, evaluate and establish the conditions and the working environment for the correct operation of the software |
 | Problem procedures | Define and record the procedures for receiving, recording, resolving and tracking problems and for providing feedback |
 | Testing procedures | Establish and record the procedures for testing the software product in its operational environment, for entering problem reports and modification requests into the maintenance process, and for releasing the product for operational use |
@@ -136,17 +140,21 @@ Outcomes served: enabling systems available, services delivered, performance mon
 | Step | What the agent does |
 |---|---|
 | Use | Use the system in its intended operational environment under the operation strategy and the user documentation, delivering services that meet the stakeholder requirements |
-| Procedures | You should take the operating procedures from what the project has recorded |
+| Procedures | Take the operating procedures from what the project has recorded |
 | Resources | Apply the materials and the other resources - computing resources, energy, conditions for the operators - that operating the system and sustaining its services require |
 | Monitoring | Monitor the operation, comparing the operational characteristics and the services regularly with the defined criteria, to learn of problems that can affect the service level |
 | Measures | Record the results of the monitoring as field measures and service level measures, building on the service level measures the measurement process provides, and pass them to the measurement process |
-| Monitoring content | You should make the monitoring support the operation strategy; operate the system safely, with the occupational safety and the environmental protection the request, the requirements or the records state; analyse the measures the strategy defines to confirm that the performance and service parameters stay within acceptable limits; analyse whether the work within the established boundaries, the calibration of the instruments, the services provided and the response times are acceptable; and use the operators' feedback and suggestions to improve operation |
+| Monitoring content | Make the monitoring support the operation strategy |
+| Safe operation | Operate the system safely, with the occupational safety and the environmental protection the request, the requirements or the records state |
+| Limits of the parameters | Analyse the measures the strategy defines, to confirm that the performance and service parameters stay within acceptable limits |
+| Acceptable work | Analyse whether the work within the established boundaries, the calibration of the instruments, the services provided and the response times are acceptable |
+| Operators' suggestions | You should use the operators' feedback and suggestions to improve operation |
 | Cost | You should monitor, at the period the strategy sets, or, where it sets none, at a period you propose with the strategy, the cost of operation against its goals and constraints, and identify the potential for improvement |
 | Limits | Identify and record each case where a performance parameter falls outside its permissible limits |
 | Their causes | You should look for the cause of unacceptable performance in the elements worn past their service life and in the effect of the operational environment on the system and on the personnel, such as turnover, stress and operator fatigue |
 | Contingency | Where necessary, perform contingency operations |
-| Contingency conduct | You should perform a contingency operation by the pre-established procedures, such as the recovery plan the risk management process provides, often together with the continuity plan, its steps and the shutdown of system elements where it requires them included |
-| Incident | Where an operational incident arises, you should take the actions the approved operating procedures prescribe for it, to restore normal operation |
+| Contingency conduct | Perform a contingency operation by the pre-established procedures, such as the recovery plan the risk management process provides, often together with the continuity plan, its steps and the shutdown of system elements where it requires them included |
+| Incident | Where an operational incident arises, take the actions the approved operating procedures prescribe for it, to restore normal operation |
 
 ## Managing operation results
 
@@ -155,14 +163,14 @@ Outcomes served: services delivered, performance monitored, customer supported.
 | Step | What the agent does |
 |---|---|
 | Results | Record the operation results and each anomaly |
-| Anomalies | You should look for anomalies in the operation strategy, the enabling systems, the execution of operation and the definition of the system, and name the source of each |
+| Anomalies | Look for anomalies in the operation strategy, the enabling systems, the execution of operation and the definition of the system, and name the source of each |
 | Anomaly analysis | You should have the project assessment and control process analyse the data of the anomalies for their root cause, corrective actions, improvements and lessons learned |
 | Problems | Record each operational incident and problem, pass it to the problem resolution of the quality assurance process, and ensure that it is resolved |
 | Resolution | You should leave the resolution of the problems to the quality assurance and project assessment and control processes, and the changes of the requirements, the architecture, the design or the system elements to the other technical processes |
 | Changes | Pass to the maintenance process each problem report that calls for a correction, a function or a feature omitted before, or an improvement of the system |
 | Temporary solution | Where a reported problem has a temporary solution until its permanent correction is released, make that solution available to whoever reported the problem, with the conditions of its use |
 | Traceability | Maintain and record the traceability of the operated elements |
-| Traceability extent | You should keep it bidirectional throughout the life cycle, between the operated elements and the business or mission needs, the operational concept, the concept of operations of the system and the stakeholder requirements |
+| Traceability extent | Keep it bidirectional throughout the life cycle, between the operated elements and the business or mission needs, the operational concept, the concept of operations of the system and the stakeholder requirements |
 | Baseline | Maintain the key information items selected for baselines |
 | Baseline candidates | You should offer the operation strategy and the other information items of operation to the configuration management process as candidates for the baseline, which that process identifies, establishes and maintains |
 

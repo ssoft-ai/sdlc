@@ -8,7 +8,7 @@ Outcomes served: items managed, baselines established.
 |---|---|
 | Items | Define as configuration items the system elements and the information items that need to be identified, stored, tested, reviewed, used, changed, delivered or maintained on their own, whatever process produces them, such as an infrastructure element, a knowledge asset, or a document with its source data and the tools that transform it |
 | Identifiers and audits | You should give each configuration item a unique identifier and make it the subject of the configuration analyses and audits, placing under configuration control the products, the system elements, the information items and the baselines |
-| Third-party components | You should treat a third-party component the product uses as a configuration item, recording its version and its source, such as an off-the-shelf product of a fixed version |
+| Third-party components | Treat a third-party component the product uses as a configuration item, recording its version and its source, such as an off-the-shelf product of a fixed version |
 | Structure | Define the hierarchy and the structure of the system information - the product configuration |
 | Hierarchy | You should name in that structure the hierarchy of the products or the system elements and the decomposition of the system |
 | Files and directories | You may create a structure of files, directories and hierarchies for access and storage |

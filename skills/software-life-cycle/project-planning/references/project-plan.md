@@ -10,7 +10,7 @@ Outcomes served: plans defined.
 | Scope | Define the project's scope as the agreement establishes it |
 | Goals and constraints | You should cover in the goals and constraints the performance and the other aspects of quality, the cost, the time and the customer's satisfaction, and the motives of the project |
 | Detail of the goals | You should define each goal in enough detail to select, tailor and implement the processes and activities |
-| Its activities | You should include in the scope all the activities needed to meet the business decision criteria and to complete the project, and name in it the life cycle stages the project is responsible for |
+| Its activities | Include in the scope all the activities needed to meet the business decision criteria and to complete the project, and name in it the life cycle stages the project is responsible for |
 | Maintaining the plans | You should provide in the planning for the measures by which the plans are maintained while the project is assessed and controlled |
 
 ## Planning project and technical management

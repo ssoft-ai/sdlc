@@ -14,4 +14,4 @@ Outcomes served: releases approved.
 | Tracking | Track and manage the releases and the deliveries |
 | Delivery record | Record each delivery - what was delivered, to whom and when - in the delivery record |
 | Master copies | Keep master copies of the code and the documentation for the whole life of the product |
-| Every element | You should keep master copies of every system element for the whole life of the system, and handle, store, pack and deliver the elements according to the policy of the organizations involved |
+| Every element | Keep master copies of every system element that can be copied for the whole life of the system, and handle, store, pack and deliver the elements according to the policy of the organizations involved |

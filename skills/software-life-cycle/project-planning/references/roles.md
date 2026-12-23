@@ -13,5 +13,5 @@ Outcomes served: roles defined, resources requested.
 | Allocation | Allocate the tasks and duties among them, each task to its performer |
 | Commitments | Check that the commitments are understood, accepted, funded and achievable |
 | Scope of the roles | You should cover in the roles the project organization, its staffing and the development of the staff's skills |
-| Scope of the authority | You should cover in the authority the legally responsible positions and persons the records name, for example for the design, safety, certification or accreditation |
+| Scope of the authority | Cover in the authority the legally responsible positions and persons the records name, for example for the design, safety, certification or accreditation |
 | Skills | Define the project's requirements for experience, knowledge and skills, and apply them in selecting the persons and groups |

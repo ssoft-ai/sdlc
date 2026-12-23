@@ -28,7 +28,7 @@ Outcomes served: model working, model building documented.
 | Experiment | You may determine the method by experiment |
 | Interpretability | You should weigh, in selecting and tuning the algorithm, how interpretable or explainable the model can be: an effective model is usually less interpretable, and an interpretable one supports trust, transparency, accountability and the understanding of the domain and of the data |
 | Training | Train a machine learning model by running its algorithm iteratively on the training data, forming its internal representation, such as its weights, and, in supervised learning, using the examples to estimate the function that maps the inputs to the desired output |
-| Generalisation | You should have the model generalise from the examples without overfitting |
+| Generalisation | Have the model generalise from the examples without overfitting |
 | Tuning | Tune a machine learning model by optimisation methods that search for the hyperparameter values giving the best performance on the validation data |
 | Iteration | You should repeat the selection of the model type and the tuning and change of its hyperparameters until the model performs adequately on the training data |
 | Experts | You should have the model engineering, which depends on the experience of experts, carried out or guided by experts whose experience in it a record shows |

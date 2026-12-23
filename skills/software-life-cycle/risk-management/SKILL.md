@@ -63,7 +63,7 @@ The common situation is a risk the work meets - "the library we use has a known 
 | Record | Record the risk in the profile |
 | Place | Propose, where the project names no place for the profile, one with the output of the work, and name the risk to the user until the place is decided |
 | Estimate | Forecast each risk identified, estimating the likelihood of its threat and its consequences |
-| Basis | You should present an estimate resting on no data as an expert evaluation with its basis, on a qualitative scale for instance, never as a bare number |
+| Basis | Present an estimate resting on no data as an expert evaluation with its basis, on a qualitative scale for instance, never as a bare number |
 | Acceptable levels | Define and justify, where the project has recorded none, the acceptable levels and the conditions for accepting a risk, and present them with the risk for a decision |
 | Level record | Record them once they are decided |
 | Comparison | Compare each risk with its acceptable level - until a level is decided, with the one proposed |

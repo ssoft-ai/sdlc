@@ -18,6 +18,6 @@ implemented, infrastructure maintained.
 | Configuration management library | Where the configuration management library is set up, obtain and put into service, as infrastructure elements, the configuration management library that the configuration management process works with: its tool and its storage |
 | Plan | You should plan and record the formal establishment of the infrastructure and its configuration, with regard to functionality, performance, safety, security, availability, space requirements, equipment, costs and time constraints, as the development environment plan and the logistics support plan |
 | Infrastructure record | Keep, where the project needs it, a record of the infrastructure as a whole and of each element: its characteristics, its configuration and its state |
-| Backup | Where backup is set up, you should provide, as an infrastructure service, the backup and recovery the project's processes require, those of configuration items included, backing up and recovering what the configuration management process determines |
+| Backup | Where backup is set up, provide, as an infrastructure service, the backup and recovery the project's processes require, those of configuration items included, backing up and recovering what the configuration management process determines |
 | Backup record | Record each backup and each recovery made, where backup is provided |
 | Storage | You should record, where backup is provided, the storage locations, conditions and media of what is backed up, in the handling and storage guide |

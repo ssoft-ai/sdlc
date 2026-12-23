@@ -124,7 +124,7 @@ Outcomes served: system integrated, internal interfaces checked, external interf
 | Step | What the agent does |
 |---|---|
 | Obtaining | Obtain the implemented system elements at the agreed dates |
-| Handling | Where you take an element from a supplier, the acquirer or storage, you should handle it under the health, safety, security and privacy requirements |
+| Handling | Where you take an element from a supplier, the acquirer or storage, handle it under the health, safety, security and privacy requirements |
 | Receipt | You should check each element on receipt, as part of its acceptance, for the configuration delivered, its conformance, the compatibility of its interfaces and the presence of the information items required, confirming that its verification and validation against the acceptance criteria of the agreement were performed |
 | Unchecked element | You should have an element not checked before verified by the verification process, and handle it under the defined procedures |
 | Interfaces | Combine the elements by the interfaces the accepted architecture and design define |
@@ -133,7 +133,7 @@ Outcomes served: system integrated, internal interfaces checked, external interf
 | Build list | Record the build list of each configuration assembled |
 | Checks | Check the interfaces, the selected functions and the critical quality characteristics of each configuration assembled |
 | Testing | Test each element assembled and each integrated software item against the criteria, on the operational platform or its equivalent, so that each combination satisfies the requirements of the element or of the software item it forms |
-| Their scope | You should have the checks cover the external and internal interfaces, the functions and the quality characteristics |
+| Their scope | Have the checks cover the external and the internal interfaces |
 | Detailed verification | You should have the verification process verify the interfaces in detail against the interface requirements |
 | Regression | Where an element, a software unit, or the requirements, the design or the code it rests on change, perform regression testing of the integrated elements under the regression strategy |
 | User documentation | Update the user documentation as necessary |
@@ -146,13 +146,13 @@ established.
 | Step | What the agent does |
 |---|---|
 | Results | Record the integration and test results and each anomaly met |
-| Anomalies | You should look for anomalies in the integration strategy, the enabling systems, the execution of integration and the definition of the system, and name the source of each |
-| Divergence | Where the interaction between the system, its operational environment and the systems enabling its use diverges from the requirements, you should take corrective actions, have the requirements changed through a change request, or do these together |
+| Anomalies | Look for anomalies in the integration strategy, the enabling systems, the execution of integration and the definition of the system, and name the source of each |
+| Divergence | Where the interaction between the system, its operational environment and the systems enabling its use diverges from the requirements, take corrective actions, have the requirements changed through a change request, or do these together |
 | Anomaly analysis | You should have the project assessment and control process analyse the data of the anomalies for their root cause, corrective actions, improvements and lessons learned |
 | Defects | Where an anomaly is a defect of an accepted requirement, architecture or design, such as interfaces defined that do not fit one another or a requirement not achievable in the configuration assembled, pass the correction you propose for it as a change request to the process that owns that output: the system/software requirements definition, the architecture definition or the design definition process |
 | Element defects | Where an anomaly is a defect of an element itself, such as an element that does not fit an interface defined, return it to the implementation process with a defect report |
 | Incidents | Pass each test incident and each defect of an element to the problem resolution of the quality assurance process |
 | Traceability | Maintain and record the traceability of the integrated elements, establishing consistency and traceability between the system design and the software design and the integrated elements |
-| Traceability extent | You should keep it bidirectional throughout the life cycle, between the integrated elements and the integration strategy, the architecture, the design and the system requirements, the interface requirements and the definitions integration needs included |
+| Traceability extent | Keep it bidirectional throughout the life cycle, between the integrated elements and the integration strategy, the architecture, the design and the system requirements, the interface requirements and the definitions integration needs included |
 | Baseline | Maintain the key information items selected for baselines |
 | Baseline candidates | You should offer the integration strategy, the typical baseline item of this process, and the other information items of integration to the configuration management process as candidates for the baseline, which that process identifies, establishes and maintains |

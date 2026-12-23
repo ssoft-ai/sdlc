@@ -77,7 +77,7 @@ The common situation is a project rule added, changed or cancelled -
 | Consistency | Check the new wording against the other rules of the project and the decisions taken, and name each contradiction found for a decision |
 | Resources | Obtain, before improvement actions, a commitment of resources for them from whoever controls the resources |
 | Implementation | Implement an improvement adopted by a decision and communicate it to those it concerns |
-| Documentation | You should update the process documentation held apart from the rule to reflect the improvement |
+| Documentation | Update the process documentation held apart from the rule to reflect the improvement |
 | Availability | Support the use of the standard processes by the purpose of each: a rule put into effect is available to those who apply it |
 | Effect | Monitor, measure and confirm the effects of the change against the improvement goals, recording the measures used as the process measures |
 | Lessons | Generalize the lessons learned and the positive experience from improvements and from the projects that pass their lessons on, and communicate them, and the effects once confirmed, to the parts of the organization and the stakeholders they concern |

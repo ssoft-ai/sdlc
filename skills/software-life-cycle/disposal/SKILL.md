@@ -120,7 +120,7 @@ Outcomes served: constraints provided, enabling systems available, elements disp
 | Strategy | Where the project has recorded a disposal strategy that covers the withdrawn element, each of its elements, every waste product it leaves and the data related to it, follow it |
 | New strategy | Where no recorded strategy covers them, or for each part a recorded strategy leaves uncovered, define and record the disposal strategy for the withdrawn element, each of its elements, every waste product it leaves and the data related to it - which data are destroyed, kept or transferred to another organization, since any of them can carry risks to security or privacy that call for careful disposal |
 | Strategy inputs | Build the strategy on the retirement request or the customer request that asks for the disposal, the maintenance strategy, the product release strategy, the product release information, the system requirements and the customer manual, each where it exists |
-| Missing parts | You should add to a recorded strategy the other parts the disposal needs and it lacks, such as those "Strategy content" names |
+| Missing parts | Add to a recorded strategy the other parts the disposal needs and it lacks, such as those "Strategy content" names |
 | Strategy decision | Before you follow a strategy or a software retirement plan you defined, or a part you added to a recorded one, have it decided |
 | Strategy content | You should define in the strategy the schedules, the actions and the resources to end the delivery of the services; to transform the system, or keep it in a socially and physically acceptable state, without later adverse effects on the stakeholders, society and the environment; to take into account health, safety, security and privacy in the disposal actions and in the long-term conditions of the materials and the information that result; and to consider transferring the system for future use in a modified or adapted form, its relocation included |
 | Constraints | Identify and record the disposal constraints - what disposal requires of the system requirements, the architecture characteristics, the design properties and the implementation methods -, and use them as inputs to the requirements for the planned retirement actions |
@@ -143,22 +143,22 @@ Outcomes served: elements disposed, environment restored, reports available.
 | Step | What the agent does |
 |---|---|
 | Shutdown | Carry out the disposal strategy and the software retirement plan, where there is one, ending the operation of the withdrawn element to prepare it for its withdrawal from operation |
-| Dependents | You should take into account the interfaces with other systems, such as those that call the withdrawn element, feed it data or supply it with resources |
-| Disconnection | You should disconnect the withdrawn element by the instructions for its disassembly and the legal requirements on health, safety, security and privacy the request, the requirements or the records state |
-| Upgrade | Where the system, or a prototype in Concept or Development, is modified in a technological or functional upgrade, you should withdraw only the elements the modification affects |
-| Continuity | You should preserve the integrity of the organization's operations while the products, the systems or the services are withdrawn |
+| Dependents | Take into account the interfaces with other systems, such as those that call the withdrawn element, feed it data or supply it with resources |
+| Disconnection | Disconnect the withdrawn element by the instructions for its disassembly, where it has them, and by the legal requirements on health, safety, security and privacy the request, the requirements or the records state |
+| Upgrade | Where the system, or a prototype in Concept or Development, is modified in a technological or functional upgrade, withdraw only the elements the modification affects |
+| Continuity | Preserve the integrity of the organization's operations while the products, the systems or the services are withdrawn |
 | Withdrawal | Withdraw the system, the element or the material from operation for its disposition, under the requirements of safety and security |
 | Archive | When the retirement arrives, and before anything is destroyed, place in archives the development documentation, the logs and the code of the withdrawn element, and the information the step Records names |
-| Disposition | You should perform the disposition under the requirements of safety, security, privacy and the environment |
+| Disposition | Perform the disposition under the requirements of safety, security, privacy and the environment |
 | Remaining life | Where a withdrawn element has useful life left, as it is or after rebuilding, you should transfer it to other systems or organizations |
 | Repair | Where it is acceptable, you should repair a withdrawn element to extend its useful life |
 | Disassembly | Disassemble the withdrawn element into manageable elements - code, configuration, data, accounts, resources - to ease their reuse, recycling, repair, rebuilding, archiving or destruction |
 | Parts not reused | Disassemble the elements and the parts not intended for reuse, those unfit for it included, so that it is confirmed they do not return to the supply chains |
-| Other waste | You should remove as well the waste products of production and of the other stages, such as build artifacts, test environments and temporary data |
+| Other waste | Remove as well the waste products of production and of the other stages, such as build artifacts, test environments and temporary data |
 | Data | Dispose of the data related to the withdrawn element, or the data the work destroys or transfers, their copies and backups included, as the disposal strategy sets: destroy them, keep them, or transfer them to another organization |
 | Data access | Where an agreement sets requirements for the protection and the audit of the data, keep the data the withdrawn element used, or that its retirement concerns, accessible as those requirements set |
 | Destruction | Where needed, destroy elements to reduce the cost of the work or to ease the disposal |
-| Destruction services | Where the destruction needs them, you should obtain destruction services, such as the erasure or the physical destruction of storage media |
+| Destruction services | Where the destruction needs them, obtain destruction services, such as the erasure or the physical destruction of storage media |
 
 ## Finalizing disposal
 
