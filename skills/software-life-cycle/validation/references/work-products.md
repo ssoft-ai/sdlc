@@ -33,7 +33,7 @@ accept the validation.
 | the traceability record | traceability established | the quality assurance process |
 | the quality criteria: the criteria of the quality characteristics validated | criteria defined | the quality assurance process |
 | the validation strategy: the validation methods, techniques and tools | validation performed | the configuration management process, for the baseline |
-| the validation test plan: the validation plan, with the approach to performing the tests | validation performed | the project planning process, which integrates the tasks of the process into the project plans |
+| the validation plan | criteria defined, validation performed | the project planning process, which integrates the tasks of the process into the project plans |
 | the validation constraints | constraints identified | the stakeholder needs and requirements definition process |
 | the infrastructure requirements: for the enabling systems of the process | enabling systems available | the infrastructure management process |
 | the quality record | criteria defined, validation performed | the quality assurance process |
