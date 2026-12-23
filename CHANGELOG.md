@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Added
+
+- [release-plan] Added the skill of the release plan
+
 ## [0.3.0] - 2026-12-23
 
 ### Added
