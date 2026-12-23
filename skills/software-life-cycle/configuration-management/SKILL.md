@@ -20,7 +20,7 @@ Carry out its tasks under the organization's policy and procedures, where set.
 | baseline | an agreed, recorded state of configuration items that the next change rests on and that changes only through change control, such as the line of development the project releases from, an identified version or a release |
 | configuration management strategy and plan | the rules the project records for its configuration management, such as those for the lines of development, the versioning, the change control and the releases, in a plan of their own or in its rules for contributors or the conventions of its version control system |
 | request for variance | a request to accept an item that departs from its requirements or its recorded configuration, also called a deviation, a waiver or a departure |
-| configuration status information | the information on the status and the history of the items, the baselines and the releases, which the configuration record holds and its reports give, such as the configuration status report, a changelog or release notes |
+| configuration status information | the information on the status and the history of the items, the baselines and the releases, which the configuration record holds and its reports give, such as the configuration status report |
 | accepted | of an output of a process, such as a requirement, the design or the code: accepted by a decision, as the project records it |
 
 You may change the working copy, and a line of development that is no baseline, as part of the requested work.
@@ -39,7 +39,7 @@ You may change the working copy, and a line of development that is no baseline, 
 |---|---|---|
 | the project records no configuration management strategy or plan covering the items or the work at hand, or the strategy or the plan is defined or changed; or the backup, storage, archiving, retrieval, handling or delivery of the items is planned | `references/planning.md` | Strategy in force |
 | configuration items, their structure or their identifiers, or the baselines the project establishes, are defined or changed, such as for a new component or dependency | `references/identification.md` | Request; Description |
-| the configuration status information or a report of it is produced, kept or looked up, such as a status report, a changelog, release notes or the history of an item | `references/status-accounting.md` | History |
+| the configuration status information, a report of it or the product release information is produced, kept or looked up, such as a status report, the history of an item, a changelog or release notes | `references/status-accounting.md` | History |
 | a configuration audit or another evaluation of the configuration is planned, due or held | `references/audit.md` | Verified; Tracking |
 | a release or a delivery of items is prepared, approved or tracked, or master copies of the items are kept | `references/release.md` | Tracking |
 | an item performs a function critical to safety or security | `references/critical-functions.md` | Request; Change control |

@@ -46,9 +46,9 @@ Hold in the plan each element below whose condition holds, complete as its last 
 | Change control | always | how a change is requested, evaluated and approved, the checks it passes before it enters a baseline, and how it is combined with the baseline, such as by a merge commit |
 | Urgent changes | the project admits a change outside the regular control | what counts as urgent, who authorizes it, and what is made up for afterwards |
 | Change records | always | the form of the record of a change, such as that of a commit message, and how the record refers to the request |
-| Releases | the project makes releases | the criteria a release meets, the steps that make it, and who performs and who approves each |
+| Releases | the project makes releases | the criteria a release meets, the steps that make it, and who performs and who approves each; and where the product release information is kept, such as in a changelog |
 | Activities | always | the activities and the procedures of configuration management, each with the time or the event it is performed at |
-| Status accounting | always | where the status of the items and their changes is kept, and the reports of it, such as a changelog |
+| Status accounting | always | where the status of the items and their changes is kept, and the reports of it |
 | Audits | always | the audits or other evaluations of the configuration, with their time or event and what is done with a deficiency; or the finding that none is needed |
 | Storage | always | where the items are kept, and how they are backed up, archived, retrieved and deleted, or a reference to the guide that holds it |
 | Suppliers | the product holds items of suppliers | how their items and their changes are identified and taken over |

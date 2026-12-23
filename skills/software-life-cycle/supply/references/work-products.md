@@ -52,7 +52,7 @@ The outcomes are those `references/process.md` names.
 | the progress report | obligations satisfied | the acquirer |
 | the customer satisfaction data | obligations satisfied | the quality management process; the measurement process |
 | the configuration item: each of the release | product provided | the configuration management process |
-| the product release information | product provided | the acquirer; the operation process |
+| the product release information | product provided | the acquirer; the operation process; the configuration management process |
 | the customer support procedure | product provided, obligations satisfied | the acquirer |
 | the delivery instructions | product provided | the acquirer |
 | the product release package | product provided | the acquirer; the transition process |
