@@ -88,7 +88,8 @@ Outcomes served: data identified, training data prepared, test data prepared.
 | Assessment | Assess the quality problems of the data, to guide their selection, cleaning and correction |
 | Quantity and error | Use data in a quantity sufficient for the model, with an error within acceptable limits |
 | Completeness | Use data complete enough - heterogeneous and diverse - to represent adequately the operational data the model is expected to meet |
-| Distribution | You should give the training data the balance - the distribution - the model is expected to meet in operation, while taking into account the specific edge cases |
+| Distribution | You should give the training data the balance - the distribution - the model is expected to meet in operation |
+| Edge cases | Take into account in the training data the specific edge cases the model is expected to meet |
 | Bias | Control the bias of the data, from subjective decisions among other causes, by checking that the desired behaviour is balanced with respect to the social attributes on which the requirements prohibit discrimination, such as sex and ethnicity |
 | Equivalent elements | Do not take the removal of those attributes from the data as controlling the bias, since the inputs can still carry elements effectively equivalent to them |
 | Poisoning | Include in the analysis of the data quality the risk of data poisoning |

@@ -35,7 +35,7 @@ Outcomes served: element verified, readiness confirmed, evidence provided.
 | Evaluation aim | For the system, you should orient the evaluation criteria to its readiness for delivery |
 | Audits | Where an audit of the software item or of the system is conducted, support it, and record its results |
 | Postponed audits | Where hardware and software are developed or integrated together, you may postpone the audits of a software item until the qualification testing of the system |
-| No repeated audit | You should not audit again a software configuration item already audited |
+| No repeated audit | You should not audit again a software configuration item that has not changed since its audit |
 | Deliverable product | Once the audits, where conducted, have succeeded, update and prepare the deliverable product: a software item for system integration, system qualification testing, software installation or software acceptance support; the system for installation and acceptance support |
 
 ## Managing verification results

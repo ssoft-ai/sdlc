@@ -49,7 +49,7 @@ Outcomes served: element verified, evidence provided.
 | Unread parts | Report what was not reviewed |
 | No finding | Report a review with no finding as such |
 | Work product unchanged | Change nothing in the work product under review, unless the request asks for the corrections too |
-| Again | Where the work product is reviewed again after a change, review the new version as a whole |
+| Again | Where the work product is reviewed again after a change, review the new version as a whole, unless whoever asks for the review limits it, such as to the corrections made |
 | Earlier findings | Where the work product is reviewed again after a change, check the outcome of each earlier finding |
 
 ## Managing verification results

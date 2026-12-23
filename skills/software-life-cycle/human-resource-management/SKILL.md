@@ -42,7 +42,7 @@ Granting or revoking access rights is an act of the information management proce
 4. Read each file with yes.
 5. Do not edit, change or judge anything until you have written these lines and read these files.
 6. Where the condition of a file you have not read comes to hold later, or a rule you carry out refers to that file, read it before going on.
-7. Where the condition of a file holds, apply its rules in addition to those of this file.
+7. Where the condition of a file holds, apply its rules in addition to those of this file, or, for that situation, in place of the steps the table names after "instead of".
 
 | Situation | File | Enters at |
 |---|---|---|
@@ -52,7 +52,7 @@ Granting or revoking access rights is an act of the information management proce
 | a person's work is supported, evaluated or controlled, or a person is rewarded, motivated or their career planned | `references/evaluating-work.md` | Criteria; Records |
 | the organization runs several projects drawing on the same personnel, or a person's commitment to another project limits an assignment | `references/several-projects.md` | Assignment |
 | the software has operators the project provides, for its operation, maintenance or disposal | `references/operators.md` | Obtaining; Assignment |
-| the effectiveness of the process is evaluated, or how the personnel bear on the safety, quality and effectiveness of the system | `references/process-evaluation.md` | instead of "Need" to "Public artifacts" |
+| the effectiveness of the process is evaluated, or how the personnel bear on the safety, quality and effectiveness of the system | `references/process-evaluation.md` | instead of "Need" to "Personnel mix" |
 | the system is an AI system or includes one, as `software-life-cycle` defines one, and skills are identified or developed, or people obtained or assigned for it | `references/ai-system.md` | Need; Obtaining; Assignment; Means |
 | the process is assessed or reported on | `references/process.md` | none: the file is consulted |
 | the source of an input or the receiver of an output is named | `references/work-products.md` | any step |

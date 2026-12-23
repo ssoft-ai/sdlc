@@ -22,8 +22,10 @@ released.
 The work then goes down the tree, a branch at a time: it starts by reworking the process
 skill of that branch under the accepted records, then builds the skills of work products and tools
 beneath it. Any other rework of a process skill, generalizing its lists of situations under ADR-0008
-included, is done when the work beneath it needs it. A register of the skills, kept beside
-the repository as working material, marks each skill reworked under the accepted records.
+included, is done when the work beneath it needs it. A rule found to lead an agent to wrong
+work is corrected at once, and the rest of its skill is left as it is. A register of the skills,
+kept beside the repository as working material, marks each skill reworked under the accepted
+records.
 
 ## Alternatives
 
@@ -34,6 +36,8 @@ the repository as working material, marks each skill reworked under the accepted
 - **Merge and build in depth with no change across the catalog.** Leaves the main line and
   the release with mixed force forms and with items the accepted records exclude, though
   bringing them in line is mechanical.
+- **Leave a rule that leads to wrong work until the rework of its skill.** Agents use the released
+  skills meanwhile, and follow it.
 
 ## Consequences
 

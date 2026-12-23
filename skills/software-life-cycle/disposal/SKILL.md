@@ -132,6 +132,7 @@ Outcomes served: constraints provided, enabling systems available, elements disp
 | Access | Obtain or acquire access to the enabling systems and services to be used |
 | Their fitness | You should have the validation process confirm, by objective evidence, that an enabling system achieves its intended use |
 | Retention | Before data or records are destroyed, transferred or stored, identify from the records the retention period a legal or contractual obligation or the organization's policy sets for them |
+| No period recorded | Where the records state no retention period for data or records, keep them until the user states it or a decision names what becomes of them |
 | Storage | Where a withdrawn element, a waste product or data are to be stored, define and record the facilities, the storage locations, the inspection criteria, such as a check that an archive can still be read, and the storage periods, none shorter than the retention period identified for what is stored |
 | Supply chain | Define and record the preventive methods that keep the elements and the materials not to be offered again, reclaimed or used from returning to the supply chains, such as withdrawing a release from the place it is published in |
 
@@ -147,6 +148,7 @@ Outcomes served: elements disposed, environment restored, reports available.
 | Upgrade | Where the system, or a prototype in Concept or Development, is modified in a technological or functional upgrade, you should withdraw only the elements the modification affects |
 | Continuity | You should preserve the integrity of the organization's operations while the products, the systems or the services are withdrawn |
 | Withdrawal | Withdraw the system, the element or the material from operation for its disposition, under the requirements of safety and security |
+| Archive | When the retirement arrives, and before anything is destroyed, place in archives the development documentation, the logs and the code of the withdrawn element, and the information the step Records names |
 | Disposition | You should perform the disposition under the requirements of safety, security, privacy and the environment |
 | Remaining life | Where a withdrawn element has useful life left, as it is or after rebuilding, you should transfer it to other systems or organizations |
 | Repair | Where it is acceptable, you should repair a withdrawn element to extend its useful life |
@@ -157,7 +159,6 @@ Outcomes served: elements disposed, environment restored, reports available.
 | Data access | Where an agreement sets requirements for the protection and the audit of the data, keep the data the withdrawn element used, or that its retirement concerns, accessible as those requirements set |
 | Destruction | Where needed, destroy elements to reduce the cost of the work or to ease the disposal |
 | Destruction services | Where the destruction needs them, you should obtain destruction services, such as the erasure or the physical destruction of storage media |
-| Archive | When the retirement arrives, place the development documentation, the logs and the code of the withdrawn element in archives |
 
 ## Finalizing disposal
 

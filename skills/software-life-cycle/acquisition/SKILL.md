@@ -48,7 +48,7 @@ it into the project.
 4. Read each file with yes.
 5. Do not edit, change or judge anything until you have written these lines and read these files.
 6. Where the condition of a file you have not read comes to hold later, or a rule you carry out refers to that file, read it before going on.
-7. Where the condition of a file holds, apply its rules in addition to those of this file.
+7. Where the condition of a file holds, apply its rules in addition to those of this file, or, for that situation, in place of the steps the table names after "instead of".
 
 | Situation | File | Enters at |
 |---|---|---|

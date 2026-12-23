@@ -19,5 +19,5 @@ Outcomes served: personal data compliant, artifacts prepared.
 | Step | What the agent does |
 |---|---|
 | Unneeded sensitive data | Remove by filtering the sensitive data the model does not rely on |
-| Attack surface | Where the AI system relies on sensitive data, protect against attack the elements of this process, such as the data store, as well as the AI system |
+| Attack surface | Where the AI system relies on sensitive data, protect against attack and against unauthorised access, internal or external, the elements of this process, such as the data store, as well as the AI system |
 | Privacy-preserving methods | Where the data raise security or personal-data risks, as data about individuals coming from various sources do, handle them with care and apply privacy-preserving methods |
