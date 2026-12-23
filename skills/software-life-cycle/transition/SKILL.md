@@ -31,7 +31,7 @@ Utilization.
 |---|---|
 | operational environment | the environment the system is used in, such as the servers or the cloud resources that run it, the users' machines, or a place of publication such as an app store |
 | site | the part of the operational environment prepared for the system: for software, such as its accounts, its network, its configuration and its data stores |
-| transition strategy | the approach and the plan of the transition, the installation strategy, the installation plan of the software and the installation and servicing plan included |
+| transition strategy | the approach and the plan of the transition, the installation strategy and the installation plan included |
 | way back | reverting the system to its last working version |
 | enabling system | a system or a service that supports transition without becoming part of the system, such as an automated installation, the place the releases are kept or the monitoring |
 | installation | placing the system in its operational location, interfaced with its environment and configured for it |
@@ -87,7 +87,7 @@ capable, people trained.
 | Step | What the agent does |
 |---|---|
 | Strategy | Where the project has recorded a transition strategy that covers the system and its operational environment, follow it |
-| New strategy | Where no recorded strategy covers them, define and record the transition strategy, the plan of installing the software product into its target environment as the agreement defines it included |
+| New strategy | Where no recorded strategy covers them, define and record the transition strategy, including the installation plan the agreement defines or the installation needs |
 | Missing parts | Add to a recorded strategy the parts the transition needs and it lacks, such as the way back |
 | Strategy content | You should cover in the strategy every activity from the delivery to the site and the installation, through the deployment, to putting the system into service under the agreements; the mechanisms helping to preserve the integrity of the system; the involvement of every stakeholder, the human operator included; the roles and the responsibilities; the accounting of the facilities; the shipping and the receiving; the plans for reverting in contingencies; the training; the demonstration of the installation at acceptance; the operational readiness reviews; the start of operation; the criteria of a successful transition; and its integration with the other plans |
 | Way back | Have the strategy provide for the way back |
