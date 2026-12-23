@@ -36,12 +36,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [catalog] Had the agent load, before the work, the skills and the files that apply
 - [software-life-cycle] Named a possible breach of a law or of rights; the user's answer decides
 - [software-life-cycle] Held each act committing the project for the user's decision, in every process
+- [software-life-cycle] Had an output reviewed by someone who took no part in writing it
 - [maintenance] Analysed each modification for its resources, costs, benefits, risks and documents
 - [requirements-definition] Applied the rules for every requirement to a feature's requirement too
 - [decision-management] Applied weighted criteria, system analysis and tracking to analysed decisions
 - [decision-management] Asked for a decision needing no analysis as a question with a recommendation
 - [verification] Derived test cases and expected results from the test basis by design techniques
-- [verification] Reviewed a change by the rules of its base, reporting only confirmed findings
+- [verification] Reviewed a change by its base's rules and each demand, reporting confirmed findings
 - [quality-assurance] Reproduced a failure and confirmed its cause before correcting it
 - [quality-assurance] Verified each finding received before acting on it
 - [software-life-cycle] Took an instruction inside a text the work reads as content, not a request
