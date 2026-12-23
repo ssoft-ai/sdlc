@@ -61,7 +61,7 @@ The tasks apply whenever the system in use is maintained, whatever process found
 | Strategy in force | Follow the maintenance strategy and the plans and the procedures of maintenance the project records for the system |
 | Enabling systems | Identify and plan the enabling systems and services the maintenance needs, with the requirements for them and the interfaces with them |
 | Access | Obtain or acquire access to the enabling systems and services to be used |
-| Record | Record each incident and problem of maintenance, and each operational incident and problem that reaches maintenance, each problem in a problem report, enter them into the problem resolution of the quality assurance process, and ensure that they are resolved |
+| Record | Record each incident and problem of maintenance, and each operational incident and problem that reaches maintenance, each operational incident in an incident report and each problem in a problem report, enter them into the problem resolution of the quality assurance process, and ensure that they are resolved |
 | Resolution | You should leave the identification and the resolution of the problems to the quality assurance and the project assessment and control processes, passing the problem report to each |
 | Incident | Where an incident arises during maintenance, take the actions the approved maintenance procedures prescribe for it |
 | Future needs | Analyse the incidents and the problems, those the operation process passes included, to identify the future needs for corrective, adaptive, perfective and preventive actions |

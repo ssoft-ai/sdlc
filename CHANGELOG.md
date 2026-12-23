@@ -26,6 +26,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [problem-management-plan] Added the skill of the rules by which problems are sorted and closed
 - [evaluation-report] Added the skill of the evaluation report and the audit report
 - [product-operation-guide] Added the skill of the runbook and the operations manual
+- [incident-report] Added the skill of the incident report and the post-mortem
 
 ## [0.3.0] - 2026-12-23
 
