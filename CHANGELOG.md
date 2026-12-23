@@ -31,6 +31,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [service-report] Added the skill of the report on how a service did in a period
 - [customer-satisfaction-survey] Added the skill of surveys and ratings of a product
 - [capacity-plan] Added the skill of planning the load and the resources of a service
+- [maintenance-strategy] Added the skill of the support policy and the maintenance plan
 
 ## [0.3.0] - 2026-12-23
 
