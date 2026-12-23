@@ -14,7 +14,7 @@ This skill refines `validation` for its work product, the validation plan - "the
 It takes the form the project keeps its plans in, such as a page, an issue or a section of the project plan.
 A plan of any trial with users, such as a beta or a pilot, is this work product for its scope.
 The validation strategy may stand in the plan or apart from it.
-The verification plan, the validation procedure, the validation report and the acceptance test plan are other work products.
+The verification plan, the validation procedure, the validation report and the acceptance plan are other work products.
 The terms and the tasks of `validation` apply to it; the rules below add what concerns the plan itself.
 
 ## Before the work
@@ -135,7 +135,7 @@ Check the plan by the criteria below.
 | the validation procedure | says how an action of the plan is performed |
 | the validation report | tells what the actions showed |
 | the project plan; the release plan | set the dates the schedule fits, and take the result as a condition |
-| the acceptance test plan | sets the tests by which a party, such as the acquirer, accepts the product |
+| the acceptance plan | sets the tests by which a party, such as the acquirer, accepts the product |
 
 ## Example
 

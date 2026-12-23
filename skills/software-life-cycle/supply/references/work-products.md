@@ -33,7 +33,7 @@ The outcomes are those `references/process.md` names.
 | the product release approval record | product provided | the configuration management process, for the delivery |
 | the configuration status report | product provided | the configuration management process, for the delivery |
 | the customer support procedure | product provided, obligations satisfied | the operation process |
-| the acceptance test plan | product provided | the acquirer |
+| the acceptance plan | product provided | the acquirer |
 | the problem report | product provided | the acquirer |
 | the acceptance record | product provided, obligations satisfied, responsibility transferred | the acquirer |
 
@@ -44,7 +44,7 @@ The outcomes are those `references/process.md` names.
 | the communication record: with the acquirer | response given, obligations satisfied | the acquirer |
 | the stakeholder requirements | response given, product provided | the stakeholder needs and requirements definition process |
 | the proposal review record | response given | the decision management process |
-| the supplier proposal response: the response to the request | response given | the acquirer |
+| the proposal: the response to the request | response given | the acquirer |
 | the risk record | response given, agreement established, obligations satisfied | the risk management process |
 | the contract review record: of the review of the contract and of each joint review | agreement established | the project assessment and control process |
 | the contract | agreement established | the acquirer; the project assessment and control process; the project planning process; the quality management process; the transition process; the operation process; the verification process, for the technical reviews; the validation process, for who performs the validation and the duties the agreement sets |
@@ -63,7 +63,7 @@ The outcomes are those `references/process.md` names.
 | the configuration status report | product provided | the acquirer, with the release |
 | the product | product provided | the acquirer |
 | the delivery record | product provided | the acquirer; the configuration management process |
-| the acceptance test plan | product provided | the acquirer |
+| the acceptance plan | product provided | the acquirer |
 | the installation record | product provided | the acquirer; the configuration management process |
 | the problem report | product provided | the acquirer; the quality assurance process |
 | the confirmation of payment | obligations satisfied | the acquirer |

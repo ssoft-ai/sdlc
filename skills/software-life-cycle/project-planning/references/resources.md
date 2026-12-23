@@ -14,7 +14,7 @@ Outcomes served: plans defined, resources requested.
 | Enabling systems | You should name the requirements for the enabling systems at each stage |
 | Acquisition | Plan in the acquisition plan what is to be acquired from outside the project, such as products, services or materials, in which order and volume |
 | Delivery and support | Plan the delivery and the support of what is acquired in the logistics support plan |
-| Steps of the acquisition | You should provide in the acquisition plan, where needed, for steps such as the request for supply, the supplier selection, the acceptance, the administration of the contract and its closure |
+| Steps of the acquisition | You should provide in the acquisition plan, where needed, for steps such as the request for proposal, the supplier selection, the acceptance, the administration of the contract and its closure |
 
 ## Activating the project
 

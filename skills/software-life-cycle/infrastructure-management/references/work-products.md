@@ -14,7 +14,7 @@ product is the version in force that the process updates.
 | the development environment plan | elements specified, elements obtained, elements implemented | the project planning process |
 | the logistics support plan | elements obtained | the project planning process |
 | the acquisition plan | elements obtained | the acquisition process; the project planning process, for the acquisition of the materials and services of enabling systems |
-| the supplier selection policy | elements obtained | the acquisition process |
+| the supplier management procedure: how suppliers are chosen | elements obtained | the acquisition process |
 | the hardware resources register, the software assets register | elements specified, elements implemented | this process; the knowledge management process, for the registered assets |
 | the tracking system | elements implemented | this process |
 | the delivery record | elements implemented | this process, for the record in force; the supplier of an element acquired, for its delivery |
