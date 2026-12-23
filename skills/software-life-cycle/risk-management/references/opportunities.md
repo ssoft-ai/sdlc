@@ -1,16 +1,10 @@
 # Opportunities
 
-## Planning risk management
+## Finding and analysing opportunities
 
-Outcomes served: risks identified.
+Outcomes served: risks identified, responses selected.
 
-You may handle an opportunity by this skill. You should link each opportunity explored
-to the risks that diminish its expected benefit. The risks of underusing an opportunity and of not
-achieving its effect enter the list of risks by the row Events of `references/planning.md`.
-
-## Analysing risks
-
-Outcomes served: responses selected.
-
-You may count among the response strategies for a risk linked to an opportunity accepting or
-increasing that risk for the sake of the opportunity.
+| Step | What the agent does |
+|---|---|
+| Linked risks | You should link each opportunity explored to the risks that diminish its expected benefit |
+| Risk taken for it | You may count among the responses for such a risk accepting or increasing it for the sake of the opportunity |

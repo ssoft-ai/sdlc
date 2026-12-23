@@ -29,7 +29,7 @@ The project's stakeholders are parties outside the project or within the organiz
 | the schedule | plans defined, resources requested | this process |
 | the process performance data | plans defined, resources requested | the measurement process; the life cycle model management process, for the data of the organization's processes |
 | the risk management plan | plans defined | the risk management process |
-| the risk mitigation plan | plans defined | the risk management process, for the risk responses selected |
+| the risk record: the responses selected | plans defined | the risk management process |
 | the human resource management plan | plans defined, roles defined, resources requested | the human resource management process |
 | the human resource needs analysis | roles defined, resources requested | the human resource management process |
 | the organizational structure documents | roles defined | the human resource management process |
@@ -51,7 +51,7 @@ The project's stakeholders are parties outside the project or within the organiz
 | the verification plan | plans defined | the verification process |
 | the validation plan | plans defined | the validation process |
 | the project plan | plans defined, roles defined, resources requested, plans activated | this process; the portfolio management process, for the plan it authorized; the implementation process, for the implementation plans |
-| the change request | plans defined, plans activated | the project assessment and control process; the acquisition process; the decision management process, for a decision that changes the project plan; the quality assurance process, for a change a problem needs in the project plan |
+| the change request | plans defined, plans activated | the project assessment and control process; the acquisition process; the decision management process, for a decision that changes the project plan; the quality assurance process, for a change a problem needs in the project plan; the risk management process, for a change a response needs in the project plan |
 
 ## Outputs
 
@@ -62,7 +62,6 @@ The project's stakeholders are parties outside the project or within the organiz
 | the work breakdown structure | plans defined, resources requested | the project assessment and control process |
 | the project network diagram | plans defined | the project assessment and control process |
 | the schedule | plans defined, resources requested | the project assessment and control process |
-| the risk management plan | plans defined | the risk management process; the project assessment and control process, for management reviews |
 | the infrastructure requirements | plans defined, resources requested | the infrastructure management process, for the project's requirements |
 | the development environment plan | plans defined, resources requested | the infrastructure management process |
 | the logistics support plan | plans defined, resources requested | the infrastructure management process |
