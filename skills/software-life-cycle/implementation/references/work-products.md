@@ -24,6 +24,7 @@ Where this process is the source, the work product is the previous version the p
 | the commitment / agreement | constraints identified, element implemented, element packaged or stored | the acquisition process; the supply process |
 | the life cycle model | element implemented | the life cycle model management process; the project planning process |
 | the project plan | element implemented | the project planning process |
+| the integration plan | element implemented | the integration process, for the elements it needs and their dates |
 | the infrastructure description: the enabling systems and services available to the implementation | enabling systems available | the infrastructure management process |
 | the reusable object | element implemented | the knowledge management process |
 | the asset specification | element implemented | the knowledge management process |
