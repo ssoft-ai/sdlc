@@ -44,7 +44,7 @@ integrated as any other element.
 | checkpoint | a point in the order of combining at which the correct operation and the integrity of the assembled interfaces and of the selected functions are checked |
 | integration strategy | the elements to be integrated and the order of their combining and testing |
 | regression strategy | the checks to be repeated on the integrated elements, and when, after a change |
-| integration plan | the plan for combining the software units and software components into a software item |
+| integration plan | the plan for combining the elements into a software item or the system |
 | enabling system | a system or a service that supports integration without becoming part of the system, such as an integration service, equipment, a training system, nonconformance reports, a simulator, a measuring device, a safety means; in software, such as a build means or a test environment |
 | operational platform | the hardware and the software a software item runs on in operation, fully equipped |
 | build list | the record of the elements, and their versions, a configuration is assembled from |
@@ -103,7 +103,7 @@ systems available.
 | Regression strategy | Where no recorded regression strategy covers the elements, develop it: the checks repeated on the integrated elements when an element, a software unit, or the requirements, the design or the code it rests on change |
 | Strategy decision | You should present a strategy you defined, or a part you added to a recorded one, with the output of the work for a decision |
 | Project plan | Where a strategy you define would change the order or the dates the project plan sets, pass it to the project planning process |
-| Plan | Develop and record the integration plan for combining the software units and software components into the software item - the test requirements, the procedures, the data, the responsibilities and the schedule -, building on the plan the project has recorded for it and on the test requirements and the software integration schedule the architecture definition, design definition and implementation processes provided |
+| Plan | Develop and record the integration plan for combining the elements, building on the plan the project has recorded for it and on the test requirements and the software integration schedule the architecture definition, design definition and implementation processes provided |
 | Tests | Develop the criteria for verifying the conformance of each element to the requirements allocated to it, the interfaces between the elements included, and describe the tests of each element and of each integrated software item, the checks of the interfaces included: the requirements under test, the input data, the elements the test needs and the criteria |
 | Enabling systems | Identify and plan the enabling systems and services integration needs |
 | Their requirements | You should define the requirements for the enabling systems and for the interfaces with them |

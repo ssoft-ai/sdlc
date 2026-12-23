@@ -47,6 +47,7 @@ organization, not processes.
 | the reuse plan | plans defined | the knowledge management process |
 | the verification strategy | plans defined | the verification process |
 | the integration strategy | plans defined | the integration process |
+| the integration plan | plans defined | the integration process |
 | the transition strategy | plans defined | the transition process |
 | the verification plan | plans defined | the verification process |
 | the validation test plan | plans defined | the validation process |

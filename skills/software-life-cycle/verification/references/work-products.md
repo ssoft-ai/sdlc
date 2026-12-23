@@ -24,6 +24,7 @@ The acquirer, the other stakeholders and the participating parties of a technica
 | the unit test plan | element verified | the implementation process |
 | the software test plan | element verified, evidence provided | the implementation process |
 | the system integration test plan | element verified | the integration process |
+| the integration plan | element verified | the integration process |
 | the software integration test plan | element verified | the architecture definition process; the design definition process; the implementation process; the integration process |
 | the system test plan | element verified, readiness confirmed | the integration process; the maintenance process, for the tests of the modified system |
 | the regression test plan | approach defined, element verified | the integration process |
