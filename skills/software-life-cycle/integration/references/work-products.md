@@ -12,9 +12,8 @@ at the level below in the system hierarchy.
 | the system requirements | approach defined, traceability established | the system/software requirements definition process |
 | the software requirements specification | approach defined, internal interfaces checked | the system/software requirements definition process |
 | the interface requirements | internal interfaces checked, external interfaces checked, traceability established | the system/software requirements definition process |
-| the system architectural design | approach defined, system integrated, internal interfaces checked, traceability established | the architecture definition process |
+| the architecture description | approach defined, system integrated, internal interfaces checked, traceability established | the architecture definition process |
 | the system element description | internal interfaces checked | the design definition process |
-| the high level software design | approach defined, system integrated, internal interfaces checked, traceability established | the architecture definition process |
 | the software integration test plan: the preliminary, updated and revised test requirements and software integration schedule | approach defined, system integrated, internal interfaces checked | the architecture definition process; the design definition process; the implementation process; this process |
 | the test design specification | approach defined | the design definition process |
 | the system element | system integrated, internal interfaces checked, traceability established | the implementation process |

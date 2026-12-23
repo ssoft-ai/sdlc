@@ -13,7 +13,10 @@ Force: a bare imperative is a duty - the work is wrong or harmful without it; "y
 This skill refines `requirements-definition` for its work product, the system requirements specification - "the specification" below: the record of the requirements of a system of which the software product is only an element.
 It takes the form the project keeps its requirements in, such as a document or recorded requests of a tracker.
 Where the software product is the system, form its software requirements specification instead.
-The stakeholder requirements, the software requirements specification, the system architectural design and the interface requirements are other work products.
+The product requirements of a system of which software is only an element are this work product.
+The interface requirements of the system may stand in the specification or apart from it.
+Kept apart, they are this work product for their scope.
+The stakeholder requirements, the software requirements specification and the architecture description are other work products.
 The terms and the tasks of `requirements-definition` apply to it; the rules below add what concerns the specification itself.
 
 ## Before the work
@@ -133,7 +136,7 @@ Check the specification by the criteria below.
 | Work product | Relation to the specification |
 |---|---|
 | the stakeholder requirements | are what its requirements answer and trace to |
-| the system architectural design | divides the system into elements and allocates its requirements to them |
+| the architecture description | divides the system into elements and allocates its requirements to them |
 | the software requirements specification | refines the requirements allocated to a software element and traces to them |
 | the system element description | takes the requirements allocated to an element that is not software of the project |
 | the interface requirements | hold the requirements of an interface where they are recorded apart |

@@ -15,7 +15,7 @@ Where the element is software the project designs, form its software design desc
 Where it is a database, form its database design.
 Describe a library with the software item that uses it.
 The description takes the form the project keeps its design in, such as a page, a drawing with notes or a data sheet of the maker with what the project adds to it.
-The system architectural design, the interface requirements and the implemented element itself are other work products.
+The architecture description, the interface requirements and the implemented element itself are other work products.
 The terms and the tasks of `design-definition` apply to it; the rules below add what concerns the description itself.
 
 ## Before the work
@@ -125,14 +125,14 @@ Check the description by the criteria below.
 | Content | Check that each element Content requires stands in the description, complete as Content states |
 | On its own | Check that someone who does not know the system can make or buy the element and check it from the description |
 | Fits its neighbours | Check that each interface agrees with the description of the other side |
-| Fits the whole | Check that the element meets each requirement allocated to it, and contradicts neither the system architectural design nor the elements described so far |
+| Fits the whole | Check that the element meets each requirement allocated to it, and contradicts neither the architecture description nor the elements described so far |
 
 ## Relations
 
 | Work product | Relation to the description |
 |---|---|
 | the system requirements specification | holds the requirements that are allocated to the elements |
-| the system architectural design | divides the system into elements and says how they work together; the description refines it |
+| the architecture description | divides the system into elements and says how they work together; the description refines it |
 | the interface requirements | hold the requirements of an interface where they are recorded apart |
 | the software design description; the database design | take its place for software and for a database |
 | the integration plan | says when the element is put together with the others |

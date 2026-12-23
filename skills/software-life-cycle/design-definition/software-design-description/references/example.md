@@ -12,7 +12,7 @@ Replace the content with that of the software at hand.
 | Software item | Booking API, the software item SI-2 of the Room booking service: the calls that book a room and list the bookings of a room |
 | Version | 2.1 |
 | State | Baselined |
-| Built to | software requirements specification 1.3; high level software design 1.2 |
+| Built to | software requirements specification 1.3; architecture description 1.2 |
 
 The other items of the service - SI-1 Web client, SI-3 Administration, SI-4 Calendar feed and SI-5 Sign-in - have descriptions of their own.
 
@@ -28,7 +28,7 @@ The other items of the service - SI-1 Web client, SI-3 Administration, SI-4 Cale
 
 ## Structure
 
-The components are those the high level software design 1.2 gives SI-2; this description details each down to its units.
+The components are those the architecture description 1.2 gives SI-2; this description details each down to its units.
 
 | Id | Design entity | Kind | Responsibility | Uses |
 |---|---|---|---|---|
@@ -57,7 +57,7 @@ book(employee, roomId, slot):
 
 ## Requirements allocation
 
-The high level software design 1.2 allocates to this item the requirements below.
+The architecture description 1.2 allocates to this item the requirements below.
 
 | Requirement | Refined for the item | Components | Units |
 |---|---|---|---|
@@ -88,7 +88,7 @@ The other requirements of the specification 1.3 are met outside the item:
 
 ## Traceability
 
-Each component traces to the component of the same identifier SI-2 has in the high level software design 1.2, each unit to its component, and each design entity to the requirements of its rows in Requirements allocation.
+Each component traces to the component of the same identifier SI-2 has in the architecture description 1.2, each unit to its component, and each design entity to the requirements of its rows in Requirements allocation.
 The tracker holds the same traces for the traceability record.
 
 ## Concept of execution

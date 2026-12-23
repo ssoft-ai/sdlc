@@ -38,6 +38,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [system-requirements-specification] Added the skill of the requirements of a whole system
 - [database-design] Added the skill of the design of a database and its schema
 - [system-element-description] Added the skill of describing a device, a service or work of people
+- [architecture-description] Added the skill of describing how a system or its software is built
 
 ### Changed
 

@@ -10,9 +10,8 @@ Where this process is the source, the work product is the previous version the p
 | the system requirements | constraints identified, element implemented, traceability established | the system/software requirements definition process |
 | the software requirements specification | constraints identified, element implemented, element packaged or stored, traceability established | the system/software requirements definition process |
 | the interface requirements | element implemented, traceability established | the system/software requirements definition process |
-| the system architectural design | constraints identified, element implemented, traceability established | the architecture definition process |
+| the architecture description | constraints identified, element implemented, traceability established | the architecture definition process |
 | the system element | element implemented | the architecture definition process |
-| the high level software design | constraints identified, element implemented | the architecture definition process |
 | the software item | element implemented, element packaged or stored | the architecture definition process; the integration process, for the integrated software to be packaged and stored |
 | the software element: an existing item for reuse | element implemented | this process |
 | the software design description | element implemented, traceability established | the design definition process |
