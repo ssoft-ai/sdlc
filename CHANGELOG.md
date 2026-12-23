@@ -35,6 +35,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [maintenance-procedure] Added the skill of writing down recurring work on a product
 - [user-notification] Added the skill of telling users of a change, a move or an end
 - [software-retirement-plan] Added the skill of the plan to shut down or withdraw software
+- [system-requirements-specification] Added the skill of the requirements of a whole system
 
 ## [0.3.0] - 2026-12-23
 
