@@ -14,6 +14,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [configuration-status-report] Added the skill of the configuration status report
 - [verification-plan] Added the skill of the verification plan and the test plans
 - [verification-report] Added the skill of the verification report and the test reports
+- [implementation-procedure] Added the skill of the build and packaging instructions
 
 ## [0.3.0] - 2026-12-23
 

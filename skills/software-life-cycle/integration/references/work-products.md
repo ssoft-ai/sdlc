@@ -26,6 +26,7 @@ at the level below in the system hierarchy.
 | the software test procedure | approach defined, internal interfaces checked | the implementation process |
 | the product | system integrated | the acquisition process, from the supplier; the implementation process |
 | the build list | approach defined, system integrated, internal interfaces checked, external interfaces checked | the implementation process; this process |
+| the implementation procedure | system integrated | the implementation process |
 | the regression test plan | approach defined, internal interfaces checked | this process |
 | the software product | system integrated, internal interfaces checked, external interfaces checked | this process, for the software item software integration assembled; the verification process, for the product prepared for system integration after software qualification testing |
 | the system | system integrated, internal interfaces checked, external interfaces checked | this process, for the previous configuration |
