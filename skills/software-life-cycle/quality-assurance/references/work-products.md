@@ -8,9 +8,8 @@ The stakeholders are those informed of the results of the evaluations and of the
 
 | Work product | Outcomes it serves | Source |
 |---|---|---|
-| the quality policy | procedures implemented | the quality management process |
+| the quality management policy and procedure | procedures implemented, criteria defined | the quality management process |
 | the quality goals | procedures implemented, evaluations performed | the quality management process |
-| the quality manual | procedures implemented, criteria defined | the quality management process |
 | the quality plan | procedures implemented | this process, for the plan in force; the quality management process, for the plan after its analysis |
 | the review plan | procedures implemented | the quality management process |
 | the process description | procedures implemented, evaluations performed | the life cycle model management process |

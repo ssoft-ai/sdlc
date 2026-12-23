@@ -1,14 +1,13 @@
 # An AI system
 
-These rules add to `SKILL.md` where the system is an AI system or includes one, as
-`software-life-cycle` defines one.
+These rules add to `SKILL.md` where the system is an AI system or includes one, as `software-life-cycle` defines one.
 
-## Planning quality management
+## Setting a rule on quality
 
 Outcomes served: quality policy implemented, evaluation criteria established.
 
-| Step | What the agent does |
+| Subject | What the agent does |
 |---|---|
-| AI particulars | You should provide, by developing the quality policy, goals, procedures and similar rules, for implementing the particulars of an AI system that the processes on quality state |
-| Larger role | You should give quality assurance and quality evaluation a larger place in the rules on quality where the organization develops, deploys or monitors AI systems |
-| Continuous evaluation | You should provide in the rules on quality for continuous quality management that systematically evaluates the AI system's performance over its whole life cycle, keeping a uniform level of quality from its deployment on |
+| What is different | You should set in the rules what the quality of an AI system needs beyond that of other software, as the skills of the other processes state it |
+| Weight | You should give the assurance and the evaluation of quality more weight where the organization develops, deploys or monitors AI systems |
+| Whole life | You should have the performance of the AI system evaluated again and again throughout its life cycle, so that its quality is held from the deployment on |

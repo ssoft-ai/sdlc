@@ -13,7 +13,7 @@ Force: a bare imperative is a duty - the work is wrong or harmful without it; "y
 This skill refines `quality-assurance` for its work product, the quality plan - "the plan" below: how a project assures that its products and its work meet their requirements; also called a quality assurance plan or a quality management plan.
 It takes the form the project keeps its rules in, such as a section of the rules for contributors, a page or a document for the acquirer.
 The quality assurance strategy and the quality criteria may stand in the plan or apart from it.
-The verification plan, the coding standard, the problem management plan, the quality policy and the quality manual are other work products.
+The verification plan, the coding standard, the problem management plan and the quality management policy and procedure are other work products.
 The terms and the tasks of `quality-assurance` apply to it; the rules below add what concerns the plan itself.
 
 ## Before the work
@@ -124,7 +124,7 @@ Check the plan by the criteria below.
 | Work product | Relation to the plan |
 |---|---|
 | the quality assurance strategy | sets the approach of the plan, where it stands apart |
-| the quality policy; the quality manual; the quality goals | hold what the plan carries into the project |
+| the quality management policy and procedure; the quality goals | hold what the plan carries into the project |
 | the verification plan; the validation plan | plan the evaluations of a particular scope |
 | the coding standard | holds the rules a review of code is made by |
 | the quality criteria; the product release criteria | hold what a product has to meet, where they stand apart |

@@ -1,4 +1,4 @@
-# Corrective and preventive actions
+# When a goal is missed or at risk
 
 ## Corrective and preventive actions
 
@@ -6,21 +6,17 @@ Outcomes served: policy improved.
 
 | Step | What the agent does |
 |---|---|
-| Cause | You should establish, before a corrective or preventive action is planned, the cause of the failure to achieve a quality goal, or of the risk of it |
-| Need | You should evaluate the need for an action that eliminates the cause, so that the failure does not recur |
-| Corrective action | Plan a corrective action when a quality goal is not achieved, at the level of the project as well as of the organization |
-| Preventive action | Plan a preventive action, at the level of the project as well as of the organization, when there is a risk that a quality goal will not be achieved or that a failure recurs, or a risk above its acceptable level to the reliable performance of the quality management process is found |
-| Content of a corrective action | You may include in a corrective action the correction of a product created in the project, a change to the planned actions, or the correction and the change together |
-| Content of a preventive action | You may include in a preventive action a change to the product specification, to the process definition, or the changes together, so that the failure does not recur |
-| Carrying out | Carry out a corrective or preventive action adopted by a decision at the level of the organization |
-| Rule changed | Carry out an action that changes a rule on quality by the steps Satisfaction strategy, Goal, Criteria, Consistency, Into effect and Information of `SKILL.md` |
-| Within a project | Pass a corrective or preventive action within a project to the project assessment and control process, which carries it out, and follow it to completion |
-| Communication | Communicate the action and its results to the relevant stakeholders, within the organization included |
-| Proportion | You should keep a corrective or preventive action proportionate to the consequences of the nonconformity or of its risk |
-| Result | Record each action with its result in the corrective action register once it is carried out |
-| Effectiveness | You should check the effectiveness of the action against the cause it was to eliminate |
-
-Plan the action also where the cause is not found. Managing the change by which a
-product is corrected is left to the configuration management process, and making it to the technical
-processes. For a change of a process definition, pass a change request to the life
-cycle model management process, which decides it.
+| Cause | You should find out the cause before you plan an action |
+| Cause not found | Plan an action also where the cause is not found, and say so |
+| Corrective action | Where a goal is missed, plan what brings the project and the organization back to it, such as a correction of the product or a change of the plan |
+| Preventive action | Where a goal is at risk, a fault can come back, or the risk is too high that quality is not managed reliably, plan what keeps that from happening, such as a change of a specification or of a process |
+| Need | You should judge whether an action that removes the cause is needed |
+| Proportion | You should keep the action in proportion to what the fault or its risk can do |
+| For the organization | Carry out an action at the level of the organization once it is decided |
+| Rule changed | Change a rule on quality by the steps of `SKILL.md` |
+| Within a project | Pass an action within a project to the project assessment and control process, and follow it to its end |
+| Within a process | Pass a change of a process as a change request to the life cycle model management process |
+| Product | Leave the correction of a product to the technical processes, and its control to the configuration management process |
+| Communication | Tell the stakeholders concerned, those within the organization included, what is done and what it has brought |
+| Record | Record each action with its result in the corrective action register |
+| Effect | You should check whether the action has removed the cause |
