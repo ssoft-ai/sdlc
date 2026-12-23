@@ -1,13 +1,13 @@
 # Preparing the definition
 
-## Preparing for needs and requirements definition
+## Understanding the need
 
-Outcomes served: stakeholders identified, needs defined, requirements defined, agreement achieved,
-enabling systems available.
+Outcomes served: stakeholders identified, needs defined, enabling systems available.
 
 | Subject | What the agent does |
 |---|---|
-| Strategy | Define the stakeholder needs and requirements definition strategy |
-| Its content | Name in the strategy how the common set of agreed, acceptable requirements is established |
-| What is missing | You should propose the stakeholder needs and requirements definition strategy, or what the recorded one lacks, and present it with the output of the work for a decision |
-| Enabling system fitness | You should have the validation process confirm objectively that each enabling system achieves its intended use |
+| Strategy | Define how the project finds its stakeholders, gathers their needs, and comes to requirements all of them accept |
+| Its decision | Present this strategy, or its change, for the decision of the party that decides on the project's rules |
+| What the work needs | Define the requirements for the tools and the services the work needs, and how they work together with it |
+| Obtaining them | Plan how what is lacking is obtained, and present for a decision what costs money or binds the project |
+| Fitness | You should have the validation process confirm that what is obtained serves its use |

@@ -8,7 +8,7 @@ The acquirer is the other party to the agreement, from which the customer's requ
 
 | Work product | Outcomes it serves | Source |
 |---|---|---|
-| the context of use, the operational scenarios and the operational concept | system described | the stakeholder needs and requirements definition process |
+| the operational concept | system described | the stakeholder needs and requirements definition process |
 | the stakeholder requirements | requirements defined, traceability established | the stakeholder needs and requirements definition process |
 | the domain model | requirements defined | the knowledge management process |
 | the architecture description | system described, requirements defined | the architecture definition process |
