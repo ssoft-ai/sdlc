@@ -202,5 +202,5 @@ Outcomes served: customer supported.
 | Its use | You should analyse the results, identify the actions that restore and improve operation for long-term customer satisfaction, and present those actions for the agreement of the stakeholders or their representatives where that is beneficial, recording the answer |
 | Satisfaction passed | You should pass the customer satisfaction survey, data and report to the quality management process, and the data to the measurement process as well |
 | Retirement request | Where that analysis finds the services of the system can no longer satisfy the customers, you should request its retirement from the disposal process |
-| Service level | Where an agreement requires a service level, report the service level performance to the acquirer as often as the agreement requires |
+| Service level | Where an agreement or the project sets a report on the service, give the service report to its receivers as often as it sets |
 | Communication | Communicate, at the period the strategy or the agreement sets, or, where neither sets one, at a period you propose with the strategy, the customer satisfaction data and report to the supplier organization and, taking into account the personnel involved and the nature of the results, the data to the customer |

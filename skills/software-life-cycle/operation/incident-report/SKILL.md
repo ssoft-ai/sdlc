@@ -139,7 +139,8 @@ Check the report by the criteria below.
 | the product operation guide | held the steps taken, and is revised where they were wrong or missing |
 | the installation record | records the installation an incident came from |
 | the corrective action register | holds the state of the actions, where they are kept apart |
-| the service level performance | tells the acquirer how far the agreed levels were kept |
+| the service report | sums up the incidents of a period |
+| the knowledge management record | keeps a lesson of the incident for others |
 | the test incident report | reports what a test met, not what happened in operation |
 
 ## Example
