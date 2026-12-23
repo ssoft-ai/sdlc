@@ -76,6 +76,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [gitlab-implementation-procedure] Added the skill of GitLab CI/CD pipelines
 - [github-product-release-information] Added the skill of releases on GitHub
 - [gitlab-product-release-information] Added the skill of releases on GitLab
+- [github-problem-report] Added the skill of problem reports on GitHub
 
 ### Changed
 
