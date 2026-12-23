@@ -16,7 +16,7 @@ Carry out its tasks under the organization's policy and procedures, where set.
 | Term | Stands for |
 |---|---|
 | system | the system whose requirements are defined: the software product, unless the work defines the requirements of a larger system it is an element of; its requirements are the system requirements |
-| requirements specification | the record of the requirements - a document, a set of recorded requests, a file -, the system requirements basis |
+| requirements specification | the record of the requirements - a document, a set of recorded requests, a file -, the system requirements basis: the software requirements specification for the software product or a software element, the system requirements specification for a larger system |
 | system requirements definition strategy | what the project has recorded on how its requirements are defined and managed, such as their form and their place |
 | enabling systems | the systems and services the definition uses, such as the tools and the places holding the requirements |
 
