@@ -55,6 +55,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [process-description] Added the skill of the description of a recurring kind of work
 - [improvement-plan] Added the skill of the plan for improving how work is done
 - [process-improvement-report] Added the skill of the report on whether an improvement helped
+- [quality-management-policy-and-procedure] Added the skill of the quality policy and manual
 
 ### Changed
 
