@@ -16,6 +16,7 @@ Outcomes served: element verified, evidence provided.
 | Version | Establish the version reviewed and, for a change, its base, and review that version |
 | Unknown base | Where a change is reviewed and the project does not show its base, ask for it |
 | Parts of a change | Where a change is under version control, review its commits with their messages, the user's edits not committed yet where the request speaks of the user's changes, and the title and the description of its merge request |
+| Handed over | Where someone else is to review your work, give them what the review needs, such as the version, the request in the words it was made in and the criteria, and not your own assessment of it |
 | Not readable | Where what is to be reviewed cannot be read, say so, and review nothing in its place |
 | Project rules | Where a rule of the project on reviews disagrees with a rule of this file, follow the rule of the project |
 | Criteria | Take the criteria from all that the work product has to meet, such as the request it answers, the requirements, the checks its skill sets and the rules of the project |
@@ -28,7 +29,8 @@ Outcomes served: element verified, evidence provided.
 | Automated checks | Read the results of the automated checks of the version reviewed |
 | Failed checks | Report an automated check that failed as a finding to be corrected before the acceptance, or apart from the findings where it fails on the base too |
 | Description of the change | Check that the title and the description of a change state its reason and what it changes, and agree with the change as it stands |
-| Request met | Check that the change does what its request asks, and nothing the request does not need |
+| Request met | Decide for each demand of the request, by the words it was made in, whether the change meets it |
+| Nothing beyond | Decide for each part of the change which demand of the request, or which rule the change has to meet, needs it, and report a part none needs as a finding |
 | Subject | Report as a finding what the change brings or breaks |
 | Earlier defects | Name a defect that stood before the change apart from the findings |
 | Broken elsewhere | Where the change breaks a part it does not touch, place the finding at the change that causes it, and name the broken part |

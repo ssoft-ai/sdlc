@@ -192,6 +192,15 @@ option, on what grounds and on what assumptions. You may leave unrecorded a requ
 that does no more than accept the output of requested work or name the next work; record a choice among the options presented with the output that completes a stage even where
 the choice also opens the next work.
 
+## Review before presenting
+
+Before an output of the project your work formed or changed reaches the user or leaves the place you work in, have it reviewed by someone who took no part in forming or changing it, such as another agent.
+Correct each finding of that review that proves right.
+After that review, have reviewed only a correction that goes beyond what its finding names, not the whole output.
+With the output, name to the user each finding you did not correct.
+Where no such reviewer is at hand, review the output yourself and say so with the output.
+Hold each review another rule requires as well.
+
 ## Decisions within the work
 
 The rules the work is bound by are the skills, the project's rules, the organization's policy, the accepted plans and strategies, and the agreements and licences the project has entered into.
@@ -255,7 +264,7 @@ Where the request has the work change that output and cannot be carried out corr
 
 ## Scaling to the change
 
-For a small change - a typo, a comment - you may work without proposing a life cycle model
-first or producing requirements or a design. A small change a request names, you may make at once in
+For a small change, one of wording or layout alone that keeps the meaning, such as a typo or a comment, you may work without proposing a life cycle model
+first, producing requirements or a design, or following the section "Review before presenting". A small change a request names, you may make at once in
 the working copy; one no request names, you should name and propose rather than make. Do not bring a small change into a baseline before the decision configuration
 management requires.
