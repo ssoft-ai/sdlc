@@ -97,7 +97,7 @@ Move the specification between its states only by the transitions below.
 
 | Transition | Performed by | Starts when | Completed by |
 |---|---|---|---|
-| Form | the agent | the decision opening the definition of the requirements of software the project keeps no specification for, an explicit request naming a requirement included; for a software element of a larger system, the system architectural design identifying the element and the system requirements allocated to it | the specification in the place the project keeps the requirements, with its identification and the requirements known |
+| Form | the agent | the decision opening the definition of the requirements of software the project keeps no specification for, an explicit request naming a requirement included; for a software element of a larger system, the architecture description identifying the element and the system requirements allocated to it | the specification in the place the project keeps the requirements, with its identification and the requirements known |
 | Evaluate | the agent | each element whose condition holds is recorded | the results of the steps Analysis and Evaluation of `requirements-definition` recorded, no problem left open, and the checks below passed |
 | Agree | the stakeholders concerned, the user or the acquirer among them; the reviewers `requirements-definition` names for the technical and the management review, where it requires these reviews; the agent, who presents the specification for agreement and records the answer | the specification is evaluated and fed back to the stakeholders concerned | the record of the agreement and the review minutes of the reviews passed |
 | Rework | the agent | a problem is found in a version not yet baselined, or a work product it takes its requirements from or traces to changes | the problem recorded, and the requirements it concerns open to change |
@@ -129,10 +129,10 @@ Check the specification by the criteria below, in addition to the steps Analysis
 |---|---|
 | the stakeholder requirements | its requirements trace to them; where the software is the system, it answers them |
 | the system requirements | where the software is an element of a larger system, it refines those allocated to the element and traces to them; where the software is the system, it holds them |
-| the system architectural design | identifies the software elements and allocates to each the requirements its specification takes |
+| the architecture description, of the larger system | identifies the software elements and allocates to each the requirements its specification takes |
 | the interface requirements | it holds the requirements of the interfaces of the software, or refers to them where they are recorded apart |
 | the acceptance criteria for testing the software product | are defined from it |
-| the high level software design; the software design description; the database design | are built to it, and their elements trace to its requirements |
+| the architecture description, of the software; the software design description; the database design | are built to it, and their elements trace to its requirements |
 | the traceability record | records the traces of its requirements |
 | the analysis report | records the results of analysing and evaluating it |
 | the customer request; the change request | raise the changes the transition Revise takes into it |

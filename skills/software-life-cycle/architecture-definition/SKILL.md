@@ -18,7 +18,7 @@ You may apply the process iteratively at each level of the system hierarchy, wit
 |---|---|
 | system | the system of interest, in a software project usually the software product |
 | architecture | the fundamental concepts or properties of the system in its environment, embodied in its elements, their relationships and the principles of its design and evolution |
-| accepted architecture | the architecture a decision has accepted, as the project records it, such as in an architecture document and decision records |
+| accepted architecture | the architecture a decision has accepted, as the project records it, such as in an architecture description and decision records |
 | architectural entity | an element of an architecture model, such as a function, a flow, a component or a node |
 | system element | a part of the system that can be implemented to meet specified requirements: in software, a software item, component or unit, a unit being separately compilable code; hardware; a manual operation |
 | software item | code and data singled out as a unit, such as a module or a service |
@@ -26,10 +26,10 @@ You may apply the process iteratively at each level of the system hierarchy, wit
 | concern | a benefit or a problem in the system for its stakeholders |
 | candidate | an alternative architecture or architecture decision, such as a style, a decomposition, a component, a technology or a placement of elements on the platform |
 | architecture decision | a choice that sets or changes an architectural entity, a relationship between entities, the allocation of requirements or a principle of design and evolution; recording an architecture not recorded so far counts as one |
-| view | a work product expressing the architecture for specific concerns, such as a diagram or a section of the architecture document |
+| view | a work product expressing the architecture for specific concerns, such as a diagram or a section of the architecture description |
 | viewpoint | the conventions for the construction, interpretation and use of a view |
 | architecture framework | the conventions, principles and practices for describing architectures in a given domain |
-| architecture definition strategy | what the project has recorded on how its architecture is defined and evolves, such as in its architecture document or its rules of work |
+| architecture definition strategy | what the project has recorded on how its architecture is defined and evolves, such as in its architecture description or its rules of work |
 | enabling system | a system or service the work needs and does not deliver, such as a modelling tool or a store of architecture information |
 
 ## Before the work
@@ -127,7 +127,7 @@ The steps after them apply where an architecture decision is prepared, taken or 
 | Confirmed by others | You should have the verification and validation processes confirm that the models and views capture the stakeholder concerns and the system requirements |
 | Agreement | Present the architecture, or its change, for the agreement of the stakeholders it bears on, and record the answer |
 | Baseline | Establish an architecture baseline for the selected candidate, reflecting the architecture and its relation to the requirements |
-| Its content | You should make up the baseline of the models, views and other descriptions of the architecture, such as the architecture document and the decision records |
+| Its content | You should make up the baseline of the models, views and other descriptions of the architecture, such as the architecture description and the decision records |
 | Communication | Communicate the baseline and each change to it to every party working to it, and record each communication |
 | Distribution | Where the project has no means by which the architecture and its changes reach every party that works to it, establish one |
 | Strategy | Maintain the recorded strategy of defining and evaluating the architecture |

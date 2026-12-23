@@ -26,7 +26,7 @@ Replace the content with that of the record at hand.
 | SI-4 | Calendar feed | software item: the iCalendar feed | its software design description | low: I-2 | `calendar-feed/` |
 | SI-5 | Sign-in | software item: the sessions | its software design description | high: I-1 | `sign-in/` |
 | SRS | Software requirements specification | requirements of the service | itself | high | `docs/srs.md` |
-| HLSD | High level software design | design of the service | itself | high | `docs/hlsd.md` |
+| ARCH | Architecture description | architecture of the service | itself | high | `docs/architecture.md` |
 | SDD-2 | Software design description of SI-2 | design of SI-2 | itself | high | `booking-api/docs/sdd.md` |
 | DBD-1 | Database design | schema and migrations of the database | itself | high: H-2, P-2 | `booking-api/db/` |
 | TP-3 | Book a room | software test procedure of a system test | itself | high: F-1, F-2 | `tests/system/tp-3-book-a-room.md` |
@@ -42,7 +42,7 @@ Replace the content with that of the record at hand.
 | DBD-1 | at tag `v1.4.0`: in baseline 1.4.0 | none |
 | SI-2 | at tag `v1.4.0`: Baselined | at commit `8c41e07` on `fix/214-slot-across-midnight`, !87, C2.1 changed under CC-18: Reviewed 2026-12-17, not in `main` |
 | SRS, SDD-2 | 1.3 and 2.1: Baselined | none |
-| HLSD | 1.2: in baseline 1.4.0 | none |
+| ARCH | 1.2: in baseline 1.4.0 | none |
 | TP-3 | version 3: Baselined | version 4 at commit `8c41e07`, !87, under CC-18: Checked 2026-12-17, not in `main` |
 | IMG | `room-booking:1.4.0`: in baseline 1.4.0 | none |
 | PG, SB | 16; 3.3 on Java 21: in baseline 1.4.0 | none |
@@ -51,7 +51,7 @@ Replace the content with that of the record at hand.
 
 | Baseline | Kind | Holds | Established | Decision | Changes |
 |---|---|---|---|---|---|
-| 1.4.0 | product baseline, delivered | tag `v1.4.0`: SI-1 to SI-5, DBD-1, TP-3 version 3 and the deployment description; SRS 1.3, HLSD 1.2, SDD-2 2.1; PG 16, SB 3.3 | 2026-12-01 | the approval of release 1.4.0, under Approvals and authorizations | none |
+| 1.4.0 | product baseline, delivered | tag `v1.4.0`: SI-1 to SI-5, DBD-1, TP-3 version 3 and the deployment description; SRS 1.3, ARCH 1.2, SDD-2 2.1; PG 16, SB 3.3 | 2026-12-01 | the approval of release 1.4.0, under Approvals and authorizations | none |
 | `main` | internal, the line of development the project releases from | tag `v1.4.0`, no merge since | as its history shows; at `v1.4.0` on 2026-12-01 | at `v1.4.0`: the approval of release 1.4.0, under Approvals and authorizations | CC-18 and CC-19 to enter it |
 
 ## Changes
