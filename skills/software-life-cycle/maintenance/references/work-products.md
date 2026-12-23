@@ -17,6 +17,7 @@ The acquirer, the users, the personnel of operation and maintenance, and the oth
 | the system: installed and in operation | elements available, needs reported | the transition process |
 | the product operation guide | elements available | the operation process, for the instructions for operating the system |
 | the recovery plan | elements available | the risk management process |
+| the incident report | needs reported, data recorded | the operation process |
 | the problem report | needs reported, data recorded | the operation process; the acquirer and the users; the continuous validation process, for a problem a deviation of an AI model points to |
 | the modification request | needs reported | the acquirer and the users; the operation process |
 | the change request | elements available, needs reported | the acquirer and the users; the continuous validation process, for an update of an AI model that a significant deviation calls for |
@@ -45,6 +46,7 @@ The acquirer, the users, the personnel of operation and maintenance, and the oth
 | the analysis report | constraints identified, needs reported | the decision management process, for the decision support on the trade-offs of maintenance and logistics and for the decision on a modification option |
 | the infrastructure requirements: for the enabling systems of the process | enabling systems available | the infrastructure management process |
 | the number and proficiency of the operators | enabling systems available, elements available | the human resource management process |
+| the incident report | needs reported, data recorded | the quality assurance process, for problem resolution |
 | the problem report | needs reported, data recorded | the quality assurance process, for problem resolution; the project assessment and control process, for the problems and for the analysis of the anomalies; the decision management process, for the decision on a modification option |
 | the change request | elements available, needs reported | the configuration management process; the knowledge management process, for a change to a reusable asset; the AI data engineering process, for new training data or a changed data preparation; the process whose accepted output the work changes |
 | the system: modified, or repaired after a failure | elements available | the transition process, for the modified system; the verification process |
