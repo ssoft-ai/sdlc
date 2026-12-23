@@ -28,6 +28,6 @@ the process that poses it.
 | the infrastructure requirements, for the enabling systems the analysis needs | inputs identified | the infrastructure management process |
 | the assumptions of the analysis, agreed | assumptions agreed | the stakeholders of the analysis |
 | the alternative solution, evaluated | results provided | the decision management process |
-| the analysis report | assumptions agreed, results provided | the decision management process; the business or mission analysis process; the stakeholder needs and requirements definition process; the system/software requirements definition process; the architecture definition process; the design definition process; the portfolio management process; this process, for the studies that follow |
+| the analysis report | assumptions agreed, results provided | the decision management process; the business or mission analysis process; the stakeholder needs and requirements definition process; the system/software requirements definition process; the architecture definition process; the design definition process; the operation process, for the capacity of a service; the portfolio management process; this process, for the studies that follow |
 | the traceability record | results provided | the quality assurance process |
 | the configuration item: the analysis results and reports in the baseline | results provided | the configuration management process |

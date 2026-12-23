@@ -104,6 +104,8 @@ delivered, performance monitored, customer supported.
 | Missing parts | Add to a recorded strategy the parts operation needs and it lacks |
 | Strategy decision | Before you follow a strategy you defined, or a part you added to a recorded one, have it decided |
 | Strategy content | You should define in the strategy the approaches, the work schedules, the resources and what operation specifically requires |
+| Capacity | Where the load expected may exceed what the service is known to carry and no capacity plan covers it, you should propose one with the output of the work |
+| Capacity passed | Where a capacity plan is in force, pass it to the infrastructure management process |
 | Strategy scope | You may include in the strategy the suitability of the services as they are put in place, perform as intended and are withdrawn, with their coordination with the earlier, parallel or continuing services of other systems |
 | Operators planned | You may include in the strategy the staffing and the work schedules of the operators |
 | Modifications planned | You may include in the strategy the release and re-acceptance criteria and the schedules of the modifications that sustain or enhance the services |
