@@ -13,7 +13,7 @@ Outcomes served: progress analysed, deviations analysed, actions defined.
 
 | Step | What the agent does |
 |---|---|
-| Analyses required | Direct the management and technical analyses, audits and inspections the project requires, each audit with its audit report |
+| Analyses required | Direct the management and technical analyses, audits and inspections the project requires, each audit with its evaluation report |
 | Who holds them | Leave the technical reviews and inspections of the project's own products to the verification process, the audits to the quality assurance process and the joint reviews with the other party to an agreement to the acquisition or the supply process, and hold the management reviews |
 | Use of an analysis | You should use an analysis, formal or informal, to determine readiness for the next stage or milestone, to help meet the project and technical goals, and to obtain feedback from the stakeholders |
 | Within a stage | Where the project's life cycle model sets points of decision within a stage, such as before the go-ahead or before the decision to produce, have the reviews those points need, such as of the plans, of the progress, of the concepts and the potential of the preferred concept, or of the functional baseline, held as the step Who holds them states |
@@ -34,7 +34,7 @@ Outcomes served: progress analysed, deviations analysed, status communicated, ac
 | Holding | Evaluate at the review the state of the project against the plans, schedules, standards and guidelines |
 | Outcome to management | Present the outcome to management for its decisions: activating the work under the plan, keeping the project under management by allocating resources, changing its direction or planning further, and evaluating and guiding the resolution of the risks that threaten its success |
 | Analysis | Analyse the results of the review: identify the risks and problems and record them in the analysis report, propose solutions on the results and set the priority of the actions |
-| Results | Record the results, as planned, in the review minutes, with the evaluation of the review's adequacy - acceptance, non-acceptance or conditional acceptance - in the acceptance record, and distribute them |
+| Results | Record the results, as planned, in the review minutes, with the evaluation of the review's adequacy - acceptance, non-acceptance or conditional acceptance -, and distribute them |
 | Access to results | Keep the results available to all participating and interested parties |
 | Action items | Present the outcome of the review, the responsibility for the action items and the criteria for closing them for the agreement of the participating parties, and record the answer |
 | Closure | Track the actions on the problems found to closure in the corrective action register, and report and record the changes of work products and processes |

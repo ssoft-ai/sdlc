@@ -20,7 +20,7 @@ Outcomes served: strategy defined, knowledge developed.
 | Domains evaluated | Evaluate whether the domains reflect the strategy, and have them reviewed with the same circle |
 | Domains refined | You may refine a domain when more is known of it or of the plans of the organization |
 | Readiness | Assess whether the organization is ready and able to reuse systematically, and take from it the basis of the program and by what its success is told |
-| Record of the readiness | Record the result in the assessment report, or in the audit report where it is audited |
+| Record of the readiness | Record the result in the assessment report, or in the evaluation report where it is audited |
 | Potential | Assess for each domain what reuse can bring |
 | Recommendations | Recommend from both assessments how to refine the strategy and the plan |
 | Means of reuse | Improve skills, technologies, processes, structure and measures of reuse step by step, together with those concerned, such as acquirers, suppliers, developers, operators and maintainers |

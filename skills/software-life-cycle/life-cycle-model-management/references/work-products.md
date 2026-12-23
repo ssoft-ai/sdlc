@@ -42,7 +42,7 @@ The assessment sponsor and those assessed are roles in the organization (`refere
 |---|---|---|
 | the life cycle policy and procedure | rules established, authority defined, processes maintained | the project planning process; the information management process; the acquisition process, for the rules on supplier selection and licences; all other life cycle processes |
 | the quality management policy and procedure: put into effect in the standard processes | rules established | all life cycle processes |
-| the process description | processes maintained, improvements implemented | the project planning process; the information management process; the infrastructure management process; the measurement process; the quality assurance process; all other life cycle processes |
+| the process description | authority defined, processes maintained, improvements implemented | the project planning process; the information management process; the infrastructure management process; the measurement process; the quality assurance process; all other life cycle processes |
 | the process repository | processes maintained, improvements implemented | the project planning process; the knowledge management process; the portfolio management process; the quality management process |
 | the life cycle model | rules established, processes maintained | the project planning process; the implementation process |
 | the coding standard | processes maintained | the implementation process |

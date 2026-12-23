@@ -10,7 +10,7 @@ The acquirer is a party, not a process.
 | the business goals | response given | the portfolio management process |
 | the market analysis report | response given | the business or mission analysis process; the portfolio management process |
 | the product need assessment | response given | the business or mission analysis process |
-| the selected solution class: the decision record | response given | the business or mission analysis process |
+| the decision record: the selected solution class | response given | the business or mission analysis process |
 | the request for proposal | response given | the acquirer |
 | the communication record: with the acquirer | response given, obligations satisfied | the acquirer |
 | the stakeholder requirements | response given, product provided | the acquirer; the stakeholder needs and requirements definition process |
@@ -37,6 +37,8 @@ The acquirer is a party, not a process.
 | the acceptance plan | product provided | the acquirer |
 | the problem report | product provided | the acquirer |
 | the acceptance record | product provided, obligations satisfied, responsibility transferred | the acquirer |
+| the release plan | product provided | the configuration management process |
+| the product release information | product provided | the configuration management process |
 
 ## Outputs
 
@@ -47,7 +49,8 @@ The acquirer is a party, not a process.
 | the proposal review record | response given | the decision management process |
 | the proposal: the response to the request | response given | the acquirer |
 | the risk record | response given, agreement established, obligations satisfied | the risk management process |
-| the contract review record: of the review of the contract and of each joint review | agreement established | the project assessment and control process |
+| the contract review record | agreement established | the project assessment and control process |
+| the review minutes: of each joint review | agreement established | the project assessment and control process |
 | the contract | agreement established | the acquirer; the project assessment and control process; the project planning process; the quality management process; the transition process; the operation process; the verification process, for the technical reviews; the validation process, for who performs the validation and the duties the agreement sets |
 | the commitment / agreement: a commitment or the licence and the published terms of support | agreement established | the acquirer; the project assessment and control process; the stakeholder needs and requirements definition process; the implementation process |
 | the service level agreement | agreement established, obligations satisfied | the acquirer; the operation process |

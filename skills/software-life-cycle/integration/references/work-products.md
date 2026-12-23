@@ -9,13 +9,13 @@ at the level below in the system hierarchy.
 | Work product | Outcomes it serves | Source |
 |---|---|---|
 | the project plan: the order and the dates of integration | approach defined | the project planning process |
-| the system requirements | approach defined, traceability established | the system/software requirements definition process |
+| the system requirements specification | approach defined, traceability established | the system/software requirements definition process |
 | the software requirements specification | approach defined, internal interfaces checked | the system/software requirements definition process |
 | the interface requirements | internal interfaces checked, external interfaces checked, traceability established | the system/software requirements definition process |
 | the architecture description | approach defined, system integrated, internal interfaces checked, traceability established | the architecture definition process |
 | the system element description | internal interfaces checked | the design definition process |
 | the interface description | internal interfaces checked, external interfaces checked | the design definition process |
-| the software integration test plan: the preliminary, updated and revised test requirements and software integration schedule | approach defined, system integrated, internal interfaces checked | the architecture definition process; the design definition process; the implementation process; this process |
+| the verification plan: the software integration test plan, with the preliminary, updated and revised test requirements and software integration schedule | approach defined, system integrated, internal interfaces checked | the architecture definition process; the design definition process; the implementation process; this process |
 | the test design specification | approach defined | the design definition process |
 | the system element | system integrated, internal interfaces checked, traceability established | the implementation process |
 | the software element | system integrated | the implementation process |
@@ -28,7 +28,7 @@ at the level below in the system hierarchy.
 | the product | system integrated | the acquisition process, from the supplier; the implementation process |
 | the build list | approach defined, system integrated, internal interfaces checked, external interfaces checked | the implementation process; this process |
 | the implementation procedure | system integrated | the implementation process |
-| the regression test plan | approach defined, internal interfaces checked | this process |
+| the verification plan: the regression test plan | approach defined, internal interfaces checked | this process |
 | the integration plan in force | approach defined, system integrated | this process |
 | the software product | system integrated, internal interfaces checked, external interfaces checked | this process, for the software item software integration assembled; the verification process, for the product prepared for system integration after software qualification testing |
 | the system | system integrated, internal interfaces checked, external interfaces checked | this process, for the previous configuration |
@@ -44,10 +44,8 @@ at the level below in the system hierarchy.
 | the change request: a defect of an accepted output | constraints identified, anomalies recorded | the system/software requirements definition process; the architecture definition process; the design definition process |
 | the infrastructure requirements: for the enabling systems of the process and the changes they need | enabling inputs identified | the infrastructure management process; the stakeholders who manage those enabling systems |
 | the integration plan | approach defined | the implementation process, for the elements and the dates they are needed by; the verification process; the project planning process |
-| the system integration test plan | approach defined | the verification process |
-| the software integration test plan | approach defined, system integrated, internal interfaces checked | the verification process |
-| the system test plan | approach defined | the verification process; the maintenance process, for the tests of the modified system |
-| the regression test plan | approach defined, internal interfaces checked | the verification process |
+| the verification plan: the system integration test plan, the software integration test plan and the regression test plan | approach defined, system integrated, internal interfaces checked | the verification process |
+| the verification plan: the system test plan | approach defined | the verification process; the maintenance process, for the tests of the modified system |
 | the test design specification | approach defined | the verification process |
 | the test data | approach defined, internal interfaces checked, external interfaces checked | the verification process |
 | the test case specification | approach defined, internal interfaces checked | the verification process |
