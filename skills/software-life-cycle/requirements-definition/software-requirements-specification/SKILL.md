@@ -47,7 +47,7 @@ Hold in the specification each element below whose condition holds, complete as 
 | Safety | the software can cause harm or is to prevent it | the safety requirements, those on the methods of operation and support, the environmental influences and the harm to personnel included |
 | Security | the software holds or passes sensitive information, or is exposed to a threat | the security characteristics required, and the threats to sensitive information they answer |
 | Ergonomics | people operate or use the software | the human-factors requirements: manual operations, human-equipment interaction, the constraints on personnel, the areas that need concentrated attention and are sensitive to human error and training, the intended interaction of people with the software, and the level of usability desired |
-| Data | the software keeps, reads or passes data | the description of the data and the requirements for the database, its design included |
+| Data | the software keeps, reads or passes data | the description of the data and the requirements for the database, the constraints on its design included |
 | Error handling and recovery | the software is to handle errors or recover from failures | the errors and failures the software is to handle, its response to each, and the recovery required |
 | Design constraints | the step Constraints of `requirements-definition` defines constraints for the software | the design constraints and the requirements on the design of the software |
 | Assumptions and dependencies | the requirements rest on an assumption, or the product depends on another product, a service or a party | each assumption and each dependency |
