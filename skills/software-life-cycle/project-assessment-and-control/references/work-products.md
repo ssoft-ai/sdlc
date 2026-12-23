@@ -47,7 +47,6 @@ None of them is a process.
 
 | Work product | Outcomes it serves | Receiver |
 |---|---|---|
-| the project plan | actions defined, goals achieved | the project planning process, for replanning |
 | the progress report | assessment results available, progress analysed, deviations analysed, status communicated, goals achieved | the quality management process; the supply process, for the status reported to the acquirer; the verification process, for the technical reviews; the portfolio management process; organization management; the acquirer, under the contract |
 | the unacceptable risks found, with the information to respond to them | deviations analysed, actions defined | the risk management process |
 | the recommendations for improving the system | assessment results available | organization management |

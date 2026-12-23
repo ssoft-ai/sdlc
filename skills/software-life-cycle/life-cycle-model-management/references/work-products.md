@@ -34,7 +34,7 @@ cycle processes" means every process of the life cycle takes or gives the work p
 | the evaluation report | improvements implemented | the quality assurance process |
 | the goals: the improvement goals | improvements implemented | this process, from the analysis of the current state |
 | the improvement plan in force | improvements implemented | this process |
-| the plan | improvements implemented | the project planning process |
+| the improvement plan: its implementation in a project | improvements implemented | the project planning process |
 | the lessons learned: of a completed project | improvements implemented | the project assessment and control process, for distributing them |
 
 ## Outputs
@@ -69,4 +69,3 @@ cycle processes" means every process of the life cycle takes or gives the work p
 | the commitment / agreement: the commitment of resources | improvements implemented | this process, for the improvement actions |
 | the goals: the improvement goals | improvements implemented | this process, for confirming the effects |
 | the improvement plan | improvements implemented | the project planning process; the quality management process |
-| the plan | improvements implemented | the project planning process |
