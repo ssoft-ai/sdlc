@@ -68,13 +68,16 @@ A commit message has a subject of at most 72 characters, a body with the reason,
 2. Every issue of the release is closed, and the pipeline of `main` passes.
 3. The maintainer sets the tag; the pipeline builds the release from it.
 
+`CHANGELOG.md` tells the users what each release changes for them.
+
 ## Activities
 
 The changes are controlled at each merge request, the releases at each tag, the audit before each release.
 
 ## Status accounting
 
-The issues and the merge requests hold the status of the changes; `CHANGELOG.md` lists those of each release.
+The issues and the merge requests hold the status of the changes, the tags the released versions.
+The release page lists the merge requests of each release.
 
 ## Audits
 

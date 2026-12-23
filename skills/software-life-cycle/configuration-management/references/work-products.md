@@ -30,6 +30,7 @@ The suppliers are the links of the supply chain the configuration management req
 | the configuration management library | changes managed, status maintained, releases approved | the infrastructure management process, for the tool |
 | the product release criteria | releases approved | the supply process |
 | the product release approval record | status maintained, releases approved | the supply process |
+| the product release information | status maintained | the supply process; the maintenance process, for the release of a modification |
 | the delivery record | changes managed, status maintained, releases approved | the supply process; the transition process; the operation process |
 | the installation record | releases approved | the supply process; the transition process; the operation process |
 | the infrastructure description | items managed | the infrastructure management process |
