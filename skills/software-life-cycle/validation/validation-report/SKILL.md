@@ -127,6 +127,7 @@ Check the report by the criteria below.
 | the verification report | tells whether the product meets its requirements |
 | the problem report | holds each defect the report names |
 | the change request | asks for the change of an accepted output the results call for |
+| the traceability record | takes from the results which requirement is shown met by what |
 | the product release approval record | takes the report as the evidence of its criteria |
 | the acceptance record | records the acceptance of a delivered product, and may give the results of acceptance tests as evidence |
 
