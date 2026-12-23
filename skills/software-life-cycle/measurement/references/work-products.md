@@ -24,7 +24,7 @@ benchmarking data come from.
 | the asset use data | data collected | the knowledge management process |
 | the risk measure | data collected | the risk management process |
 | the data and models for analysis | data collected, data analysed | this process, for the measurement data collected and checked |
-| the work product distribution register | information provided | the information management process |
+| the communication record: the receivers of the results | information provided | the information management process |
 | the assessment data | information provided | the quality assurance process |
 
 ## Outputs

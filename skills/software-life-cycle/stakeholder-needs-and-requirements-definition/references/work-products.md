@@ -33,7 +33,7 @@ are elicited and with whom requirements are agreed; neither is a process.
 | the acceptance criteria | requirements defined | the acquisition process; the validation process |
 | the analysis report | requirements defined | the decision management process |
 | the communication record | context defined, agreement achieved, traceability established | the stakeholders |
-| the record | requirements defined, agreement achieved | the information management process |
+| the information items | requirements defined, agreement achieved | the information management process |
 | the configuration record | agreement achieved | the configuration management process |
 | the traceability record | traceability established | the system/software requirements definition process; the quality assurance process; the validation process |
 | the infrastructure requirements: for the enabling systems of the process | enabling inputs defined | the infrastructure management process |
