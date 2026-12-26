@@ -100,6 +100,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [quality-record] Added the skill of the proof that a check or a trial was carried out
 - [problem-status-report] Added the skill of telling how many problems are open and where it goes
 - [corrective-action-register] Added the skill of actions against problems and their follow-up
+- [communication-procedure] Added the skill of who is told what, when and by which means
 
 ### Changed
 
