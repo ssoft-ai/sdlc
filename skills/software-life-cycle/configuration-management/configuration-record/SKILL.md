@@ -1,6 +1,6 @@
 ---
 name: configuration-record
-description: Forms and keeps the configuration record - the record of the configuration items and their changes, the change history, the change control record and the release record among its parts, kept such as in a configuration management database - each item with its versions and status, the baselines, each change with its reason and authority, the releases and the actions on the items; what it holds, its states, kept and archived, how it is checked, and a typical form of it. Use when an item, a version, a baseline, a change and its approval, a release, a delivery, a backup, an audit result or a retirement is recorded, corrected or looked up in the configuration record; when work is divided into changes and each is described, such as in commits; when what the record must hold or its state is in question. Not for the configuration status report, a changelog or release notes, nor for proposing, deciding, making or releasing a change.
+description: Forms and keeps the configuration record - the record of the configuration items and their changes, the change history, the change control record and the release record among its parts, kept such as in a configuration management database - each item with its versions and status, the baselines, each change with its reason and authority, the releases and the actions on the items; what it holds, its states, kept and archived, how it is checked, and a typical form of it. Use when an item, a version, a baseline, a change and its approval, a release, a delivery, a backup or an audit result is recorded, corrected or looked up in the configuration record; when work is divided into changes and each is described, such as in commits; when what the record must hold or its state is in question. Not for what became of each thing at a retirement, the configuration status report, a changelog or release notes, nor for proposing, deciding, making or releasing a change.
 metadata:
   sdlc-refines: configuration-management
   sdlc-level: work-product
@@ -59,7 +59,7 @@ An element may stand as a reference to where the means the record is kept in lis
 | Conformance | an item, a version or a baseline is verified, validated or audited | the trace of the item to the requirements it realizes, or a reference to the record that holds it, such as the traceability record; whether it met the agreement or the requirements, with each nonconformity found and a reference to the results; and the results of each configuration audit or supervision with the dispositions on the items, as the step Results of `configuration-management` records them |
 | Operation | an item is in operation | the date it was put into operation, each failure it had and each maintenance action performed on it, or a reference to the records that hold them, such as its problem reports |
 | Actions | an action is performed on an item, such as its backup, storage, archiving, handling or delivery | each action, with the item and the version it concerns, who performed it, when, and where the item was copied, stored or delivered to |
-| Disposal | an item is retired or disposed of | what was done with it, such as shut down, archived, destroyed, transferred or kept, when and by what decision, with each confirmation of its completion the disposal process records |
+| Disposal | an item is retired or disposed of | that it was disposed of, when and by what decision, with the reference to the disposal record |
 
 ## States
 
@@ -133,6 +133,7 @@ Check the record by the criteria below.
 | the verification report; the validation report; the review minutes | hold the verification, the validation or the review referred to under Conformance |
 | the traceability record | holds the traces of the items to the requirements, referred to under Conformance |
 | the acceptance record | holds the acceptance of an item, of a release or of a completed disposal, referred to where the record holds it |
+| the disposal record | holds what became of an item disposed of, referred to under Disposal |
 | the configuration status report | reports the status of the items, the baselines and the releases from the record |
 
 ## Example

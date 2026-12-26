@@ -18,7 +18,8 @@ The stakeholders are those information is provided to; the acquirer is the other
 | the standard | representations defined | the external sources, for the standards of documentation |
 | the quality criteria | information handled | the quality assurance process |
 | the change request | information handled | every process that applies the document |
-| the configuration record | information handled, information available | the maintenance process; the disposal process, for the record of the system kept in the archive |
+| the configuration record | information handled, information available | the maintenance process |
+| the disposal record | information handled, information available | the disposal process, for the record of the system kept in the archive |
 | the backup record | information handled | the infrastructure management process; the life cycle model management process |
 | the assessment results repository | information handled | the life cycle model management process |
 | the revocation of a leaving person's access rights | information available | the human resource management process |
