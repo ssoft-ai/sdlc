@@ -11,10 +11,10 @@ metadata:
 Force: a bare imperative is a duty - the work is wrong or harmful without it; "you should" lets you depart with a stated reason; "you may" grants a permitted option, not a duty.
 
 This skill refines `operation` for its work product, the capacity plan - "the plan" below: how a service keeps enough capacity for the load it is to carry, without paying for much more.
-It takes the form the project plans in, such as a page or a section of the operation strategy.
+It takes the form the project plans in, such as a page or a section of the service management plan.
 A capacity management procedure, by which the capacity is watched and forecast again and again, is a part of the plan.
 An answer to a question takes the rules below without becoming an output of the project.
-The operation strategy, the infrastructure requirements, the service report and the product operation guide are other work products.
+The service management plan, the infrastructure requirements, the service report and the product operation guide are other work products.
 The terms and the tasks of `operation` apply to it; the rules below add what concerns the plan itself.
 
 ## Before the work
@@ -125,7 +125,7 @@ Check the plan by the criteria below.
 
 | Work product | Relation to the plan |
 |---|---|
-| the operation strategy | sets the limits of the performance parameters the plan keeps |
+| the service management plan | holds the operation strategy, which sets the limits of the performance parameters the plan keeps |
 | the infrastructure requirements | pass on what the plan asks of the infrastructure |
 | the field measure | gives the load that came |
 | the analysis report | gives the capacity a load experiment found |

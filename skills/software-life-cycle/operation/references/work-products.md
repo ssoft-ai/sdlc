@@ -45,7 +45,7 @@ and the supplier organization are parties outside the life cycle.
 | the infrastructure requirements: for the enabling systems of the process | enabling systems available | the infrastructure management process |
 | the qualification and training requirements of the operators, with their number | operators available | the human resource management process |
 | the service requirements: those the operation strategy adds | services delivered, customer supported | the acquirer |
-| the operation strategy | services delivered | the configuration management process, for the baseline |
+| the service management plan: the operation strategy | services delivered | the configuration management process, for the baseline |
 | the product operation guide | services delivered, performance monitored, customer supported | the operators and the users; the maintenance process; the transition process, for the criteria for operational use |
 | the acceptance plan | services delivered | this process, for the operational testing of releases |
 | the quality criteria: the criteria for operational use | services delivered, performance monitored | the quality assurance process |

@@ -116,6 +116,7 @@ Check the report by the criteria below.
 | Work product | Relation to the report |
 |---|---|
 | the service level agreement; the contract | set the targets, and what follows where one is missed |
+| the service management plan | says who reports what to whom, and when |
 | the service level measure; the field measure | give the values |
 | the incident report | tells an event of the period in full |
 | the evaluation report | gives the result under Satisfaction |
