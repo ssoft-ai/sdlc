@@ -1,6 +1,6 @@
 ---
 name: improvement-plan
-description: Forms and keeps the plan for improving how work is done - what is to become better, why, what is changed and how one will tell that it helped -, such as a process improvement plan, the actions of a retrospective, a plan for shorter waiting times or for following a standard, what it holds, its states, how it is checked, and an example. Use when improvements of a way of working, a process or a service are collected, put in order, planned, tried or followed; when a retrospective, an audit or an assessment is to lead to changes. Not for new functions of a product, for correcting a fault, or for reporting what an improvement brought.
+description: Forms and keeps the plan for improving how work is done - what is to become better, why, what is changed and how one will tell that it helped -, such as a process improvement plan, the actions of a retrospective, a plan for shorter waiting times or for following a standard, what it holds, its states, how it is checked, and an example. Use when improvements of a way of working, a process or a service are put in order, planned, tried or followed; when what a retrospective, an audit or an assessment calls for is to be carried out. Not for raising or judging a single idea, for new functions of a product, for correcting a fault, or for reporting what an improvement brought.
 metadata:
   sdlc-refines: life-cycle-model-management
   sdlc-level: work-product
@@ -127,6 +127,7 @@ Check the plan by the criteria below.
 | Work product | Relation to the plan |
 |---|---|
 | the process improvement report | tells what the plan has brought |
+| the improvement proposal | puts a single improvement before those who decide; the plan takes up those accepted |
 | the process assessment report; the evaluation report; the incident report; the problem report | show what calls for an improvement |
 | the life cycle policy and procedure; the process description | are changed by the improvement |
 | the measurement plan | holds the measures followed beyond the plan |

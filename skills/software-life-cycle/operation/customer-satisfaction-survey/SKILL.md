@@ -127,7 +127,7 @@ Check the survey by the criteria below.
 | the customer support procedure | takes up what an answer asks for |
 | the service report | names the result |
 | the validation report | tells whether users can do their work with the product, which being content does not show |
-| the modification request; the improvement opportunity | ask for a change of the product or of the way of working the answers lead to |
+| the modification request; the improvement proposal | ask for a change of the product or of the way of working the answers lead to |
 
 ## Example
 
