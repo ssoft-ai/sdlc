@@ -12,7 +12,7 @@ Outcomes served: knowledge developed, knowledge available.
 | Obtaining | Develop the asset or acquire it, such as a library, training documentation, a pattern or a reference architecture |
 | From outside | Leave the acquisition from outside the organization to the acquisition process |
 | Fit for others | Remove from the asset what ties it to the product it comes from, or say what the tie is |
-| Record | Record what the asset does, how it is used, and where it is not fit to be used |
+| Record | Describe the asset in its asset specification |
 | Classification | Sort the asset by the classification of assets |
 | Evaluation | Evaluate the asset against the criteria for acceptance and certification |
 | Review | Have the asset reviewed with developers and the asset manager |

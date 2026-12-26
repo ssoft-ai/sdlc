@@ -127,6 +127,7 @@ Check the description by the criteria below, in addition to the step Evaluation 
 | the database design | is designed apart, to the requirements on the database the description holds |
 | the decision record | records a selection among design alternatives that a decision of the description rests on |
 | the reusable object | is an element the description reuses or provides for reuse |
+| the asset specification | tells what such an element does, what it needs and where it does not fit |
 | the traceability record | records the traces of its design entities |
 | the test design specification | holds the test requirements of the software units the description designs |
 | the source code | records the software units coded to it |
