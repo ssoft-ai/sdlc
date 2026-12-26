@@ -56,6 +56,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [risk-management] Had each risk followed from its finding to its closing, with who decides on it
 - [information-management] Gave checking and removing an item, and a leaked secret, their own steps
 - [measurement] Had a value compared, checked and reported with its limits
+- [business-or-mission-analysis] Had the problem behind a request found before a solution
 
 ## [0.3.0] - 2026-12-23
 

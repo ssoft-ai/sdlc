@@ -1,11 +1,14 @@
 # The concepts in full
 
-## Characterizing the solution space
+## Finding and comparing the solutions
 
 Outcomes served: concepts defined.
 
 | Subject | What the agent does |
 |---|---|
-| Their content | State the modes or states of the operational concept at a high level and the use within the proposed business strategy, so that the concepts serve the feasibility analysis and the evaluation of the alternatives |
-| Stakeholder groups | You should name the main stakeholder groups - customers, users, administrators, regulators - and pass them with the concepts to the stakeholder needs and requirements definition process, which identifies the groups in full and refines the concepts |
-| Vulnerabilities | You should understand, together with the product, the vulnerabilities of the operational environment related to known security threats, and investigate the vulnerabilities of the user's interaction with the system in the context of the critical mission |
+| Every stage | Define the preliminary concepts for every stage of the life cycle, those of acquisition, operation, support and withdrawal from operation included |
+| Operational concept | You should state in the operational concept the main modes or states of the system, the scenarios of its use and how it serves the business |
+| Depth | You should go no deeper than the evaluation of the classes needs |
+| Stakeholder groups | You should name the main groups of stakeholders, such as customers, users, administrators and regulators |
+| Passing on | You should pass the concepts and the groups to the stakeholder needs and requirements definition process, which refines them |
+| Vulnerabilities | You should find out where the environment and the use of the system are open to known threats, above all where the mission must not fail |

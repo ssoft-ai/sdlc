@@ -1,17 +1,12 @@
-# The classes analysed in depth
+# Values that need an analysis
 
-## Characterizing the solution space
+## Finding and comparing the solutions
 
-Outcomes served: classes analysed.
-
-You should apply the architecture definition process where the user's architecture viewpoint
-on the solution space is needed.
-
-## Evaluating alternative classes
-
-Outcomes served: classes analysed.
+Outcomes served: solution space characterized, classes analysed.
 
 | Subject | What the agent does |
 |---|---|
-| Question | You should state to the system analysis process the analysis question: the problem, the goals, the fidelity required |
-| Values | You should obtain the value of each criterion for each class from the system analysis process, structure the affordability trade-offs, cost included, and understand the risks, the feasibility and the value of each class through models, simulation, analytical methods or expert evaluation |
+| Question | You should pass to the system analysis process the question to be answered: the problem, the goals and how exact the answer has to be |
+| Methods | You should have the risks, the feasibility and the value of each class worked out by a method that fits what is at stake, such as a model, a simulation, a calculation or the judgement of experts |
+| Cost against benefit | You should set out what each class costs against what it gives, so that the classes can be weighed against each other |
+| Architecture | You should apply the architecture definition process where the choice depends on how the solution would be built |

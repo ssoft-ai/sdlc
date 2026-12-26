@@ -13,8 +13,8 @@ party whose accountability and authority this process defines.
 | the information bearing on the organization's strategic decisions: the market, the legislation, the political situation | opportunities qualified | organization management |
 | the portfolio management methods | opportunities qualified, projects sustained | organization management, where it has recorded them |
 | the market analysis report | opportunities qualified | the business or mission analysis process |
-| the problem and opportunity space | opportunities qualified | the business or mission analysis process |
-| the analysis report | opportunities qualified | the business or mission analysis process, for the evaluation of alternative solution classes; the system analysis process, for the analysis of alternatives |
+| the product need assessment | opportunities qualified | the business or mission analysis process |
+| the analysis report | opportunities qualified | the system analysis process, for the analysis of alternatives |
 | the selected solution class: the decision record | opportunities qualified, projects defined | the business or mission analysis process |
 | the reuse evaluation report; the assessment report: of the reuse program; the audit report: of the reuse program | opportunities qualified, projects sustained, projects redirected or terminated | the knowledge management process |
 | the stakeholder requirements | opportunities qualified, projects sustained, projects redirected or terminated | the stakeholder needs and requirements definition process |
