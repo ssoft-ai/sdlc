@@ -25,7 +25,7 @@ The acquirer is the other party to the agreement, from which the customer's requ
 | the change request | requirements defined, requirements analysed | the stakeholders; the acquirer; the infrastructure management process, for the constraints the infrastructure places on the system, and the requirements on their interaction; the architecture definition process; the design definition process; the implementation process; the integration process; the verification process; the transition process; the validation process |
 | the traceability record | traceability established | the stakeholder needs and requirements definition process |
 | the risk record | requirements defined | the risk management process, for an AI system |
-| the organization's strategy | requirements defined | organization management, for an AI system |
+| the organization strategy | requirements defined | organization management, for an AI system |
 
 ## Outputs
 

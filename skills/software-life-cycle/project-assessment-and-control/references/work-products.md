@@ -39,7 +39,7 @@ None of them is a process.
 | the problem report | assessment results available, progress analysed, deviations analysed, status communicated, actions defined | the quality assurance process; the maintenance process; the acquisition process; the implementation process; the verification process; the integration process; the transition process; the validation process; the operation process |
 | the corrective action register | deviations analysed, status communicated, actions defined | the quality management process, for actions at the level of the organization; the quality assurance process, for actions on problems; the risk management process, for the risk response selected; the verification process, for actions on technical reviews |
 | the change request | actions defined | the project planning process; every process that carries out the project's work under its plans; the supply process, for a change the supplier needs |
-| the record of the portfolio decision | deviations analysed, actions defined, progress agreed | the portfolio management process: the redirection, suspension or cancellation of the project |
+| the portfolio record: the decisions on the project | deviations analysed, actions defined, progress agreed | the portfolio management process: the redirection, suspension or cancellation of the project |
 
 ## Outputs
 

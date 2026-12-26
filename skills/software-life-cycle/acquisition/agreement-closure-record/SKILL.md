@@ -15,7 +15,7 @@ The side that supplies closes an agreement by this skill too.
 There the tasks of the supply process hold in place of those of the acquisition process.
 It takes the form the parties use, such as a page with a mail to the other side.
 The confirmation of a payment and the notice of completion are parts of it, and may go out alone.
-The acceptance record, the delivery record, the contract and the record of the portfolio decision are other work products.
+The acceptance record, the delivery record, the contract and the portfolio record are other work products.
 The terms and the tasks of `acquisition` apply to it; the rules below add what concerns the record itself.
 
 ## Before the work
@@ -133,7 +133,7 @@ Check the record by the criteria below.
 | the service report | shows whether the levels promised were kept |
 | the supplier management procedure | says how the project parts with a supplier |
 | the preferred suppliers register | takes over the experience with the supplier |
-| the record of the portfolio decision | closes the project the agreement was for, on the grounds of the record |
+| the portfolio record | closes the project the agreement was for, on the grounds of the record |
 | the software retirement plan | holds the end of a system, the agreements on it included |
 | the communication record | holds what the sides wrote each other about the end |
 

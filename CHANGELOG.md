@@ -132,6 +132,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [catalog] Had the processes name each work product as its skill does
 - [information-management] Stated what a document of each kind holds, such as its issuer and terms
 - [infrastructure-management] Gave access rights and switching off their own steps
+- [portfolio-management] Left each decision on a project to the owner, with advice
 
 ### Fixed
 
