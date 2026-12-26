@@ -41,7 +41,7 @@ It is read by the owners of what was evaluated, by those who asked for the evalu
 Hold in the report each element below whose condition holds, complete as its last column states.
 In the answer to a question or an entry in a problem report, hold the conclusion with the criteria it rests on, Findings and Not evaluated where their conditions hold, and of the rest what the reader needs.
 Where the report is another party's, form only the Answer.
-An element recorded elsewhere, such as in the audit strategy, needs only a reference.
+An element recorded elsewhere, such as in the audit plan, needs only a reference.
 
 | Element | Required where | Complete when it holds |
 |---|---|---|
@@ -135,7 +135,7 @@ Check the report by the criteria below.
 
 | Work product | Relation to the report |
 |---|---|
-| the quality plan; the audit strategy | set what is evaluated, when and against what |
+| the quality plan; the audit plan | set what is evaluated, when and against what |
 | the problem report | carries a finding to its resolution |
 | the verification report; the validation report | tell whether a product meets its requirements or serves its use |
 | the review minutes | hold the findings of a review meeting, one of an audit included |

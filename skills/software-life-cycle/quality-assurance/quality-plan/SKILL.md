@@ -125,6 +125,7 @@ Check the plan by the criteria below.
 |---|---|
 | the quality assurance strategy | sets the approach of the plan, where it stands apart |
 | the quality management policy and procedure; the quality goals | hold what the plan carries into the project |
+| the audit plan | says how the audits are held, with their questions, their auditors and their days |
 | the verification plan; the validation plan | plan the evaluations of a particular scope |
 | the coding standard | holds the rules a review of code is made by |
 | the quality criteria; the product release criteria | hold what a product has to meet, where they stand apart |
