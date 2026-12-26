@@ -125,7 +125,7 @@ Outcomes served: site prepared, installed and capable, people trained, ready for
 | Staged delivery | Where the delivery is staged, deliver in complete parts |
 | Disruption | Where the system is upgraded in operation, carry out its transition with the least disruption of its continuing operation |
 | Interruption | Where the transition interrupts the operation, present the interruption and its time beforehand for the agreement of the users of the system, and record the answer |
-| Installation | Install the system in its operational location, interfaced with its environment, under the transition strategy, and record the events of the installation and their results |
+| Installation | Install the system in its operational location, interfaced with its environment, under the transition strategy, and record the events of the installation and their results in the installation record |
 | Configuration | Configure the system, as you install it, with the operational data it needs and with the changes of the environment or of the business process |
 | Data migration | Where the installation requires the migration of data, account for that migration in it |
 | Adaptation | Adapt the system to satisfy the operational requirements |
