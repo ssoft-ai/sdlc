@@ -144,6 +144,7 @@ Check the requirements by the criteria below.
 | the project plan | holds the time and the money the data take |
 | the risk record | follows a risk of the data that touches the project |
 | the decision record | holds the decision on a source or a shortfall where it is recorded apart |
+| the AI model description | holds the experiments that show how far the data at hand carry a model |
 | the validation log; the verification report | show where the model falls short, which can reopen the requirements |
 | the software test procedure | says which data a test of software without a model needs |
 

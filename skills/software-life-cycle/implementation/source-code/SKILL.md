@@ -239,6 +239,7 @@ Check the code by the criteria below as part of the step Evaluation of `implemen
 | the defect report | records a defect integration or verification finds in the code |
 | the change request | carries a decided change of the code, or a change the code needs in an accepted output of another process to that process |
 | the modification request | asks for the modification of software in use whose approved option changes the code |
+| the AI model description | tells how the model came to be that a training script, rules or a prompt in the code make |
 | the build list | names the versions of the code and of the other items each build of the software item takes |
 | the software item | is built from the code, with the object code, the control code and the control data the build derives or adds |
 | the configuration item | holds each baselined version of the code |

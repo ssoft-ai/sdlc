@@ -31,6 +31,7 @@ The acquirer, the users, the personnel of operation and maintenance, and the oth
 | the acquired knowledge | elements available | the knowledge acquisition process, for updating a heuristic model |
 | the training data | elements available | the AI data engineering process, for retraining the model |
 | the test data | elements available | the AI data engineering process, for testing a retrained model |
+| the AI model description | elements available | the implementation process, for updating the model |
 | the release plan | elements available | the configuration management process |
 | the product release information | elements available | the configuration management process |
 | the architecture description | elements available, needs reported | the architecture definition process |

@@ -1,6 +1,6 @@
 ---
 name: implementation
-description: Builds a specified part of the software - codes and unit-tests its units to the design, trains and tunes an AI model or encodes its knowledge, or reuses or adapts an element - and packages it. Use when code or unit tests are written or changed for a feature or a fix; when a model is trained or tuned or its algorithm chosen; when the knowledge or rules of a heuristic model are encoded; when a library, an algorithm or a build tool the design leaves open is chosen; when the code cannot meet the design. Not for combining parts into the whole.
+description: Builds a specified part of the software - codes and unit-tests its units to the design, trains and tunes an AI model or encodes its knowledge, or reuses or adapts an element - and packages it. Use when code or unit tests are written or changed for a feature or a fix; when a model is trained, tuned or prompted or its algorithm chosen; when the knowledge or rules of a heuristic model are encoded; when a library, an algorithm or a build tool the design leaves open is chosen; when the code cannot meet the design. Not for combining parts into the whole.
 metadata:
   sdlc-refines: software-life-cycle
   sdlc-level: process
@@ -45,7 +45,7 @@ Carry out its tasks under the organization's policy and procedures, where set.
 | an element is acquired, reused or adapted rather than developed, or an implemented element is fit for reuse | `references/reuse.md` | Strategy in force; Procedures; Baseline candidates |
 | the element is a hardware element, a service or an operational resource, such as a procedure or user training | `references/other-elements.md` | Procedures; Its criteria |
 | the work runs under an agreement with an acquirer, such as a contract to develop or supply the software | `references/agreement.md` | Packaging; Results to Configuration |
-| the element is a model of an AI system - a machine learning model or a heuristic model -, as `software-life-cycle` defines an AI system | `references/ai-model.md` | Plans in force; Enabling systems; Units; Testing; Results |
+| the element is a model of an AI system - a machine learning model or a heuristic model, that of a provider called with a prompt included -, as `software-life-cycle` defines an AI system | `references/ai-model.md` | Plans in force; Enabling systems; Units; Testing; Results |
 | the outcomes of the process are checked, assessed or reported on | `references/process.md` | none: the file is consulted |
 | the source of an input or the receiver of an output is named | `references/work-products.md` | any step |
 

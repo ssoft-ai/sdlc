@@ -1,6 +1,6 @@
 ---
 name: analysis-report
-description: Forms and keeps the analysis report - the answer to a technical question with the data, the method and the assumptions it rests on -, such as a feasibility study, a load or performance study, a comparison of options by measurement, a spike or trial write-up, a market analysis report or the analysis of a data set for an AI model, what it holds, its states, how it is checked, and an example. Use when the results of a study, a benchmark, a simulation, a prototype or an investigation are written up, corrected or used for another decision; when it is asked what such a report must hold or whether its conclusions can be relied on. Not for the choice made on the results, a test that a requirement is met, the cause of a reported problem kept in its report, or a product idea to be justified.
+description: Forms and keeps the analysis report - the answer to a technical question with the data, the method and the assumptions it rests on -, such as a feasibility study, a load or performance study, a comparison of options by measurement, a spike or trial write-up, a market analysis report or the analysis of a data set for an AI model, what it holds, its states, how it is checked, and an example. Use when the results of a study, a benchmark, a simulation, a prototype or an investigation are written up, corrected or used for another decision; when it is asked what such a report must hold or whether its conclusions can be relied on. Not for the choice made on the results, the experiments and trials by which an AI model is built or chosen, a test that a requirement is met, the cause of a reported problem kept in its report, or a product idea to be justified.
 metadata:
   sdlc-refines: system-analysis
   sdlc-level: work-product
@@ -135,6 +135,7 @@ Check the report by the criteria below.
 | the modification request; the progress report; the review minutes | refer to the report for the analysis of the request, of a deviation or of the results of the review |
 | the problem report | holds the analysis of a problem, or refers to the report where that is kept apart |
 | the measurement report | tells the values of a measure; the report may draw on them |
+| the AI model description | holds the experiments made in building a model; the report answers a question that goes beyond the model |
 | the verification report | says whether a requirement is met; the report says what holds and why |
 | the system analysis strategy | sets which questions are analysed, by which methods and with which rigor |
 | the requirements specification; the architecture description; the design description | take values and choices from the report, and refer to it as their ground; an analysis of the requirements themselves is a report too |

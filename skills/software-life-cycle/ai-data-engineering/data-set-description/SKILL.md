@@ -159,6 +159,7 @@ Check the description by the criteria below.
 | the configuration record | holds the versions of the set, of its description and of the scripts |
 | the source code; the software test procedure | hold the scripts that prepare the data, and their tests |
 | the contract; the acceptance record | hold the terms and the acceptance of data from a supplier |
+| the AI model description | says how a model was built from the set and what came of it; the description names the model |
 | the verification report; the validation log | name the version of the set a model was tested or compared with |
 | the information security plan | says how data on people and secrets are protected |
 | the disposal record | shows the deletion where a project asks for proof of it |
