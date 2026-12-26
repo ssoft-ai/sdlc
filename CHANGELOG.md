@@ -112,6 +112,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [delivery-instructions] Added the skill of what belongs to a delivery and how it is sent
 - [contract-review-record] Added the skill of judging whether to sign a contract or send an offer
 - [agreement-closure-record] Added the skill of closing an agreement
+- [preferred-suppliers-register] Added the skill of approved, possible and removed suppliers
 
 ### Changed
 

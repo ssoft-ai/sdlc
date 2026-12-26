@@ -24,6 +24,7 @@ The supplier, the potential suppliers and the stakeholders are parties, not proc
 | the life cycle policy and procedure | every outcome | the life cycle model management process |
 | the supplier management procedure in force | request prepared, supplier selected, obligations satisfied | this process |
 | the supplier selection criteria | request prepared, supplier selected | this process, under the supplier management procedure |
+| the preferred suppliers register | supplier selected | this process |
 | the request for proposal | request prepared, supplier selected | this process, from the preparation for the acquisition |
 | the proposal | supplier selected | the supplier |
 | the process assessment report: of the supplier's processes | supplier selected | the supplier |
