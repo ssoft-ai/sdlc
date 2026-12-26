@@ -127,7 +127,7 @@ Check the record by the criteria below.
 | the decision record | holds a decision the record refers to as an authority, where the project records it apart |
 | the product release approval record | holds the approval of a release, referred to under Releases |
 | the delivery record | holds a delivery of a release, referred to under Releases |
-| the verification report; the validation results; the review minutes | hold the verification, the validation or the review referred to under Conformance |
+| the verification report; the validation report; the review minutes | hold the verification, the validation or the review referred to under Conformance |
 | the traceability record | holds the traces of the items to the requirements, referred to under Conformance |
 | the acceptance record | holds the acceptance of an item, of a release or of a completed disposal, referred to where the record holds it |
 | the configuration status report | reports the status of the items, the baselines and the releases from the record |

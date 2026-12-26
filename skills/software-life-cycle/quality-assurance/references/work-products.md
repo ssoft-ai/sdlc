@@ -32,7 +32,7 @@ The stakeholders are those informed of the results of the evaluations and of the
 | the test incident report | evaluations performed | the acquisition process; the implementation process; the integration process; the verification process; the transition process; the maintenance process |
 | the defect report | evaluations performed | the integration process; the verification process |
 | the verification report | evaluations performed | the verification process |
-| the validation results | evaluations performed | the validation process |
+| the validation report | evaluations performed | the validation process |
 | the validation log | evaluations performed | the continuous validation process, for the quality of an AI model in use |
 | the change request | evaluations performed | every process whose work is evaluated |
 | the corrective action register | evaluations performed, results provided | the quality management process; the infrastructure management process; the project assessment and control process; the verification process |
