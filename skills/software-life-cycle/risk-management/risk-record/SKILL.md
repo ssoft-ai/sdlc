@@ -148,6 +148,7 @@ Check the record by the criteria below.
 | the risk management plan | sets the scale, the acceptable levels, the categories and who decides |
 | the project plan; the release plan | name the risks that bear on them, by reference to the record |
 | the problem report | takes over when the event has occurred |
+| the analysis report | holds the figures an estimate of a risk rests on |
 | the decision record | holds the decision where it binds the project beyond this risk |
 | the change request | asks for a change an action needs in an accepted output |
 | the recovery plan | says how a service or data is brought back where the event is a failure of it |

@@ -87,8 +87,8 @@ Outcomes served: assumptions agreed, results provided.
 | Earlier studies | You should coordinate the results with the related studies completed earlier, naming each divergence from them |
 | Conclusions | Draw conclusions and form recommendations |
 | Experts | You should involve subject-matter experts and the stakeholders of the analysis in drawing the conclusions and forming the recommendations |
-| Record | Record the results of the analysis - the question with its stakeholders, scope, goals and fidelity, the assumptions with those who agreed them, the inputs for the system elements the analysis needs, the methods, the data, the results, the conclusions and the recommendations - in the place the project names, or in a place you propose where none is named |
-| Passing on | Pass the record to whoever decides on the results, through the decision management process where it conducts the decision, and to the process that posed the question |
+| Record | Record the results of the analysis in the analysis report, in the place the project names, or in a place you propose where none is named |
+| Passing on | Pass the report to whoever decides on the results, through the decision management process where it conducts the decision, and to the process that posed the question |
 
 ## Managing system analysis
 

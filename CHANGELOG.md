@@ -78,6 +78,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [gitlab-product-release-information] Added the skill of releases on GitLab
 - [github-problem-report] Added the skill of problem reports on GitHub
 - [gitlab-problem-report] Added the skill of problem reports on GitLab
+- [analysis-report] Added the skill of the analysis report, the market analysis report included
 
 ### Changed
 
