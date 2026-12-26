@@ -33,7 +33,7 @@ The terms and the tasks of `requirements-definition` apply to it; the rules belo
 
 The specification lets those who design, build, buy and check the parts of a system work to the same picture of the whole.
 It serves the outcomes system described, requirements defined, requirements analysed and traceability established.
-It is read by the receivers `requirements-definition` names for the system requirements, by the validation process, which takes it as the requirement specification, and by the stakeholders who agree it.
+It is read by the receivers `requirements-definition` names for it, by the validation process, which validates the system against it, and by the stakeholders who agree it.
 
 ## Content
 

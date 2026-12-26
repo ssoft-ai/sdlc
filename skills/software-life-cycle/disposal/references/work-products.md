@@ -13,7 +13,7 @@ the other parties concerned are parties outside the life cycle.
 | the product release strategy | elements disposed | the maintenance process; the project planning process |
 | the product release information | constraints provided, elements disposed | the maintenance process |
 | the user documentation: updated during qualification testing | elements disposed | the verification process |
-| the system requirements | constraints provided, elements disposed | the system/software requirements definition process |
+| the system requirements specification | constraints provided, elements disposed | the system/software requirements definition process |
 | the system: installed and in operation | elements disposed, reports available | the transition process |
 
 ## Outputs

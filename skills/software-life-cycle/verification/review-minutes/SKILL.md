@@ -13,7 +13,7 @@ Force: a bare imperative is a duty - the work is wrong or harmful without it; "y
 This skill refines `verification` for its work product, the review minutes - "the minutes" below: the record of a review held - a process or a meeting in which work products, a service, an activity or a process are presented to the parties concerned for comment or approval - of whatever kind, such as a technical review, a management review, a joint review of the parties to an agreement, an inspection, a walk-through, a code review or a review meeting of an audit.
 They take the form the project keeps the records of its reviews in, such as a document, an entry of the tracker or the comments, threads and approvals of a merge request, where these hold their elements or refer to them.
 They are the same work product whatever process holds the review, such as the verification process for a technical review or the project assessment and control process for a management review; the rules of holding the review stay with that process.
-The audit report, the acceptance record and the contract review record are other work products.
+The evaluation report, the acceptance record and the contract review record are other work products.
 The terms and the tasks of `verification` apply to the minutes, with those of the process holding the review where another process holds it; the rules below add what concerns the minutes themselves.
 
 ## Before the work
@@ -56,7 +56,7 @@ Hold in the minutes each element below whose condition holds, complete as its la
 | Decisions | the review takes a decision | each decision taken, such as on resources, on the improvement of a product, a service or a process, or on the next activity, with who took it |
 | Approvals | the review gives an approval | each approval given, such as of a product, a plan or the readiness for the next planned activity, with who gave it |
 | Action items | always | each action item or corrective action assigned, with the task that resolves what it addresses, the party responsible for it, its criteria for closure, its target date of closure and its status, held in the minutes or referred to where it is tracked, such as the corrective action register; or the finding that none is assigned |
-| Status | always | the exit criteria of the review and whether each is met; where the review stands - completed, or ended otherwise, such as adjourned or to be held again, with the reason; and the outcome the participating parties agreed, such as the acceptance, the non-acceptance or the conditional acceptance of its results, or a reference to the acceptance record that holds it |
+| Status | always | the exit criteria of the review and whether each is met; where the review stands - completed, or ended otherwise, such as adjourned or to be held again, with the reason; and the outcome the participating parties agreed, such as the acceptance, the non-acceptance or the conditional acceptance of its results |
 | Recording | always | who recorded the minutes; once they are approved, who approved them and when; once they are distributed, to whom and when, or a reference to the communication record that holds it |
 
 ## States
@@ -125,13 +125,12 @@ Check the minutes by the criteria below.
 | the problem report | carries a problem the review finds into problem resolution, and is referred to under Findings |
 | the corrective action register | tracks the action items of the minutes to closure |
 | the analysis report | holds the analysis of the minutes: the problems and the risks identified, the resolution proposed and the priority of the actions |
-| the acceptance record | holds the evaluation of the adequacy of the review: the acceptance, the non-acceptance or the conditional acceptance of its results |
 | the contract review record | holds the results of a review an agreement provides for |
 | the decision record | holds a decision the review takes, where the project records it apart |
 | the change request | passes a change the review calls for in an accepted output to the process that owns it |
 | the communication record | records to whom and when the minutes are made available, where the project records it apart |
 | the quality record | may include the minutes, as evidence of the evaluation the review made |
-| the audit report | records an audit, whose review meetings the minutes record |
+| the evaluation report | as the report of an audit, records the audit, whose review meetings the minutes record |
 
 ## Example
 

@@ -130,7 +130,7 @@ Check the plan by the criteria below.
 |---|---|
 | the verification strategy | sets the approach the plan carries out, where it stands apart |
 | the regression strategy | sets what Repetition holds, where it stands apart |
-| the system requirements; the software requirements specification; the software design description | are what the plan has verified, or what it is verified against |
+| the system requirements specification; the software requirements specification; the software design description | are what the plan has verified, or what it is verified against |
 | the software test procedure; the test case specification | hold the tests the plan names |
 | the verification report; the test log | record what was performed and found |
 | the project plan; the release plan | set the dates the schedule fits, and take the completion as a condition |

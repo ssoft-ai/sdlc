@@ -31,7 +31,7 @@ The suppliers are the links of the supply chain the configuration management req
 | the configuration management library | changes managed, status maintained, releases approved | the infrastructure management process, for the tool |
 | the product release criteria | releases approved | the supply process |
 | the product release approval record | status maintained, releases approved | the supply process |
-| the product release information | status maintained | the supply process; the maintenance process, for the release of a modification |
+| the product release information: the content and the known errors of the release | status maintained | the supply process; the maintenance process, for the release of a modification |
 | the delivery record | changes managed, status maintained, releases approved | the supply process; the transition process; the operation process |
 | the installation record | releases approved | the supply process; the transition process; the operation process |
 | the infrastructure description | items managed | the infrastructure management process |
@@ -44,6 +44,8 @@ The suppliers are the links of the supply chain the configuration management req
 | the configuration management plan | items managed, baselines established, requirements distributed | every process whose outputs are configuration items; the suppliers, for the configuration management requirements |
 | the handling and storage guide | items managed, releases approved | the transition process |
 | the product configuration | items managed, baselines established | the architecture definition process; every other process whose outputs are configuration items |
+| the release plan | items managed, status maintained, releases approved | this process, which carries it out; the supply process; the transition process; the operation process; the maintenance process |
+| the product release information | status maintained | the supply process, for the delivery; the maintenance process, for the release of a modification |
 | the configuration item | items managed, baselines established, changes managed, status maintained, audits performed, releases approved | every process whose outputs are configuration items; the supply process; the continuous validation process, for the model, its earlier versions and the data it was trained on |
 | the change request: an agreed change, or a change the work needs in an accepted output of another process | changes managed | the implementation process; the design definition process; the architecture definition process; the process whose accepted output the change concerns |
 | the configuration record | items managed, baselines established, changes managed, status maintained, audits performed, releases approved | every process whose outputs are configuration items; the knowledge management process; the project assessment and control process; the quality assurance process |

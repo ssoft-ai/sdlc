@@ -15,8 +15,8 @@ party whose accountability and authority this process defines.
 | the market analysis report | opportunities qualified | the business or mission analysis process |
 | the product need assessment | opportunities qualified | the business or mission analysis process |
 | the analysis report | opportunities qualified | the system analysis process, for the analysis of alternatives |
-| the selected solution class: the decision record | opportunities qualified, projects defined | the business or mission analysis process |
-| the reuse evaluation report; the assessment report: of the reuse program; the audit report: of the reuse program | opportunities qualified, projects sustained, projects redirected or terminated | the knowledge management process |
+| the decision record: the selected solution class | opportunities qualified, projects defined | the business or mission analysis process |
+| the reuse evaluation report; the assessment report: of the reuse program; the evaluation report: of an audit of the reuse program | opportunities qualified, projects sustained, projects redirected or terminated | the knowledge management process |
 | the stakeholder requirements | opportunities qualified, projects sustained, projects redirected or terminated | the stakeholder needs and requirements definition process |
 | the project plan | resources allocated, authority defined, projects sustained, projects redirected or terminated | the project planning process |
 | the resource requests: a project's need for funds | resources allocated | the project planning process |

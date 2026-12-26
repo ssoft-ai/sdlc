@@ -136,8 +136,8 @@ Check the request by the criteria below.
 | the configuration record | records the decision on the option, as the step Decision record of `maintenance` requires |
 | the decision record | holds the decision on the request, where the project records it apart |
 | the change request | passes what the approved modification changes to configuration management, or a change in an accepted output to the process that owns it; its rejection starts the transition Rework |
-| the system requirements; the software requirements specification | hold the requirements an approved enhancement changes, which the request refers to |
-| the system test plan | holds the tests and the evaluation criteria the confirmation of the modification applies |
+| the system requirements specification; the software requirements specification | hold the requirements an approved enhancement changes, which the request refers to |
+| the verification plan | holds the tests and the evaluation criteria the confirmation of the modification applies |
 | the acceptance record | records the approval of the completion that starts the transition Complete |
 | the product release information | brings the modification to the parties it affects, the requester among them |
 

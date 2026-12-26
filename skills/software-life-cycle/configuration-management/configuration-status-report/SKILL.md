@@ -12,7 +12,7 @@ Force: a bare imperative is a duty - the work is wrong or harmful without it; "y
 
 This skill refines `configuration-management` for its work product, the configuration status report - "the report" below: the state of the configuration as of a date.
 It takes the form the question needs, such as an answer to a question on a version, a list of the components of a release, a comparison of releases or of environments, or a report produced regularly.
-The configuration record, which the report draws from, the product release information, the progress report, the audit report and the problem status report are other work products.
+The configuration record, which the report draws from, the product release information, the progress report, the evaluation report and the problem status report are other work products.
 The terms and the tasks of `configuration-management` apply to the report; the rules below add what concerns the report itself, in whatever form it takes.
 
 ## Before the work
@@ -117,7 +117,7 @@ Check the report by the criteria below.
 | the change request; the modification request | are what the report states the status of under Changes |
 | the configuration management plan | sets which reports are made, when and for whom |
 | the delivery record; the installation record | show where a release was brought |
-| the audit report | judges whether the configuration meets its requirements, on the state the report shows |
+| the evaluation report | as the report of an audit, judges whether the configuration meets its requirements, on the state the report shows |
 | the progress report | states the progress of the work and may refer to the report |
 | the problem report | holds a difficulty that needs an investigation of its own |
 

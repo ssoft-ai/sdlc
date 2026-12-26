@@ -10,9 +10,7 @@ None of them is a process.
 | Work product | Outcomes it serves | Source |
 |---|---|---|
 | the project plan | actions defined, goals achieved | the project planning process |
-| the work breakdown structure | assessment results available, deviations analysed | the project planning process |
-| the project network diagram | assessment results available, deviations analysed | the project planning process |
-| the schedule | assessment results available, deviations analysed | the project planning process |
+| the project plan: the work breakdown structure, the project network diagram and the schedule | assessment results available, deviations analysed | the project planning process |
 | the life cycle model | progress agreed | the project planning process |
 | the project measure | assessment results available, status communicated, goals achieved | the measurement process |
 | the process performance data | assessment results available, status communicated, goals achieved | the measurement process |
@@ -20,7 +18,7 @@ None of them is a process.
 | the progress report | assessment results available, progress analysed, deviations analysed, status communicated, goals achieved | the acquisition process, for the supplier's status; this process, the previous one |
 | the analysis report | assessment results available, deviations analysed, status communicated, actions defined | the acquisition process |
 | the supplier evaluation report | assessment results available, progress analysed, deviations analysed, actions defined | the acquisition process |
-| the contract review record | assessment results available, deviations analysed, actions defined | the acquisition process; the supply process |
+| the contract review record | assessment results available, deviations analysed, actions defined | the supply process |
 | the contract | assessment results available, progress analysed | the acquisition process; the supply process |
 | the commitment / agreement | assessment results available, deviations analysed, status communicated, goals achieved | the acquisition process; the supply process |
 | the quality measure | assessment results available, progress analysed | the quality management process; the measurement process |
@@ -36,8 +34,8 @@ None of them is a process.
 | the personnel performance evaluation | roles assessed | the human resource management process |
 | the report on the project's execution: the evaluation of the human resource management process and of how the personnel bear on the system | roles assessed, resources assessed | the human resource management process |
 | the corrective actions for the deviations of a project's indicators from the planned ones | deviations analysed, actions defined | the portfolio management process |
-| the review minutes | assessment results available, progress analysed, deviations analysed, status communicated, actions defined, goals achieved | the acquisition process; the portfolio management process; the integration process; the transition process; the verification process, for the technical reviews |
-| the audit report | progress analysed, actions defined | the quality assurance process, for the audits this process assigns |
+| the review minutes | assessment results available, progress analysed, deviations analysed, status communicated, actions defined, goals achieved | the acquisition process; the supply process; the portfolio management process; the integration process; the transition process; the verification process, for the technical reviews |
+| the evaluation report: of an audit | progress analysed, actions defined | the quality assurance process, for the audits this process assigns |
 | the problem report | assessment results available, progress analysed, deviations analysed, status communicated, actions defined | the quality assurance process; the maintenance process; the acquisition process; the implementation process; the verification process; the integration process; the transition process; the validation process; the operation process |
 | the corrective action register | deviations analysed, status communicated, actions defined | the quality management process, for actions at the level of the organization; the quality assurance process, for actions on problems; the risk management process, for the risk response selected; the verification process, for actions on technical reviews |
 | the change request | actions defined | the project planning process; every process that carries out the project's work under its plans; the supply process, for a change the supplier needs |
@@ -48,16 +46,15 @@ None of them is a process.
 | Work product | Outcomes it serves | Receiver |
 |---|---|---|
 | the progress report | assessment results available, progress analysed, deviations analysed, status communicated, goals achieved | the quality management process; the supply process, for the status reported to the acquirer; the verification process, for the technical reviews; the portfolio management process; organization management; the acquirer, under the contract |
-| the unacceptable risks found, with the information to respond to them | deviations analysed, actions defined | the risk management process |
+| the risk record: the unacceptable risks found, with the information to respond to them | deviations analysed, actions defined | the risk management process |
 | the recommendations for improving the system | assessment results available | organization management |
 | the decision declaring the project complete | goals achieved | the portfolio management process |
 | the knowledge management record: the lessons learned of the project, with its data | goals achieved | the knowledge management process; the life cycle model management process |
 | the communication record | assessment results available, deviations analysed, status communicated, actions defined | the project's stakeholders |
 | the analysis report | assessment results available, deviations analysed, status communicated, actions defined | the participating parties of a review |
 | the review plan | assessment results available, progress analysed | the verification process, for the technical reviews this process assigns |
-| the acceptance record | deviations analysed, status communicated, actions defined | the participating parties of a review |
-| the review minutes | assessment results available, progress analysed, deviations analysed, status communicated, actions defined, goals achieved | the portfolio management process, for the viability of the project; the quality management process |
-| the audit report | progress analysed, actions defined | the quality management process |
+| the review minutes | assessment results available, progress analysed, deviations analysed, status communicated, actions defined, goals achieved | the portfolio management process, for the viability of the project; the quality management process; the participating parties of a review |
+| the evaluation report: of an audit | progress analysed, actions defined | the quality management process |
 | the problem report | assessment results available, progress analysed, deviations analysed, status communicated, actions defined | the quality assurance process, for problem resolution |
 | the corrective action register | deviations analysed, status communicated, actions defined | the quality management process; the quality assurance process |
 | the change request | actions defined | the project planning process; the acquisition process; the supply process, for a change of the agreement; the configuration management process |

@@ -48,7 +48,7 @@ The stakeholders are those informed of the results of the evaluations and of the
 | the quality criteria | criteria defined, evaluations performed | the information management process, for the criteria of documents; the verification process; the validation process |
 | the product release criteria | criteria defined | the supply process |
 | the audit strategy | procedures implemented, criteria defined | every process whose work is audited, for the plan of audits |
-| the audit report | evaluations performed, results provided | the quality management process; the audited party; the project assessment and control process, for the audits it orders |
+| the evaluation report: of an audit | evaluations performed, results provided | the quality management process; the audited party; the project assessment and control process, for the audits it orders |
 | the communication record | results provided | the audited party |
 | the process performance data | evaluations performed | the measurement process |
 | the assessment data | evaluations performed | the quality management process; the measurement process |

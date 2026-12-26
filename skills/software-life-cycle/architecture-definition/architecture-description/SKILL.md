@@ -141,7 +141,7 @@ Check the description by the criteria below.
 
 | Work product | Relation to the description |
 |---|---|
-| the system requirements; the software requirements specification | hold the requirements it allocates |
+| the system requirements specification; the software requirements specification | hold the requirements it allocates |
 | the decision record | holds a decision of the architecture with its alternatives |
 | the interface description | describes an interface it names |
 | the software design description; the database design; the system element description | design a part within it |

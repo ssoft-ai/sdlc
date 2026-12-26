@@ -33,6 +33,8 @@ and the supplier organization are parties outside the life cycle.
 | the customer request | customer supported | the acquirer and the users |
 | the problem report | performance monitored, customer supported | the acquirer and the users |
 | the software retirement plan: the transition to the new product and the parallel operation | services delivered | the disposal process |
+| the release plan | services delivered | the configuration management process |
+| the architecture description | performance monitored | the architecture definition process |
 
 ## Outputs
 
@@ -59,11 +61,11 @@ and the supplier organization are parties outside the life cycle.
 | the capacity plan | constraints identified, enabling systems available, services delivered | the infrastructure management process |
 | the customer support procedure | services delivered, customer supported | the supply process; the transition process |
 | the modification request: a user request whose resolution needs a modification of the system | customer supported | the maintenance process |
-| the incident report | performance monitored, customer supported | the quality assurance process, for problem resolution; the maintenance process |
+| the incident report | performance monitored, customer supported | the quality assurance process, for problem resolution; the maintenance process; the customers affected |
 | the problem report | performance monitored, customer supported | the quality assurance process, for problem resolution; the maintenance process |
 | the problem report: the anomalies met in operation, with their source | performance monitored | the project assessment and control process, for the analysis of their root cause, corrective actions, improvements and lessons learned |
 | the customer satisfaction survey | customer supported | the quality management process |
 | the customer satisfaction data | customer supported | the quality management process; the measurement process; the supplier organization; the customers |
-| the customer satisfaction report | customer supported | the quality management process; the supplier organization |
+| the evaluation report: of the satisfaction of customers | customer supported | the quality management process; the supplier organization |
 | the service report | performance monitored, customer supported | the acquirer; the customers; the quality management process |
 | the retirement request | customer supported | the disposal process |

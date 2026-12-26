@@ -23,9 +23,7 @@ The project's stakeholders are parties outside the project or within the organiz
 | the life cycle policy and procedure | plans defined | the life cycle model management process |
 | the process improvement report | plans defined | the life cycle model management process |
 | the improvement plan | plans defined | the life cycle model management process |
-| the work breakdown structure | plans defined, resources requested | this process |
-| the project network diagram | plans defined | this process |
-| the schedule | plans defined, resources requested | this process |
+| the project plan: the work breakdown structure, the project network diagram and the schedule | plans defined, resources requested | this process |
 | the process performance data | plans defined, resources requested | the measurement process; the life cycle model management process, for the data of the organization's processes |
 | the risk management plan | plans defined | the risk management process |
 | the risk record: the responses selected | plans defined | the risk management process |
@@ -59,9 +57,7 @@ The project's stakeholders are parties outside the project or within the organiz
 |---|---|---|
 | the life cycle model | plans defined, resources requested | the information management process; the implementation process; every other process that carries out the project's work under its plans, for the stages and their decision gates; the project assessment and control process |
 | the improvement plan: its implementation in the project | plans defined | the life cycle model management process |
-| the work breakdown structure | plans defined, resources requested | the project assessment and control process |
-| the project network diagram | plans defined | the project assessment and control process |
-| the schedule | plans defined, resources requested | the project assessment and control process |
+| the project plan: the work breakdown structure, the project network diagram and the schedule | plans defined, resources requested | the project assessment and control process |
 | the infrastructure requirements | plans defined, resources requested | the infrastructure management process, for the project's requirements |
 | the development environment plan | plans defined, resources requested | the infrastructure management process |
 | the logistics support plan | plans defined, resources requested | the infrastructure management process |

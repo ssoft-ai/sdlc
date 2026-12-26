@@ -9,9 +9,9 @@ The acquirer is the other party to the agreement, from which the customer's requ
 | Work product | Outcomes it serves | Source |
 |---|---|---|
 | the product need assessment | context defined | the business or mission analysis process |
-| the life cycle concepts: the operational concept and others | context defined | the business or mission analysis process |
-| the operational concept | context defined, needs defined | this process, for the version in force |
-| the selected solution class: the decision record | context defined | the business or mission analysis process |
+| the life cycle concepts: those beside the operational concept | context defined | the business or mission analysis process |
+| the operational concept | context defined, needs defined | the business or mission analysis process, for the preliminary one; this process, for the version in force |
+| the decision record: the selected solution class | context defined | the business or mission analysis process |
 | the commitment / agreement | context defined, constraints identified | the acquisition process; the supply process |
 | the customer request | context defined, constraints identified, agreement achieved | the acquirer; the stakeholders |
 | the validation constraints | constraints identified | the validation process |
@@ -26,11 +26,10 @@ The acquirer is the other party to the agreement, from which the customer's requ
 |---|---|---|
 | the system: an enabling system of the definition | enabling systems available | the validation process, for the enabling system to be confirmed fit for its intended use |
 | the product need assessment | needs defined | the acquisition process |
-| the operational concept | context defined, needs defined | this process; the system/software requirements definition process; the architecture definition process |
+| the operational concept | context defined, needs defined | this process; the system/software requirements definition process; the architecture definition process; the validation process |
 | the life cycle concepts: those beside the operational concept | context defined | the architecture definition process |
 | the analysis question: the problem, its goals and the fidelity required | requirements defined | the system analysis process |
 | the stakeholder requirements | constraints identified, needs defined, requirements defined, agreement achieved, traceability established | the system/software requirements definition process; the architecture definition process; the business or mission analysis process; the acquisition process; the supply process; the portfolio management process; the project planning process; the quality management process; the validation process; the transition process; the operation process; the maintenance process |
-| the requirement specification: the stakeholder requirements in the role of the specification the validation process takes | requirements defined | the validation process |
 | the acceptance criteria | requirements defined | the acquisition process; the validation process |
 | the analysis report | requirements defined | the decision management process |
 | the communication record | context defined, agreement achieved, traceability established | the stakeholders |

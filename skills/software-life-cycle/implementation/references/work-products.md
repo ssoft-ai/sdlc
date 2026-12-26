@@ -7,7 +7,7 @@ Where this process is the source, the work product is the previous version the p
 
 | Work product | Outcomes it serves | Source |
 |---|---|---|
-| the system requirements | constraints identified, element implemented, traceability established | the system/software requirements definition process |
+| the system requirements specification | constraints identified, element implemented, traceability established | the system/software requirements definition process |
 | the software requirements specification | constraints identified, element implemented, element packaged or stored, traceability established | the system/software requirements definition process |
 | the interface requirements | element implemented, traceability established | the system/software requirements definition process |
 | the architecture description | constraints identified, element implemented, traceability established | the architecture definition process |
@@ -20,7 +20,7 @@ Where this process is the source, the work product is the previous version the p
 | the database design | element implemented | the design definition process |
 | the test design specification | element implemented | the design definition process |
 | the user documentation | element implemented | the design definition process |
-| the software integration test plan: the updated test requirements and software integration schedule | element implemented | the design definition process |
+| the verification plan: the software integration test plan, with the updated test requirements and software integration schedule | element implemented | the design definition process |
 | the coding standard | element implemented, traceability established | the life cycle model management process |
 | the commitment / agreement | constraints identified, element implemented, element packaged or stored | the acquisition process; the supply process |
 | the life cycle model | element implemented | the life cycle model management process; the project planning process |
@@ -60,18 +60,17 @@ Where this process is the source, the work product is the previous version the p
 | the reuse proposal | element implemented | the knowledge management process |
 | the system element: the implemented element | element implemented | the integration process |
 | the software element: an implemented element, a working model of an AI system included | element implemented, model working | the integration process; the verification process |
-| the source code: the software units and databases | constraints identified, element implemented, element packaged or stored, traceability established | the integration process; the verification process |
+| the source code: the software units and databases | constraints identified, element implemented, element packaged or stored, traceability established | the integration process; the verification process; the maintenance process |
 | the software item | element implemented, element packaged or stored | the integration process; the verification process |
 | the product | element implemented, element packaged or stored | the supply process; the integration process, for the implemented elements |
 | the build list | element implemented, element packaged or stored | the integration process; the verification process |
 | the implementation procedure | element implemented, element packaged or stored | the integration process; the verification process; the maintenance process |
 | the user documentation | element implemented | the integration process; the verification process |
-| the software integration test plan: the revised test requirements and software integration schedule | element implemented | the integration process; the verification process |
+| the verification plan: the software integration test plan, with the revised test requirements and software integration schedule | element implemented | the integration process; the verification process |
 | the test data | element implemented | the integration process; the verification process |
 | the test case specification | element implemented | the integration process; the verification process |
 | the software test procedure | element implemented | the integration process; the verification process |
-| the unit test plan | element implemented | the verification process |
-| the software test plan | element implemented | the verification process |
+| the verification plan: the unit test plan and the software test plan | element implemented | the verification process |
 | the test log | element implemented | the verification process |
 | the test incident report | element implemented | the quality assurance process, for problem resolution; the verification process |
 | the review minutes: of the code reviews of unit testing | element implemented | the verification process |

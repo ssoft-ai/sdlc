@@ -8,7 +8,7 @@ domain published outside the project is no process either.
 
 | Work product | Outcomes it serves | Source |
 |---|---|---|
-| the system requirements: the requirements of the model | knowledge identified | the system/software requirements definition process |
+| the system requirements specification: the requirements of the model | knowledge identified | the system/software requirements definition process |
 | the knowledge repository: the knowledge collected for earlier projects, the knowledge of proven typical solutions | knowledge identified, knowledge stored | the knowledge management process |
 | the data set: the data the knowledge is extracted from | knowledge identified, knowledge stored | the AI data engineering process |
 | the data analysis results | knowledge stored | the AI data engineering process |

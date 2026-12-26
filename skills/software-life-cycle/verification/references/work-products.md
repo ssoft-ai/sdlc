@@ -8,7 +8,7 @@ The acquirer, the other stakeholders and the participating parties of a technica
 
 | Work product | Outcomes it serves | Source |
 |---|---|---|
-| the system requirements | approach defined, element verified, readiness confirmed, evidence provided, traceability established | the system/software requirements definition process |
+| the system requirements specification | approach defined, element verified, readiness confirmed, evidence provided, traceability established | the system/software requirements definition process |
 | the software requirements specification | approach defined, element verified | the system/software requirements definition process |
 | the acceptance criteria for testing the software product | approach defined, element verified | the system/software requirements definition process |
 | the architecture description | approach defined, element verified, evidence provided, traceability established | the architecture definition process |
@@ -23,13 +23,11 @@ The acquirer, the other stakeholders and the participating parties of a technica
 | the validation data | element verified | the AI data engineering process, for choosing among the candidate models |
 | the software test procedure | element verified, evidence provided | the implementation process; the integration process |
 | the test procedure: of the system | element verified, evidence provided | the integration process |
-| the unit test plan | element verified | the implementation process |
-| the software test plan | element verified, evidence provided | the implementation process |
-| the system integration test plan | element verified | the integration process |
+| the verification plan: the unit test plan and the software test plan | element verified, evidence provided | the implementation process |
+| the verification plan: the system integration test plan and the regression test plan | approach defined, element verified | the integration process |
 | the integration plan | element verified | the integration process |
-| the software integration test plan | element verified | the architecture definition process; the design definition process; the implementation process; the integration process |
-| the system test plan | element verified, readiness confirmed | the integration process; the maintenance process, for the tests of the modified system |
-| the regression test plan | approach defined, element verified | the integration process |
+| the verification plan: the software integration test plan | element verified | the architecture definition process; the design definition process; the implementation process; the integration process |
+| the verification plan: the system test plan | element verified, readiness confirmed | the integration process; the maintenance process, for the tests of the modified system |
 | the quality management policy and procedure | approach defined, technical reviews held | the quality management process |
 | the quality plan | approach defined, technical reviews held | the quality assurance process |
 | the quality criteria | approach defined | the quality management process; the quality assurance process |
@@ -67,11 +65,8 @@ The acquirer, the other stakeholders and the participating parties of a technica
 | the verification constraints | constraints identified | the system/software requirements definition process; the architecture definition process; the design definition process |
 | the infrastructure requirements: for the enabling systems of the process | enabling inputs identified | the infrastructure management process |
 | the verification strategy | approach defined | the project planning process; the configuration management process, for the baseline |
-| the verification plan | approach defined | the project planning process; this process, which carries it out |
+| the verification plan: the test plans included, such as those of the system, of the software and of regression | approach defined, element verified | the project planning process; this process, which carries it out |
 | the quality criteria: the criteria of the quality characteristics verified | approach defined | the quality assurance process |
-| the system test plan | approach defined | this process |
-| the software test plan | approach defined | this process |
-| the regression test plan | approach defined, element verified | this process |
 | the test case specification | approach defined | this process, for regression |
 | the test data | approach defined | this process, for regression |
 | the software test procedure; the test procedure: of the system | approach defined | this process, for regression |
@@ -88,9 +83,8 @@ The acquirer, the other stakeholders and the participating parties of a technica
 | the change request: a change the work needs in an accepted output of another process, a defect found in it included | report made | the configuration management process; the system/software requirements definition process; the architecture definition process; the design definition process; the process whose accepted output the work changes |
 | the corrective action register | report made, technical reviews held | the quality assurance process; the project assessment and control process |
 | the communication record | report made, readiness confirmed, technical reviews held | the acquirer and the other stakeholders; the participating parties of the review |
-| the review minutes | technical reviews held | the project assessment and control process, for the results of the technical reviews; the participating parties of the review |
+| the review minutes: with the evaluation of the adequacy of the review | technical reviews held, evidence provided | the project assessment and control process, for the results of the technical reviews; the participating parties of the review |
 | the analysis report | technical reviews held | the participating parties of the review |
-| the acceptance record: the evaluation of the adequacy of a technical review | technical reviews held | the participating parties of the review |
-| the contract review record: of a technical review an agreement provides for | technical reviews held | the participating parties of the review |
-| the risks a technical review finds | technical reviews held | the risk management process |
+| the contract review record: beside the review minutes, of a technical review an agreement provides for | technical reviews held | the participating parties of the review |
+| the risk record: the risks a technical review finds | technical reviews held | the risk management process |
 | the configuration item: the baseline, the verification strategy | evidence provided, traceability established | the configuration management process |

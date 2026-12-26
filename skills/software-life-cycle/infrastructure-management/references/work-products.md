@@ -8,7 +8,7 @@ product is the version in force that the process updates.
 | Work product | Outcomes it serves | Source |
 |---|---|---|
 | the infrastructure requirements | requirements defined, elements specified | the project planning process; the business or mission analysis process; the stakeholder needs and requirements definition process; the system/software requirements definition process; the architecture definition process; the design definition process; the system analysis process; the implementation process; the integration process; the verification process; the transition process; the validation process; the operation process; the maintenance process; the disposal process; the measurement process, for the requirements for their enabling systems; this process, for the requirements in force |
-| the system requirements: those on the interaction of the system with the infrastructure | requirements defined | the system/software requirements definition process |
+| the system requirements specification: the requirements on the interaction of the system with the infrastructure | requirements defined | the system/software requirements definition process |
 | the process description | requirements defined, infrastructure maintained | the life cycle model management process |
 | the capacity plan | requirements defined, elements specified | the operation process |
 | the development environment plan | elements specified, elements obtained, elements implemented | the project planning process |
@@ -49,4 +49,4 @@ product is the version in force that the process updates.
 | the occupational safety plan | elements implemented | every process that uses the infrastructure |
 | the list of spare parts, tools and accessories | infrastructure maintained | this process |
 | the repair requirements | infrastructure maintained | this process; the supplier of a repair |
-| the risks to the reliable provision of the infrastructure | infrastructure maintained | the risk management process |
+| the risk record: the risks to the reliable provision of the infrastructure | infrastructure maintained | the risk management process |
