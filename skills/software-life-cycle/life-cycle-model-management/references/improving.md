@@ -13,7 +13,7 @@ Outcomes served: improvements implemented.
 | Goals | Set the goals of the improvement by what the organization needs |
 | Priority | Put the goals and the improvements in order, with the reason |
 | Plan | Plan the changes, so that each can be judged by itself |
-| Resources | Obtain, before the changes begin, the commitment of whoever controls the people, the time and the money they need |
+| Resources | Obtain, before the changes begin, the commitment of whoever controls the people, the time and the money they need, and record it in a commitment record |
 | Trial | You may try an improvement in part of the work before it holds for all of it |
 | Measuring | Measure the effect against the goals, with the values from before the change to compare with |
 | Outcome | Confirm the improvement, or correct or take back what did not help |

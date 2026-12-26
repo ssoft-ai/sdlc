@@ -142,7 +142,7 @@ Check the plan by the criteria below.
 | the training plan | says how a skill the plan names is gained |
 | the personnel record | holds the assignment and the terms of a single person |
 | the personnel evaluation record | applies the criteria the plan sets or refers to |
-| the commitment / agreement | binds a person to a project or to the organization |
+| the commitment record | holds what a person or their team has promised to a project |
 | the acquisition plan | holds how a service or a person from outside is bought |
 | the risk record | holds the risk that a person or a skill is missing |
 
