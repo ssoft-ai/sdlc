@@ -23,7 +23,7 @@ Outcomes served: obligations satisfied, responsibility transferred.
 | What stays | Name what the project still answers for afterwards, such as a warranty |
 | Open points | Name each point that keeps the agreement open |
 | Closure | Close the agreement once the deliveries are accepted, the payment is confirmed, the transfer is done and no point is open |
-| Record of closure | Give the acquirer the record of closure |
+| Record of closure | Give the acquirer the agreement closure record |
 | Project | You should pass it to the portfolio management process, which closes the project |
 
 ## The end of a published product or of its support

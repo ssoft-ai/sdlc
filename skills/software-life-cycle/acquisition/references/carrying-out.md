@@ -30,7 +30,7 @@ Outcomes served: obligations satisfied.
 | Step | What the agent does |
 |---|---|
 | Payment | Have the payment made, or whatever else was agreed in return, as the agreement says |
-| Open points | Name each point that keeps the agreement open, and have both sides agree on how it is settled |
+| Open points | Name each point that keeps the agreement open in the agreement closure record, and have both sides agree on how it is settled |
 | Closure | Close the agreement once what was agreed in return is done, the deliveries are accepted and no point is open |
-| Notice | Send the supplier a notice of completion, and keep it as the record of closure |
-| Project | You should pass the record of closure to the portfolio management process, which closes the project |
+| Notice | Send the supplier a notice of completion, and keep it with the agreement closure record |
+| Project | You should pass the agreement closure record to the portfolio management process, which closes the project |
