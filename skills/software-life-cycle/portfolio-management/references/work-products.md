@@ -9,7 +9,7 @@ party whose accountability and authority this process defines.
 | Work product | Outcomes it serves | Source |
 |---|---|---|
 | the business goals | opportunities qualified, resources allocated, authority defined | organization management |
-| the organizational structure | opportunities qualified | organization management |
+| the organizational structure description | opportunities qualified | the human resource management process |
 | the information bearing on the organization's strategic decisions: the market, the legislation, the political situation | opportunities qualified | organization management |
 | the portfolio management methods | opportunities qualified, projects sustained | organization management, where it has recorded them |
 | the market analysis report | opportunities qualified | the business or mission analysis process |
