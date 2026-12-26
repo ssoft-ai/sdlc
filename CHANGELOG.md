@@ -97,6 +97,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [measurement-report] Added the skill of recording and reporting measured values
 - [process-control-plan] Added the skill of control limits, control charts and forecasts
 - [audit-plan] Added the skill of planning audits, audit strategy and procedure included
+- [quality-record] Added the skill of the proof that a check or a trial was carried out
 
 ### Changed
 
