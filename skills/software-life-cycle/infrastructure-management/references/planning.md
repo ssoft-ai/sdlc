@@ -9,7 +9,7 @@ Outcomes served: requirements defined, elements specified, elements obtained, el
 
 | Step | What the agent does |
 |---|---|
-| Strategy | Settle how the environments, the tools and the services are created, changed and developed further |
+| Strategy | Settle the strategy of the infrastructure |
 | Wider context | You should look at the needs together with the other projects and resources of the organization, its policy and its strategic plans |
 | Limits | You should evaluate the business constraints and the dates that bear on the project |
 | What is to come | You should take into account the plans of the project and what the business will need later |
@@ -19,9 +19,8 @@ Outcomes served: requirements defined, elements specified, elements obtained, el
 | Assignment | Where the infrastructure is created or changed as a project of its own, record the assignment for it in the infrastructure requirements |
 | Design | Record in the infrastructure description how the whole is made up: its subsystems, their functions and boundaries, and their interfaces with the system |
 | Interfaces | Pass the interfaces with the system to the architecture definition process, as a change request where the architecture is accepted |
-| Setting up | You should plan how, when and in which configuration the infrastructure is set up |
-| What the plan covers | You should cover in the plan the functionality, the performance, the safety, the security, the availability, the space, the equipment, the costs and the limits of time |
+| Setting up | You should plan in the infrastructure plan how, when, at what cost and in which configuration the infrastructure is set up |
 | Plans at hand | Take into the plan the development environment and the logistics the project planning process has planned |
 | Gaps | You should propose what a recorded plan or strategy lacks |
-| Decision | Present the plan with its strategy for decision, and record it once the decision is taken |
+| Decision | Present the infrastructure plan, its strategy included, for decision, and record it once the decision is taken |
 | Data on the elements | Where the project needs it, keep in the infrastructure description the characteristics, the configuration and the state of the whole and of each element |
