@@ -148,6 +148,7 @@ Check the record by the criteria below.
 | the risk management plan | sets the scale, the acceptable levels, the categories and who decides |
 | the project plan; the release plan | name the risks that bear on them, by reference to the record |
 | the problem report | takes over when the event has occurred |
+| the corrective action register | follows an action against the risk, where the project keeps its actions there |
 | the analysis report | holds the figures an estimate of a risk rests on |
 | the decision record | holds the decision where it binds the project beyond this risk |
 | the change request | asks for a change an action needs in an accepted output |
