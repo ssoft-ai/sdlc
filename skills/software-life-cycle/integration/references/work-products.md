@@ -50,7 +50,7 @@ at the level below in the system hierarchy.
 | the test data | approach defined, internal interfaces checked, external interfaces checked | the verification process |
 | the test case specification | approach defined, internal interfaces checked | the verification process |
 | the software test procedure | approach defined, internal interfaces checked | the verification process |
-| the test procedure: of the system | approach defined, internal interfaces checked | the verification process |
+| the system test procedure | approach defined, internal interfaces checked | the verification process |
 | the software element: an element received without a check, to be verified | system integrated | the verification process |
 | the software item | system integrated | the verification process; the implementation process, for the integrated software to be packaged and stored |
 | the user documentation | system integrated | the verification process |

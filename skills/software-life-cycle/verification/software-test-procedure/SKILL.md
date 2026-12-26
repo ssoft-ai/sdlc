@@ -1,6 +1,6 @@
 ---
 name: software-test-procedure
-description: Forms and keeps the software test procedure - the instructions for setting up, running and evaluating the tests of software against its requirements, such as a test procedure, test design or test case specification or a test script -, what it holds, its states from draft through check and baseline to retirement, how it is checked, and a typical form of it. Use when tests of software - unit, integration, system or qualification tests, run by hand or as a test script - or their test cases, test data and steps are written, ordered, reviewed, baselined, revised, disabled or retired; when a test case or an expected result of it would be added, changed or removed; when a test depends on the clock, the order or another test, uses a mock, a stub or a fake, or passes without proving anything; when what it must hold or its state is in question. Not for running the tests, recording or reporting their results, planning the testing, or the tests of an installation.
+description: Forms and keeps the software test procedure - the instructions for setting up, running and evaluating the tests of software against its requirements, such as a test procedure, test design or test case specification or a test script -, what it holds, its states from draft through check and baseline to retirement, how it is checked, and a typical form of it. Use when tests of software - unit, integration, system or qualification tests, run by hand or as a test script - or their test cases, test data and steps are written, ordered, reviewed, baselined, revised, disabled or retired; when a test case or an expected result of it would be added, changed or removed; when a test depends on the clock, the order or another test, uses a mock, a stub or a fake, or passes without proving anything; when what it must hold or its state is in question. Not for running the tests, recording or reporting their results, planning the testing, the tests of a system with its devices, or the tests of an installation.
 metadata:
   sdlc-refines: verification
   sdlc-level: work-product
@@ -15,7 +15,7 @@ It takes the form the project keeps its tests in, such as a document, a test pro
 The test design specification, the test case specification and the test data may stand in the procedure or apart from it.
 Kept apart, each is this work product for its scope, and holds the elements that scope needs.
 It is the same work product whatever process forms it, such as the implementation process for the tests of the units or the integration process for those of a software item.
-A test procedure of a system holding other elements, such as hardware or manual operations, or of an installation, is another work product.
+The system test procedure, by which a system holding other elements, such as hardware or manual operations, or an installation is tested, is another work product.
 The terms and the tasks of `verification` apply to it; the rules below add what concerns the procedure itself.
 
 ## Before the work
@@ -164,6 +164,7 @@ Check the procedure by the criteria below, whatever process forms it.
 | the software design description | holds the design properties and the interfaces a procedure of unit or integration testing tests |
 | the source code | holds the software units a procedure of unit testing tests |
 | the software item; the software product | are the test items of the procedures of integration and qualification testing |
+| the system test procedure | tests the system the software belongs to, with its devices and its people, or an installation |
 | the test item transmittal report | passes the test item, with its version, to the testing the procedure carries |
 | the verification strategy; the verification plan, a test plan included | set the actions the procedure carries out, their scope, their methods and their schedule, and what is repeated after a change |
 | the test design specification | holds the test conditions the test cases of the procedure are derived from, where the project keeps them apart |
