@@ -34,7 +34,7 @@ The assessment sponsor and those assessed are roles in the organization (`refere
 | the goals: the improvement goals | improvements implemented | this process, from the analysis of the current state |
 | the improvement plan in force | improvements implemented | this process |
 | the improvement plan: its implementation in a project | improvements implemented | the project planning process |
-| the lessons learned: of a completed project | improvements implemented | the project assessment and control process, for distributing them |
+| the knowledge management record: the lessons learned of a completed project | improvements implemented | the project assessment and control process, for distributing them |
 
 ## Outputs
 

@@ -36,4 +36,4 @@ The stakeholders, those who decide on risks included, are parties outside the pr
 | the change request: a change a response needs | responses implemented | the configuration management process; the project planning process, for a change of the project plan; the process whose accepted output the response changes |
 | the corrective action register | responses selected, responses implemented | the project assessment and control process |
 | the tracking system | every outcome | the project assessment and control process |
-| the lessons learned: on risks, their sources, causes and responses | risks identified | the knowledge management process |
+| the knowledge management record: the lessons learned on risks, their sources, causes and responses | risks identified | the knowledge management process |
