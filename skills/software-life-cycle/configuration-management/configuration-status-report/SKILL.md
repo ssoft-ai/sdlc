@@ -1,6 +1,6 @@
 ---
 name: configuration-status-report
-description: Forms and keeps the configuration status report - which items make up a product and in which versions, what state they, their baselines, changes and releases are in, and how releases differ by their items -, what it holds, its states from draft through issue to correction, how it is checked, and a typical form of it. Use when it is asked what is released, installed or running in which version, what a release is built from, which changes are approved, made or still open, what differs between releases, tags or environments, or where the current version of an item is kept; when a list of the components of a product, such as a software bill of materials, is to be made. Not for the progress of the work, nor for telling users what a release changes for them.
+description: Forms and keeps the configuration status report - which items make up a product and in which versions, what state they, their baselines, changes and releases are in, and how releases differ by their items -, what it holds, its states from draft through issue to correction, how it is checked, and a typical form of it. Use when it is asked what is released, installed or running in which version, what a release is built from, which changes are approved, made or still open, what differs between releases, tags or environments, or where the current version of an item is kept; when a list of the components of a product, such as a software bill of materials, is to be made. Not for how a product is meant to be put together and set, for the progress of the work, nor for telling users what a release changes for them.
 metadata:
   sdlc-refines: configuration-management
   sdlc-level: work-product
@@ -112,6 +112,7 @@ Check the report by the criteria below.
 | Work product | Relation to the report |
 |---|---|
 | the configuration record | is what the report draws the status from |
+| the product configuration | says which elements and values the product is meant to have; the report says what is there |
 | the product release information | tells users what a release changes for them; the report states what the release is built from |
 | the release plan; the product release approval record | name the content the report shows as released |
 | the asset register | lists what the organization owns, with holder and licence, and not the versions a product is made from |
