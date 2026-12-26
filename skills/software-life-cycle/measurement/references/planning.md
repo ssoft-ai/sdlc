@@ -22,6 +22,7 @@ Outcomes served: needs defined, measures defined, data collected, data analysed,
 | Tools | Have the tools and services the measuring needs provided by the infrastructure management process, and pass it the requirements for them |
 | Those who give data | Inform those whose work gives the data of what is collected and what for |
 | Extent | You should begin with the fewest measures the decisions need |
+| Process kept steady | Where a process is to be kept steady by its figures, settle its limits and what is done at a signal in the process control plan |
 | Plan recorded | Record what is defined in the measurement plan |
 | Its decision | Present the plan, or its change, for the decision of the party that decides on the project's rules |
 | Ending a measure | Where nobody decides by a measure any more, propose to end its collection |
