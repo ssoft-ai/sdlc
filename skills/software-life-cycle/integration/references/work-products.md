@@ -28,6 +28,7 @@ at the level below in the system hierarchy.
 | the build list | approach defined, system integrated, internal interfaces checked, external interfaces checked | the implementation process; this process |
 | the implementation procedure | system integrated | the implementation process |
 | the regression test plan | approach defined, internal interfaces checked | this process |
+| the integration plan in force | approach defined, system integrated | this process |
 | the software product | system integrated, internal interfaces checked, external interfaces checked | this process, for the software item software integration assembled; the verification process, for the product prepared for system integration after software qualification testing |
 | the system | system integrated, internal interfaces checked, external interfaces checked | this process, for the previous configuration |
 | the test item transmittal report | approach defined, system integrated, internal interfaces checked | this process |
@@ -41,6 +42,7 @@ at the level below in the system hierarchy.
 | the integration constraints | constraints identified | the system/software requirements definition process; the architecture definition process; the design definition process |
 | the change request: a defect of an accepted output | constraints identified, anomalies recorded | the system/software requirements definition process; the architecture definition process; the design definition process |
 | the infrastructure requirements: for the enabling systems of the process and the changes they need | enabling inputs identified | the infrastructure management process; the stakeholders who manage those enabling systems |
+| the integration plan | approach defined | the implementation process, for the elements and the dates they are needed by; the verification process; the project planning process |
 | the system integration test plan | approach defined | the verification process |
 | the software integration test plan | approach defined, system integrated, internal interfaces checked | the verification process |
 | the system test plan | approach defined | the verification process; the maintenance process, for the tests of the modified system |
