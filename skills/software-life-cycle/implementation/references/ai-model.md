@@ -39,4 +39,4 @@ Outcomes served: model working, model building documented.
 | Frameworks | You may build on existing software frameworks with built-in models and with solutions for data processing, training, testing and orchestration |
 | Knowledge | For a heuristic model, take the knowledge from the knowledge acquisition process, acquired from experts, by the analysis of data, or by these together |
 | Formalisation | For a heuristic model, formalise the acquired knowledge in the model, explicitly by a procedural approach, or implicitly by a declarative approach with rules, with probabilities, or with rules and probabilities together |
-| Model record | Record how the model was built, such as the algorithm and the method selected with the reasons, the data it was trained and tuned on, the hyperparameter values, the experiments and their results, or, for a heuristic model, the knowledge formalised and its sources, and keep the record with the model |
+| Model record | Record in the AI model description how the model is built, from the first experiment on, and keep the description with the model |

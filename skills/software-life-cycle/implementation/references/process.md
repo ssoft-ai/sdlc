@@ -10,4 +10,4 @@
 | enabling systems available | the enabling systems or services the implementation needs are available | access obtained to each enabling system and service planned |
 | traceability established | traceability of the implemented elements is established | the traceability record, bidirectional, establishing consistency between the software units, the requirements and the design |
 | model working | for an AI system, a working model is created | the model trained and tuned until it performs adequately on the training data, or its knowledge formalised |
-| model building documented | for an AI system, the documentation of how the model was built is created | the record of how the model was built, kept with the model in the baseline |
+| model building documented | for an AI system, the documentation of how the model was built is created | the AI model description, kept with the model in the baseline |

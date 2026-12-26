@@ -12,6 +12,7 @@ The outcomes are those `references/process.md` names.
 | the operational data: the input data the model receives and the outputs it gives in operation | results logged | the operation process |
 | the configuration item: the model, its earlier versions and the data it was trained on | results logged | the configuration management process |
 | the test data: the new and updated test data | results logged | the AI data engineering process |
+| the AI model description | results logged | the implementation process, for the results of the test and the known limits |
 | the measurement plan: what is watched of a model in use, how often and by which limits | results logged, maintenance decision enabled | this process, for what it has settled |
 | the validation log | results logged, maintenance decision enabled | this process, for the validations before |
 

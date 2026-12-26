@@ -143,6 +143,7 @@ Check the record by the criteria below.
 | the knowledge management record | holds what the people of a project have learned for their own work |
 | the communication record; the meeting minutes | can hold the notes of the talk a piece comes from |
 | the decision record | holds a decision on a contradiction where it binds more than the model |
+| the AI model description | says which version of the record went into a model, and how |
 | the source code | holds the rules or the prompt built from the record |
 | the validation log; the problem report | tell of a wrong answer of the model, which can put a piece in doubt |
 | the change request | asks for the change of the model that a changed piece calls for |

@@ -147,6 +147,7 @@ Check the specification by the criteria below.
 | the problem report; the change request | ask for a correction or a change of the asset |
 | the product release information | tells what a new version changes |
 | the data set description | tells where the data of a reusable data set come from and what was done with them, to which the specification refers |
+| the AI model description | tells how a reusable model was built and what it can do, to which the specification refers |
 | the asset register | holds what the organization owns and where it is, not how it is reused |
 
 ## Example
