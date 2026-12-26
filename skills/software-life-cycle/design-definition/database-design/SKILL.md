@@ -139,7 +139,7 @@ Check the description by the criteria below.
 | Work product | Relation to the description |
 |---|---|
 | the software requirements specification | holds the requirements on the data the description meets |
-| the high level software design | says which software item owns the database |
+| the architecture description | says which software item owns the database |
 | the software design description | designs the units that reach the database, holds the requirements its software item sets on it, and refers to the description for the schema |
 | the source code | holds the definitions and the migrations that realize it |
 | the decision record | records a choice of the design that was decided apart, such as of the database system |
