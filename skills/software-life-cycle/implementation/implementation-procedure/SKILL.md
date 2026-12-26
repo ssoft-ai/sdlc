@@ -1,6 +1,6 @@
 ---
 name: implementation-procedure
-description: Forms and keeps the implementation procedure - how a software element is built, configured and packaged from its sources, such as build instructions, a build script, the build steps of a pipeline or the recipe of a container image -, what it holds, its states, how it is checked, and an example. Use when someone asks how to build the project or to describe it; when a build script, a build configuration, a packaging step or the set-up of a build environment is written, changed, reviewed or retired; when a build works on one machine and not on another, gives another result from the same sources, or needs a step nobody wrote down. Not for installing or deploying a finished product, for testing it, nor for the code of the product.
+description: Forms and keeps the implementation procedure - how a software element is built, configured and packaged from its sources, such as build instructions, a build script, the build steps of a pipeline or the recipe of a container image -, what it holds, its states, how it is checked, and an example. Use when someone asks how to build the project or to describe it; when a build script, a build configuration, a packaging step or what a build needs on a machine is written, changed, reviewed or retired; when a build works on one machine and not on another, gives another result from the same sources, or needs a step nobody wrote down. Not for installing or deploying a finished product, for testing it, nor for the code of the product.
 metadata:
   sdlc-refines: implementation
   sdlc-level: work-product
@@ -140,6 +140,7 @@ Check a version of the procedure by the criteria below, a changed one in the par
 | the software item; the package | is the result of the procedure |
 | the configuration management plan | sets the versions, the branches and the places of storage the procedure uses |
 | the software test procedure | tests the result; the procedure may run it as a step |
+| the infrastructure description | shows the environment the element is built in, how it is set up and used |
 | the installation guide | begins from the package the procedure gives |
 | the release plan | refers to the procedure for how the release is built and packaged |
 | the problem report | records a failure of a build whose cause is not known |
