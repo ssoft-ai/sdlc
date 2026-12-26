@@ -18,6 +18,7 @@ Outcomes served: information defined, representations defined.
 | Duties | Define who writes, checks, approves, keeps and removes each kind of item |
 | Access | Define who may read and who may change what, and which information is restricted |
 | Distribution | Define who receives an item without asking for it, and on what schedule or event |
+| Communication | Where people rely on hearing from each other, define in the communication procedure who is told what, when and by which means |
 | Upkeep | Define when an item is reviewed for whether it is still complete, true, available, protected and of use, such as with each release |
 | Lasting | You should provide for an item that outlives its tool or its medium, such as by a format others can read |
 | Schedule | Where items are due by a date, have their dates taken into the project plan |
