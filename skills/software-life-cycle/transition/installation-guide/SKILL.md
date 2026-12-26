@@ -140,7 +140,7 @@ Check a version of the guide by the criteria below, a changed one in the parts t
 | the installation record | records an installation carried out by the guide |
 | the product operation guide | begins where the product works |
 | the user documentation | tells how the product is used |
-| the test procedure of the installation | shows that an installation is good, where Check is not enough |
+| the system test procedure | shows that an installation is good, where Check is not enough |
 | the problem report | records an installation that fails for a reason not known |
 
 ## Example
