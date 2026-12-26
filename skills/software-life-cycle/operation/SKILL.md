@@ -185,7 +185,7 @@ Outcomes served: customer supported.
 |---|---|
 | Assistance | Where the customers or the users request it, provide them with assistance and consultation - training, documentation and the other support services the effective use of the product needs -, under the terms of the agreement where there is one |
 | Assistance content | You should include in the assistance recommended sources of training, documentation, solutions for vulnerabilities and counterfeits, and other support services |
-| Requests | Record and monitor the requests for support and the actions that follow them |
+| Requests | Record each request for support, a complaint included, as a customer request, except where it stands as a problem report or a modification request and is answered there, and monitor it with the actions that follow it |
 | Service needs | Identify and track, on an ongoing basis, the customers' service needs |
 | Forwarding | Where the resolution of a user request needs it, forward the request to the maintenance process |
 | Originators | Inform the originators of a request of the actions planned and taken on it |
