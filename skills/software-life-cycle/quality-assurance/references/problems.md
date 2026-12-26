@@ -6,8 +6,9 @@ Outcomes served: procedures implemented.
 
 | Subject | What the agent does |
 |---|---|
-| Closed loop | Establish a problem resolution process for all problems, nonconformities included, detected in the products and the activities, as a closed loop: each problem detected is reported and entered into the process, the actions on it are initiated, the parties concerned are informed, its causes are identified, analysed and eliminated where possible, its resolution is reached and distributed, its status is tracked and reported; and record it as the problem management plan: its activities, the approach to resolution, the tracking and the time limits |
-| Categories and priorities | You should include in the process a scheme of categories and priorities to classify the problems by, for trend analysis and resolution |
+| Closed loop | Establish a problem resolution process for all problems, nonconformities included, detected in the products and the activities, as a closed loop: each problem detected is reported and entered into the process, the actions on it are initiated, the parties concerned are informed, its causes are identified, analysed and eliminated where possible, its resolution is reached and distributed, and its status is tracked and reported |
+| Plan | Where a problem management plan is asked for or agreed, record the process in it |
+| No plan | Where the project has no problem management plan and none is asked for, propose one with the output of the work, and go on with the work |
 
 ## Responding to incidents and problems
 
