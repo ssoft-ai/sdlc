@@ -10,7 +10,7 @@ The users of an asset, those who know or need something, the participants of the
 | Work product | Outcomes it serves | Source |
 |---|---|---|
 | the business goals | strategy defined | the portfolio management process |
-| the asset management strategy in force | strategy defined, taxonomy defined | this process |
+| the asset management plan in force, the asset management strategy in force | strategy defined, taxonomy defined | this process |
 | the reuse strategy in force | strategy defined, knowledge developed, knowledge available, use analysed | this process |
 | the reuse policy in force | strategy defined, knowledge developed, knowledge available | this process |
 | the process assessment plan | strategy defined | the life cycle model management process |
@@ -47,7 +47,7 @@ The users of an asset, those who know or need something, the participants of the
 | Work product | Outcomes it serves | Receiver |
 |---|---|---|
 | the knowledge management strategy | strategy defined | this process: the tasks of distributing and managing knowledge and assets are carried out under it; the human resource management process, for the training of the contributors and users of knowledge assets |
-| the asset management strategy | strategy defined, taxonomy defined | this process, for the asset criteria, the classification scheme and the retirement of assets |
+| the asset management plan, the asset management strategy | strategy defined, taxonomy defined | this process, for the asset criteria, the classification scheme and the retirement of assets |
 | the reuse strategy | strategy defined, knowledge developed, knowledge available, use analysed | this process, for identifying domains, running the program and assessing it |
 | the reuse policy | strategy defined, knowledge developed, knowledge available | the architecture definition process; the implementation process, each applying assets |
 | the assessment report | strategy defined | the portfolio management process, for the decision on the program |

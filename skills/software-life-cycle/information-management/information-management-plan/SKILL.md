@@ -1,6 +1,6 @@
 ---
 name: information-management-plan
-description: Forms and keeps the plan of a project's documentation and other information - which documents, pages and records it keeps, where, in what form, for whom, who writes and approves them, when they are reviewed and how long they are kept -, such as a page on documentation in the rules for contributors, a documentation plan for a customer or a knowledge management plan, what it holds, its states, how it is checked, and an example. Use when how a project keeps its documentation is set, cleaned up or changed; when the documents a project or a release has to deliver are listed and dated; when it is asked where something belongs or who approves it. Not for writing a single document, nor for the configuration of the product.
+description: Forms and keeps the plan of a project's documentation and other information - which documents, pages and records it keeps, where, in what form, for whom, who writes and approves them, when they are reviewed and how long they are kept -, such as a page on documentation in the rules for contributors, a documentation plan for a customer or a knowledge management plan, what it holds, its states, how it is checked, and an example. Use when how a project keeps its documentation is set, cleaned up or changed; when the documents a project or a release has to deliver are listed and dated; when it is asked where something belongs or who approves it. Not for writing a single document, for the configuration of the product, nor for how libraries, components and other parts made for reuse are taken in, versioned and retired.
 metadata:
   sdlc-refines: information-management
   sdlc-level: work-product
@@ -14,7 +14,7 @@ This skill refines `information-management` for its work product, the informatio
 It takes the form the project keeps its rules in, such as a page or a section for contributors, or a document for the acquirer.
 A documentation plan, the documentation requirements, and a procedure for documents or for records are parts of it.
 A knowledge management plan is a form of it, where a project keeps knowledge with its other information; the knowledge management strategy of an organization is another work product.
-The project plan, the configuration management plan, the information security plan and the user documentation are other work products.
+The project plan, the configuration management plan, the asset management plan, the information security plan and the user documentation are other work products.
 The terms and the tasks of `information-management` apply to it; the rules below add what concerns the plan itself.
 
 ## Before the work
@@ -125,6 +125,7 @@ Check the plan by the criteria below.
 | Work product | Relation to the plan |
 |---|---|
 | the configuration management plan | says how the items under configuration management are identified, changed and released |
+| the asset management plan | says how what is made for reuse across projects is taken in, kept and retired, and holds the knowledge management strategy of the organization |
 | the project plan | holds the dates of the items beside those of the other work |
 | the information security plan | says how restricted information is protected |
 | the user documentation | is written and kept as the plan says |
