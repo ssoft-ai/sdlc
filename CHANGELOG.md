@@ -84,6 +84,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [reuse-plan] Added the skill of what is reused across products, by whom and by when
 - [reuse-proposal] Added the skill of the proposal to reuse a shared part or to offer one
 - [reuse-evaluation-report] Added the skill of what reuse has brought and who uses what
+- [asset-specification] Added the skill of describing a shared library or another reusable part
 
 ### Changed
 
