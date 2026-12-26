@@ -119,6 +119,7 @@ Check the record by the criteria below.
 | the release plan | prepares the release and names who approves it; it is carried out once the record is approved |
 | the product release criteria | are what the record holds the results of |
 | the configuration record | refers to the record at the release and holds the versions of its items |
+| the configuration status report | shows which state went out and where it is in use |
 | the delivery record | records what was delivered, to whom and when, after the approval |
 | the product release information | is published with the approved release |
 | the change request | carries a change the release brings, where its Decision places it there |

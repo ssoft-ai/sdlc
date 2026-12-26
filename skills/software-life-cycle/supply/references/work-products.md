@@ -30,6 +30,7 @@ The outcomes are those `references/process.md` names.
 | the product | product provided | the implementation process; the integration process |
 | the product release criteria | product provided | the quality assurance process |
 | the product release approval record | product provided | the configuration management process, for the delivery |
+| the configuration status report | product provided | the configuration management process, for the delivery |
 | the customer support procedure | product provided, obligations satisfied | the operation process |
 | the acceptance test plan | product provided | the acquirer |
 | the problem report | product provided | the acquirer |
