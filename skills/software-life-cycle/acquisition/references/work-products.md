@@ -14,7 +14,7 @@ The supplier, the potential suppliers and the stakeholders are parties, not proc
 | the product need assessment | request prepared | the business or mission analysis process; the stakeholder needs and requirements definition process |
 | the stakeholder requirements | request prepared, product accepted | the stakeholder needs and requirements definition process |
 | the product requirements and the service requirements | request prepared, agreement established | the system/software requirements definition process; the supplier, for the requirements it developed |
-| the infrastructure requirements, for an infrastructure element acquired | request prepared | the infrastructure management process |
+| the infrastructure requirements, for an infrastructure element acquired: the assignment for creating or changing it included | request prepared | the infrastructure management process |
 | the asset specification, for a knowledge asset acquired | request prepared | the knowledge management process |
 | the data requirements: the data the AI data engineering process requires that the project does not hold | request prepared | the AI data engineering process |
 | the system element description, for a system element the implementation strategy acquires that has one | request prepared | the implementation process |
@@ -41,7 +41,6 @@ The supplier, the potential suppliers and the stakeholders are parties, not proc
 | the acceptance plan | product accepted | the supplier |
 | the product: delivered | product accepted | the supplier |
 | the reusable object: a knowledge asset delivered | product accepted | the supplier |
-| the assignment for creating or changing the infrastructure: for an element acquired | request prepared | the infrastructure management process |
 
 ## Outputs
 

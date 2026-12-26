@@ -131,6 +131,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [supply] Had the answer to a request and the end of an agreement stand by themselves
 - [catalog] Had the processes name each work product as its skill does
 - [information-management] Stated what a document of each kind holds, such as its issuer and terms
+- [infrastructure-management] Gave access rights and switching off their own steps
 
 ### Fixed
 

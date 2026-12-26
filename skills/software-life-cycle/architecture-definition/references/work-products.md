@@ -29,7 +29,7 @@ The processes that work to the architecture receive it as the architecture descr
 | the reuse policy | candidates evaluated | the knowledge management process |
 | the reuse proposal | candidates evaluated | the knowledge management process, with its evaluation of the asset |
 | the change request | concerns addressed, concepts allocated | the system/software requirements definition process; the infrastructure management process, for the interfaces of the infrastructure with the system; the design definition process; the implementation process; the integration process; the verification process; the transition process; the validation process |
-| the design of the infrastructure: its subsystems, their functions, boundaries and interfaces with the system | context defined, elements defined | the infrastructure management process, for the interfaces with the system |
+| the infrastructure description: its subsystems, their functions, boundaries and interfaces with the system | context defined, elements defined | the infrastructure management process, for the interfaces with the system |
 | the change request: an agreed change | concerns addressed, views developed, concepts allocated | the configuration management process |
 | the decision record | candidates evaluated | the decision management process, for the selection of the architecture |
 | the traceability record | aligned with the requirements, traceability developed | the system/software requirements definition process |
