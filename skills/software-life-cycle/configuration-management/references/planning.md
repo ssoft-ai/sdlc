@@ -18,4 +18,4 @@ Outcomes served: items managed, status maintained, releases approved.
 | Deletion | You should include in that approach the procedures for deleting data |
 | Backup and storage | Ensure the integrity and the consistency of the items by planning and ensuring their backup, storage and archiving, and control their handling and their delivery |
 | Backups maintained | You should leave the maintenance of the backups to the infrastructure management process, which backs up and recovers what this process determines |
-| Handling and storage guide | Record in the handling and storage guide the storage of the items, their backup and recovery - what is copied and how it is recovered -, their master copies, the storage environment, the protection of the media and the handling of the items |
+| Handling and storage guide | Record how the items are stored, backed up, got back and handled in the handling and storage guide |
