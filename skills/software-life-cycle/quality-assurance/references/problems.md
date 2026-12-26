@@ -33,7 +33,7 @@ Outcomes served: evaluations performed, results provided.
 | Corrective action register | Record each corrective action and its state in the corrective action register |
 | Alert | Accompany, where needed, a problem of high severity that affects other systems or users with an alert notification until the correction or the change |
 | Trends | Identify and analyse the trends in incidents and problems, by their categories and priorities where the scheme sets them |
-| Improvement opportunity | Pass each improvement the trends show to the life cycle model management process as an improvement opportunity |
+| Improvement proposal | Pass each improvement the trends show to the life cycle model management process as an improvement proposal |
 | Status | Keep the stakeholders informed of the status, the forecasts and the responses of incidents and problems, and the current status of each recorded problem known, recording it in a problem status report |
 | Tracking | Track incidents and problems to their resolution and closure |
 | Lessons | You should record the lessons learned from incidents and problems and take them into account in the work of the project |

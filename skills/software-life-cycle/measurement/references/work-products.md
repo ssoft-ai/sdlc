@@ -39,7 +39,7 @@ The acquirer is the other party to the agreement; the users of the product are t
 | the quality measure | data collected, data analysed, information provided | the life cycle model management process; the quality assurance process; the verification process; the project assessment and control process, for the management reviews |
 | the service level measure | data collected, data analysed, information provided | the operation process; every other process that decides on the results |
 | the process performance data | data collected, data analysed | the project planning process; the project assessment and control process; the portfolio management process; the life cycle model management process; the quality management process; the quality assurance process |
-| the customer satisfaction data | data collected, data analysed | the life cycle model management process, for the improvement opportunities; every other process that decides on the results |
+| the customer satisfaction data | data collected, data analysed | the life cycle model management process, for the improvement proposals; every other process that decides on the results |
 | the customer satisfaction survey | data collected, data analysed, information provided | every process that decides on the results |
 | the benchmarking data | information provided | every process that decides on the results |
 | the data and models for analysis | data collected, data analysed | the system analysis process, for the data of its analysis |
