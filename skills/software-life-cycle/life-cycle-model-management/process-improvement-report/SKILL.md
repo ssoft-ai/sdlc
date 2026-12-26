@@ -116,6 +116,7 @@ Check the report by the criteria below.
 
 | Work product | Relation to the report |
 |---|---|
+| the measurement report | gives the values the report judges by |
 | the improvement plan | holds the goals the report measures against; its recommendations lead to the next plan |
 | the progress report | tells how a project stands against its plan, not how its way of working does |
 | the process assessment report | rates by a scale how well processes are carried out |

@@ -123,6 +123,7 @@ Check the plan by the criteria below.
 | the quality plan | sets the quality goals some measures show |
 | the project plan; the risk record | name values watched for a date or a risk |
 | the service level agreement; the contract | set values promised to the acquirer |
+| the measurement report | holds the values collected by the plan, and what they say |
 | the service report; the progress report | give the values to their readers |
 | the capacity plan | uses the values of load and their limits |
 | the customer satisfaction survey | collects what customers say, for a measure of it |

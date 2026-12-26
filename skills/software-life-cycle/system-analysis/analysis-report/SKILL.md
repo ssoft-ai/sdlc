@@ -134,6 +134,7 @@ Check the report by the criteria below.
 | the decision record | holds the choice made on the report, with its reasons; the report may hold the choice too, where the process that calls for the analysis asks for it or the project keeps no decision record |
 | the modification request; the progress report; the review minutes | refer to the report for the analysis of the request, of a deviation or of the results of the review |
 | the problem report | holds the analysis of a problem, or refers to the report where that is kept apart |
+| the measurement report | tells the values of a measure; the report may draw on them |
 | the verification report | says whether a requirement is met; the report says what holds and why |
 | the system analysis strategy | sets which questions are analysed, by which methods and with which rigor |
 | the requirements specification; the architecture description; the design description | take values and choices from the report, and refer to it as their ground; an analysis of the requirements themselves is a report too |
