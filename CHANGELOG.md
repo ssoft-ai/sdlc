@@ -122,6 +122,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [data-requirements] Added the skill of the data an AI model needs
 - [data-set-description] Added the skill of what a data set holds and where it is from
 - [validation-log] Added the skill of the checks of an AI model in use
+- [infrastructure-requirements] Added the skill of what an environment or a tool has to do
 
 ### Changed
 
