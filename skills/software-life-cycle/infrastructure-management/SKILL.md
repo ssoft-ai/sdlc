@@ -79,7 +79,7 @@ Where only the infrastructure description or the asset register is to be drawn u
 | Description | Enter the element in the infrastructure description, with the instructions someone needs to work with it |
 | Into service | Put the element into service once it is shown to meet its requirements, and by the time the work that needs it begins |
 | Handover | Tell those who are to work with the element that it is there, and record this as the delivery record |
-| Asset register | You should enter the element in the asset register, the list of the project's tools, services, devices and accounts |
+| Asset register | You should enter the element in the asset register |
 | Support | Help those who work with the infrastructure, such as with a question or where it fails them |
 
 ## Access rights
