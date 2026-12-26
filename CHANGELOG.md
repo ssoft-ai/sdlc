@@ -54,6 +54,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [life-cycle-policy-and-procedure] Added the skill of the rules all work of a project follows
 - [process-description] Added the skill of the description of a recurring kind of work
 - [improvement-plan] Added the skill of the plan for improving how work is done
+- [process-improvement-report] Added the skill of the report on whether an improvement helped
 
 ### Changed
 
