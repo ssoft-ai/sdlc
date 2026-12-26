@@ -1,22 +1,15 @@
 # A project of an AI system
 
-These rules add to `SKILL.md` where a project of the portfolio, a potential one included,
-develops, uses or supports an AI system, as `software-life-cycle` defines one.
+These rules add to `SKILL.md` and to `references/assessing.md` where a project of the portfolio, a potential one included, develops, uses or supports an AI system, as `software-life-cycle` defines one.
 
-## Defining and authorizing projects
+## Choosing, starting and assessing
 
-Outcomes served: opportunities qualified, resources allocated.
-
-| Step | What the agent does |
-|---|---|
-| Opportunities | You should consider, when you identify capabilities and business opportunities, the opportunities for innovation that AI can open through a new project |
-| Competence | You should take into account, when you define and allocate the resources of a new project, that AI needs special knowledge and competence, and pass that need to the human resource management process |
-| Common approach | You should identify, above all where AI is new to the organization, the aspects common to several projects and propose a common approach to them: reuse of common elements or platforms of AI systems, and knowledge sharing between teams |
-
-## Assessing the portfolio
-
-Outcomes served: projects sustained.
+Outcomes served: opportunities qualified, resources allocated, projects sustained.
 
 | Step | What the agent does |
 |---|---|
-| AI risks | You should take into account, when you assess the projects of the portfolio, the risks specific to AI, passed to the risk management process, and that experimentation to train an acceptable machine learning model can take a long time |
+| Opportunities | You should consider which new capabilities and business opportunities AI can open through a new project |
+| Means | You should take into account that AI needs special knowledge and competence, and pass that need to the human resource management process |
+| Common approach | You should look for what several projects have in common, above all where AI is new to the organization, and propose a common approach to it, such as shared elements or platforms or an exchange of knowledge between the teams |
+| Risks | You should take into account the risks specific to AI when you assess a project |
+| Time | You should take into account that experiments to train an acceptable machine learning model can take long |

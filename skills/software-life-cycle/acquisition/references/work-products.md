@@ -8,7 +8,7 @@ The supplier, the potential suppliers and the stakeholders are parties, not proc
 
 | Work product | Outcomes it serves | Source |
 |---|---|---|
-| the business goals | request prepared, supplier selected | the portfolio management process |
+| the organization strategy: the business goals | request prepared, supplier selected | the portfolio management process |
 | the market analysis report | request prepared | the business or mission analysis process |
 | the decision record: the selected solution class | request prepared | the business or mission analysis process |
 | the product need assessment | request prepared | the business or mission analysis process; the stakeholder needs and requirements definition process |
