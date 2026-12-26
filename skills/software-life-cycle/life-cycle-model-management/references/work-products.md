@@ -28,7 +28,7 @@ The assessment sponsor and those assessed are roles in the organization (`refere
 | the assessment data | processes maintained | all life cycle processes |
 | the process assessment report | processes maintained, improvements implemented | this process, from the assessment |
 | the communication record: feedback | processes maintained, improvements implemented | the stakeholders |
-| the improvement opportunity | improvements implemented | all life cycle processes, from the feedback of the work; the quality assurance process |
+| the improvement proposal | improvements implemented | all life cycle processes, from the feedback of the work; the quality assurance process |
 | the customer satisfaction data | improvements implemented | the measurement process |
 | the evaluation report | improvements implemented | the quality assurance process |
 | the goals: the improvement goals | improvements implemented | this process, from the analysis of the current state |
@@ -60,7 +60,7 @@ The assessment sponsor and those assessed are roles in the organization (`refere
 | the assessment results repository | processes maintained | the information management process |
 | the backup / recovery record | processes maintained | the information management process |
 | the communication record | processes maintained, improvements implemented | the assessment sponsor; the stakeholders |
-| the improvement opportunity | improvements implemented | this process, for improvement |
+| the improvement proposal | improvements implemented | this process, for improvement |
 | the commitment / agreement: the commitment of resources | improvements implemented | this process, for the improvement actions |
 | the goals: the improvement goals | improvements implemented | this process, for confirming the effects |
 | the improvement plan | improvements implemented | the project planning process; the quality management process |
