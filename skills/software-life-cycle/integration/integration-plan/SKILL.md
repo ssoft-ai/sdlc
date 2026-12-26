@@ -123,7 +123,7 @@ Check the plan by the criteria below.
 
 | Work product | Relation to the plan |
 |---|---|
-| the architecture description; the interface requirements | give the parts and the interfaces the plan combines |
+| the architecture description; the interface description; the interface requirements | give the parts and the interfaces the plan combines |
 | the integration strategy; the regression strategy | set the order and its ground, and what Repeated checks holds, where they stand apart |
 | the project plan | holds the dates the plan has to fit |
 | the verification plan, an integration test plan included | gives the test requirements and the software integration schedule the plan builds on, and holds how the checks are performed |

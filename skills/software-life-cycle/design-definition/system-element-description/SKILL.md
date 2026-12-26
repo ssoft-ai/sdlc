@@ -46,7 +46,7 @@ What a document of the maker or another work product already states, name by a r
 | Requirements | always | the requirements the element has to meet, each with the system requirement or the decision it comes from |
 | Way of obtaining | always | how it is obtained, such as made, bought, reused or done by people, and what it is made with or which product it is |
 | Characteristics | always | what is measured or seen on the element, such as size, capacity, speed or material, each with its value, and with its limits where the step Limits of values of `design-definition` requires them |
-| Interfaces | always | each connection to another element, to people or to the surroundings, with what passes and in which form, so that both sides can be built apart |
+| Interfaces | always | each connection to another element, to people or to the surroundings, with what passes and in which form, so that both sides can be built apart, or the reference to its interface description |
 | Behaviour | the element changes its state or answers to something | its states, what it answers to what, and in which time |
 | Failure | the rest of the system has to notice or bear its failure | how it is seen that the element has failed, what it then does, and what the rest of the system has to do |
 | Work of people | people do a part of the work or are the element | what they do, when, with what, and what they have to know |
@@ -134,6 +134,7 @@ Check the description by the criteria below.
 | the system requirements specification | holds the requirements that are allocated to the elements |
 | the architecture description | divides the system into elements and says how they work together; the description refines it |
 | the interface requirements | hold the requirements of an interface where they are recorded apart |
+| the interface description | describes an interface of the element where it is recorded apart |
 | the software design description; the database design | take its place for software and for a database |
 | the integration plan | says when the element is put together with the others |
 | the change request | asks for a change of a baselined version |
