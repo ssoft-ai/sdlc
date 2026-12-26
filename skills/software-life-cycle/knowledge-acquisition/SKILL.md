@@ -71,11 +71,8 @@ Outcomes served: knowledge stored, traceability ensured.
 
 | Step | What the agent does |
 |---|---|
-| Record | Record as the acquired knowledge the scope, the criteria, the sources selected and what was found out |
+| Record | Record what you find out in the acquired knowledge while you gather it, so that it can be followed back to its source |
 | Place | Where the project names no place for it, propose one |
-| Traceability | Keep each piece of knowledge traceable to its source and to the scope and the criteria it was acquired under |
-| Supposed | Mark what is concluded or supposed rather than said by a source |
-| Single pieces | You should state each piece so that it can be checked and encoded by itself, such as a rule with its condition and its exceptions |
 | Changes | Where a source, the scope or a criterion changes, check the knowledge that rests on it and correct what no longer holds |
 | Passing on | Pass the knowledge, and each change of it, to those who build or update the model by it or prepare its data |
 | Sharing | You may offer it to other projects through the knowledge management process |
