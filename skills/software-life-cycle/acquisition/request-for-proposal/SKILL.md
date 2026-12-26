@@ -1,6 +1,6 @@
 ---
 name: request-for-proposal
-description: Forms and keeps the request for proposal - what a project tells possible suppliers of the work it wants done, and what they are to answer -, such as a request for a quote, a tender, a call for bids or a mail to freelancers, what it holds, its states, how it is checked, and an example. Use when offers for a product, a service or development work are asked for; when a brief for an agency or a contractor is written; when questions of bidders are answered or a request is changed. Not for the answer to such a request, for the agreement that follows, or for the plan of the purchase.
+description: Forms and keeps the request for proposal - what a project tells possible suppliers of the work it wants done, and what they are to answer -, such as a request for a quote, a tender, a call for bids or a mail to freelancers, what it holds, its states, how it is checked, and an example. Use when offers for a product, a service or development work are asked for; when a brief for an agency or a contractor is written; when questions of bidders are answered or a request is changed. Not for working out what a service has to do, for the answer to such a request, for the agreement that follows, or for the plan of the purchase.
 metadata:
   sdlc-refines: acquisition
   sdlc-level: work-product
