@@ -50,6 +50,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [measurement-plan] Added the skill of what a project measures and for which decision
 - [product-need-assessment] Added the skill of a case for or against building something
 - [operational-concept] Added the skill of the operational concept
+- [stakeholder-requirements] Added the skill of the stakeholder requirements
 
 ### Changed
 
