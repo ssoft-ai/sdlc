@@ -117,6 +117,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [commitment-record] Added the skill of what was promised to a project inside a company
 - [decision-making-strategy] Added the skill of who decides what in a project and how
 - [system-analysis-strategy] Added the skill of what is measured or tried before a decision
+- [service-requirements] Added the skill of what a service has to do before it is bought
 
 ### Changed
 

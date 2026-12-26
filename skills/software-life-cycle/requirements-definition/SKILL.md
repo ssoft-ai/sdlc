@@ -1,6 +1,6 @@
 ---
 name: requirements-definition
-description: Produces measurable requirements for the software and its parts, with rationale and acceptance criteria. Use when a stated need - a feature request, "the system must ..." - becomes a spec, a technical or interface requirement, or acceptance criteria; when a spec is checked, changed or traced; when a requirement names an implementation.
+description: Produces measurable requirements for the software, its parts and the services obtained or provided, with rationale and acceptance criteria. Use when a stated need - a feature request, "the system must ..." - becomes a spec, a technical or interface requirement, or acceptance criteria; when a spec is checked, changed or traced; when a requirement names an implementation.
 metadata:
   sdlc-refines: software-life-cycle
   sdlc-level: process
@@ -42,7 +42,7 @@ Take an explicit request that names a requirement or a change to it as the decis
 | a problem of the requirements is found, such as a characteristic a requirement or the set lacks | `references/problems.md` | Analysis; Feedback; Agreement |
 | a requirement admits alternative solutions, or the feasibility, affordability or balance of a solution is in question | `references/solutions.md` | Analysis |
 | the requirements carry measures of effectiveness, or the technical achievement of the system is to be assessed | `references/measures.md` | Analysis |
-| the requirements of a whole system are specified, or the system is acquired or supplied under an agreement | `references/whole-set.md` | Requirement |
+| the requirements of a whole system are specified, or the system or a service is acquired or supplied under an agreement | `references/whole-set.md` | Requirement |
 | the system is an AI system or includes one, as `software-life-cycle` defines one | `references/ai-system.md` | Function; Requirement |
 | the outcomes of the process are checked, assessed or reported on | `references/process.md` | none: the file is consulted |
 | the source of an input or the receiver of an output is named | `references/work-products.md` | any step |
