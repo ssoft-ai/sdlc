@@ -90,6 +90,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [personnel-record] Added the skill of the record of a person and their assignments
 - [personnel-evaluation-record] Added the skill of expecting and judging the work of a person
 - [organizational-structure-description] Added the skill of who leads and who decides what
+- [training-evaluation-report] Added the skill of the report on what a training has brought
 
 ### Changed
 
