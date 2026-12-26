@@ -94,6 +94,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [process-assessment-plan] Added the skill of planning how well processes are assessed
 - [process-assessment-report] Added the skill of rating how well processes are carried out
 - [improvement-proposal] Added the skill of ideas for a better way of working
+- [measurement-report] Added the skill of recording and reporting measured values
 
 ### Changed
 
