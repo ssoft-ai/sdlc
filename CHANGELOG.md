@@ -28,6 +28,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [product-operation-guide] Added the skill of the runbook and the operations manual
 - [incident-report] Added the skill of the incident report and the post-mortem
 - [customer-support-procedure] Added the skill of the support page and the way of complaints
+- [service-report] Added the skill of the report on how a service did in a period
 
 ## [0.3.0] - 2026-12-23
 
