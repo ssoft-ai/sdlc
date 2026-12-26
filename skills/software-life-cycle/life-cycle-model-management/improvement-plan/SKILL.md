@@ -127,7 +127,7 @@ Check the plan by the criteria below.
 | Work product | Relation to the plan |
 |---|---|
 | the process improvement report | tells what the plan has brought |
-| the evaluation report; the incident report; the problem report | show what calls for an improvement |
+| the process assessment report; the evaluation report; the incident report; the problem report | show what calls for an improvement |
 | the life cycle policy and procedure; the process description | are changed by the improvement |
 | the measurement plan | holds the measures followed beyond the plan |
 | the quality plan | holds the evaluations of a project; the plan changes how they are done |

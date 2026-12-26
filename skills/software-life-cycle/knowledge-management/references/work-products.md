@@ -50,7 +50,7 @@ The users of an asset, those who know or need something, the participants of the
 | the asset management plan, the asset management strategy | strategy defined, taxonomy defined | this process, for the asset criteria, the classification scheme and the retirement of assets |
 | the reuse strategy | strategy defined, knowledge developed, knowledge available, use analysed | this process, for identifying domains, running the program and assessing it |
 | the reuse policy | strategy defined, knowledge developed, knowledge available | the architecture definition process; the implementation process, each applying assets |
-| the assessment report | strategy defined | the portfolio management process, for the decision on the program |
+| the process assessment report | strategy defined | the portfolio management process, for the decision on the program |
 | the evaluation report: of an audit | strategy defined | the portfolio management process |
 | the reuse plan | knowledge developed, knowledge available | the project planning process, for the assets the project applies |
 | the knowledge repository | strategy defined, knowledge available | the human resource management process; all life cycle processes, which apply knowledge; the knowledge acquisition process, for the knowledge earlier projects collected and the knowledge of proven typical solutions |

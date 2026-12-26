@@ -1,6 +1,6 @@
 ---
 name: evaluation-report
-description: Forms and keeps the evaluation report, an audit report included - how far a product, a process, a tool, a supplier or a way of working meets given criteria, on what evidence, with what findings -, what it holds, its states, how it is checked, and an example. Use when a repository, a dependency, a team's practice or a document is assessed, audited or scored against rules, a standard or a checklist, and the result is to be told; when it is asked how well something complies or where it falls short; when an audit is answered or its findings are closed. Not for the results of tests, the findings of a review of a change, choosing among options, nor for the status of a project.
+description: Forms and keeps the evaluation report, an audit report included - how far a product, a process, a tool, a supplier or a way of working meets given criteria, on what evidence, with what findings -, what it holds, its states, how it is checked, and an example. Use when a repository, a dependency, a team's practice or a document is assessed, audited or scored against rules, a standard or a checklist, and the result is to be told; when it is asked how well something complies or where it falls short; when an audit is answered or its findings are closed. Not for how mature or capable a way of working is by a scale, the results of tests, the findings of a review of a change, choosing among options, nor for the status of a project.
 metadata:
   sdlc-refines: quality-assurance
   sdlc-level: work-product
@@ -17,7 +17,7 @@ The acknowledgement of an audit, by which the audited party confirms its result 
 A supplier evaluation report, which tells how a supplier performs or answers the selection criteria, and a customer satisfaction report are this work product too.
 An evaluation is an audit where the parties agreed on it as one and those who evaluate have no part in what they evaluate.
 An answer to a question takes the rules below without becoming an output of the project.
-The verification report, the validation report, the review minutes, the problem report, the assessment report of a process, the personnel evaluation record, the decision record and the progress report are other work products.
+The verification report, the validation report, the review minutes, the problem report, the process assessment report, the personnel evaluation record, the decision record and the progress report are other work products.
 The terms and the tasks of `quality-assurance` apply to it; the rules below add what concerns the report itself.
 
 ## Before the work
@@ -139,7 +139,7 @@ Check the report by the criteria below.
 | the problem report | carries a finding to its resolution |
 | the verification report; the validation report | tell whether a product meets its requirements or serves its use |
 | the review minutes | hold the findings of a review meeting, one of an audit included |
-| the assessment report | tells how capable a process is |
+| the process assessment report | tells by a scale how well a process is carried out |
 | the decision record | chooses among options an evaluation has compared |
 | the corrective action register | holds the state of the actions the findings led to |
 
