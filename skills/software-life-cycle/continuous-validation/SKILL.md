@@ -1,6 +1,6 @@
 ---
 name: continuous-validation
-description: Monitors an AI model in production - its input data against the data it was trained on, its performance on updated test data, its outputs and the other indicators set to change over time -, logs every validation and decides on retraining when the model deviates. Use when data drift or concept drift of a deployed model is checked; when the monitoring of a model in use, its metrics or its frequency is set up; when a deviation calls for a retraining decision, guardrails, a fallback to a safe model or a rollback of a model that learns by itself. Not for testing a model before its deployment, nor for keeping the service running.
+description: Checks whether an AI model in use still works as it should - whether its inputs have drifted from the data it was made with, whether its answers get worse - and has something done where it does not. Use when it is asked whether a deployed model, a model behind an API included, is still good; when drift, falling accuracy or strange answers are met in use; when the monitoring of a model, its limits or its frequency is set up; when it is asked whether to retrain it; when guardrails, a switch to a safe model or an automatic rollback is considered. Not for testing a model before it is put into use, for retraining it, nor for keeping the service it runs in going.
 metadata:
   sdlc-refines: software-life-cycle
   sdlc-level: process
@@ -8,27 +8,28 @@ metadata:
 
 # Continuous validation
 
-Force: a bare imperative is a duty - the work is wrong or harmful without it; "you should" lets
-you depart with a stated reason; "you may" grants a permitted option, not a duty.
+Force: a bare imperative is a duty - the work is wrong or harmful without it; "you should" lets you depart with a stated reason; "you may" grants a permitted option, not a duty.
 
-This skill refines `software-life-cycle` for the continuous validation process of an AI system: its
-models are monitored to keep performing satisfactorily over time, and their performance is shown.
-Carry out its tasks under the organization's policy and procedures, where set.
+This skill refines `software-life-cycle` for the continuous validation process of an AI system: its models are watched in use, so that they keep working as they should although the data they meet and the behaviour wanted of them change.
+Follow the organization's policy and procedures for this process, where the organization has set them.
+You may leave out a step of this skill whose result the project already holds or whose subject the work does not touch.
 
-A model is meant to model a desired behaviour, which can change over time, as can the operational
-data the model meets; data drift and concept drift are therefore measured and monitored on test
-data. The process extends the quality assurance process to a model in use. Monitoring a model
-differs from monitoring the system in operation, which the operation process does; the model is
-tested before its deployment by the verification process, and updated by the maintenance process;
-the monitoring metrics this skill measures by are developed by the transition process, the
-validation process, the operation process and the maintenance process.
-
-| Term | For a model in use |
+| Term | Meaning |
 |---|---|
-| validation | a check of the model in use, at the frequency of validation, by the tasks of Monitoring the model |
-| validation log | the record of the validations: when each ran, the data and the indicators it checked, the measures obtained and the deviations found |
-| monitoring metrics | the measures of the model in use, developed from the factors found to affect its performance in operation |
-| deviation | a departure of the input data, the performance, the outputs or another monitored indicator of the model from what the monitoring metrics accept |
+| model in use | a model that serves its users, one of another provider that the system calls included |
+| validation | a check of the model in use, one made for a single request included |
+| monitoring metric | a measure of the model in use, chosen by what can make the model worse |
+| deviation | a departure of what is watched from what it is compared with or from what the project requires of it |
+| validation log | what the project has recorded on its validations |
+
+Leave these to another process:
+
+| Act | Process |
+|---|---|
+| a model is tested before it is put into use | verification; validation |
+| the service a model runs in is watched and kept going | operation |
+| a model is retrained, corrected or set back to an earlier version | maintenance |
+| test data are brought up to date | AI data engineering |
 
 ## Before the work
 
@@ -42,9 +43,8 @@ validation process, the operation process and the maintenance process.
 
 | Situation | File | Enters at |
 |---|---|---|
-| guardrails bounding the outputs of the model, or a safe alternative model, are defined for it | `references/guardrails.md` | Decision |
-| the system learns continuously and automatically, without human involvement | `references/automatic-learning.md` | Requirements |
-| the process is assessed or reported on | `references/process.md` | none: the file is consulted |
+| the model learns in use by itself, such as by retraining every night, with nobody deciding on each change | `references/automatic-learning.md` | Response |
+| the outcomes of the process are checked, assessed or reported on | `references/process.md` | none: the file is consulted |
 | the source of an input or the receiver of an output is named | `references/work-products.md` | any step |
 
 ## Setting up the validation
@@ -53,34 +53,42 @@ Outcomes served: results logged.
 
 | Step | What the agent does |
 |---|---|
-| Plan | Where the project plans provide for setting up continuous validation, set it up as they provide |
-| Requirements | Set up the validation to meet the requirements for continuous validation that the system requirements set |
-| Indicators | Identify, from the system requirements, the indicators and characteristics of the model expected to change over time, such as its execution time, its transparency and its fairness |
-| Metrics | Measure the model by the monitoring metrics developed for it |
-| Frequency | Determine the frequency of validation |
+| Requirements | Where the project has requirements or plans for the validation, set it up by them |
+| What is watched | Settle what is watched: the inputs of the model, its performance or its outputs, and whatever else can be expected to change over time, such as its execution time, its transparency or its fairness |
+| Metrics | Settle the monitoring metrics, beginning with those the project has developed for the model already |
+| Limits | Settle for each metric from which value on a deviation is significant |
+| Compared with | Where the data the model was trained on are not at hand, such as for the model of another provider, keep inputs and outputs from a time when it worked well to compare with |
+| Frequency | Settle how often the model is validated, by how fast its surroundings change and what a wrong answer costs |
+| Response | Where the project has not defined what is done at a deviation, propose it, such as guardrails that bound the outputs or a safe model to switch to |
+| Record | Record what is settled in the measurement plan |
 
-## Monitoring the model
+## Validating the model
+
+Outcomes served: results logged.
+
+| Step | What the agent does |
+|---|---|
+| Data drift | Check whether the inputs the model receives deviate from the data it was trained on or, where these are not at hand, from the inputs kept to compare with |
+| Concept drift | Measure the performance of the model on updated test data, or look for anomalies in its outputs or in their distribution, such as by comparing recent outputs with earlier ones |
+| Other values | Check whatever else is watched |
+| Validation log | Record each validation in the validation log, one without a deviation included |
+| Its content | State in it when the validation ran, the version of the model, the data and the metrics checked, the values obtained and the deviations found |
+| Passing on | Pass the log to the maintenance and the quality assurance processes and, where the data have drifted, to the AI data engineering process |
+
+## Acting on a deviation
 
 Outcomes served: results logged, maintenance decision enabled.
 
 | Step | What the agent does |
 |---|---|
-| Data drift | Monitor data drift by checking the input data the model receives in operation, and the updated test data that stand for them, against the data it was trained on, kept with the model under configuration management, to establish whether they deviate from them |
-| Concept drift | Monitor concept drift by measuring the performance of the model on the updated test data the AI data engineering process passes, or by detecting anomalies in the output values of the model or in their distribution, such as by comparing its recent outputs with earlier ones |
-| Other indicators | Monitor the other indicators and characteristics identified as expected to change over time |
-| Log | Document the results of every validation in the validation log |
-| Passing on | Pass the validation log to the processes acting on it: the maintenance process, which updates the model; the quality assurance process, which evaluates the quality of a model in use; the AI data engineering process, which refreshes the data where drift is found |
-
-## Acting on deviations
-
-Outcomes served: maintenance decision enabled.
-
-An update of the model that this skill calls for starts as `software-life-cycle` states for
-retraining or updating a model in use.
-
-| Step | What the agent does |
-|---|---|
-| Other problems | Where a deviation points to a problem other than drift, such as a problem of the data quality or a failure of the system, pass a problem report of it to the quality assurance process, for problem resolution, and to the maintenance process |
-| Decision | Where a validation finds a deviation, decide, by the monitoring metrics, whether the deviation is significant and whether to carry out maintenance of the model |
-| Timing | In deciding on maintaining the model, you should weigh the changes of the operational processes the model serves, the data drift and the loss of accuracy detected, and the time since the model was last updated or, where it never was, created |
-| Significant deviation | Where the decision finds a deviation significant, pass to the maintenance process a change request for updating the model - retraining it or having it learn continuously, for a machine learning model; updating it by knowledge engineering, for a heuristic model -, with the validation log it rests on |
+| Significance | Judge by the monitoring metrics whether the deviation is significant |
+| Guardrails | Where it is significant and guardrails are defined for the model, have them applied |
+| Safe model | Where it is significant and no guardrails are defined, have the system switched to the safe model defined for the case |
+| Neither | Where it is significant and neither is defined, present to the user what can be done until the model is right again |
+| Cause | Find out whether the deviation comes from drift or from something else, such as faulty data or a failure of the system |
+| Other problem | Where it comes from something else, pass a problem report to the quality assurance and the maintenance processes |
+| Proposal | Where a significant deviation comes from drift, propose to update the model, such as by retraining it, by having it learn continuously or by new knowledge for its rules |
+| What to weigh | You should weigh in the proposal how the work the model serves has changed, how far the data have drifted, how much accuracy is lost and how long ago the model was made or last updated |
+| Decision | Where the update is not decided already, such as by a criterion set when the model was put into use, present the values the proposal rests on, or those that make an update needless, to the user, or to whoever decides on the model, for the decision |
+| Change request | Where the update is decided, pass a change request for it, with the validation log, to the maintenance process |
+| Outcome | Record in the validation log what was done and decided about the deviation |

@@ -12,11 +12,14 @@ The outcomes are those `references/process.md` names.
 | the operational data: the input data the model receives and the outputs it gives in operation | results logged | the operation process |
 | the configuration item: the model, its earlier versions and the data it was trained on | results logged | the configuration management process |
 | the test data: the new and updated test data | results logged | the AI data engineering process |
+| the measurement plan: what is watched of a model in use, how often and by which limits | results logged, maintenance decision enabled | this process, for what it has settled |
+| the validation log | results logged, maintenance decision enabled | this process, for the validations before |
 
 ## Outputs
 
 | Work product | Outcomes it serves | Receiver |
 |---|---|---|
+| the measurement plan: what is watched of a model in use, how often and by which limits | results logged | the measurement process; this process |
 | the validation log | results logged, maintenance decision enabled | the maintenance process, for updating the model; the quality assurance process, for evaluating the quality of a model in use; the AI data engineering process, for refreshing the data where drift is found |
-| the change request: an update of the model that a significant deviation calls for | maintenance decision enabled | the maintenance process |
+| the change request: an update of the model decided because of a significant deviation | maintenance decision enabled | the maintenance process |
 | the problem report: a problem other than drift that a deviation points to, such as of the data quality or a failure of the system | maintenance decision enabled | the quality assurance process, for problem resolution; the maintenance process |
