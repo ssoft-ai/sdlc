@@ -1,9 +1,9 @@
 # Work products of project planning
 
-The outcomes are those `references/process.md` names. Where this process is the source and the
-receiver, the work product is the version in force that the process updates. The acquirer is a party
-outside the life cycle; the project's stakeholders are parties outside the project or within the
-organization, not processes.
+The outcomes are those `references/process.md` names.
+Where this process is the source and the receiver, the work product is the version in force that the process updates.
+The acquirer is a party outside the life cycle.
+The project's stakeholders are parties outside the project or within the organization, not processes.
 
 ## Inputs
 
@@ -16,6 +16,7 @@ organization, not processes.
 | the commitment / agreement | resources requested, plans activated | the portfolio management process, for the project's authority; the human resource management process, for the commitment of resources |
 | the record of the portfolio decision | plans activated | the portfolio management process: the authorization, redirection, suspension, cancellation or closure of the project |
 | the quality goals | plans defined | the quality management process |
+| the quality plan | plans defined | the quality assurance process |
 | the life cycle model | plans defined, resources requested | the life cycle model management process, for the organization's models; the implementation process, for the implementation model; this process |
 | the process description | plans defined | the life cycle model management process |
 | the process repository | plans defined | the life cycle model management process |
@@ -23,7 +24,6 @@ organization, not processes.
 | the software development methodology | plans defined | the life cycle model management process |
 | the analysis report | plans defined | the life cycle model management process, for the analysis of processes |
 | the improvement plan | plans defined | the life cycle model management process |
-| the plan | plans defined | this process; the life cycle model management process |
 | the work breakdown structure | plans defined, resources requested | this process |
 | the project network diagram | plans defined | this process |
 | the schedule | plans defined, resources requested | this process |
@@ -42,7 +42,6 @@ organization, not processes.
 | the development environment plan | plans defined, resources requested | this process; the infrastructure management process |
 | the logistics support plan | plans defined, resources requested | this process; the infrastructure management process |
 | the product release strategy | plans defined | this process |
-| the release plan | plans defined | this process |
 | the acquisition plan | plans defined, resources requested | this process; the acquisition process, for the plan it keeps |
 | the reuse plan | plans defined | the knowledge management process |
 | the verification strategy | plans defined | the verification process |
@@ -51,7 +50,7 @@ organization, not processes.
 | the transition strategy | plans defined | the transition process |
 | the verification plan | plans defined | the verification process |
 | the validation plan | plans defined | the validation process |
-| the project plan | plans defined, roles defined, resources requested, plans activated | this process; the project assessment and control process, for replanning; the portfolio management process, for the plan it authorized; the implementation process, for the implementation plans |
+| the project plan | plans defined, roles defined, resources requested, plans activated | this process; the portfolio management process, for the plan it authorized; the implementation process, for the implementation plans |
 | the change request | plans defined, plans activated | the project assessment and control process; the acquisition process; the decision management process, for a decision that changes the project plan; the quality assurance process, for a change a problem needs in the project plan |
 
 ## Outputs
@@ -59,7 +58,7 @@ organization, not processes.
 | Work product | Outcomes it serves | Receiver |
 |---|---|---|
 | the life cycle model | plans defined, resources requested | the information management process; the implementation process; every other process that carries out the project's work under its plans, for the stages and their decision gates; the project assessment and control process |
-| the plan | plans defined | the life cycle model management process, for the plan of implementing an improvement |
+| the improvement plan: its implementation in the project | plans defined | the life cycle model management process |
 | the work breakdown structure | plans defined, resources requested | the project assessment and control process |
 | the project network diagram | plans defined | the project assessment and control process |
 | the schedule | plans defined, resources requested | the project assessment and control process |
@@ -68,12 +67,12 @@ organization, not processes.
 | the development environment plan | plans defined, resources requested | the infrastructure management process |
 | the logistics support plan | plans defined, resources requested | the infrastructure management process |
 | the resource requests: the project's need for personnel | roles defined, resources requested | the human resource management process |
-| the communication plan; the plans for quality; the plans for risk response; the plans for the exchange of information | plans defined, plans activated | every process that carries out the project's work under its plans |
-| the handling of changes | plans defined, plans activated | every process that carries out the project's work under its plans; the configuration management process, for the versions of documents and outputs |
+| the resource requests: the project's need for funds | resources requested | the portfolio management process |
+| the project plan: the handling of changes | plans defined, plans activated | every process that carries out the project's work under its plans; the configuration management process, for the versions of documents and outputs |
 | the project documentation | plans defined | the information management process |
 | the acquisition plan | plans defined, resources requested | the acquisition process; the infrastructure management process; the knowledge management process |
 | the product release strategy | plans defined | the supply process; the maintenance process; the disposal process |
-| the release plan | plans defined | the configuration management process; the maintenance process |
+| the project plan: the dates of delivery | plans defined | the configuration management process; the maintenance process |
 | the project plan | plans defined, roles defined, resources requested, plans activated | the portfolio management process, for the authorization; the project assessment and control process; the quality management process; the decision management process; the risk management process; the knowledge management process; the implementation process; the integration process, for the order and the dates of integration; the transition process, for the order and the dates of transition; the continuous validation process, for setting up continuous validation; every other process that carries out the project's work under its plans |
 | the communication record | plans defined, plans activated | every process that carries out the project's work under its plans; the project's stakeholders, for the plans communicated |
 | the change request | plans defined, plans activated | the project assessment and control process, for a change of a plan |
