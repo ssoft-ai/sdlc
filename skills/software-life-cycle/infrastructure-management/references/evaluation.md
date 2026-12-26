@@ -12,7 +12,7 @@ Outcomes served: infrastructure maintained.
 | Forecast | Say which risks the results let one expect |
 | Working together | Look for a weakness also in how the people, the tools, the inputs and the decisions of this process work together |
 | Only a question | Where the user only asks how things stand, you should answer, and leave the steps Record, Risks and Carried out to the decision of the user |
-| Record | Record the results of each check of the state of the infrastructure, with the corrections it calls for, in the infrastructure servicing record |
+| Record | Record each check of the state of the infrastructure in the infrastructure servicing record |
 | Risks | Pass the risks found to the risk management process |
 | Improvements | Identify the improvements and changes the infrastructure needs, also as the requirements of the project or of the processes it serves change |
 | Carried out | Provide them by the sections of `SKILL.md`, or by `references/servicing.md` |
