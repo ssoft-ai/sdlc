@@ -98,5 +98,5 @@ Outcomes served: results provided.
 |---|---|
 | Traceability | Maintain the traceability of the analysis results |
 | Its extent | Keep it bidirectional throughout the life cycle, between the results and each item of the system for which the analysis supports a decision or gives a rationale, such as a value of a requirement or an architecture alternative, in the place the project keeps its traces, such as a data store, or in a place you propose where none is named |
-| Baseline | Maintain the key information items selected for baselines |
+| Baseline | Change an information item of this process that stands in a baseline only through change control, and do so when what it describes changes |
 | Its candidates | You should offer the analysis results and reports to the configuration management process as candidates for the baseline, which that process identifies, establishes and maintains |
