@@ -125,7 +125,7 @@ Check the request by the criteria below.
 | Work product | Relation to the request |
 |---|---|
 | the acquisition plan | says how the acquisition is done, and what of it the request tells |
-| the product requirements; the service requirements; the stakeholder requirements | are what the request asks to be met |
+| the product requirements; the service requirements; the stakeholder requirements; the data requirements | are what the request asks to be met |
 | the proposal | is the answer to it |
 | the supplier selection criteria | are told in it |
 | the contract | takes over its scope, requirements and terms |

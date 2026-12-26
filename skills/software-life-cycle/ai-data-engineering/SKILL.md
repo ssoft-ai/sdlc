@@ -64,7 +64,7 @@ Outcomes served: data identified, test data prepared, multimodal data managed.
 |---|---|
 | Need | Identify the data the model needs, from its requirements and those on its data, such as their protection |
 | Samples | Look at samples of the data before you arrange to get them |
-| Data requirements | Record in the data requirements the data and the data sets needed, the requirement each serves and what the samples showed |
+| Data requirements | Record what is needed in the data requirements before you have the data gathered |
 | Collection | Collect or select the data, such as from an existing store, by recording what goes on, or by staging the events the model has to handle |
 | Pairs | You should collect them so that inputs of the model stand with the outputs it is to give for them |
 | Data not at hand | Pass the data requirements to the acquisition process for data the project does not hold and cannot collect itself |
