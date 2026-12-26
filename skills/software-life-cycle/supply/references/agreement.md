@@ -1,58 +1,49 @@
-# Establishing and changing an agreement
+# Making and changing an agreement
 
-## Establishing and maintaining the agreement
+## Making the agreement
 
 Outcomes served: agreement established.
 
-Apply the steps of this section and the table "The agreement carries" to an
-agreement the parties negotiate: a contract, an order, a subcontract. Apply to a
-published product's licence the row of the licences of the third-party components the product
-includes.
+These steps hold for an agreement that is negotiated, whichever side drafts it.
 
 | Step | What the agent does |
 |---|---|
-| Achievability | Check, before the project agrees, that the requirements, the milestones and the acceptance conditions are achievable, the control procedures - progress reporting, agreeing a change - workable, and the payment terms acceptable |
-| Content | Check, before the project agrees, that the agreement, whichever party drafted it, carries each item of the table "The agreement carries", stated clearly and unambiguously, and record the result in the contract review record |
-| Missing term | Propose to the acquirer each item of the table "The agreement carries" that the agreement lacks, and each change "Achievability" calls for |
-| Without them | Do not have the project agree without the items "Missing term" proposes unless a decision names each such item |
-| Further terms | You should settle in the agreement each item of the table "Further items of the agreement" |
-| Negotiation | Discuss each problem found during negotiation and have the changes made before signing |
-| Signature | Have the agreement, where it is signed, signed only by a person authorized to sign it |
+| Can be met | Check, before the project agrees, that the requirements, the milestones and the conditions of acceptance can be met |
+| Can be worked with | Check that the reports and the handling of changes can be done as described, and that the terms of payment are acceptable |
+| Content | Check that the agreement says clearly and in a single sense what each side does, gives and answers for, and record the result in the contract review record |
+| Points it settles | Check that it settles the requirements, the price and the payments, the conditions of verification, validation and acceptance, the handling of exceptions and of changes, and the licences of the components of others |
+| Delivery | Check that it settles what is delivered and when, with its packaging, its distribution and its installation |
+| After the delivery | Check that it settles the support, the maintenance and the operation |
+| How the project is watched | Check that it settles how the acquirer follows the progress and the quality of the work, and what is done about the risks found |
+| Levels of a service | For a service that goes on, settle how well it has to run and what follows where it does not, such as in a service level agreement |
+| Open point | Propose to the acquirer each point the agreement leaves open, and each change these checks ask for |
+| Without it | Do not have the project agree while such a point is open, unless a decision names it |
+| Negotiation | Talk over each problem found, and have the changes made before the agreement is signed |
+| Approval | Have those concerned on both sides approve the agreement and confirm it formally, and record their answers |
+| Signature | Have an agreement that is signed signed only by a person authorized to |
 | Oral understanding | Record an oral understanding in writing |
-| Confirmation | Present the agreement for the approval of those concerned on both sides, as the agreement or the organization's procedures name them, and for its formal confirmation, and record the answer |
 
-| The agreement carries |
-|---|
-| the stakeholder requirements or the system requirements the product or the service meets |
-| the deliverables, and the dates of their development and delivery |
-| the acceptance criteria, and the conditions of verification and qualification |
-| the procedures for handling exceptions |
-| the procedure for controlling and evaluating a change to the agreement |
-| the price, the payment terms and the payment schedule |
-| the method of delivery, packaging, distribution and, where needed, installation |
-| the terms of support, maintenance and operation |
-| the duties and the liabilities of both parties |
-| the mechanism for monitoring the capability and the performance of the project: its progress and the quality of its work |
-| the measures for the identified risks |
-| the licences of the third-party components the product includes |
+## A change to the agreement
 
-| Further items of the agreement |
-|---|
-| the warranty |
-| the intellectual property rights |
-| the dates and the authority for starting closure |
-| the acquisition logistics - support, spare parts, scheduled servicing -, where the maintenance of the product requires it |
-
-### A change to the agreement
+Outcomes served: agreement established.
 
 | Step | What the agent does |
 |---|---|
-| Request beyond it | Treat a request beyond the agreement as a request to change it |
-| Own need | Name a change the project itself needs - from a deviation found in checking the deliverables by `references/carrying-out.md`, from a condition that cannot be achieved, from a redirection, suspension or cancellation of the project - and propose it to the acquirer |
-| Market | You should consider a change to any section of the agreement also where a changing market calls for one |
-| Impact | Evaluate, before the project agrees to a change, its impact on the cost, the dates, the quality, the duties of both parties and the project's plans, stating "none" for each it leaves as it is |
-| Published product | Name, before a change of a published product's licence or terms of support, its impact on the product's users |
-| Made | Do not treat a change as made until both parties have agreed it - for a published product, until the decision on it is taken - and the agreement records it |
-| Record | Treat a message as the agreement's record of a change only where the agreement is informal and the acquirer confirmed the change in that message |
-| Affected documents | Name, once a change is agreed, each document and plan it affects - the requirements, the schedule, the test plan, the release content - and whether each needs a correction |
-| Communication | Communicate the change to those it concerns |
+| Beyond the agreement | Treat a request that goes beyond the agreement as a request to change it |
+| Own change | Where the project needs a change, such as for a condition it cannot meet or because it is stopped, propose it to the acquirer |
+| Market | You should consider a change also where the market has changed |
+| Impact | Evaluate, before the project agrees, what the change does to the cost, the dates, the quality, the duties of each side and the plans of the project, and say "none" where it does nothing |
+| Made | Do not treat a change as made until both sides have agreed and the agreement records it |
+| By a message | Treat a message as this record only where the agreement is informal and the acquirer has confirmed the change in it |
+| Affected documents | Name, once the change is agreed, each document and plan it affects, such as the requirements, the schedule or the content of the release, and whether it needs a correction |
+| Telling | Tell those concerned of the change |
+
+## The licence and the terms of a published product
+
+Outcomes served: agreement established.
+
+| Subject | What the agent does |
+|---|---|
+| Licences of others | Choose or change the licence so that the licences of the components of others in the product permit it |
+| Impact on the users | Name what a change of the licence or of the terms of support does to those who use the product, before it is made |
+| Made | Treat the change as made once the decision on it is taken and the published terms hold it |
