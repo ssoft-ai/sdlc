@@ -30,7 +30,7 @@ The stakeholders are those information is provided to; the acquirer is the other
 |---|---|---|
 | the information management plan | every outcome | every process that produces documents; the maintenance process, for the documentation of a product in maintenance; the project planning process, for the dates of the items |
 | the information security plan | information available | every process that handles restricted information |
-| the template | representations defined | every process that produces documents |
+| the document template | representations defined | every process that produces documents |
 | the information items | information handled, status recorded, information available | the stakeholders; every process whose information items are managed |
 | the information item register | status recorded, information available | every process that uses the information items; the stakeholders who hold a copy |
 | the user documentation | information handled | the users of the product and those who help them |
