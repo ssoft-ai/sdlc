@@ -68,9 +68,7 @@ You may leave out a step of this section or the next whose result the organizati
 
 | Step | What the agent does |
 |---|---|
-| Strategy | Collect what the organization has decided on its strategic goals, its priorities and the limits of its money, people and other means |
-| What bears on it | Collect also what bears on its strategic decisions, such as the market, the legislation or the political situation |
-| Record of the strategy | Record both in the organization strategy |
+| Strategy | Collect what the organization has decided on its goals, its priorities and its limits, and what bears on such decisions, and record it in the organization strategy |
 | No strategy set | Where the organization has set nothing, take what the user states for the work |
 | Opportunities | Identify which new or changed capabilities or missions the organization could take up; an explicit request names its own |
 | Where to look | You should look for them also in the strategy of the organization, in its operational concept, and in an analysis of what is missing or possible |
