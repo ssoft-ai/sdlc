@@ -69,7 +69,7 @@ You may leave out a step whose subject the release does not have, such as progra
 | Documents | Include the user documentation, the product release information, such as release notes, and the configuration status report |
 | Support | Define the kind, the level and the duration of the support of the release by the agreement or an earlier release, and tell the acquirer |
 | Channel | Choose how and on what the release is delivered, such as a package registry, a release page or a medium, by the needs of those who receive and use it |
-| Packaging | Package the release for this channel, and write down how it is delivered and taken into use |
+| Packaging | Package the release for this channel, and write the delivery instructions, which say how it is delivered and taken into use |
 | Parts | Where the product is delivered in parts, make each part complete in itself |
 | Check | Check the release, with its documentation and its packaging, against the criteria for its acceptance and its release before it is delivered |
 | Licences of others | Check that the licence of each component of others in the release permits its distribution under the terms of the release, by the record of how the conditions are met, where the project keeps one |
