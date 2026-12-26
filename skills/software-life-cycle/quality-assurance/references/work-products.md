@@ -18,7 +18,7 @@ The stakeholders are those informed of the results of the evaluations and of the
 | the acceptance criteria | criteria defined | the quality management process |
 | the standard | evaluations performed | the external sources |
 | the work product | evaluations performed | every process whose work is evaluated |
-| the audit strategy | procedures implemented, criteria defined | this process, for the strategy in force |
+| the audit plan, the audit strategy | procedures implemented, criteria defined | this process, for the plan in force |
 | the record | evaluations performed | every process whose work is evaluated |
 | the traceability record | evaluations performed | the business or mission analysis process; the stakeholder needs and requirements definition process; the system/software requirements definition process; the architecture definition process; the design definition process; the system analysis process; the implementation process; the integration process; the verification process; the transition process; the validation process; the operation process; the maintenance process |
 | the process measure | evaluations performed | the measurement process |
@@ -47,7 +47,7 @@ The stakeholders are those informed of the results of the evaluations and of the
 | the quality record | evaluations performed | the quality management process; the life cycle model management process; the verification process |
 | the quality criteria | criteria defined, evaluations performed | the information management process, for the criteria of documents; the verification process; the validation process |
 | the product release criteria | criteria defined | the supply process |
-| the audit strategy | procedures implemented, criteria defined | every process whose work is audited, for the plan of audits |
+| the audit plan, the audit strategy | procedures implemented, criteria defined | every process whose work is audited |
 | the evaluation report: of an audit | evaluations performed, results provided | the quality management process; the audited party; the project assessment and control process, for the audits it orders |
 | the communication record | results provided | the audited party |
 | the process performance data | evaluations performed | the measurement process |

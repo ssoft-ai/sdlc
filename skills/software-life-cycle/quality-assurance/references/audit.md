@@ -9,7 +9,7 @@ The auditing party is the project where it audits its own work or a supplier's; 
 
 | Subject | Party | What the agent does |
 |---|---|---|
-| Audit strategy | auditing | Define and carry out an audit strategy: its purpose, scope, phases, audit criteria and audit team |
+| Audit strategy | auditing | Define the audit strategy in the audit plan, and carry it out |
 | Milestones | auditing | Conduct the audits at the milestones the project plans specify |
 
 ## Product or service evaluations
