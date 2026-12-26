@@ -17,7 +17,7 @@ The acknowledgement of an audit, by which the audited party confirms its result 
 A supplier evaluation report, which tells how a supplier performs or answers the selection criteria, and a customer satisfaction report are this work product too.
 An evaluation is an audit where the parties agreed on it as one and those who evaluate have no part in what they evaluate.
 An answer to a question takes the rules below without becoming an output of the project.
-The verification report, the validation report, the review minutes, the problem report, the assessment report of a process, the decision record and the progress report are other work products.
+The verification report, the validation report, the review minutes, the problem report, the assessment report of a process, the personnel evaluation record, the decision record and the progress report are other work products.
 The terms and the tasks of `quality-assurance` apply to it; the rules below add what concerns the report itself.
 
 ## Before the work

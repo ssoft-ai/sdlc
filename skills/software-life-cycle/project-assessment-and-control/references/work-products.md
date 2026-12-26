@@ -31,7 +31,7 @@ None of them is a process.
 | the configuration record | progress analysed, actions defined, progress agreed | the configuration management process, for the baseline the acquirer is to consent to |
 | the training record | roles assessed | the human resource management process |
 | the personnel performance criteria | roles assessed | the human resource management process |
-| the personnel performance evaluation | roles assessed | the human resource management process |
+| the personnel evaluation record | roles assessed | the human resource management process |
 | the report on the project's execution: the evaluation of the human resource management process and of how the personnel bear on the system | roles assessed, resources assessed | the human resource management process |
 | the corrective actions for the deviations of a project's indicators from the planned ones | deviations analysed, actions defined | the portfolio management process |
 | the review minutes | assessment results available, progress analysed, deviations analysed, status communicated, actions defined, goals achieved | the acquisition process; the supply process; the portfolio management process; the integration process; the transition process; the verification process, for the technical reviews |
