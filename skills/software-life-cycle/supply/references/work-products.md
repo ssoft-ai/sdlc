@@ -21,7 +21,7 @@ The acquirer is a party, not a process.
 | the risk record | response given, agreement established, obligations satisfied | the risk management process |
 | the record of meeting the licence conditions: of the third-party components the product includes | agreement established, product provided | the acquisition process |
 | the change request | agreement established | the acquirer; the project assessment and control process; the portfolio management process, for a redirection, a suspension or a cancellation |
-| the meeting support record: the meeting agenda and minutes | obligations satisfied | the acquirer |
+| the meeting minutes: with the agenda | obligations satisfied | the acquirer |
 | the tracking system | product provided, obligations satisfied | the infrastructure management process |
 | the data and the open items of the acquirer | obligations satisfied | the acquirer |
 | the progress report | obligations satisfied | the project assessment and control process |
@@ -55,7 +55,7 @@ The acquirer is a party, not a process.
 | the commitment / agreement: a commitment or the licence and the published terms of support | agreement established | the acquirer; the project assessment and control process; the stakeholder needs and requirements definition process; the implementation process |
 | the service level agreement | agreement established, obligations satisfied | the acquirer; the operation process |
 | the change request | agreement established | the acquirer; the project assessment and control process; the configuration management process |
-| the meeting support record: the meeting agenda and minutes | obligations satisfied | the acquirer |
+| the meeting minutes: with the agenda | obligations satisfied | the acquirer |
 | the progress report | obligations satisfied | the acquirer |
 | the customer satisfaction data | obligations satisfied | the quality management process; the measurement process |
 | the configuration item: each of the release | product provided | the configuration management process |
