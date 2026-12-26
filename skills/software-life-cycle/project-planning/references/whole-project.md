@@ -26,7 +26,7 @@ Outcomes served: plans defined, roles defined.
 | Team | Define the number and the qualification of the team's members, and the requirements for their working conditions |
 | Organization | You should cover in the roles the project organization, its staffing and the development of the staff's skills |
 | Scope of the authority | Cover in the authority the legally responsible positions and persons the records name, such as those for the design, safety, certification or accreditation |
-| Risk management plan | Cover in the risk management plan the quantified risks of the tasks and the process: the identification and assessment of the main risks and the response to them |
+| Risks in the plans | Cover in the plans the quantified risks of the tasks and the process, with the response to the main ones |
 | Quality in the plans | Cover in the plans the quality assurance actions for the whole project, the safety of the environment and of the infrastructure included |
 | Communication plan | Cover in the project plan how information is exchanged between the participants and with the stakeholders |
 | Changes in the plans | Cover in the plans the handling of changes: how they are identified, agreed and approved, how the versions of documents and outputs are kept, and how the stakeholders learn of them |

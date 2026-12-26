@@ -1,32 +1,20 @@
-# Monitoring risks and reporting the profile
+# The register as a whole
 
-## Monitoring risks continuously
+## Reviewing and reporting the register
 
 Outcomes served: risks identified, risk state measured.
 
 | Step | What the agent does |
 |---|---|
-| Change of state | Monitor the risks and the context over time for changes, and forecast and estimate anew a risk whose state has changed |
-| Profile update | Update the profile on each change of state |
-| Points of reconciliation | You should reconcile the profile with the work at the points the work touches it: a decision gate, a change of a condition an estimate rests on, work on the part a risk concerns |
-| Decisions | Name, with an output presented at a decision gate or for another decision, the risks of the profile that concern that decision |
-| New risks | Monitor the emergence of new risks and of their sources in the processes planned and carried out throughout the life cycle |
+| Review | Compare each risk of the register, and the risk management context, with the present state of the work |
+| New risks | Look for new risks and their sources in the processes under way and planned |
+| Report | Communicate the register, or the part each stakeholder needs, to the stakeholders at the times the strategy sets and where they need it |
 
-## Responding to risks
-
-Outcomes served: responses implemented, risk state measured.
-
-| Step | What the agent does |
-|---|---|
-| Preventive measures | Take preventive measures that reduce or avoid the impact of a risk whose expected reduction is not achieved |
-| Recovery plan | Plan, where mitigation cannot reduce or avoid the impact of a risk whose expected reduction is not achieved, corrective actions that eliminate the problem the risk results in, recorded as the recovery plan |
-| New strategy | You may take as a preventive measure a new response strategy or a change to an existing one |
-| Changed response | Treat a measure that changes the response the stakeholders who decide on risks selected as the selection of a response |
-| System changes | Analyse how the responses change the operation, the improvement and the development of the system |
-
-## Managing the risk profile
+## Watching the parameters of a system
 
 Outcomes served: risk state measured.
 
-Communicate the risk profile, or the part each stakeholder needs, to the
-stakeholders periodically and according to their needs.
+| Step | What the agent does |
+|---|---|
+| Checks | Record with the risk how often and for how long the integrity of the parameters is checked |
+| Restoring | Record with the risk the time it takes to restore their integrity after a violation |

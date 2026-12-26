@@ -28,7 +28,7 @@ The stakeholders are those informed of the results of the evaluations and of the
 | the configuration record | evaluations performed | the configuration management process |
 | the review minutes | evaluations performed | the quality management process |
 | the tracking system | evaluations performed, results provided | the infrastructure management process |
-| the problem report | evaluations performed, results provided | the acquisition process; the supply process; the measurement process; the project assessment and control process; the implementation process; the transition process; the operation process; the maintenance process; the verification process; the validation process; the continuous validation process, for a problem a deviation of an AI model points to |
+| the problem report | evaluations performed, results provided | the acquisition process; the supply process; the measurement process; the project assessment and control process; the implementation process; the transition process; the operation process; the maintenance process; the verification process; the validation process; the continuous validation process, for a problem a deviation of an AI model points to; the risk management process, for a risk that has occurred |
 | the incident report | evaluations performed, results provided | the transition process; the validation process; the operation process; the maintenance process |
 | the test incident report | evaluations performed | the acquisition process; the implementation process; the integration process; the verification process; the transition process; the maintenance process |
 | the defect report | evaluations performed | the integration process; the verification process |
