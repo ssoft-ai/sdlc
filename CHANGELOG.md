@@ -104,6 +104,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [communication-record] Added the skill of noting calls, mails and notices
 - [meeting-minutes] Added the skill of agendas and minutes of meetings
 - [information-item-register] Added the skill of the list of documents and their versions
+- [document-template] Added the skill of templates for documents, issues and merge requests
 
 ### Changed
 
