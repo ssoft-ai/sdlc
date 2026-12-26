@@ -1,6 +1,6 @@
 ---
 name: service-level-agreement
-description: Forms and keeps the service level agreement (SLA) - how well a service has to run, how it is measured and what holds when it does not -, such as the levels promised to customers, the terms of support or an agreement between a platform team and the teams that use it, on the side of the one who provides the service as of the one who uses it, what it holds, its states, how it is checked, and an example. Use when availability, times of answer or times of support are promised, agreed or changed; when targets inside a team are turned into a promise. Not for the report on what was reached, for how it is measured inside, for the contract as a whole, or for how users get help.
+description: Forms and keeps the service level agreement (SLA) - how well a service has to run, how it is measured and what holds when it does not -, such as the levels promised to customers, the terms of support or an agreement between a platform team and the teams that use it, on the side of the one who provides the service as of the one who uses it, what it holds, its states, how it is checked, and an example. Use when availability, times of answer or times of support are promised, agreed or changed; when targets inside a team are turned into a promise. Not for what is asked of a service before a provider has agreed to it, for the report on what was reached, for how it is measured inside, for the contract as a whole, or for how users get help.
 metadata:
   sdlc-refines: supply
   sdlc-level: work-product
@@ -127,6 +127,7 @@ Check the agreement by the criteria below.
 |---|---|
 | the contract | is what it is a part of, or stands beside |
 | the service catalog | describes the service among all that are offered, and gives its levels in short |
+| the service requirements | say what was asked of the service before the levels were agreed |
 | the service report | tells what was reached |
 | the measurement plan; the service level measure | say how the figures are gathered, and hold them |
 | the customer support procedure | says how users get help within the times agreed |
