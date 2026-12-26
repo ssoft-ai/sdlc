@@ -133,6 +133,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [project-authorization-record] Added the skill of the go-ahead for a project
 - [ai-model-description] Added the skill of how an AI model was built and what it can do
 - [test-log] Added the skill of what was tested, when and with what result
+- [test-item-transmittal-report] Added the skill of handing a build to those who test it
 
 ### Changed
 
