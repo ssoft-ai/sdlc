@@ -13,7 +13,7 @@ Force: a bare imperative is a duty - the work is wrong or harmful without it; "y
 This skill refines `knowledge-management` for its work product, the reuse evaluation report - "the report" below: where the reuse of assets stands, what it has brought and what should follow.
 It takes the form the organization keeps its reports in, such as a page beside the reuse plan or an answer in an issue.
 The asset use data, which record each use of an asset, are the part of it that is kept all the time, such as in a table or in what a tool gathers from the products.
-The assessment report on how ready the organization is to reuse, the progress report and the process improvement report are other work products.
+The process assessment report on how ready the organization is to reuse, the progress report and the process improvement report are other work products.
 The terms and the tasks of `knowledge-management` apply to it; the rules below add what concerns the report itself.
 
 ## Before the work
@@ -138,7 +138,7 @@ Check the report by the criteria below.
 | the asset management plan | says how the use is recorded, and by which criteria an asset is retired |
 | the asset specification | describes an asset the report judges |
 | the reuse proposal | tells what was expected of a reuse; the report tells what came of it |
-| the assessment report | tells how ready the organization is to reuse, often before a program begins |
+| the process assessment report | tells how ready the organization is to reuse, often before a program begins |
 | the progress report | tells what the reuse in a project has cost and saved, which the report draws on |
 | the measurement plan | says how a figure is measured, where the project keeps one |
 | the knowledge management record | holds a lesson the report names |

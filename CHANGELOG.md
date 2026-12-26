@@ -92,6 +92,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [organizational-structure-description] Added the skill of who leads and who decides what
 - [training-evaluation-report] Added the skill of the report on what a training has brought
 - [process-assessment-plan] Added the skill of planning how well processes are assessed
+- [process-assessment-report] Added the skill of rating how well processes are carried out
 
 ### Changed
 
