@@ -27,6 +27,7 @@ you name, the decisions on reference files apart, is what the user needs to deci
 decision, the options at a decision gate, the decisions a change affects.
 
 Where the work at hand may be covered by a narrower skill, find that skill and load it.
+Where the work forms or restructures a document the project keeps, such as a plan, a report or a specification, find and load the skill of the information management process as well.
 
 ## Before the work
 
