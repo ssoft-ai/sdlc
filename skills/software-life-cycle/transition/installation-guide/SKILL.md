@@ -13,7 +13,7 @@ Force: a bare imperative is a duty - the work is wrong or harmful without it; "y
 This skill refines `transition` for its work product, the installation guide - "the guide" below: the instructions by which anyone entitled to do so installs the product in its environment, again and without its authors.
 It takes the form the product is installed by, such as a section of the readme, a document, or a script with the text that goes with it.
 A script or a definition a tool runs is a part of the guide, and its text, names and settings hold the elements below or refer to them.
-The source code, the implementation procedure, the installation plan, the installation record, the product operation guide and the customer manual are other work products.
+The source code, the implementation procedure, the installation plan, the installation record, the product operation guide and the user documentation are other work products.
 The terms and the tasks of `transition` apply to it; the rules below add what concerns the guide itself.
 
 ## Before the work
@@ -138,7 +138,7 @@ Check a version of the guide by the criteria below, a changed one in the parts t
 | the installation plan | plans a particular installation, its go or no-go and its acceptance included, and refers to the guide for its steps |
 | the installation record | records an installation carried out by the guide |
 | the product operation guide | begins where the product works |
-| the customer manual | tells how the product is used |
+| the user documentation | tells how the product is used |
 | the test procedure of the installation | shows that an installation is good, where Check is not enough |
 | the problem report | records an installation that fails for a reason not known |
 

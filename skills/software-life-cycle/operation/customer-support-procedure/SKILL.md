@@ -13,7 +13,7 @@ Force: a bare imperative is a duty - the work is wrong or harmful without it; "y
 This skill refines `operation` for its work product, the customer support procedure - "the procedure" below: how those who use the product get help and are answered.
 It takes the form its readers use, such as a page for the users, with the part for those who answer kept apart where it is not for the users.
 A complaint procedure is a part of it.
-The problem management plan, the customer manual, the contract, the product operation guide and the customer satisfaction survey are other work products.
+The problem management plan, the user documentation, the contract, the product operation guide and the customer satisfaction survey are other work products.
 The terms and the tasks of `operation` apply to it; the rules below add what concerns the procedure itself.
 
 ## Before the work
@@ -132,7 +132,7 @@ Check the procedure by the criteria below.
 | the modification request | carries a request that needs a change of the product |
 | the contract | sets the level of support owed, where there is one |
 | the maintenance strategy | says which versions are supported and until when |
-| the customer manual | answers how the product is used |
+| the user documentation | answers how the product is used |
 | the product release information | names the versions supported |
 | the customer satisfaction survey | asks how well the support served |
 

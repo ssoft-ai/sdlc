@@ -21,7 +21,7 @@ at the level below in the system hierarchy.
 | the software element | system integrated | the implementation process |
 | the source code: the software units | system integrated, internal interfaces checked | the implementation process |
 | the software item | system integrated, traceability established | the implementation process |
-| the customer manual | system integrated | the implementation process |
+| the user documentation | system integrated | the implementation process |
 | the test data | approach defined, internal interfaces checked, external interfaces checked | the implementation process |
 | the test case specification | approach defined, internal interfaces checked | the implementation process |
 | the software test procedure | approach defined, internal interfaces checked | the implementation process |
@@ -55,7 +55,7 @@ at the level below in the system hierarchy.
 | the test procedure: of the system | approach defined, internal interfaces checked | the verification process |
 | the software element: an element received without a check, to be verified | system integrated | the verification process |
 | the software item | system integrated | the verification process; the implementation process, for the integrated software to be packaged and stored |
-| the customer manual | system integrated | the verification process |
+| the user documentation | system integrated | the verification process |
 | the build list | approach defined, system integrated, internal interfaces checked, external interfaces checked | the verification process; the implementation process |
 | the software product | system integrated, internal interfaces checked, external interfaces checked | the verification process |
 | the system | system integrated, internal interfaces checked, external interfaces checked, enabling systems available | the verification process; the validation process, for an enabling system of integration to be confirmed fit for its intended use |

@@ -10,7 +10,7 @@ The outcomes are those `references/process.md` names.
 | the system element | characteristics defined, requirements allocated | the architecture definition process |
 | the software item | characteristics defined | the architecture definition process |
 | the database design | characteristics defined, artifacts developed | the architecture definition process |
-| the customer manual: the preliminary user documentation | artifacts developed | the architecture definition process |
+| the user documentation: preliminary | artifacts developed | the architecture definition process |
 | the software integration test plan: the preliminary test requirements and the software integration schedule | artifacts developed | the architecture definition process |
 | the system requirements | requirements allocated | the system/software requirements definition process |
 | the software requirements specification | characteristics defined, artifacts developed, traceability established | the system/software requirements definition process |
@@ -43,7 +43,7 @@ The outcomes are those `references/process.md` names.
 | the system element description | characteristics defined, requirements allocated, interfaces defined | the implementation process; the integration process; the verification process |
 | the interface description | interfaces defined | the implementation process; the integration process; the verification process |
 | the database design | characteristics defined, artifacts developed | the implementation process; the verification process; the operation process |
-| the customer manual: the user documentation | artifacts developed | the implementation process |
+| the user documentation | artifacts developed | the implementation process |
 | the test design specification | traceability established | the implementation process; the integration process; the verification process |
 | the software integration test plan: the updated test requirements and software integration schedule | artifacts developed | the integration process; the verification process; the implementation process, which updates it |
 | the traceability record | traceability established | the verification process; the quality assurance process |
