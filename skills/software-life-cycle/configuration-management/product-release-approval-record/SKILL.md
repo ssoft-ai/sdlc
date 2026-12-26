@@ -123,7 +123,7 @@ Check the record by the criteria below.
 | the delivery record | records what was delivered, to whom and when, after the approval |
 | the product release information | is published with the approved release |
 | the change request | carries a change the release brings, where its Decision places it there |
-| the verification results; the validation results | are the evidence of a criterion |
+| the verification report; the validation results | are the evidence of a criterion |
 | the decision record | holds a decision the approval rests on, where it is recorded apart |
 
 ## Example
