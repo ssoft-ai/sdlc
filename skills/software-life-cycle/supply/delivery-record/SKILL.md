@@ -1,6 +1,6 @@
 ---
 name: delivery-record
-description: Forms and keeps the delivery record - what was handed over to whom, where, when and how, who confirmed that it arrived, and which responsibility, rights or access passed with it -, such as a delivery note, a proof of delivery, a handover protocol of source code, accounts or the running of a service (record of transfer), or the lines on a published release, what it holds, its states, how it is checked, and an example. Use when a release, a device, documents, code or data are sent, uploaded, published or handed over to a customer, another team or a new owner; when a receipt is confirmed or something is missing, damaged or sent again; when it is asked who got which version and when. Not for whether the thing is accepted, for approving a release, for how a delivery is carried out, nor for installing it.
+description: Forms and keeps the delivery record - what was handed over to whom, where, when and how, who confirmed that it arrived, and which responsibility, rights or access passed with it -, such as a delivery note, a proof of delivery, a handover protocol of source code, accounts or the running of a service (record of transfer), or the lines on a published release, what it holds, its states, how it is checked, and an example. Use when a release, a device, documents, code or data are sent, uploaded, published or handed over to a customer, another team or a new owner; when a receipt is confirmed or something is missing, damaged or sent again; when it is asked who got which version and when. Not for giving a build to those who test it, for whether the thing is accepted, for approving a release, for how a delivery is carried out, nor for installing it.
 metadata:
   sdlc-refines: supply
   sdlc-level: work-product
@@ -130,6 +130,7 @@ Check the record by the criteria below.
 |---|---|
 | the delivery instructions | say how the delivery is carried out; the record says that it was |
 | the product release approval record | allows the release to go out |
+| the test item transmittal report | hands an item to those who test it, before it is delivered |
 | the acceptance record | says whether what arrived is what was agreed |
 | the installation record | tells that it was put into operation |
 | the contract | says what is delivered, when and what passes with it |
