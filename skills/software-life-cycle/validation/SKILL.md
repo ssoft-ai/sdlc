@@ -116,7 +116,6 @@ Outcomes served: validation performed, suitability confirmed, evidence provided.
 | Step | What the agent does |
 |---|---|
 | Procedures | Define and record the validation procedures, each supporting a validation action or several |
-| Procedure content | You should define in a procedure its expected results, the validation techniques applied, the enabling systems it needs - services, equipment - and the conditions of its performance - the environment, the resources, the qualified personnel |
 | Test material | Prepare the selected test requirements, test cases and specifications for analysing the test results, so that they reflect the particular requirements of the specific intended use |
 | Performance | Perform the validation procedures in the defined environment, carrying out the validation plan, by the defined methods, processes and test cases, against the requirements and the quality standards |
 | Conditions | You should validate at the time the schedule sets, in the defined environment - as close to the operational environment, or to its representation, as possible - with the defined enabling systems and resources |
