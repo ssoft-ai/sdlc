@@ -13,6 +13,7 @@ The acquirer, the users, the personnel of operation and maintenance, and the oth
 | the release plan | elements available | the project planning process |
 | the installation and servicing plan | elements available | the transition process, for the servicing it sets |
 | the installation guide | needs reported | the transition process, for replicating a problem on an environment set up as the system in use is |
+| the implementation procedure | elements available | the implementation process, for building the system in use again |
 | the system: installed and in operation | elements available, needs reported | the transition process |
 | the product operation guide | elements available | the operation process, for the instructions for operating the system |
 | the recovery plan | elements available | the risk management process |

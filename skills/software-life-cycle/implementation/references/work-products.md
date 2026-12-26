@@ -40,6 +40,7 @@ Where this process is the source, the work product is the previous version the p
 | the test data | element implemented, model working | this process; the AI data engineering process, for testing a model |
 | the test case specification | element implemented | this process |
 | the build list | element implemented, element packaged or stored | this process; the integration process |
+| the implementation procedure in force | element implemented, element packaged or stored | this process |
 
 ## Outputs
 
@@ -61,6 +62,7 @@ Where this process is the source, the work product is the previous version the p
 | the software item | element implemented, element packaged or stored | the integration process; the verification process |
 | the product | element implemented, element packaged or stored | the supply process; the integration process, for the implemented elements |
 | the build list | element implemented, element packaged or stored | the integration process; the verification process |
+| the implementation procedure | element implemented, element packaged or stored | the integration process; the verification process; the maintenance process |
 | the customer manual | element implemented | the integration process; the verification process |
 | the software integration test plan: the revised test requirements and software integration schedule | element implemented | the integration process; the verification process |
 | the test data | element implemented | the integration process; the verification process |
