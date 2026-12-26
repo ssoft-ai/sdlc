@@ -134,7 +134,7 @@ Check the plan by the criteria below.
 | the test procedure of the installation | holds how the installed system is shown to work, where the plan does not hold it |
 | the installation record | holds what happened, with the checklist of the steps completed |
 | the acceptance record | records that the system was accepted |
-| the retirement notification | tells of the retirement of the system replaced |
+| the user notification | tells the users of the installation, and of the retirement of the system replaced |
 | the maintenance strategy; the maintenance procedure | hold the servicing of the system once in use, where Afterwards does not |
 
 ## Example

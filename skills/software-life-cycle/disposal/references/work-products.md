@@ -25,7 +25,7 @@ the other parties concerned are parties outside the life cycle.
 | the disposal strategy | elements disposed | the configuration management process, for the baseline |
 | the disposal constraints | constraints provided | the system/software requirements definition process; the architecture definition process; the design definition process; the implementation process; each where it still defines or changes the system or a system replacing it |
 | the infrastructure requirements: for the enabling systems of the process | enabling systems available | the infrastructure management process |
-| the retirement notification | elements disposed | the customers; the transition process, where a system replacing the withdrawn element is to be installed |
+| the user notification: of the retirement | elements disposed | the customers; the transition process, where a system replacing the withdrawn element is to be installed |
 | the communication record | environment restored, reports available | the users and the other parties concerned |
 | the configuration record: the actions of the disposal and the confirmations of its completion | elements disposed, reports available | the configuration management process; the information management process |
 | the analysis report: the long-term impacts and the operating knowledge | reports available | the knowledge management process |

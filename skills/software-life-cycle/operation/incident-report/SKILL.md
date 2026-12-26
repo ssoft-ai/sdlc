@@ -142,6 +142,7 @@ Check the report by the criteria below.
 | the service report | sums up the incidents of a period |
 | the knowledge management record | keeps a lesson of the incident for others |
 | the test incident report | reports what a test met, not what happened in operation |
+| the user notification | tells of a change or an interruption that is planned |
 
 ## Example
 

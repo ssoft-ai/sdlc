@@ -93,7 +93,7 @@ The tasks apply whenever the system in use is maintained, whatever process found
 | Integrity review | Review the integrity of the modified system together with the party that authorized the modification by approving its option |
 | Completion | Obtain the approval of the satisfactory completion of the modification, as the agreement defines it where one covers the maintenance, and record it in the acceptance record, passed to the configuration management process |
 | Into use | Pass the updated system and software, as a product release package with the installation plan of the modification where it has one, to the transition process, which installs it in the users' environment, and, where the product is supplied under an agreement, to the acquirer |
-| Users' preparation | Where the change needs a notice to the users of the plan and the actions of putting it into use, a parallel run of the old and the new system, or a training of the users, provide each it needs |
+| Users' preparation | Where the change needs a user notification of the plan and the actions of putting it into use, a parallel run of the old and the new system, or a training of the users, provide each it needs |
 | Impact review | Have a review assess the impact of the change once it is in use |
 | Notice | Establish the means of bringing the information on the modifications of the system and the software to every party they affect, bring it to them - in the product release information to the operation process, the acquirer and the users, and the disposal process -, and record what reached whom in the communication record |
 | Results | Record the results of maintenance and logistics, and record in a problem report each anomaly met |
