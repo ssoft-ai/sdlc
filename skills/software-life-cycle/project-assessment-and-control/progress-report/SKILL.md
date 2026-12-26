@@ -138,6 +138,7 @@ Check the report by the criteria below.
 | the corrective action register | tracks the actions the report states, referred to under Actions |
 | the change request | carries a change of a plan approved earlier, referred to under Plan changes |
 | the decision record | holds a decision the report summarizes, where the project records it apart |
+| the portfolio record | holds which projects there are, their order and what was decided on them |
 | the review minutes | record a review that evaluates the status the report holds |
 | the progress report of a supplier | holds the status of the work a supplier does, which the report draws on |
 | the decision declaring the project complete | starts the transition Archive |
