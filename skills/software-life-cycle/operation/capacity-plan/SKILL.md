@@ -129,6 +129,7 @@ Check the plan by the criteria below.
 | the infrastructure requirements | pass on what the plan asks of the infrastructure |
 | the field measure | gives the load that came |
 | the analysis report | gives the capacity a load experiment found |
+| the system analysis strategy | says when that experiment is repeated, and in which way |
 | the product operation guide | holds the steps of adding capacity by hand, and what to do in an overload |
 | the service report | shows the trend of the use |
 | the risk record | holds the risk that the capacity does not suffice |
