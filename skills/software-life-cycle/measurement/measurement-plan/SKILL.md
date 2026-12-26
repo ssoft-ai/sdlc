@@ -127,6 +127,7 @@ Check the plan by the criteria below.
 | the measurement report | holds the values collected by the plan, and what they say |
 | the service report; the progress report | give the values to their readers |
 | the capacity plan | uses the values of load and their limits |
+| the system analysis strategy | says what is found out for a decision, by an analysis of its own |
 | the customer satisfaction survey | collects what customers say, for a measure of it |
 | the evaluation report | holds what an evaluation of the measuring found |
 

@@ -61,7 +61,8 @@ Outcomes served: studies identified, inputs identified, enabling systems availab
 | Rigor | You should set the formality and the rigor of the analysis by the fidelity required, commensurate with the criticality of the information need or of the work product the analysis supports, the data and information available, the scale of the project and the date the results are due |
 | Methods | Select the analysis methods |
 | Their choice | You should select them by the time, the cost, the fidelity, the technical maturity and the criticality of the analysis, and analyse only the critical characteristics where the cost and the dates require it |
-| Strategy | Define the system analysis strategy, or adopt the strategy the project has recorded, where it covers the analysis |
+| Strategy | Where the system analysis strategy the project has recorded covers the analysis, adopt it |
+| Question not covered | Where no recorded strategy covers the analysis, define one or add the question to the one recorded |
 | Its decision | You should present a strategy you defined with the output of the work for a decision |
 | Enabling systems | Identify and plan the enabling systems and services the analysis needs |
 | Their requirements | You should define the requirements for the enabling systems the analysis needs and for the interfaces with them |
