@@ -125,6 +125,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [infrastructure-requirements] Added the skill of what an environment or a tool has to do
 - [infrastructure-plan] Added the skill of planning environments, tools and a move
 - [infrastructure-description] Added the skill of how environments and tools fit together
+- [infrastructure-servicing-record] Added the skill of what is due and done on servers
 
 ### Changed
 
