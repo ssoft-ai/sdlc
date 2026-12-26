@@ -38,7 +38,7 @@ The party that leads the organization, the personnel and the project teams with 
 | the acquisition plan | people provided, skills developed | the acquisition process, for training from an external supplier |
 | the training record | people provided, skills developed | the project assessment and control process, for the competence of personnel |
 | the training evaluation report | people provided, skills developed | this process, for evaluating work |
-| the personnel evaluation record | people provided, skills developed | the supply process, for performers of the competence needed; the project planning process |
+| the personnel evaluation record | people provided, skills developed | the supply process, for performers of the competence needed; the project planning process; the project assessment and control process, for the adequacy of competence |
 | the commitment / agreement | people provided, conflicts resolved | the project planning process, for the commitment of resources |
 | the personnel record | people provided, skills developed | the project planning process, for staffing |
 | the communication record | people provided | the project teams and their management: the agreement on the interaction of teams |
@@ -48,4 +48,3 @@ The party that leads the organization, the personnel and the project teams with 
 | the report on the project's execution: the evaluation of the process and of how the personnel bear on the system | people provided, skills developed | the party that leads the organization; the project assessment and control process |
 | the risk record: the risks of the human factor found | people provided | the risk management process |
 | the personnel performance criteria | skills developed | the project assessment and control process, as objective indicators |
-| the personnel performance evaluation | skills developed | the project assessment and control process, for the adequacy of competence |
