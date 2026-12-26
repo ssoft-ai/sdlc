@@ -1,6 +1,6 @@
 ---
 name: quality-plan
-description: Forms and keeps the quality plan, or quality assurance plan - which quality a project aims at, by which checks, reviews and audits it is assured, by whom, at which points and with what record -, such as a section on quality in the rules for contributors or a document for a customer, what it holds, its states, how it is checked, and an example. Use when a project is to say how it assures its quality, what has to pass before a merge or a release, or who may let something through; when a definition of done, quality criteria or quality gates are set or changed; when a customer asks for a quality plan. Not for planning the tests of a release, the quality policy of an organization, nor for the result of a check.
+description: Forms and keeps the quality plan, or quality assurance plan - which quality a project aims at, by which checks, reviews and audits it is assured, by whom, at which points and with what record -, such as a section on quality in the rules for contributors or a document for a customer, what it holds, its states, how it is checked, and an example. Use when a project is to say how it assures its quality, what has to pass before a merge or a release, or who may let something through; when a definition of done, quality criteria or quality gates are set or changed; when a customer asks for a quality plan. Not for planning the tests of a release or the single reviews on the way to it, the quality policy of an organization, nor for the result of a check.
 metadata:
   sdlc-refines: quality-assurance
   sdlc-level: work-product
@@ -126,6 +126,7 @@ Check the plan by the criteria below.
 | the quality assurance strategy | sets the approach of the plan, where it stands apart |
 | the quality management policy and procedure; the quality goals | hold what the plan carries into the project |
 | the audit plan | says how the audits are held, with their questions, their auditors and their days |
+| the review plan | sets the days, the people and the course of the reviews |
 | the verification plan; the validation plan | plan the evaluations of a particular scope |
 | the coding standard | holds the rules a review of code is made by |
 | the quality criteria; the product release criteria | hold what a product has to meet, where they stand apart |
