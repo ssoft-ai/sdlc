@@ -26,7 +26,7 @@ defines it, is a party outside the life cycle.
 | the user documentation | installed and capable, people trained | the verification process |
 | the product release package | installed and capable | the supply process; the maintenance process, for the release of a modification |
 | the product release approval record | installed and capable | the configuration management process |
-| the acceptance test plan | installed and capable | the acquirer |
+| the acceptance plan | installed and capable | the acquirer |
 | the validation report | ready for operation | the validation process |
 | the customer support procedure | people trained, ready for operation | the operation process |
 | the product operation guide: the criteria for operational use | ready for operation | the operation process |
@@ -49,7 +49,7 @@ defines it, is a party outside the life cycle.
 | the product configuration | installed and capable | the acquirer; the operation process |
 | the delivery record | installed and capable | the acquirer; the configuration management process |
 | the installation record | installed and capable | the acquirer; the configuration management process; the operation process |
-| the acceptance test plan | installed and capable | the acquirer |
+| the acceptance plan | installed and capable | the acquirer |
 | the review minutes: of the acceptance reviews, joint reviews of the parties to the agreement | installed and capable, ready for operation | the acquirer; the acquisition process; the supply process; the project assessment and control process |
 | the acceptance record | installed and capable, ready for operation | the acquirer; the configuration management process; the validation process, for the results of the acceptance tests taken as evidence of validation |
 | the customer support procedure | people trained, ready for operation | the acquirer |

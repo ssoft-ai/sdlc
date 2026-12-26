@@ -14,7 +14,7 @@ This skill refines `verification` for its work product, the verification plan - 
 It takes the form the project plans its verification in, such as a section of the project plan or of the rules for contributors, a test plan, a page, or a list in the request for a change.
 A test plan of any level, such as a unit, an integration or a system test plan, and a regression test plan are this work product for their scope.
 The verification strategy may stand in the plan or apart from it.
-The software test procedure, the verification report, the validation plan, the acceptance test plan, the integration plan and the review plan are other work products.
+The software test procedure, the verification report, the validation plan, the acceptance plan, the integration plan and the review plan are other work products.
 The terms and the tasks of `verification` apply to the plan; the rules below add what concerns the plan itself, in whatever form it takes.
 
 ## Before the work

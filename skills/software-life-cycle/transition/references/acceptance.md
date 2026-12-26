@@ -9,7 +9,7 @@ Outcomes served: installed and capable.
 
 | Step | What the agent does |
 |---|---|
-| Acceptance test plan | Present for the acquirer's agreement the acceptance test plan the acceptance tests follow, taking the acquirer's plan where the acquirer supplies one, and record the answer |
+| Acceptance plan | Present for the acquirer's agreement the acceptance plan the acceptance tests follow, taking the acquirer's plan where the acquirer supplies one, and record the answer |
 
 ## Performing transition
 

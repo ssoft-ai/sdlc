@@ -46,4 +46,4 @@ Outcomes served: product provided.
 | Adaptation | Have the product adapted to the acquirer's environment and evaluated there in parallel with the existing systems or processes it replaces or changes, before acceptance testing is passed, work the transition process does |
 | Installation | Install the product where the agreement requires, and record the installation |
 | Preparing for use | Give the acquirer the support and the training it needs in preparing for use and starting it, a duty of supply whose training work the transition process does |
-| Acceptance | Assist the acquirer in the review of the release, held as a joint review with the acquirer, and in acceptance testing, the project's part of the acceptance test plan included |
+| Acceptance | Assist the acquirer in the review of the release, held as a joint review with the acquirer, and in acceptance testing, the project's part of the acceptance plan included |
