@@ -1,6 +1,6 @@
 ---
 name: ai-data-engineering
-description: Makes data usable for building and testing an AI model - collecting or selecting, labelling, exploring, checking the quality of, cleaning and transforming them into training, validation and test data sets, with their provenance and lineage recorded. Use when a data set to train, tune or test a machine learning model is collected, labelled, cleaned, augmented, split or refreshed; when features are engineered or encoded; when data are checked for gaps, errors, bias or poisoning; when personal or sensitive data enter the data or data are to be deleted. Not for eliciting the expertise of a domain, nor for training or tuning the model itself.
+description: Provides the data an AI model is trained, tuned and tested on - which data it needs, where they come from, labelling, checking, cleaning, splitting, describing and deleting them. Use when a data set, or examples to fine-tune or evaluate a language model, are collected, labelled, checked, such as for gaps or bias, cleaned, augmented, split or refreshed; when features are made; when a model does worse in use than in its tests and its data are suspected; when it is asked where a data set comes from; when data on people are to go into a data set, or data are to be deleted. Not for drawing knowledge out of experts, for training or tuning the model, for watching a model in use, nor for the test data of software without a model.
 metadata:
   sdlc-refines: software-life-cycle
   sdlc-level: process
@@ -8,31 +8,34 @@ metadata:
 
 # AI data engineering
 
-Force: a bare imperative is a duty - the work is wrong or harmful without it; "you should" lets
-you depart with a stated reason; "you may" grants a permitted option, not a duty.
+Force: a bare imperative is a duty - the work is wrong or harmful without it; "you should" lets you depart with a stated reason; "you may" grants a permitted option, not a duty.
 
-This skill refines `software-life-cycle` for the AI data engineering process of an AI system: data
-are made usable for building and verifying its models. Carry out its tasks under the
-organization's policy and procedures, where set.
+This skill refines `software-life-cycle` for the AI data engineering process of an AI system: the data its models are built and tested with are fit for that use, and it stays known where they come from.
+Follow the organization's policy and procedures for this process, where the organization has set them.
 
-Data are central to building a machine learning model, which is trained on them; for a heuristic
-model they play a more secondary role in building it, supporting knowledge engineering. The
-knowledge of the domain and of the problem is acquired by the knowledge acquisition process; the
-implementation process trains, tunes and tests the model on the data this skill prepares, and the
-verification process verifies it; data the project does not hold and would have collected
-or ordered for it are acquired by the acquisition process.
+For a heuristic model, the data serve its testing and the knowledge it is built from; leave out what concerns training.
+You may leave out a step of this skill whose result the project already holds or whose subject the work does not touch.
+Where the data combine kinds, such as speech, images and sensor readings, carry the data of each kind through the steps.
+You may draw on the practices of the field for processing such data and for designing and deploying a system that uses them.
 
-| Term | For the data of an AI model |
+| Term | Meaning |
 |---|---|
-| data set | a collection of data prepared for a use: training, validating or testing a model, or analysis |
-| training data | the data a machine learning model is trained on |
-| validation data | the data on which the hyperparameters of a machine learning model are tuned and the best of the candidate models is chosen |
-| test data | the data that establish whether the chosen model works and generalises beyond its training data |
-| feature | a variable, derived from the data, that the model takes as an input |
-| data preparation | the operations on the data that give the result the model needs: extraction, merging, cleaning, filtering, correction, augmentation, transformation, encoding, the handling of missing values |
-| data lineage | the metadata of where the data came from, what happened to them later and how they moved over time |
-| data provenance | the metadata of the factors that influenced the data - persons and organizations, systems and processes -, keeping a documented history of the data and of their original origin |
-| data poisoning | an attacker changing, deleting or adding data to influence the behaviour of the model undesirably |
+| sample | a case the data hold, such as a picture, a row of a table or a question with its answer |
+| training data | the data a machine learning model learns from |
+| validation data | the data on which the hyperparameters of a model are tuned and the best of the candidate models is chosen |
+| test data | the data that show whether the chosen model works on cases it has not learned from |
+| data requirements | what the project has recorded on the data a model needs, such as a few lines in an issue |
+| data set description | what the project has recorded on a data set: what it is for, where it comes from and what was done with it |
+
+Leave these to another process:
+
+| Act | Process |
+|---|---|
+| knowledge is drawn out of experts or publications | knowledge acquisition |
+| data are ordered, bought or taken in from outside the project | acquisition |
+| a model is trained or tuned | implementation; for a model in use, maintenance |
+| a model is tested on the data | verification |
+| a model in use is watched for whether it still works | continuous validation |
 
 ## Before the work
 
@@ -46,57 +49,51 @@ or ordered for it are acquired by the acquisition process.
 
 | Situation | File | Enters at |
 |---|---|---|
-| desired output values are assigned to samples of the data, usually by people, or with a tool | `references/labelling.md` | Collection |
-| the data include personal data or other sensitive data | `references/sensitive-data.md` | Collection; Filtering; Deletion |
-| what the data represent changes over time - the relation between the inputs and the outputs of the model, the environment of the system or its requirements -, or a model in use is tested on new data | `references/changing-data.md` | Collection; Deletion |
-| the model is a heuristic model | `references/heuristic-model.md` | Exploration |
-| the data combine modalities, such as speech, images and sensor data | `references/multimodal-data.md` | any step |
-| the process is assessed or reported on | `references/process.md` | none: the file is consulted |
+| samples are given the output the model is to produce for them, such as a class or an answer, by people, by a tool or by you | `references/labelling.md` | Collection |
+| the data concern people, or hold something not everyone may see, such as personal data or a secret, or the model decides on people | `references/sensitive-data.md` | any step |
+| data are brought up to date, or what they show changes over time, such as the behaviour of users, the surroundings of the system or its requirements | `references/changing-data.md` | Collection; Deletion |
+| the inputs of a machine learning model are chosen or derived from the data as features | `references/features.md` | Preparation |
+| the outcomes of the process are checked, assessed or reported on | `references/process.md` | none: the file is consulted |
 | the source of an input or the receiver of an output is named | `references/work-products.md` | any step |
 
-## Acquiring and selecting the data
+## Finding and getting the data
 
-Outcomes served: data identified, training data prepared, test data prepared.
-
-| Step | What the agent does |
-|---|---|
-| Data required | Identify the data and the data sets the model requires, taking into account the requirements of the model and of its data, the protection of the data among them |
-| Operational data | You should consider, from the start of this process, the operational data the system will meet: their availability, their fitness for the desired behaviour, the diversity of their features, and their consistency with the training and test data |
-| Samples | Analyse samples of the data required before arranging their acquisition |
-| Collection | Collect or select the data so that they form the combinations of inputs and outputs the model is to produce its outputs from, in the forms its inputs take: structured data, text, sound, images, sensor data or another form |
-| Ways of collecting | You may collect the data from an existing data store, by recording a running process, or by recording a process staged to create examples of the events the model is to handle |
-| Acquisition | Arrange the acquisition of the data required: collect them within the project, or pass the data the project does not hold to the acquisition process |
-| Test data source | You should take the test data from a source or a process other than that of the training data, so that the tests show whether the model generalises beyond its training data rather than relying on a feature particular to their common source |
-
-## Exploring the data
-
-Outcomes served: data identified, data prepared for analysis.
+Outcomes served: data identified, test data prepared, multimodal data managed.
 
 | Step | What the agent does |
 |---|---|
-| Preparing for analysis | Prepare data for manual analysis, so that it gives a deeper understanding of the data in support of this process and of the building of the model |
-| Exploration | Analyse and explore the data to understand the domain, the problem and the questions the data raise |
-| New needs | Take into the work of this process the other data and the other processing that the exploration shows a machine learning model needs |
-| Analysis results | Record the data analysis results and pass them to the implementation process, which builds the model, and pass them, with the data sets they analyse, to the knowledge acquisition process, which can draw on them in collecting and refining knowledge |
+| Need | Identify the data the model needs, from its requirements and those on its data, such as their protection |
+| Samples | Look at samples of the data before you arrange to get them |
+| Data requirements | Record in the data requirements the data and the data sets needed, the requirement each serves and what the samples showed |
+| Collection | Collect or select the data, such as from an existing store, by recording what goes on, or by staging the events the model has to handle |
+| Pairs | You should collect them so that inputs of the model stand with the outputs it is to give for them |
+| Data not at hand | Pass the data requirements to the acquisition process for data the project does not hold and cannot collect itself |
+| Another source for tests | You should take the test data from another source than the training data, so that a test shows whether the model has learned more than the peculiarities of a source |
+| As obtained | Keep the data as you obtained them, apart from what may not be held, and work on a copy |
 
-## Analysing the quality of the data
+## Looking into the data
 
-Outcomes served: data identified, training data prepared, test data prepared.
+Outcomes served: data identified, data prepared for analysis, training data prepared, test data prepared.
 
 | Step | What the agent does |
 |---|---|
-| Assessment | Assess the quality problems of the data, to guide their selection, cleaning and correction |
-| Quantity and error | Use data in a quantity sufficient for the model, with an error within acceptable limits |
-| Completeness | Use data complete enough - heterogeneous and diverse - to represent adequately the operational data the model is expected to meet |
-| Distribution | You should give the training data the balance - the distribution - the model is expected to meet in operation |
-| Edge cases | Take into account in the training data the specific edge cases the model is expected to meet |
-| Bias | Control the bias of the data, from subjective decisions among other causes, by checking that the desired behaviour is balanced with respect to the social attributes on which the requirements prohibit discrimination, such as sex and ethnicity |
-| Equivalent elements | Do not take the removal of those attributes from the data as controlling the bias, since the inputs can still carry elements effectively equivalent to them |
-| Poisoning | Include in the analysis of the data quality the risk of data poisoning |
-| Ongoing analysis | You should keep analysing the quality of the data over their life, since new quality problems can arise over time |
-| Automated checks | You should automate the checks and the verification of the data quality, so that the automation also documents the checks the data need |
-| Quality record | You should pass the results of the analysis of the data quality to the quality assurance process, which evaluates the data as products |
-| Risks | You should pass the risks the data raise - bias, data poisoning, security and personal data - to the risk management process |
+| Readable form | Prepare the data so that a person can look through them, such as in a table, a chart or a selection of samples |
+| Analysis | Analyse the data to understand the domain, the problem and the questions they raise |
+| Further needs | Take up what the analysis shows the model to need beyond them, such as other data or other processing |
+| Quality | Find the faults of the data before you choose, clean or correct them, such as gaps, wrong values, duplicates and wrong labels |
+| Amount | Check that there are enough samples for the model |
+| Error | Check that the error of the data stays within the limits the model can bear |
+| Variety | Check that the data are varied enough to stand for those the model will meet in use |
+| Distribution | You should have the training data distributed as the data the model will meet in use |
+| Borderline cases | Take into the training data the borderline cases the model has to handle |
+| Bias | Check the data for bias, such as from the choices of those who collected or labelled them |
+| Poisoning | Check whether someone could have changed, deleted or added data to influence the model |
+| Shortfall | Where the data fall short, present to the user what this means for the model and what can be done about it |
+| Repeated checks | You should repeat the checks for as long as the data are used |
+| Automated checks | You should automate them, so that the automation also documents them |
+| Results | Record what was found in the analysis report, and pass it to the processes that build the model or gather its knowledge |
+| Quality record | You should pass the results on the quality of the data to the quality assurance process |
+| Risks | You should pass the risks the data raise to the risk management process |
 
 ## Preparing the data
 
@@ -104,36 +101,29 @@ Outcomes served: training data prepared, test data prepared, automated processes
 
 | Step | What the agent does |
 |---|---|
-| Preparation | Prepare the data by the operations of data preparation the model needs, so as to create the features it takes as inputs |
-| Feature engineering | Select, describe and optimise the features for use in the model, by domain knowledge, by data analysis or by experiments with sets of features |
-| Selection by the model | Where the type of the model includes the optimisation of feature selection, you may leave the selection of features to the model |
-| Fewer features | You should keep the features as few as the model allows, since fewer features make training easier, lower the risks from errors in the data and reduce the effort of this process |
-| Filtering | Remove by filtering the data useless for building or verifying the model, such as outliers where they mislead it; the data excessive in volume, where a sample of them suffices; and the harmful data, which introduce an undesired bias or discrimination |
-| Augmentation | You may augment the data - derive further samples by transforming existing ones - to increase their volume for a better model or for more tests |
-| Conversion | Convert the data and encode the features to meet the criteria the model sets for its inputs, such as a variable admitting only a fixed set of values |
-| Generated metadata | You may adapt generative AI methods to create the metadata supporting the model automatically, by finding patterns in the operational data |
-| Repeatable preparation | You should build the data preparation as a reusable automated process rather than as manual steps and ad hoc code, which are hard to repeat |
-| Testing the preparation | You should test the data preparation, automatically where it is automated, given its complexity and its exploratory nature |
-| Automated processes | Where automated processes extract, transform or load the data, identify those processes |
-| Passing on | Make the training data and, where the model needs them, the validation data available to a machine learning model in the format it takes, and pass them and the test data to the processes building and verifying the model: the training, validation and test data to the implementation process; the validation and test data to the verification process; the test data to the validation process |
+| Division | Where data are to serve several uses, divide them into training data, test data and, where the model is tuned or chosen among candidates, validation data, before you work out a value over them or derive samples from them |
+| Kept apart | Let nothing of one of these data sets get into another, such as a sample, another sample of the same case or a value computed over all of them |
+| Preparation | Prepare the data by the operations the model needs, such as extraction, merging, cleaning, correction, transformation, encoding and the handling of missing values |
+| Filtering | Remove data that do not help the model, such as outliers that mislead it, more samples than it needs, or data that bring in a bias |
+| More samples | You may derive further samples from those at hand, such as by turning images, for a better model or for more tests |
+| Form | Bring the data into the form and the values the model takes |
+| By a script | You should prepare the data by a script that can be run again rather than by hand |
+| Script tested | You should test the preparation, by automated tests where it is automated |
+| Automated processes | Identify each automated process that extracts, transforms or loads the data |
+| Passing on | Make each data set available where the model is trained, tuned or tested, in the format it takes there |
 
-## Recording the provenance and the history of the data
+## Describing, keeping and deleting the data
 
-Outcomes served: artifacts prepared.
+Outcomes served: artifacts prepared, data deleted.
 
 | Step | What the agent does |
 |---|---|
-| Artifacts | Prepare the artifacts, metadata among them, that trace, document and support the data and the automated processes, their configuration management included |
-| Provenance | Record the provenance of the data: their origin, their owner, the grounds for creating and collecting them, and the factors that influenced them, so that a problem with the data or a need to update them can be traced to it |
-| Lineage | Record the lineage of the data: how they were processed and stored, what happened to them later and how they moved over time, so that a change of the data through processing can be followed and the root cause of an error in the data analysis, or in a version of the product, traced to the source data |
-| Configuration | Pass the data sets, the data preparation scripts and their metadata to the configuration management process as configuration items |
-| Managed information | You should keep the data sets for training and testing, and the results of preparing them, as information the information management process manages |
-| Knowledge assets | You may offer the data sets and the data preparation scripts to the knowledge management process as knowledge assets |
-
-## Deleting the data
-
-Outcomes served: data deleted.
-
-| Step | What the agent does |
-|---|---|
-| Deletion | Delete the data in time: once neither a use of the project - keeping them to revert to an earlier version of the model among such uses - nor a rule binding them requires keeping them, and no later than the date a rule binding them sets for their deletion |
+| Data set description | Record each data set in a data set description when you make it, and change the description with the data set |
+| Origin | State in it where the data first came from, such as a model or an agent that made them up, who owns them, and why and on what grounds they were made and collected |
+| Influences | State in it the people, the organizations, the systems and the processes that influenced the data |
+| History | State in it how the data were processed, changed, stored and moved, with the automated processes and the scripts that did it, so that an error can be followed back to its origin |
+| Generated metadata | You may have a generative model write metadata from the patterns it finds in operational data |
+| Configuration | Place the data sets, their descriptions and the scripts under configuration management |
+| Deletion | Delete data in time, once neither a use, such as returning to an earlier version of the model, nor a rule requires keeping them |
+| Deadline | Delete them no later than the date a rule that binds them sets |
+| Copies | Name the copies of the data and what was made from them, such as another data set or a model, and propose what becomes of each |
