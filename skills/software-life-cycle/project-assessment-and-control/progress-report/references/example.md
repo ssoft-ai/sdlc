@@ -12,10 +12,10 @@ Replace the content with that of the report at hand.
 | Identifier | Progress report 2026-W51 |
 | Covers | the Room booking service: release 1.4.1 and the planning of release 1.5.0 |
 | Status as of | 2026-12-17; period from 2026-12-11, after the report 2026-W50 of 2026-12-10 |
-| Prepared by | the coding agent, for Elena Volkova, product owner of the Room booking service, who manages the project |
-| Plans | the release plan in the tracker - the milestones 1.4.1 and 1.5.0, and the iterations 24 and 25 of the Booking API team -, as of 2026-12-17; the product baseline 1.4.0 |
+| Prepared by | the coding agent, for Maria Sokolova, product owner of the Room booking service, who manages the project |
+| Plans | the release plan in the tracker - the milestones 1.4.1 and 1.5.0, and the iterations 24 and 25 of the Reservation API team -, as of 2026-12-17; the product baseline 1.4.0 |
 | State | Issued |
-| Distribution | issued on 2026-12-17 on the status page of the project to Elena Volkova, Ivan Petrov, maintainer of the Booking API, and Olga Smirnova, quality lead; internal, to no party outside the project |
+| Distribution | issued on 2026-12-17 on the status page of the project to Maria Sokolova, Ivan Petrov, maintainer of the Reservation API, and Anna Kuznetsova, quality lead; internal, to no party outside the project |
 
 ## Summary
 
@@ -27,9 +27,9 @@ Release 1.5.0 keeps its date; its content is planned on 2026-12-18.
 ## Decisions
 
 - 2026-12-11: option 1 of #214, the length of a slot from its full timestamps, agreed with Ivan Petrov; the temporary solution, a booking split at midnight, approved by him.
-- 2026-12-12: CR-44 approved by Elena Volkova, for release 1.4.1; configuration record, CC-18.
-- 2026-12-15: option 1 of #221, a maximum per room for shift work, approved by Elena Volkova, for release 1.5.0; configuration record, CC-19.
-- 2026-12-17: TP-3 version 4 ready for its runs on the release candidates of 1.4.1, by Ivan Petrov and Olga Smirnova in RM-12.
+- 2026-12-12: CR-44 approved by Maria Sokolova, for release 1.4.1; configuration record, CC-18.
+- 2026-12-15: option 1 of #221, a maximum per room for shift work, approved by Maria Sokolova, for release 1.5.0; configuration record, CC-19.
+- 2026-12-17: TP-3 version 4 ready for its runs on the release candidates of 1.4.1, by Ivan Petrov and Anna Kuznetsova in RM-12.
 
 ## Tasks
 
@@ -62,13 +62,13 @@ No result of release 1.5.0 is due yet.
 
 ## Budget
 
-The plans set no budget in money; they plan the effort of the Booking API team by iteration.
+The plans set no budget in money; they plan the effort of the Reservation API team by iteration.
 Iteration 24, #214: planned 1 person-day for CR-44; spent 1.5, by the time logged in the tracker, the 0.5 beyond the plan for finding 1 of RM-12.
 Expected: 0.5 person-days for the run of TP-3 and release 1.4.1; in iteration 25, 4 person-days for #221 and 0.5 for managing CR-47, within the budget of the team.
 
 ## Resources
 
-As planned: Ivan Petrov and the coding agent on #214 in iteration 24, Olga Smirnova on RM-12 and CA-3, and staging for the runs of TP-3.
+As planned: Ivan Petrov and the coding agent on #214 in iteration 24, Anna Kuznetsova on RM-12 and CA-3, and staging for the runs of TP-3.
 Iteration 25: Ivan Petrov for #221, as its analysis plans.
 
 ## Quality
@@ -112,7 +112,7 @@ Not applicable: no plan approved earlier changed, and no change of a plan is req
 |---|---|---|---|---|
 | CA-1 | compute the length of a slot from its full timestamps in C2.1 | Ivan Petrov | 2026-12-18 | in progress: verified in !87, to be merged |
 | CA-2 | tests of slots across midnight and across a change of daylight saving time | Ivan Petrov | 2026-12-18 | in progress: verified in !87, to be merged |
-| CA-3 | the spans across the boundary of a day in the review checklist | Olga Smirnova | 2026-12-20 | open |
+| CA-3 | the spans across the boundary of a day in the review checklist | Anna Kuznetsova | 2026-12-20 | open |
 | A-1 of RM-12 | the office time zone in the preconditions of TP-3 | the coding agent | 2026-12-17 | closed on 2026-12-17 |
 
 Tracked in #214, Corrective actions, and in RM-12, Action items.
@@ -121,7 +121,7 @@ Tracked in #214, Corrective actions, and in RM-12, Action items.
 
 | Problem | State | Analysis and resolution |
 |---|---|---|
-| #214 Booking API rejects a booking that crosses midnight | Analysed | D-1 above; fix in release 1.4.1, expected closure 2026-12-22 |
+| #214 Reservation API rejects a booking that crosses midnight | Analysed | D-1 above; fix in release 1.4.1, expected closure 2026-12-22 |
 | #229 Test cases of TP-3 do not cross midnight in the office time zone | Closed on 2026-12-17 | resolved by A-1 at commit `8c41e07` |
 
 ## Assessment results

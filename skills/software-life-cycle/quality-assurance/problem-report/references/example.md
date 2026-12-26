@@ -5,19 +5,19 @@ Follow its form: the title of the issue naming the problem and where it lies; a 
 Replace the content with that of the problem at hand.
 
 ````markdown
-# #214: Booking API rejects a booking that crosses midnight
+# #214: Reservation API rejects a booking that crosses midnight
 
 | Field | Value |
 |---|---|
 | Identifier | #214 |
-| Tracking | labels `bug` and `booking-api`; iteration 24 of the Booking API team |
+| Tracking | labels `bug` and `booking-api`; iteration 24 of the Reservation API team |
 | Reported by | Maria Ivanova, office manager, maria.ivanova@example.com; filed by the coding agent at her request |
 | Dates | occurred 2026-12-09 21:41 UTC; opened 2026-12-10; analysed 2026-12-11 |
 | State | Analysed |
 | Severity | major: no room can be booked across midnight, which the night shift of the operations team needs; 14 bookings refused since 2026-12-02, by the log; a workaround exists |
 | Category | defect, functional |
 | Priority | P2: fixed in the next patch release |
-| Responsible | Ivan Petrov, Booking API team |
+| Responsible | Ivan Petrov, Reservation API team |
 | Fix in release | 1.4.1 |
 | Expected closure | 2026-12-22 |
 
@@ -33,7 +33,7 @@ A slot from 23:00 to 01:00 lasts 120 minutes.
 
 ## Location
 
-The software item SI-2 Booking API: the unit C2.1 SlotValidator, which checks the length of a slot for the unit C2.2 BookingService.
+The software item SI-2 Reservation API: the unit C2.1 SlotValidator, which checks the length of a slot for the unit C2.2 BookingService.
 The web client SI-1 only shows the rejection it receives.
 
 ## Configuration
@@ -80,7 +80,7 @@ Options:
 1. Compute the length from the full timestamps of the start and the end in C2.1: a change of a unit, the requirements unchanged.
 2. Forbid the slots that cross midnight: a change of F-1, against the need of the night shift.
 
-Response decided: option 1, the resolution recommended, agreed with Ivan Petrov, maintainer of the Booking API, on 2026-12-11; option 2 rejected, as it drops a need the requirements carry.
+Response decided: option 1, the resolution recommended, agreed with Ivan Petrov, maintainer of the Reservation API, on 2026-12-11; option 2 rejected, as it drops a need the requirements carry.
 
 Internal analysis: the review checklist of the project asks for the limits of a slot to be tested, not for a slot across the boundary of a day; the same gap let #198 through.
 
@@ -94,7 +94,7 @@ Test every check of a time span with spans that cross midnight and a change of d
 |---|---|---|---|---|
 | CA-1 | Compute the length of a slot from its full timestamps in C2.1, under CR-44 | Ivan Petrov | 2026-12-18 | in progress |
 | CA-2 | Add tests of slots across midnight and across a change of daylight saving time | Ivan Petrov | 2026-12-18 | open |
-| CA-3 | Add the spans across the boundary of a day to the review checklist | Olga Smirnova, quality lead | 2026-12-20 | open |
+| CA-3 | Add the spans across the boundary of a day to the review checklist | Anna Kuznetsova, quality lead | 2026-12-20 | open |
 
 ## Closure criteria
 

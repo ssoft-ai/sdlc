@@ -28,7 +28,7 @@ erDiagram
 | Table | A row is | Owner |
 |---|---|---|
 | `room` | a room of the building; closed for a time or for good: `bookable` is false | SI-3 Administration |
-| `booking` | a confirmed booking of a room by an employee, with the name and the department as they were that day | SI-2 Booking API |
+| `booking` | a confirmed booking of a room by an employee, with the name and the department as they were that day | SI-2 Reservation API |
 | `booking_rule` | the shortest and the longest booking allowed; the table has exactly a single row | SI-3 Administration |
 
 A rejected booking leaves no row. Times are in UTC. A booking ends just before `end_at`, so the next may start at that minute.
@@ -46,7 +46,7 @@ A rejected booking leaves no row. Times are in UTC. A booking ends just before `
 
 ## Who reaches it
 
-Elena Volkova decides on a change of a table; those who keep its owner tell the others.
+Maria Sokolova decides on a change of a table; those who keep its owner tell the others.
 
 | Account | For | May |
 |---|---|---|

@@ -9,7 +9,7 @@ Replace the content with that of the system at hand.
 # Architecture: Room booking service
 
 Version 1.2, baselined on 2026-12-01 with release 1.4.0. New since 1.1: the calendar feed SI-4.
-Written by Ivan Petrov; agreed by Elena Volkova and the IT department on 2026-11-30.
+Written by Ivan Petrov; agreed by Maria Sokolova and the IT department on 2026-11-30.
 
 ## What it is for, and what lies around it
 
@@ -48,7 +48,7 @@ In the pictures a box is a part built and tested apart, and an arrow goes from t
 
 ```mermaid
 flowchart LR
-    SI1[SI-1 Web client] --> SI2[SI-2 Booking API]
+    SI1[SI-1 Web client] --> SI2[SI-2 Reservation API]
     SI1 --> SI3[SI-3 Administration]
     SI1 --> SI5[SI-5 Sign-in]
     SI5 --> D[Company directory]
@@ -60,7 +60,7 @@ flowchart LR
 | Part | Answers for | Leaves to others |
 |---|---|---|
 | SI-1 Web client | the pages, for desktop and mobile browsers | every decision whether a booking is allowed |
-| SI-2 Booking API | bookings: the only part that stores and deletes them | who the employee is: SI-5 |
+| SI-2 Reservation API | bookings: the only part that stores and deletes them | who the employee is: SI-5 |
 | SI-3 Administration | the rooms, the booking rule, the cost report | bookings: it only reads them |
 | SI-4 Calendar feed | the bookings as a calendar file, with room and time and no names | everything else |
 | SI-5 Sign-in | who the employee is; the only part that talks to the directory | what the employee may book |
