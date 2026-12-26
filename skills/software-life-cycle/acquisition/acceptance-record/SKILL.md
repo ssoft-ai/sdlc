@@ -118,6 +118,7 @@ Check the record by the criteria below.
 |---|---|
 | the acceptance plan | says how the checks are done |
 | the contract | says what the acceptance leads to |
+| the delivery record | shows that the thing arrived, and which version of it |
 | the test log; the problem report | hold the runs of the checks and what they found |
 | the configuration record | tells which version is in use since when |
 | the product release approval record | holds the decision of the side that delivers |
