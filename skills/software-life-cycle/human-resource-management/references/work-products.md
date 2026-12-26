@@ -10,7 +10,7 @@ The party that leads the organization, the personnel and the project teams with 
 |---|---|---|
 | the human resource policy | skills identified, people provided, skills developed | the party that leads the organization |
 | the human resource management plan in force | skills identified, people provided, skills developed | this process |
-| the resource requests: the project's need for personnel | skills identified, people provided | the project planning process |
+| the resource request: the project's need for personnel | skills identified, people provided | the project planning process |
 | the qualification and training requirements of the operators, with their number | people provided, skills developed | the operation process |
 | the number and proficiency of the operators | people provided, skills developed | the maintenance process |
 | the knowledge management strategy: the training of contributors and users of knowledge assets | skills developed | the knowledge management process |

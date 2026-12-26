@@ -1,6 +1,6 @@
 ---
 name: human-resource-management-plan
-description: Forms and keeps the human resource management plan - which people and skills an organization or a project needs, by when, how they are found, kept and developed, and by which principles people work there -, the staffing or recruitment plan, the human resource needs analysis and the human resource policy included, what it holds, its states, how it is checked, and an example. Use when it is asked how many people or which roles are needed, whether to hire, to train or to engage someone from outside, or what is done when someone leaves; when a job opening is justified or described or headcount is planned; when principles on careers, rewards, performance reviews or team building are set. Not for the tasks and dates of a project, for how a certain person learns a skill, for the data of a single person, nor for who holds which role today.
+description: Forms and keeps the human resource management plan - which people and skills an organization or a project needs, by when, how they are found, kept and developed, and by which principles people work there -, the staffing or recruitment plan, the human resource needs analysis and the human resource policy included, what it holds, its states, how it is checked, and an example. Use when it is asked how many people or which roles are needed, whether to hire, to train or to engage someone from outside, or what is done when someone leaves; when a job opening is justified or described or headcount is planned; when principles on careers, rewards, performance reviews or team building are set. Not for asking someone to give a project people or time, for the tasks and dates of a project, for how a certain person learns a skill, for the data of a single person, nor for who holds which role today.
 metadata:
   sdlc-refines: human-resource-management
   sdlc-level: work-product
@@ -11,7 +11,7 @@ metadata:
 Force: a bare imperative is a duty - the work is wrong or harmful without it; "you should" lets you depart with a stated reason; "you may" grants a permitted option, not a duty.
 
 This skill refines `human-resource-management` for its work product, the human resource management plan - "the plan" below: how an organization or a project comes to have the people its work needs, and keeps them.
-It takes the form the organization keeps such plans in, such as a page in its handbook, a section of the project plan or an issue that asks for a further person.
+It takes the form the organization keeps such plans in, such as a page in its handbook, a section of the project plan or an issue on a role that is to be filled.
 The human resource needs analysis, the recruitment plan and the human resource policy are parts of it, and may stand apart from it.
 The project plan, the training plan, the personnel record and the organizational structure description are other work products.
 The terms and the tasks of `human-resource-management` apply to it; the rules below add what concerns the plan itself.
@@ -136,7 +136,7 @@ Check the plan by the criteria below.
 
 | Work product | Relation to the plan |
 |---|---|
-| the project plan; the resource requests | say which people a project needs and when; the plan says where they come from |
+| the project plan; the resource request | say which people a project needs and when; the plan says where they come from |
 | the organizational structure description | says who holds which role now |
 | the training record | tells what the people at hand can do |
 | the training plan | says how a skill the plan names is gained |
