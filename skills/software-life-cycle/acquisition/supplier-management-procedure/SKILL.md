@@ -1,6 +1,6 @@
 ---
 name: supplier-management-procedure
-description: Forms and keeps the supplier management procedure - how a project or a company chooses those it buys from, works with them, watches what they deliver, settles disputes and parts from them -, such as a vendor management policy, rules for choosing suppliers, a list of approved suppliers with its rules or a page on what is done when a hosting provider fails, what it holds, its states, how it is checked, and an example. Use when it is laid down in general how suppliers are chosen, rated, contacted or replaced; when a dependence on a provider is to be kept in hand. Not for a single purchase, for the contract with a supplier, or for the choice of a library.
+description: Forms and keeps the supplier management procedure - how a project or a company chooses those it buys from, works with them, watches what they deliver, settles disputes and parts from them -, such as a vendor management policy, rules for choosing suppliers or a page on what is done when a hosting provider fails, what it holds, its states, how it is checked, and an example. Use when it is laid down in general how suppliers are chosen, rated, contacted or replaced; when a dependence on a provider is to be kept in hand. Not for a single purchase, for entering, approving or looking up a certain supplier, for the contract with a supplier, or for the choice of a library.
 metadata:
   sdlc-refines: acquisition
   sdlc-level: work-product
@@ -123,7 +123,7 @@ Check the procedure by the criteria below.
 |---|---|
 | the contract; the service level agreement | hold what a supplier has promised |
 | the acquisition plan | applies the procedure to a purchase |
-| the preferred suppliers register | is the list of the suppliers approved |
+| the preferred suppliers register | holds the suppliers known, where each stands and what is known of it |
 | the supplier evaluation report | tells how a supplier did |
 | the recovery plan | says how the service goes on when a supplier fails |
 | the risk record | holds the risk a supplier brings |
