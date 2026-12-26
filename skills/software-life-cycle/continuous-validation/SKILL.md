@@ -72,7 +72,6 @@ Outcomes served: results logged.
 | Concept drift | Measure the performance of the model on updated test data, or look for anomalies in its outputs or in their distribution, such as by comparing recent outputs with earlier ones |
 | Other values | Check whatever else is watched |
 | Validation log | Record each validation in the validation log, one without a deviation included |
-| Its content | State in it when the validation ran, the version of the model, the data and the metrics checked, the values obtained and the deviations found |
 | Passing on | Pass the log to the maintenance and the quality assurance processes and, where the data have drifted, to the AI data engineering process |
 
 ## Acting on a deviation
@@ -91,4 +90,4 @@ Outcomes served: results logged, maintenance decision enabled.
 | What to weigh | You should weigh in the proposal how the work the model serves has changed, how far the data have drifted, how much accuracy is lost and how long ago the model was made or last updated |
 | Decision | Where the update is not decided already, such as by a criterion set when the model was put into use, present the values the proposal rests on, or those that make an update needless, to the user, or to whoever decides on the model, for the decision |
 | Change request | Where the update is decided, pass a change request for it, with the validation log, to the maintenance process |
-| Outcome | Record in the validation log what was done and decided about the deviation |
+| Outcome | Carry the deviation on in the validation log until it is settled |

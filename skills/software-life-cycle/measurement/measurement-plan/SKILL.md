@@ -125,6 +125,7 @@ Check the plan by the criteria below.
 | the project plan; the risk record | name values watched for a date or a risk |
 | the service level agreement; the contract | set values promised to the acquirer |
 | the measurement report | holds the values collected by the plan, and what they say |
+| the validation log | holds the checks of an AI model in use, and what came of each deviation |
 | the service report; the progress report | give the values to their readers |
 | the capacity plan | uses the values of load and their limits |
 | the system analysis strategy | says what is found out for a decision, by an analysis of its own |
