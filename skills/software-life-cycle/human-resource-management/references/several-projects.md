@@ -11,4 +11,4 @@ Outcomes served: conflicts resolved.
 | Watching | Watch where projects depend on the same people |
 | Hidden conflicts | You should look for a conflict also where the infrastructure and the services of the organization do not match what the projects use, and where projects compete for the more qualified |
 | Conflict | Name each conflict with its options |
-| Settlement | Record the decision as the commitment / agreement of the projects concerned |
+| Settlement | Record the decision in a commitment record of the projects concerned |
