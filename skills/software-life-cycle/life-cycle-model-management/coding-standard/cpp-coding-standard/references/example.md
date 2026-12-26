@@ -15,7 +15,7 @@ The standard covers `include/`, `src/` and `tests/`, and not `third_party/`.
 
 ## Language
 
-C++23. Failures are returned as `expected`; exceptions of the standard library are not caught except at the entry of the program.
+C++23, built with GCC 12, Clang 19 or Visual Studio 2022, or a later version of each. Failures are returned as `expected`; exceptions of the standard library are not caught except at the entry of the program.
 
 ## Tools
 
@@ -120,6 +120,11 @@ Functions: those that create an object, constructors and assignments, the destru
 - A suite is named after its subject with `Test`, a test after the condition and the outcome: `TEST(FrameTest, RejectsTruncatedHeader)`.
 - The value under test stands first: `EXPECT_EQ(actual, expected)`.
 - Names of gMock come in by `using ::testing::Return;`, not by `using namespace ::testing;`.
+
+## Storage
+
+The code is kept in this repository, the libraries built from it in the package registry of the project.
+The code is obtained by a clone of this repository, a library from that registry.
 
 ## Departures
 

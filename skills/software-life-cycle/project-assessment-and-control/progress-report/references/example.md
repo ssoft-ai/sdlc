@@ -133,9 +133,25 @@ No assessment of the plans, the roles, the resources or the processes was made i
 
 Under Budget: the effort logged in the tracker; the plans monitor no other measure.
 
+## Earlier values
+
+In the reports up to 2026-W50 on the status page of the project.
+
 ## Process improvements
 
 CA-3: the review checklist to ask for the spans across the boundary of a day, recorded in #214, Prevention.
+
+## Reuse
+
+Not applicable: no asset was reused in the period.
+
+## Completion
+
+Not applicable: the project goes on with release 1.5.0.
+
+## Portfolio
+
+Not applicable: the report is on a single project.
 
 ## Corrections
 

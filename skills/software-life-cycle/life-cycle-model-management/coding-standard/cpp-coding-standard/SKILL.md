@@ -28,7 +28,7 @@ This skill refines `coding-standard` for code in C++: it holds the choices the l
 
 | Element | Carried by |
 |---|---|
-| Language | the C++ standard the build sets, and the parts of C++ and of its library the code does not use, such as exceptions or run-time type information |
+| Language | the C++ standard the build sets, the compilers it is built with, and the parts of C++ and of its library the code does not use, such as exceptions or run-time type information |
 | Tools | `.clang-format` for the format, `.clang-tidy` for the names and the checks, and the build for the warnings |
 | Names | the options of the check `readability-identifier-naming` in `.clang-tidy` |
 | Files | the extensions, the guard of a header, the order within a header and a source file, the folders of a library, and the form of an include path |

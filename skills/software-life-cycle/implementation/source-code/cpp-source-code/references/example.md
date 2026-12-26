@@ -36,8 +36,8 @@ struct Frame {
 namespace telemetry {
 namespace {
 
-constexpr std::size_t header_size = 2;
-constexpr std::size_t max_payload_size = 1024;
+constexpr std::size_t header_size{2};
+constexpr std::size_t max_payload_size{1024};
 
 std::size_t payload_size(std::span<const std::byte, header_size> header) {
     return (std::to_integer<std::size_t>(header[0]) << 8) | std::to_integer<std::size_t>(header[1]);
@@ -51,11 +51,11 @@ telemetry::parse_frame(std::span<const std::byte> input) {
     if (input.size() < header_size) {
         return std::unexpected{FrameError::incomplete};
     }
-    const std::size_t size = payload_size(input.first<header_size>());
+    const std::size_t size{payload_size(input.first<header_size>())};
     if (size > max_payload_size) {
         return std::unexpected{FrameError::too_long};
     }
-    const auto body = input.subspan(header_size);
+    const auto body{input.subspan(header_size)};
     if (body.size() < size) {
         return std::unexpected{FrameError::incomplete};
     }
