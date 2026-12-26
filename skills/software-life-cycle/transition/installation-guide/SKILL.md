@@ -134,6 +134,7 @@ Check a version of the guide by the criteria below, a changed one in the parts t
 | Work product | Relation to the guide |
 |---|---|
 | the implementation procedure | makes the package the guide installs |
+| the delivery instructions | bring the package and the guide to those who install |
 | the product release information | tells what a release changes; an upgrade that needs an action refers to the guide |
 | the installation plan | plans a particular installation, its go or no-go and its acceptance included, and refers to the guide for its steps |
 | the installation record | records an installation carried out by the guide |

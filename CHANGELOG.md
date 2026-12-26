@@ -109,6 +109,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [customer-request] Added the skill of a request or a complaint of a customer
 - [service-catalog] Added the skill of the list of services on offer
 - [delivery-record] Added the skill of what was delivered to whom and when
+- [delivery-instructions] Added the skill of what belongs to a delivery and how it is sent
 
 ### Changed
 
