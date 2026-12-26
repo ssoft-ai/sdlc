@@ -27,8 +27,7 @@ The users of an asset, those who know or need something, the participants of the
 | the project plan | knowledge developed | the project planning process |
 | the training documentation in force | knowledge developed | this process |
 | the reusable object | knowledge developed, knowledge available | the implementation process; the acquisition process, for an asset obtained; this process; the AI data engineering process, for the data sets and the data preparation scripts |
-| the hardware resources register | strategy defined, knowledge developed, knowledge available, use analysed | the infrastructure management process |
-| the software assets register | strategy defined, knowledge developed, knowledge available, use analysed | the infrastructure management process |
+| the asset register | strategy defined, knowledge developed, knowledge available, use analysed | the infrastructure management process |
 | the asset repository in force | taxonomy defined, knowledge available, use analysed | this process |
 | the reuse library in force | strategy defined, knowledge available | this process |
 | the reuse proposal | strategy defined, knowledge available | the architecture definition process; the implementation process, each proposing an asset |
@@ -63,8 +62,7 @@ The users of an asset, those who know or need something, the participants of the
 | the asset specification | strategy defined, taxonomy defined, knowledge developed | the implementation process; the acquisition process, for an asset to be obtained |
 | the training documentation | knowledge developed | the human resource management process, as a resource for training |
 | the reusable object | knowledge developed, knowledge available | the design definition process; the implementation process, each applying the asset in products |
-| the hardware resources register | strategy defined, knowledge developed, knowledge available, use analysed | the infrastructure management process, for the assets registered |
-| the software assets register | strategy defined, knowledge developed, knowledge available, use analysed | the infrastructure management process, for the assets registered |
+| the asset register | strategy defined, knowledge developed, knowledge available, use analysed | the infrastructure management process, for the assets registered |
 | the asset repository | taxonomy defined, knowledge available, use analysed | all life cycle processes, which apply assets |
 | the reuse library | strategy defined, knowledge available | all life cycle processes, which apply assets; this process, for the readiness assessment |
 | the reuse proposal | strategy defined, knowledge available | the architecture definition process; the implementation process, for the decision on the proposal |
