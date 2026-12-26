@@ -141,6 +141,7 @@ Check the plan by the criteria below.
 | the quality plan; the risk management plan; the configuration management plan | say how the project assures its quality, handles its risks and keeps its products and changes |
 | the infrastructure plan | says how and by when the environment and the tools the work needs are set up |
 | the reuse plan | says when the project has to reuse an asset, and which assets there are for it |
+| the project authorization record | gives the project its lead, its means and its authority, within which the plan is made |
 | the communication procedure | says who hears what, when and by which means, where this does not stand in the plan |
 | the resource request | asks for the people and the means the plan names |
 | the commitment record | holds what others have promised to the project, and until when |

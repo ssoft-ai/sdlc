@@ -136,6 +136,7 @@ Check the record by the criteria below.
 | Work product | Relation to the record |
 |---|---|
 | the resource request | asks for what the record promises, and holds the answer itself where that is enough |
+| the project authorization record | lets a project begin, and gives it its lead and its means as a whole; the record holds what a single person or team has promised to it |
 | the project plan | rests on what is promised, and says when it is needed |
 | the personnel record | takes up the role and the time of the person from it |
 | the organizational structure description | says who may promise what, and takes up a duty that lasts |
