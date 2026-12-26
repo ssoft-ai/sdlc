@@ -1,6 +1,6 @@
 ---
 name: organizational-structure-description
-description: Forms and keeps the organizational structure description - which units, teams and roles an organization or a project has, who leads whom, what each role answers for and may decide, and how they work together -, such as an organization chart, a who does what page, a responsibility matrix, a team charter, a governance page or a list of maintainers with their areas, what it holds, its states, how it is checked, and an example. Use when a team or a role is set up, split, merged or given up, or a role gets another holder; when it is asked who decides, who answers for a part, whom to turn to or who stands in; when duties overlap or nobody has one. Not for the steps of a process, for which people are still missing, for the data of a single person, for access rights, nor for the structure of the software.
+description: Forms and keeps the organizational structure description - which units, teams and roles an organization or a project has, who leads whom, what each role answers for and may decide, and how they work together -, such as an organization chart, a who does what page, a responsibility matrix, a team charter, a governance page or a list of maintainers with their areas, what it holds, its states, how it is checked, and an example. Use when a team or a role is set up, split, merged or given up, or a role gets another holder; when it is asked who leads, who answers for a part, whom to turn to or who stands in; when duties overlap or nobody has one. Not for the steps of a process, for which people are still missing, for the data of a single person, for access rights, nor for the structure of the software.
 metadata:
   sdlc-refines: human-resource-management
   sdlc-level: work-product
@@ -131,6 +131,7 @@ Check the description by the criteria below.
 | the personnel record | holds the assignments of a single person, with their time and their terms |
 | the project plan | says who does which task of a project, and refers to the description for the duties that last |
 | the process description; the life cycle policy and procedure | say in which step which role acts |
+| the decision making strategy | says which kind of question goes to which role, and how it is answered |
 | the communication record | holds what teams agreed on how they work together, which the description sums up or refers to |
 | the information security plan | says who may reach what |
 | the architecture description | shows the structure of the system, which the cut of the teams often follows |
