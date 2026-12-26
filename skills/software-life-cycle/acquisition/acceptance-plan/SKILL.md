@@ -1,6 +1,6 @@
 ---
 name: acceptance-plan
-description: Forms and keeps the acceptance plan - how it is found out whether something delivered is accepted, by which criteria, how each is checked, by whom, with what and by when -, such as an acceptance test plan, a user acceptance test (UAT) plan, an acceptance procedure or a sign-off checklist for a delivery, what it holds, its states, how it is checked, and an example. Use when the acceptance of an order, a release or a migration is prepared; when acceptance criteria are turned into checks; when it is laid down who signs off. Not for finding out whether users can or will use something, for the result of the acceptance, for a project's own tests before it delivers, or for the acceptance criteria of a single issue.
+description: Forms and keeps the acceptance plan - how it is found out whether something delivered is accepted, by which criteria, how each is checked, by whom, with what and by when -, such as an acceptance test plan, a user acceptance test (UAT) plan, an acceptance procedure or a sign-off checklist for a delivery, what it holds, its states, how it is checked, and an example. Use when the acceptance of an order, a release or a migration is prepared; when acceptance criteria are turned into checks; when it is laid down who signs off. Not for finding out whether users can or will use something, for the result of the acceptance, for the steps by which a system with its devices is tested, for a project's own tests before it delivers, or for the acceptance criteria of a single issue.
 metadata:
   sdlc-refines: acquisition
   sdlc-level: work-product
@@ -132,7 +132,7 @@ Check the plan by the criteria below.
 | the contract | sets the criteria and the way of the acceptance |
 | the acquisition plan | says in general how what is obtained is accepted |
 | the acceptance record | holds what came of the checks, and the decision |
-| the software test procedure | holds the steps of a test the plan refers to |
+| the software test procedure; the system test procedure | hold the steps of a test the plan refers to |
 | the quality plan of the supplier | says which checks were done before the delivery, to which the plan can refer |
 | the verification plan; the validation plan | hold what the side that builds does before it delivers |
 | the installation plan | says when the product is where it is checked |
