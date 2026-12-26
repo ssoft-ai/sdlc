@@ -17,6 +17,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [implementation-procedure] Added the skill of the build and packaging instructions
 - [integration-plan] Added the skill of the integration plan
 - [installation-guide] Added the skill of installation and upgrade instructions
+- [installation-plan] Added the skill of the installation plan
 
 ## [0.3.0] - 2026-12-23
 

@@ -14,7 +14,7 @@ and the supplier organization are parties outside the life cycle.
 | the service requirements | services delivered, customer supported | the acquirer |
 | the product operation guide: the criteria for operational use | services delivered, performance monitored, customer supported | this process |
 | the acceptance test plan | services delivered | this process |
-| the installation and servicing plan | services delivered | the transition process |
+| the installation plan | services delivered | the transition process |
 | the installation guide | services delivered | the transition process |
 | the system: the installed system | services delivered | the transition process |
 | the product configuration | services delivered | the transition process |
