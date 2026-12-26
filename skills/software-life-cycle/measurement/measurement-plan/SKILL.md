@@ -120,6 +120,7 @@ Check the plan by the criteria below.
 
 | Work product | Relation to the plan |
 |---|---|
+| the process control plan | tells by limits worked out from the values whether a process runs as it usually does |
 | the quality plan | sets the quality goals some measures show |
 | the project plan; the risk record | name values watched for a date or a risk |
 | the service level agreement; the contract | set values promised to the acquirer |
