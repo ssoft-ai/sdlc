@@ -12,7 +12,7 @@ Outcomes served: processes maintained.
 | Procedure | You should develop a procedure for assessments, and follow it |
 | Goals | Define the goals of the assessment and check them against those of the organization |
 | Criteria | Define by what one will tell that the goals are reached |
-| Plan | Plan the assessment, with its scope, its schedule, its people and the method it follows |
+| Plan | Plan the assessment in the process assessment plan |
 | Commitment | Present the plan to the sponsor and to those assessed before the assessment, and record what they agree to |
 | Data | Collect the data within the scope of the assessment |
 | Sufficiency | Check that the data are right and enough for the purpose of the assessment |
