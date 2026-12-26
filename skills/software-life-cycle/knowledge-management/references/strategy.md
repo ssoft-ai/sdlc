@@ -11,13 +11,7 @@ Outcomes served: strategy defined.
 | Subject | What the agent does |
 |---|---|
 | Strategy | Define and record how the organization obtains, keeps and shares knowledge, by what the organization, its people, its fields and its projects need |
-| Obtaining and keeping | Include how knowledge, skills and assets are obtained and kept for as long as they are useful |
-| New knowledge | Include how new knowledge comes about |
-| Protection and access | Include how information and knowledge are protected and controlled, and who has access, also to what is classified or important |
-| Finding | Include how knowledge is stored and found |
-| Assets | Include the tools for keeping assets, their classification, the criteria for them, and the training of those who contribute and use them |
-| Kinds and criteria | You should include which kinds of knowledge, skills and assets are kept, by which criteria they are accepted, qualified and removed, and how they are changed |
-| Outside | Include what is shared with acquirers, partners and other stakeholders outside |
+| Its place | Hold the strategy in the asset management plan, or, where a project keeps its knowledge with its other information, in the information management plan |
 
 ## The knowledge base and the experts
 
@@ -40,7 +34,7 @@ Outcomes served: strategy defined, taxonomy defined, knowledge available.
 | Subject | What the agent does |
 |---|---|
 | Asset strategy | Define and record how reusable assets are managed, from the idea to the end of their use |
-| Plan | Have the asset manager plan the means and the procedures for it, and carry out the plan |
+| Plan | Have the asset manager plan the means and the procedures for it in the asset management plan, and carry out the plan |
 | Review of the plan | Have the plan reviewed with those who engineer the domains and those who run the reuse program |
 | Criteria | Define and record by which criteria an asset is accepted, certified and retired |
 | Taxonomy | Set and record an order of the knowledge assets |
