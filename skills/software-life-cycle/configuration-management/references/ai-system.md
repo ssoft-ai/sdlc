@@ -6,8 +6,8 @@ Outcomes served: items managed, status maintained.
 
 | Step | What the agent does |
 |---|---|
-| AI artifacts | Place the artifacts of the AI system under configuration management: the data that represent the model, such as its rules, weights or parameters, the documentation of the AI elements, and the data and metadata |
-| Model with its data | You should manage the configuration of a machine learning model together with the data it was trained on, for traceability, such as for an audit or a regulation, and for reproducing experiments |
+| AI artifacts | Place the artifacts of the AI system under configuration management: the data that represent the model, such as its rules, weights or parameters, the documentation of the AI elements, such as the AI model description, and the data and metadata |
+| Model with its data | You should manage the configuration of a machine learning model together with its AI model description and the data it was trained on, for reproducing experiments and for tracing a decision to the model behind it and to how that model was built, such as for an audit or a regulation |
 | Building and testing data | You should manage the data that build and test the model as configuration information, through the configuration management in which the operability of the AI system is continuously controlled and kept |
 | Large artifacts | You should provide for AI artifacts, data sets above all, that are large and stored apart from the code and the configuration files, deciding their retention apart from the practice of traditional software where their size calls for it, such as by a shorter retention of versions |
 | Older data | Where the system needs it, keep an older data store intact for reverting a version of the application |

@@ -21,6 +21,7 @@ The acquirer, the other stakeholders and the participating parties of a technica
 | the test case specification | element verified, evidence provided | the implementation process; the integration process |
 | the test data | element verified, evidence provided | the implementation process; the integration process; the AI data engineering process, for establishing that the chosen model works and generalises |
 | the validation data | element verified | the AI data engineering process, for choosing among the candidate models |
+| the AI model description | element verified | the implementation process, for what a model was built from and chosen by |
 | the software test procedure | element verified, evidence provided | the implementation process; the integration process |
 | the test procedure: of the system | element verified, evidence provided | the integration process |
 | the verification plan: the unit test plan and the software test plan | element verified, evidence provided | the implementation process |

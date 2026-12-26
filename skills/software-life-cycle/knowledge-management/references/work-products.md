@@ -17,6 +17,7 @@ The users of an asset, those who know or need something, the participants of the
 | the reuse plan in force | knowledge developed, knowledge available | this process |
 | the knowledge repository | strategy defined, knowledge available | this process; the human resource management process, for the skills it records |
 | the acquired knowledge | knowledge developed | the knowledge acquisition process, for the knowledge an AI model is built from, to be shared among project teams |
+| the AI model description | knowledge developed | the implementation process, for the experiments to be shared |
 | the communication record | knowledge available, use analysed | those who know or need something, for feedback |
 | the domain representation standard in force | taxonomy defined | this process |
 | the domain model in force | strategy defined, taxonomy defined | this process |
