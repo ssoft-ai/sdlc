@@ -115,7 +115,7 @@ Do the work on the specification by the tasks of `requirements-definition`; the 
 |---|---|
 | Whole before parts | You should state what the system does before what a part of it does |
 | Level | Record what the system has to do or be, whatever part does it |
-| Passed down | Where a requirement follows only from the division into parts, leave it to the architecture or the specification of the part |
+| Passed down | Where a requirement follows only from the division into parts, leave it to the architecture or the description of the part |
 | State | Where the means the project keeps the specification in do not show its state, record the state with it |
 
 ## Checks
@@ -135,6 +135,7 @@ Check the specification by the criteria below.
 | the stakeholder requirements | are what its requirements answer and trace to |
 | the system architectural design | divides the system into elements and allocates its requirements to them |
 | the software requirements specification | refines the requirements allocated to a software element and traces to them |
+| the system element description | takes the requirements allocated to an element that is not software of the project |
 | the interface requirements | hold the requirements of an interface where they are recorded apart |
 | the verification plan | plans the evidence that the system meets it, by the methods it names |
 | the validation plan | plans the evidence that the system serves its use |
