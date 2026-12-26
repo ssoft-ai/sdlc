@@ -18,5 +18,5 @@ Outcomes served: processes maintained.
 | Sufficiency | Check that the data are right and enough for the purpose of the assessment |
 | Analysis | Name the strengths and the weaknesses of the processes |
 | Contribution | Say how far the processes serve the goals of the organization |
-| Results | Report the results to the sponsor |
+| Results | Report the results to the sponsor in the process assessment report |
 | Record | Keep the results and what they rest on where they can be found and read, and restored if lost |
