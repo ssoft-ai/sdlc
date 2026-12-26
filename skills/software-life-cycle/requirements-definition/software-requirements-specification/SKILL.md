@@ -1,6 +1,6 @@
 ---
 name: software-requirements-specification
-description: Forms and keeps the software requirements specification, the record of the requirements the software meets - what it holds, its states from draft through baseline to retirement, how it is checked and changed, and a typical form of it. Use when an SRS or a software requirements document is written, structured, reviewed, baselined, revised or retired; when what it must contain or its state is in question. Not for working out a requirement itself, nor for the requirements of a larger system.
+description: Forms and keeps the software requirements specification, the record of the requirements the software meets - what it holds, its states from draft through baseline to retirement, how it is checked and changed, and a typical form of it. Use when an SRS, the product requirements or the interface requirements of software, or a software requirements document is written, structured, reviewed, baselined, revised or retired; when what it must contain or its state is in question. Not for working out a requirement itself, nor for the requirements of a larger system.
 metadata:
   sdlc-refines: requirements-definition
   sdlc-level: work-product
@@ -11,6 +11,9 @@ metadata:
 Force: a bare imperative is a duty - the work is wrong or harmful without it; "you should" lets you depart with a stated reason; "you may" grants a permitted option, not a duty.
 
 This skill refines `requirements-definition` for its work product, the software requirements specification - "the specification" below: the record of the requirements the software meets, of the software product where it is the system, or of a software element or a configuration item of a larger system.
+The product requirements of software that is the system are this work product.
+The interface requirements of the software may stand in the specification or apart from it.
+Kept apart, they are this work product for their scope, and hold the elements that scope needs.
 The terms and the tasks of `requirements-definition` apply to it; the rules below add what concerns the specification itself.
 
 ## Before the work
@@ -40,7 +43,9 @@ Hold in the specification each element below whose condition holds, complete as 
 | Traceability methods | always | the methods and the tools by which traceability is established from the system requirements to the system architecture, the software requirements, the software architecture, the software items and the software units |
 | Functions | always | the functions and capabilities of the product and its functional requirements, with the performance - its critical maximum and minimum limits included -, the physical characteristics and the environmental conditions under which the software is used |
 | Business, organizational and user requirements | the software is the system, or the stakeholder requirements set such requirements for the software element | the business, organizational and user requirements the software meets |
-| Interfaces | always | the internal and external interfaces, with the system, the hardware, communications, the users and other software, each with its requirements |
+| Critical performance measures | the software is the system, and the stakeholder requirements set measures of effectiveness | for each such measure, the requirements and the technical and quality values it depends on, each with the value to be reached |
+| Interfaces | always | the internal and external interfaces, with the system, the hardware, communications, the users, other software and the processes the software takes part in, each with its requirements |
+| What the sides share | an interface is required | how the sides are related, the criteria and the format of what they share, and each time or order that is critical |
 | Software elements | the requirements call for software elements or constrain the structure of the software | the software elements required, the relations among them and the constraints on the structure of the software |
 | Quality | always | the quality characteristics the software is to have, reliability among them |
 | Criticality | the software bears on the criticality of the system | the requirements that follow from the criticality of the system and of its functions |
@@ -49,7 +54,7 @@ Hold in the specification each element below whose condition holds, complete as 
 | Ergonomics | people operate or use the software | the human-factors requirements: manual operations, human-equipment interaction, the constraints on personnel, the areas that need concentrated attention and are sensitive to human error and training, the intended interaction of people with the software, and the level of usability desired |
 | Data | the software keeps, reads or passes data | the description of the data and the requirements for the database, the constraints on its design included |
 | Error handling and recovery | the software is to handle errors or recover from failures | the errors and failures the software is to handle, its response to each, and the recovery required |
-| Design constraints | the step Constraints of `requirements-definition` defines constraints for the software | the design constraints and the requirements on the design of the software |
+| Design constraints | the step Constraints of `requirements-definition` defines constraints for the software | each constraint and each requirement on the design of the software, with its source, such as an agreement or another process, and with what it asks of the design, such as access for maintenance, an accuracy that can be verified or parts that can be taken apart at disposal |
 | Assumptions and dependencies | the requirements rest on an assumption, or the product depends on another product, a service or a party | each assumption and each dependency |
 | Standards and procedures | the work on the software is to follow a standard or a procedure, those of design and test included | the references to those standards and procedures |
 | Statutory and regulatory requirements | the request, the requirements or the records state a law or a regulation that applies to the software | the statutory and regulatory requirements the software meets, each with the law or the regulation it comes from |
@@ -59,7 +64,7 @@ Hold in the specification each element below whose condition holds, complete as 
 | Site adaptation | the software is adapted to a site where it is installed or run | what is adapted at each site, and the requirements for that adaptation |
 | User documentation and training | the software has users | the requirements for user documentation and for training |
 | User operations | users operate the software | the user operations and the requirements for their execution |
-| Delivery and upkeep | always | the requirements for the packaging, installation, operation, update and maintenance of the product, the user maintenance requirements included |
+| Delivery and upkeep | always | the requirements for the packaging, storage, installation, operation, support, update and maintenance of the product, the user maintenance requirements included |
 
 You should specify the quality characteristics of the software under a quality model.
 

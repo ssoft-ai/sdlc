@@ -33,7 +33,7 @@ This skill refines `coding-standard` for code in QML: it holds the choices the l
 | Names | the form of the name of each kind of entity, such as an id, a property, a signal, a function and a file |
 | Files | the order and the groups of the imports, and the aliases of modules |
 | Order of members | the order of the parts of an object, such as its id, properties, signals, functions, assignments, handlers and children |
-| Choice of forms | the form chosen where QML gives equal forms for the same thing, such as for a handler, a callback or grouped properties, and the depth at which a part becomes a component |
+| Choice of forms | the form chosen where QML gives equal forms for the same thing, such as for a handler, a callback or grouped properties, and the depth from which a part is looked at for a component of its own |
 | Departures | `// qmllint disable <category>` at the end of a line, with the reason in a comment above it, as `qmllint` takes each further word for a category |
 
 ## Work

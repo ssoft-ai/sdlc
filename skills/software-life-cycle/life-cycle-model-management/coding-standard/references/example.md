@@ -1,7 +1,7 @@
 # Typical coding standard
 
 The example below is the standard of a small web service, kept as a section of its guide for contributors.
-Follow its form: a heading per element, each rule decidable from the code, what a tool enforces left to its settings.
+Follow its form: a heading per element, each rule decidable from the code or by a tool the standard names, what a tool enforces left to its settings.
 Its rules fit most languages and may be proposed to a project that has none; replace the language, the tools and the names with those of the project at hand.
 
 ````markdown
@@ -16,7 +16,12 @@ It does not cover `booking/generated/` and `vendor/`.
 
 ## Language
 
-Python 3.13. `import *` is not used, as it hides where a name comes from.
+Python 3.13, run by CPython. `import *` is not used, as it hides where a name comes from.
+
+## Compatibility
+
+The code works with PostgreSQL 14 and later, as some of those who install the service run their own.
+The integration tests of the pipeline run with 14 as well as with the version in production.
 
 ## Tools
 
@@ -25,7 +30,7 @@ Python 3.13. `import *` is not used, as it hides where a name comes from.
 | Ruff, format and checks | `pyproject.toml` | `ruff format`, `ruff check` |
 | mypy | `pyproject.toml` | `mypy booking` |
 
-The pipeline refuses a change a tool reports.
+Both stand in the versions `pyproject.toml` names. The pipeline refuses a change a tool reports.
 
 ## Names
 
@@ -58,6 +63,11 @@ Class constants, construction, public methods, private methods; a method stands 
 - Text is put together by an f-string.
 - A record without behaviour is a frozen `dataclass`.
 
+## Common definitions
+
+- An error the caller of the service sees has its code and its message in `booking/errors.py`, such as `SLOT_TAKEN`; the code stays when the words change.
+- A point in time is a `datetime` with its zone, a length of time a `timedelta`.
+
 ## Comments
 
 - A comment says why the code is as it is, where the code cannot say it; what the code does is said by names.
@@ -67,6 +77,11 @@ Class constants, construction, public methods, private methods; a method stands 
 ## Tests
 
 A test is named `test_<condition>_<outcome>`, such as `test_slot_across_midnight_is_kept`.
+
+## Storage
+
+The code is kept in this repository, the images built from it in `registry.example.com`.
+The code is obtained by a clone of this repository, an image by `docker pull` from `registry.example.com/booking-api`.
 
 ## Departures
 

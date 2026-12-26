@@ -1,6 +1,6 @@
 ---
 name: progress-report
-description: Forms and keeps the progress report - the status of the work against its plans, kept as a status record or issued as a status report, such as a weekly status, a status page, a milestone note or a report to the acquirer -, what it holds, its states from draft through issued to archived, how it is checked and corrected, and a typical form of it. Use when a status or progress report is written, issued, corrected or archived; when what a status or progress report must hold or its state is in question. Not for assessing the status, analysing a deviation or deciding the actions it calls for.
+description: Forms and keeps the progress report - the status of the work against its plans, kept as a status record or issued as a status report, such as a weekly status, a status page, a milestone note, a report at the end of a project, a report on a portfolio or a report to the acquirer -, what it holds, its states from draft through issued to archived, how it is checked and corrected, and a typical form of it. Use when a status or progress report is written, issued, corrected or archived; when what a status or progress report must hold or its state is in question. Not for assessing the status, analysing a deviation or deciding the actions it calls for.
 metadata:
   sdlc-refines: project-assessment-and-control
   sdlc-level: work-product
@@ -12,8 +12,9 @@ Force: a bare imperative is a duty - the work is wrong or harmful without it; "y
 
 This skill refines `project-assessment-and-control` for its work product, the progress report - "the report" below: the results of monitoring the execution of a plan or of the processes, the status of the work against its plans recorded as it is assessed and issued to its readers within or outside the project.
 The record kept of the status and the report issued from it are this work product, and the same note may serve as the record and the report at once.
+A monitoring and control report, a report on the completion of a project and a report on the execution of a portfolio are forms of it.
 It takes the form the project keeps its status in, such as a note at a milestone, a status page, an entry of the tracker, a document or the reply to a question on where the work stands; the same note may also serve as the communication record of the status it communicates and as the analysis report of a deviation it records, where it holds their elements.
-It is the same work product whatever process issues it, such as the supply process for the status it reports to the acquirer or the portfolio management process for its assessment of a project.
+It is the same work product whatever process issues it, such as the supply process for the status it reports to the acquirer or the portfolio management process for its assessment of a project or of the portfolio.
 The communication record, the analysis report, the problem report, the corrective action register, the change request, the review minutes, the project measure, the process performance report, the configuration status report and the verification report are other work products.
 The terms and the tasks of `project-assessment-and-control` apply to the report; the rules below add what concerns the report itself, in whatever form it takes.
 
@@ -53,13 +54,17 @@ An element may stand as a reference to where the project holds it, such as the t
 | Deviations | always | each deviation of the work from the plans, such as of the tasks, the results, the schedule, the budget, the resources or the quality, with its cause and whether it is significant, each significant deviation referring to the analysis report that holds its investigation and analysis; or the finding that none was found |
 | Stopped work | work the report covers stopped or is held | where it stopped, why, and the solution adopted or proposed for it to go on |
 | Plan changes | a plan approved earlier is changed, or a change to it is requested, within the period | each change, with its consequences for the project or the organization and the state of its approval, referring to the change request that carries it |
-| Risks and issues | always | each risk forecast to the cost, the schedule or the performance, and each issue that may affect the achievement of the goals, such as a threat to further progress; or the finding that none is forecast |
+| Risks and issues | always | each risk forecast to the cost, the schedule or the performance, with its effect on the quality, the dates or the profit where it has one, and each issue that may affect the achievement of the goals, such as a threat to further progress; or the finding that none is forecast |
 | Contingency | a threat, a variance, a deviation or an issue the report holds endangers a goal | the contingency action plan for each, such as for keeping the progress, the budget or the quality goals, or a reference to where it stands |
 | Actions | always | each corrective, preventive or risk mitigation action and each action item open, or closed within the period, on what the report covers, with its state, referring to where it is tracked, such as the corrective action register; or the finding that none is |
 | Problems | always | each problem tracked within the period on what the report covers, with its state and its analysis, referring to its problem report; or the finding that none is |
 | Assessment results | an assessment is made within the period, such as of the plans, the roles, the resources or the processes, or an evaluation of the completed products, activities and tasks | the result of each, with its findings, its recommendations and the execution of each recommendation, or a reference to where it is recorded |
 | Process data | the plans or the processes are monitored by measures, such as the process measures and their trends | the process or performance data, against the planned values where set |
+| Earlier values | the work was monitored before the period | the values monitored and the control actions taken before, by the same measures |
 | Process improvements | a process improvement is recorded within the period | each improvement, with where it is recorded |
+| Reuse | an asset is reused within the period | each, with who made or owns it, what its reuse cost, and what it saved or brought |
+| Completion | the report covers the end of the project | whether the project is complete, by which criteria, such as those of the contract or of a procedure; who decided that and when, or that the decision is open; what was learned; and where its outputs and records are or will be archived |
+| Portfolio | the report is on a portfolio | the state of each project and the indicators of the portfolio as a whole, actual against planned, with each departure from them and the action on it |
 | Distribution | the report is issued | each party it is issued to, within or outside the project, and when; or a reference to the communication record that holds it |
 | Corrections | the report is corrected by the transition Correct | each correction, with its reason, who raised it, and when the corrected text was issued |
 

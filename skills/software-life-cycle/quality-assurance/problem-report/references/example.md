@@ -1,7 +1,7 @@
 # A typical problem report
 
 The example below is the report of a defect in a small web service, filed by an agent as an issue of the project's tracker and analysed since.
-Follow its form: the title of the issue naming the problem and where it lies; a table of fields for the identification, the reporter, the dates, the state, the severity, the classification, the person responsible and the planned resolution, which a tracker keeps as fields of an issue; a heading per other element of Content in its order; an element whose condition does not hold kept with the reason.
+Follow its form: the title of the issue naming the problem and where it lies; a table of fields for the identification, the reporter, the dates, the state, the severity, the classification, the known error, the persons responsible and the planned resolution, which a tracker keeps as fields of an issue; a heading per other element of Content in its order; an element whose condition does not hold kept with the reason.
 Replace the content with that of the problem at hand.
 
 ````markdown
@@ -17,7 +17,8 @@ Replace the content with that of the problem at hand.
 | Severity | major: no room can be booked across midnight, which the night shift of the operations team needs; 14 bookings refused since 2026-12-02, by the log; a workaround exists |
 | Category | defect, functional |
 | Priority | P2: fixed in the next patch release |
-| Responsible | Ivan Petrov, Reservation API team |
+| Known error | since 2026-12-11; the way around stands under Temporary solution |
+| Responsible | analysis: the coding agent; correction: Ivan Petrov, Reservation API team, 1 person-day; check of the resolution: Anna Kuznetsova, quality lead |
 | Fix in release | 1.4.1 |
 | Expected closure | 2026-12-22 |
 
@@ -101,7 +102,7 @@ Test every check of a time span with spans that cross midnight and a change of d
 - A booking from 23:00 to 01:00 is stored and confirmed, on staging and in production, with release 1.4.1.
 - A slot from 23:00 to 07:30, 510 minutes, is rejected as longer than 480 minutes.
 - The tests of #198 and those CA-2 adds pass.
-- Checked again by: the tests of the slot limits run again, and step 3 of "Book a room" repeated on staging with the inputs above.
+- Checked again by: the tests of the slot limits run again, and step 3 of "Book a room" repeated with the inputs above, by Anna Kuznetsova, on staging by 2026-12-21 and in production by 2026-12-22.
 
 ## Solution
 
@@ -110,6 +111,15 @@ No change to the software.
 Responsible: Maria Ivanova; approved by Ivan Petrov on 2026-12-11, and announced to the night shift in the operations channel at 17:05 that day.
 
 Permanent: not applied yet; CA-1 carries it.
+
+## Temporary solution
+
+It fits release 1.4.0.
+It does not serve a slot with less than 15 minutes on either side of midnight, as each part is a booking of its own.
+The slot stands in the list as separate bookings, and each has to be cancelled for itself.
+Steps: book the room up to 23:59; book it from 00:00 of the next day; where the second booking fails, cancel the first.
+It works when both stand in the list of the room.
+Nothing to install, to back up or to take back.
 
 ## Deferral
 

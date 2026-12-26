@@ -31,7 +31,7 @@ constexpr std::byte operator""_b(unsigned long long value) { return static_cast<
 TEST(ParseFrameTest, ReturnsPayloadAndBytesAfterIt) {
     constexpr std::array input{0x00_b, 0x02_b, 0x07_b, 0x08_b, 0x09_b};
 
-    const auto frame = parse_frame(input);
+    const auto frame{parse_frame(input)};
 
     ASSERT_TRUE(frame.has_value()) << ::testing::PrintToString(frame.error());
     EXPECT_THAT(frame->payload, ElementsAre(0x07_b, 0x08_b));
@@ -42,7 +42,7 @@ TEST(ParseFrameTest, AcceptsPayloadOfMaximumSize) {
     std::vector input(2 + 1024, 0x00_b);
     input[0] = 0x04_b;
 
-    const auto frame = parse_frame(input);
+    const auto frame{parse_frame(input)};
 
     ASSERT_TRUE(frame.has_value()) << ::testing::PrintToString(frame.error());
     EXPECT_EQ(frame->payload.size(), 1024U);
@@ -60,7 +60,7 @@ void PrintTo(const RejectedInput& input, std::ostream* os) { *os << input.name; 
 class ParseFrameRejectionTest : public ::testing::TestWithParam<RejectedInput> {};
 
 TEST_P(ParseFrameRejectionTest, ReportsReason) {
-    const auto frame = parse_frame(GetParam().bytes);
+    const auto frame{parse_frame(GetParam().bytes)};
 
     ASSERT_FALSE(frame.has_value());
     EXPECT_EQ(frame.error(), GetParam().error);

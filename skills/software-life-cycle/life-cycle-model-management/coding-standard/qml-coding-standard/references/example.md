@@ -24,6 +24,8 @@ Qt 6.12.
 | qmlformat | `.qmlformat.ini` | `qmlformat -i <files>` |
 | qmllint | `.qmllint.ini` | the build target `all_qmllint` |
 
+Both are those of Qt 6.12.
+
 `.qmlformat.ini`:
 
 ```ini
@@ -77,6 +79,11 @@ SingleLineEmptyObjects=true
 ## Comments
 
 A comment says why, where the code cannot say it.
+
+## Storage
+
+The code is kept in this repository, the applications built from it with their release.
+The code is obtained by a clone of this repository, an application from the page of its release.
 
 ## Departures
 
