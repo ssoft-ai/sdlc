@@ -26,6 +26,7 @@ and the supplier organization are parties outside the life cycle.
 | the field measure | services delivered, performance monitored | this process |
 | the service level measure | services delivered, performance monitored, customer supported | the measurement process; this process |
 | the recovery plan | services delivered | the risk management process |
+| the analysis report: the capacity a load experiment found | services delivered | the system analysis process |
 | the customer support procedure | services delivered, customer supported | this process |
 | the customer request | customer supported | the acquirer and the users |
 | the problem report | performance monitored, customer supported | the acquirer and the users |
@@ -54,6 +55,7 @@ and the supplier organization are parties outside the life cycle.
 | the service level measure | services delivered, performance monitored, customer supported | the measurement process |
 | the monitoring metrics: the measures of an AI model in use, developed from the factors found to affect its performance in operation | performance monitored | the continuous validation process |
 | the operational data: the data the system meets in operation, and the outputs an AI model gives on them | performance monitored | the AI data engineering process, for collecting data and checking their consistency with the training and test data; the continuous validation process, for monitoring data drift and concept drift |
+| the capacity plan | constraints identified, enabling systems available, services delivered | the infrastructure management process |
 | the customer support procedure | services delivered, customer supported | the supply process; the transition process |
 | the modification request: a user request whose resolution needs a modification of the system | customer supported | the maintenance process |
 | the incident report | performance monitored, customer supported | the quality assurance process, for problem resolution; the maintenance process |
