@@ -141,7 +141,7 @@ Check the plan by the criteria below.
 | the quality plan; the risk management plan; the configuration management plan | say how the project assures its quality, handles its risks and keeps its products and changes |
 | the reuse plan | says when the project has to reuse an asset, and which assets there are for it |
 | the communication procedure | says who hears what, when and by which means, where this does not stand in the plan |
-| the resource requests | ask for the people and the means the plan names |
+| the resource request | asks for the people and the means the plan names |
 | the human resource management plan | says how the people come to be there whom the plan needs |
 | the progress report | compares the work done with the plan |
 | the organizational structure description | says who leads whom and which role answers for what beyond the tasks of the project |

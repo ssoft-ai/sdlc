@@ -59,8 +59,8 @@ The project's stakeholders are parties outside the project or within the organiz
 | the project plan: the work breakdown structure, the project network diagram and the schedule | plans defined, resources requested | the project assessment and control process |
 | the infrastructure requirements | plans defined, resources requested | the infrastructure management process, for the project's requirements |
 | the infrastructure plan: the development environment, the delivery and the support the project needs | plans defined, resources requested | the infrastructure management process |
-| the resource requests: the project's need for personnel | roles defined, resources requested | the human resource management process |
-| the resource requests: the project's need for funds | resources requested | the portfolio management process |
+| the resource request: the project's need for personnel | roles defined, resources requested | the human resource management process |
+| the resource request: the project's need for funds | resources requested | the portfolio management process |
 | the project plan: the handling of changes | plans defined, plans activated | every process that carries out the project's work under its plans; the configuration management process, for the versions of documents and outputs |
 | the documentation requirements | plans defined | the information management process |
 | the acquisition plan | plans defined, resources requested | the acquisition process; the infrastructure management process; the knowledge management process |

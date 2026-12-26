@@ -113,6 +113,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [contract-review-record] Added the skill of judging whether to sign a contract or send an offer
 - [agreement-closure-record] Added the skill of closing an agreement
 - [preferred-suppliers-register] Added the skill of approved, possible and removed suppliers
+- [resource-request] Added the skill of asking for people, money and other means
 
 ### Changed
 
