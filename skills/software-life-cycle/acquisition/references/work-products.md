@@ -77,4 +77,4 @@ The supplier, the potential suppliers and the stakeholders are parties, not proc
 | the acceptance record | product accepted | the supplier; the configuration management process |
 | the payment or the other agreed action | obligations satisfied | the supplier |
 | the record of meeting the licence conditions | obligations satisfied | the supply process, where the product the accepted one is built into is distributed |
-| the record of closure of the agreement | obligations satisfied | the supplier; the portfolio management process |
+| the agreement closure record | obligations satisfied | the supplier; the portfolio management process |

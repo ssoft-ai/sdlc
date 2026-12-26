@@ -25,7 +25,7 @@ party whose accountability and authority this process defines.
 | the process performance data | projects redirected or terminated | the measurement process |
 | the process repository | projects sustained, projects redirected or terminated | the life cycle model management process |
 | the review minutes | projects sustained, projects redirected or terminated | the project assessment and control process, from the management and technical reviews of the project |
-| the record of closure of the agreement | projects closed | the acquisition process; the supply process |
+| the agreement closure record | projects closed | the acquisition process; the supply process |
 | the decision declaring the project complete | projects closed | the project assessment and control process |
 | the evaluation of the process: of knowledge management, its competitive advantages and innovations | opportunities qualified | the knowledge management process |
 
