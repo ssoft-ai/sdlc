@@ -76,8 +76,7 @@ Where only the infrastructure description or the asset register is to be drawn u
 | Configuration management | Determine which elements, this one included, the configuration management process manages, and to what degree |
 | Way back | You should keep a way back to the state before until the element has proved itself, where others work with it |
 | Assembly | Fit the element into the environment, so that the whole supports the work done with it |
-| Documentation | Write or correct what someone needs to install, start, configure and use the element, with what is special to it |
-| Description | Enter the element in the infrastructure description: what it does, where it ends, how it works with the other elements and with the product, and what it is used for |
+| Description | Enter the element in the infrastructure description, with the instructions someone needs to work with it |
 | Into service | Put the element into service once it is shown to meet its requirements, and by the time the work that needs it begins |
 | Handover | Tell those who are to work with the element that it is there, and record this as the delivery record |
 | Asset register | You should enter the element in the asset register, the list of the project's tools, services, devices and accounts |
@@ -111,4 +110,4 @@ Where another element takes its place, set that one up first by the section abov
 | Still in use | Find out which processes and people still work with the element, and what they need of it |
 | Substitute | Tell them from when it is gone, and what serves them instead |
 | End | Take the element out of service once nobody relies on it any more |
-| What names it | Bring in line what names the element, such as the infrastructure requirements, the infrastructure plan, the infrastructure description, the documentation, the asset register and what the configuration management process manages |
+| What names it | Bring in line what names the element, such as the infrastructure requirements, the infrastructure plan, the infrastructure description, the asset register and what the configuration management process manages |
