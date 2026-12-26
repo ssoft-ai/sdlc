@@ -149,6 +149,7 @@ Check the description by the criteria below.
 | the project plan | breaks the work down by the parts, so that each has its work |
 | the integration plan | takes from it the parts to be put together |
 | the traceability record | holds the traces of its elements where they are kept apart |
+| the domain model | holds what the systems of the family have in common, and the architecture the system takes over |
 | the change request | asks for a change of a baselined version |
 
 ## Example
