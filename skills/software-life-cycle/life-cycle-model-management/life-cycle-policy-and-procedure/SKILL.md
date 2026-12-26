@@ -1,6 +1,6 @@
 ---
 name: life-cycle-policy-and-procedure
-description: Forms and keeps the life cycle policy and procedure - how a project or an organization develops, releases and maintains its software, as the rules all its work follows -, such as a page "How we work", a contributor guide, a development methodology, a life cycle model, a tailoring guide or the working rules in the instructions to an agent, what it holds, its states, how it is checked, and an example. Use when it is written down, changed or tidied up who decides what, which stages a piece of work passes, what has to hold before the next, or how the rules are adapted to a project. Not for the schedule and tasks of a project, for a detailed description of a process, or for the rules on branches, on quality checks or on the style of code.
+description: Forms and keeps the life cycle policy and procedure - how a project or an organization develops, releases and maintains its software, as the rules all its work follows -, such as a page "How we work", a contributor guide, a development methodology, a life cycle model, a tailoring guide or the working rules in the instructions to an agent, what it holds, its states, how it is checked, and an example. Use when it is written down, changed or tidied up which stages a piece of work passes, what has to hold before the next and who says so, or how the rules are adapted to a project. Not for the schedule and tasks of a project, for a detailed description of a process, or for the rules on branches, on quality checks or on the style of code.
 metadata:
   sdlc-refines: life-cycle-model-management
   sdlc-level: work-product
@@ -131,6 +131,7 @@ Check the policy by the criteria below.
 |---|---|
 | the process description | tells a process in detail; the policy says when it applies |
 | the coding standard; the configuration management plan; the quality plan | hold the rules for their subjects; the policy refers to them |
+| the decision making strategy | says who takes which kind of decision between the gates, and how |
 | the project plan | chooses from the policy the way a project goes, and adapts it |
 | the improvement plan; the process improvement report | tell how the policy is made better, and what came of it |
 | the decision record | holds the reasons for a rule that was weighed against others |
