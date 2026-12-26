@@ -139,6 +139,7 @@ Check the plan by the criteria below.
 | the product release strategy | sets the order of the releases the plan gives dates to |
 | the implementation plans; the integration plan; the verification plan; the installation plan | plan a part of the work in detail |
 | the quality plan; the risk management plan; the configuration management plan | say how the project assures its quality, handles its risks and keeps its products and changes |
+| the reuse plan | says when the project has to reuse an asset, and which assets there are for it |
 | the resource requests | ask for the people and the means the plan names |
 | the progress report | compares the work done with the plan |
 | the change request | asks for a change of the plan in force |
