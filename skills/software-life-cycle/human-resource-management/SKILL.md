@@ -32,7 +32,7 @@ is left to the knowledge management process.
 | personnel records | the personnel database: the records of the project's people with their skills, training and evaluations of work, wherever the organization's policy keeps them |
 | employment contract | the agreement under which a person works for the organization or the project - an employment contract, a contributor agreement -, where the organization concludes one |
 
-Granting or revoking access rights is an act of the information management process and of the infrastructure management process.
+Granting or revoking access rights is an act of the infrastructure management process, on a decision of the information management process where they concern information.
 
 ## Before the work
 

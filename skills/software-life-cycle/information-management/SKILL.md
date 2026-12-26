@@ -1,6 +1,6 @@
 ---
 name: information-management
-description: Keeps a project's information - documents, records, wiki pages, issues, changelogs - approved, current, available to its readers and disposed of when unneeded. Use when a document, README, changelog or wiki page is written, changed, approved, published or deleted; when an issue or a ticket of a tracker is written, split, labelled or closed; when a change makes a document out of date; when credentials or personal data could enter a document; when records are archived.
+description: Keeps a project's information - documents, READMEs, wiki pages, records, issues - true, current, open to those who need it and closed to others, and removed when no longer needed. Use when a document or a page is written, corrected, approved, checked for whether it is still true, shared, archived or deleted; when an issue or a ticket of a tracker is written, split, labelled or closed; when it is asked who may read something or how a project keeps its documentation; when a password or personal data stands in a document.
 metadata:
   sdlc-refines: software-life-cycle
   sdlc-level: process
@@ -8,25 +8,16 @@ metadata:
 
 # Information management
 
-Force: a bare imperative is a duty - the work is wrong or harmful without it; "you should" lets
-you depart with a stated reason; "you may" grants a permitted option, not a duty.
+Force: a bare imperative is a duty - the work is wrong or harmful without it; "you should" lets you depart with a stated reason; "you may" grants a permitted option, not a duty.
 
-This skill refines `software-life-cycle` for the information management process: the project
-generates, obtains, transforms, keeps, distributes and disposes of information so that the
-designated stakeholders receive it valid, complete and current, during the life cycle and after it.
-Follow the organization's policy and procedures for information management, where
-the organization has set them.
+This skill refines `software-life-cycle` for the information management process: the information of the project reaches those it is for, valid, complete and current, during the life cycle and after it.
+Follow the organization's policy and procedures for information management, where the organization has set them.
 
-An information item is a separately identifiable body of information kept for people: a document, a
-record, a page the project keeps, a problem report, a changelog. What the agent tells the user
-becomes one only once placed where the project keeps information.
-
-| Term | For an item written or changed in the work |
+| Term | Meaning |
 |---|---|
-| information management strategy | what the project has recorded - which items it keeps, where, in what form, who approves and reads them, and for how long, such as in its rules for contributors |
-| documentation standards | the project's templates, style guide and file formats |
-| designated stakeholders | the receivers the strategy names, such as the readers of the place keeping the item |
-| release of a document | the point from which its designated stakeholders read it as in force: its entry into the baseline they read, or its publication |
+| information item | a body of information kept for people under its own name, such as a document, a record, a page or an issue; what you tell the user becomes one once it is placed where the project keeps information |
+| information management plan | what the project has recorded on the information items it keeps: which, where, in what form, for whom, who approves them and how long they are kept, such as in its rules for contributors |
+| restricted information | information some may not see, such as a password, personal data or what an agreement protects |
 
 ## Before the work
 
@@ -40,53 +31,64 @@ becomes one only once placed where the project keeps information.
 
 | Situation | File | Enters at |
 |---|---|---|
-| the strategy or the documentation plan is set or revised, a new kind of item is introduced, or the project has recorded none | `references/planning.md` | Development |
-| information is delivered or distributed to its receivers, or leaves the place or the circle of access the project keeps it in - a publication beyond the designated receivers, official documentation, restricted information disclosed, changed access rights | `references/distribution.md` | Development; Availability |
-| stored information is reviewed, migrated, archived, made obsolete or disposed of - a document superseded or deleted, a record rewritten | `references/storage.md` | Out-of-date items; Storage |
-| the system is an AI system or includes one, as `software-life-cycle` defines one, or its information is declassified or used to assess an AI system | `references/ai-system.md` | Development; Restricted information |
-| an item of a tracker, such as an issue or a ticket, is written or changed | `references/tracker-items.md` | Development |
-| the process is assessed or reported on | `references/process.md` | none: the file is consulted |
+| how the project keeps its information is set or changed, such as "set up how we keep our documentation", or a kind of item it does not have yet is introduced | `references/planning.md` | Plan in force |
+| information goes to readers it did not reach before, such as by a publication or a changed access, or it is asked who may read it | `references/distribution.md` | Restricted information |
+| items are archived, deleted so that they cannot be had back, moved to another place or format, or reviewed as a whole | `references/storage.md` | Still true; What still holds |
+| an item of a tracker, such as an issue or a ticket, is written or changed | `references/tracker-items.md` | Form |
+| the system is an AI system or includes one, as `software-life-cycle` defines one | `references/ai-system.md` | Restricted information |
+| the outcomes of the process are checked, assessed or reported on | `references/process.md` | none: the file is consulted |
 | the source of an input or the receiver of an output is named | `references/work-products.md` | any step |
 
-## Writing or changing an information item
+## Writing or changing an item
 
 Outcomes served: information handled, status recorded, information available.
 
-The common situation is an information item written or changed in the work - "update the README".
+You may leave out a step of this skill whose result the project already holds or whose subject the work does not touch.
 
 | Step | What the agent does |
 |---|---|
-| Out-of-date items | Name each item its work makes out of date, such as a document describing changed code |
-| Their update | Update such an item in the same work where the project's rules assign the update to the change |
-| Update proposed | Present the update of such an item for a decision where the project's rules do not assign it to the change |
-| Development | Obtain, develop or transform and use the items the strategy and any documentation plan define |
-| Risks forecast | Forecast the risks to these items and of their use |
-| Process as a system | Analyse the process as a system |
-| Documents | Develop each document when a process needs it, by the documentation standards: media, format, content, numbering, figures and tables, markings of rights and secrecy, packaging and other elements of presentation |
-| Preparation | You should gather data, information or information items from their sources, prepare correspondence, illustrate or transform the data for the stakeholders, and examine, agree and edit them by the documentation standards |
-| Means | You may generate or gather information in any form, on any medium, with automated documentation tools |
-| Source data | Confirm the source of a document's source data and, as a record shows it, the right to use them, such as the licence of a borrowed text or image |
-| Facts | Rest a statement entered as a fact on a named source or the project's artifacts |
-| Unchecked statements | Mark a statement you have not checked as unchecked |
-| Marking | Mark information with a restriction or an assumption as such |
-| Restricted information | Do not carry information with a restriction - credentials, personal data, information proprietary under an agreement - into an item with a wider circle of access without a decision on that disclosure |
-| Controlled change | Change a document under configuration management only through that process |
-| Product in maintenance | Change the documentation of a product in maintenance by the tasks of maintenance |
-| Baseline documents | You should distribute through configuration management a document of the product's baseline, and change and distribute through it a document not yet under it whose control and stability matter |
-| Examination | Examine and edit a prepared document for format, technical content and style by the documentation standards |
-| Checking | Check each item you write or change against its sources, so that it is current, complete and valid |
-| Verification and validation | You should have a document verified and validated with the stakeholders by the verification and validation processes, and take their results into account |
-| Approval | Have the adequacy of a document confirmed before its release by the role the strategy names or, where it names none, by the user |
-| Own document | Do not approve your own document |
-| Approval record | Record the approval as the acceptance record, with the version approved and the role that gave it |
-| Status | Record the status of each item you write or change, and register the status of the information in use |
-| Status content | Name in it the version, the date of release or validity, the distribution records and the security classification, as the version history or a document's header records them |
-| Revisions | You should identify the changes and the revision status of a document |
-| Storage | Maintain the items and the records of their storage by the requirements of integrity, security and privacy, keeping them recoverable |
-| Important materials | Store important materials by the requirements for record retention, security, maintenance and backup |
-| Environment | You should store information in an environment that protects it from damage, degradation and loss, so that it can be easily retrieved and read |
-| Protection | Give each user the level of information security the strategy sets for that user |
-| Security properties | Protect the information it manages - its confidentiality, integrity and availability - against unauthorized and unintended impacts |
-| Reliability | Carry out the process reliably |
-| Keeping | Keep documents as the strategy sets |
-| Availability | Make the item available to the designated and authorized stakeholders in the way the strategy sets |
+| Plan in force | Follow what the information management plan sets for the item, such as its place, its form and its approval |
+| Place | Where the project names no place for the item, propose one with the output of the work |
+| Items made wrong | Find the items your work makes wrong, such as a page describing changed code |
+| Their update | Update them in the same work, or name to the user those whose update goes beyond it |
+| Reader | Write so that a reader of the item who knows nothing of the conversation behind it understands it |
+| Form | Where the project sets no form for the item, follow the form of the items beside it |
+| Facts | Rest a statement of fact on a named source or on what you have seen in the project |
+| Unchecked statements | Mark a statement you have not checked, or an assumption, as such |
+| Source material | Confirm where the source material of an item comes from |
+| Content of others | Use content of others, such as a text or an image, only where a record shows the right to use it |
+| Passing details | You should name, in place of a detail the next change makes wrong, such as a number of tests, where it is found |
+| Restricted information | Put no restricted information into an item that someone who may not see it can read, without a decision on that disclosure |
+| Marking | Mark an item that holds restricted information as such |
+| Controlled item | Change an item under configuration management by the configuration management process |
+| Check | Before you present the item, check its form, its content and its wording against its sources and the plan in force |
+| Checking by others | You should have an item others will act on without you, such as a manual, verified and validated with its readers by the verification and validation processes |
+| Approval | Where the project requires an approval, have the party it names, or the user where it names none, approve the item before it comes into force |
+| Own item | Do not approve an item you wrote |
+| Status | Keep visible in the item, or in the history of its place, which version is in force, since when and who approved it |
+
+## Restricted information found
+
+Outcomes served: information handled, information available.
+
+These steps apply where restricted information stands where someone who may not see it can read it.
+
+| Step | What the agent does |
+|---|---|
+| Report | Tell the user at once where it stands, without repeating it |
+| Removal | Remove it from the item, or, where the readers of the item need it there, have the item closed to those who may not see it |
+| Secret exposed | Treat a secret others could read, such as a password, as known to them, and propose to replace it |
+| Remaining copies | Name to the user the earlier versions and the copies that still hold it |
+| Record | Record what was found and what was done about it, without the information itself |
+
+## Checking and removing an item
+
+Outcomes served: information handled, status recorded.
+
+| Step | What the agent does |
+|---|---|
+| Still true | Compare each statement of the item with what it describes, not with another document |
+| Result | Name what holds, what does not and what you could not check |
+| What still holds | Before an item is removed, move what is still needed to where its readers will look for it |
+| References | Correct the references that lead to the item |
+| Kept though outdated | Mark an outdated item that is kept as outdated, and name what takes its place |
