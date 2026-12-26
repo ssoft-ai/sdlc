@@ -136,6 +136,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [test-item-transmittal-report] Added the skill of handing a build to those who test it
 - [system-test-procedure] Added the skill of testing a system with its devices
 - [review-plan] Added the skill of planning which reviews are held and by whom
+- [product-configuration] Added the skill of the parts and settings of a product
 
 ### Changed
 
