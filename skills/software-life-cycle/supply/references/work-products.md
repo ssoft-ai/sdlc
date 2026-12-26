@@ -53,6 +53,7 @@ The acquirer is a party, not a process.
 | the review minutes: of each joint review | agreement established | the project assessment and control process |
 | the contract | agreement established | the acquirer; the project assessment and control process; the project planning process; the quality management process; the transition process; the operation process; the verification process, for the technical reviews; the validation process, for who performs the validation and the duties the agreement sets |
 | the commitment / agreement: a commitment or the licence and the published terms of support | agreement established | the acquirer; the project assessment and control process; the stakeholder needs and requirements definition process; the implementation process |
+| the service catalog | response given, agreement established | the acquirer; the operation process |
 | the service level agreement | agreement established, obligations satisfied | the acquirer; the operation process |
 | the change request | agreement established | the acquirer; the project assessment and control process; the configuration management process |
 | the meeting minutes: with the agenda | obligations satisfied | the acquirer |
