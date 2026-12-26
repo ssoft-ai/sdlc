@@ -67,7 +67,7 @@ later one.
 | the product: accepted | product accepted | the configuration management process; the integration process |
 | the reusable object: a knowledge asset accepted | product accepted | the knowledge management process |
 | the data set: the data acquired for AI data engineering, accepted | product accepted | the AI data engineering process |
-| the training material: for training from an external supplier | product accepted | the human resource management process |
+| the training documentation: for training from an external supplier | product accepted | the human resource management process |
 | the risks of an acquisition: those to meeting the agreement and those the data acquired raise | product accepted, obligations satisfied | the risk management process |
 | the problem report | product accepted | the supplier; the quality assurance process; the decision management process; the project assessment and control process |
 | the test incident report | product accepted | the supplier; the quality assurance process |

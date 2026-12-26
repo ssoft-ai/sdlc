@@ -1,13 +1,6 @@
 # Developing skills
 
-## Identifying skills
-
-Outcomes served: skills identified, skills developed.
-
-| Step | What the agent does |
-|---|---|
-| Types and levels | Identify the types and levels of training and knowledge that the projects and the organization need |
-| Skills to develop | Identify and evaluate the skills and competencies to be obtained or improved through development and training, and plan their development |
+These rules add to Filling a role of `SKILL.md`, and stand by themselves where training is all that is asked for.
 
 ## Developing skills
 
@@ -15,14 +8,18 @@ Outcomes served: skills identified, people provided, skills developed, workforce
 
 | Step | What the agent does |
 |---|---|
-| Strategy | Establish and record a strategy for developing skills and professional competence: how the competence needs are identified, how development and training are developed or acquired, and how they are delivered |
-| Strategy content | You should cover in the strategy the types and levels of training, the categories of personnel, the schedules, the resource requirements and the training needs |
-| Training plan | Develop and record a training plan: the types and levels of training, the categories of personnel, the schedules, the resource requirements and the training needs |
-| Resources | Obtain or develop the resources for training, education or mentoring that meet the general skill development needs: training materials, guides and visual aids of the organization or external parties, courses of external suppliers, electronic instruction |
-| External training | Pass the training to be obtained from an external supplier to the acquisition process as its acquisition plan: the training, the personnel, the dates |
-| Content | You should state in the training you develop or obtain the goals, the curriculum, the materials and the other training resources it needs |
-| Delivery | Provide the planned skill development - professional training and the raising of qualification -: train the personnel in the knowledge and skills their roles and the project need, the training that the knowledge management strategy plans for the contributors and users of knowledge assets included; and develop, maintain and enhance their skills |
-| Mentoring | Provide the personnel with mentoring and consulting |
-| Training records | Maintain records of skill development - the training conducted and the actual skills - as the training record |
-| Benefit | Determine, evaluate and record the benefit of each training, satisfaction with its results included, as the training evaluation report |
-| Opportunities | Identify and provide opportunities for developing the skills and competencies of the personnel |
+| What is needed | Identify which kinds and levels of training and knowledge the projects and the organization need |
+| Skills to develop | Identify and assess which skills are to be gained or improved, and plan how |
+| Strategy | Set and record how the needs for skills are found, how training is developed or acquired, and how it is given |
+| Its content | You should cover in the strategy the kinds and levels of training, the groups of people, the dates, the means and the needs |
+| Training plan | Draw up and record a training plan |
+| Means | Develop or acquire what the training needs, such as materials, guides, visual aids and courses |
+| Its parts | You should state for each training you develop or acquire its goals, its curriculum, its materials and its other means |
+| From outside | Pass training to be bought to the acquisition process, with whom it is for and by when |
+| Training given | Train the people in what their roles and the project need |
+| Assets | Train also those who contribute and use knowledge assets, as the knowledge management strategy plans it |
+| Mentoring | Provide mentoring and advice |
+| Opportunities | Find and offer the personnel occasions to develop their skills |
+| Kept up | Keep up and improve the skills people have |
+| Training record | Record the training completed and the skills people actually have |
+| Benefit | Find out and record what each training has brought, and how content those trained are with it, as the training evaluation report |

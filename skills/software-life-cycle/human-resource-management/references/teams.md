@@ -1,14 +1,19 @@
 # Teams
 
-## Acquiring and providing skills
+These rules add to Filling a role of `SKILL.md`.
+
+## Forming a team
 
 Outcomes served: people provided, skills developed, workforce sustained.
 
 | Step | What the agent does |
 |---|---|
-| Team needs | Define the needs of the projects and the organization for project teams, the structure of each team and its operating rules, and record the structure as the organizational structure documents |
-| Authority | Give the teams the authority for their roles and record it |
-| Team readiness | Inform each team of its role in the project and of what the project's success means, for a shared vision of or interest in it; give it the means of communication and interaction with other teams; and record the management support for the project's requirements that the user reports |
-| Awareness | You should inform each participant of the significance of their work and its contribution to the project's quality goals |
-| Interaction | Present the rules for managing the interactions between the personnel and between teams for the agreement of those they bind, and record and maintain the agreement given, keeping it as the communication record |
-| Coordination skills | Check by the skill records that the personnel have the skills of sharing information and coordinating their actions, and have those lacking them trained |
+| Need | Define which teams the projects and the organization need |
+| Structure and rules | Define how each team is made up and by which rules it works, and record it in the organizational structure documents |
+| Authority | Give the team the authority its role needs, and record it |
+| Its part | Let the team know its part in the project and what success means, so that its members share the aim |
+| Means | Give it the means to communicate and to work with other teams |
+| Backing | Record how the management backs what the project needs |
+| Significance | You should tell everyone what their work adds to the quality goals of the project |
+| Working together | Agree with those concerned how people and teams work together, and keep the agreement in the communication record up to date |
+| Sharing | See to it that people can share information and coordinate their work, and have those who cannot trained |
