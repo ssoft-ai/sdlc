@@ -119,6 +119,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [system-analysis-strategy] Added the skill of what is measured or tried before a decision
 - [service-requirements] Added the skill of what a service has to do before it is bought
 - [acquired-knowledge] Added the skill of what an AI model has to know, and from whom
+- [data-requirements] Added the skill of the data an AI model needs
 
 ### Changed
 
