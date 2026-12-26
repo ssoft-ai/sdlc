@@ -1,21 +1,24 @@
-# Quality assurance results and reviews
+# Looking at quality as a whole
 
 ## Assessing quality management
 
 Outcomes served: results analysed, policy improved.
 
+You may leave out a step whose subject the question at hand does not touch.
+
 | Step | What the agent does |
 |---|---|
-| Quality assurance results | Gather the results of the quality assurance evaluations, analyse them against the quality evaluation criteria and record the analysis as the analysis report |
-| Management review | Present regularly to the top management - whoever sets the rules on quality - the achievement of the quality goals against the quality evaluation criteria for its review, and record each review in the review minutes |
-| Customer satisfaction | Assess the satisfaction of the customer and the users: gather data on it, to check the continual improvement of quality at the level of the organization and of the project, and draw up a report |
-| Project quality assurance | By a review plan you record, analyse periodically the projects' quality assurance activities and plans for consistency with the organization's quality goals, policy and procedures |
-| Plans analysed | Pass each plan analysed, with its findings, to the quality assurance process |
-| Improvements | Monitor the status of improvements to the quality of processes, products and services |
-| Actual management | Monitor the actual quality management against the quality goals |
-| Process evaluation | Collect and analyse the results of evaluating the quality management process against the quality evaluation criteria |
-| Risks forecast | Forecast the risks these results show |
-| Process as a system | Analyse the process as a system |
-| Record of the evaluation | Record the results, the risks forecast and the analysis of the process in the analysis report |
-| Review of the policy | Review the quality policy and procedures, and identify the corrections they need, on the basis of the results of the projects and the organization this assessment gathers and of the systems analysis of the process |
-| Proposal | Propose each improvement or correction the review finds as a change to a rule on quality |
+| Results of checks | Gather the results of the quality assurance evaluations and analyse them against the quality criteria |
+| Satisfaction | Gather what customers and users say of the quality, and judge by it how satisfied they are and whether this grows, for each project and for the organization |
+| Review plan | Record what is reviewed, when and by whom |
+| Projects | Look by the review plan at the quality plans of the projects and what is done by them, for whether they fit the goals, the policy and the procedures of the organization |
+| Findings on a plan | Pass what you find on a quality plan to the quality assurance process |
+| Improvements | Follow how far the improvements of the quality of processes, products and services have come |
+| Practice | Compare how quality is managed in fact with the goals and the criteria set for it |
+| Forecast | Say which risks the results let one expect |
+| Rules together | Look for a weakness also in how the rules, those who apply them and the tools work together |
+| Report | Record the results and what follows from them in a report |
+| Review | Present to the party that sets the rules on quality, at set intervals, how far the goals are reached, and record its review |
+| Rules reviewed | Review the policy and the procedures by these results, those of the projects and of the organization, and name what is to be corrected in them |
+| Proposal | Propose each correction as a change of a rule on quality |
+| Goal missed | Where a goal is missed or at risk, go on by `references/corrective-actions.md` |

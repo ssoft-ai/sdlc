@@ -1,12 +1,10 @@
 # Work products of quality management
 
-The outcomes are those `references/process.md` names. Where this process is the source and the
-receiver, the work product is the version in force that the process updates, or passes from a task
-of quality management to a later task. The acquirer and the users of the product, and the other
-organizations and the industry that supply benchmarking data, are parties outside the life cycle;
-organization management is a party within the organization, not a process. "All life cycle
-processes" means every process of the life cycle takes the work product: each is performed under the
-organization's policy and procedures.
+The outcomes are those `references/process.md` names.
+Where this process is the source and the receiver, the work product is the version in force that it updates, or passes from a task of it to a later task.
+The acquirer, the users of the product and those who supply benchmarking data are parties outside the life cycle.
+The party that sets the rules on quality is a party within the organization, not a process.
+"All other life cycle processes" means that every process of the life cycle takes the work product.
 
 ## Inputs
 
@@ -15,6 +13,7 @@ organization's policy and procedures.
 | the stakeholder requirements | quality policy implemented, results analysed | the stakeholder needs and requirements definition process |
 | the process repository | quality policy implemented | the life cycle model management process |
 | the improvement plan | quality policy implemented, policy improved | the life cycle model management process |
+| the quality management policy and procedure in force | quality policy implemented, policy improved | this process |
 | the quality criteria in force | evaluation criteria established | this process |
 | the acceptance criteria | evaluation criteria established, results analysed, policy improved | the acquisition process, for the acceptance criteria of the agreement |
 | the quality plan | quality policy implemented, policy improved | the quality assurance process |
@@ -43,15 +42,14 @@ organization's policy and procedures.
 | Work product | Outcomes it serves | Receiver |
 |---|---|---|
 | the process repository | quality policy implemented | the life cycle model management process, for the quality procedures |
-| the quality policy | quality policy implemented | the life cycle model management process, for the standard processes; the quality assurance process; the measurement process; the verification process; the validation process; the project assessment and control process, for management reviews |
+| the quality management policy and procedure | quality policy implemented, evaluation criteria established, resources provided, results analysed | the life cycle model management process, for the standard processes; the quality assurance process; the measurement process; the verification process; the validation process; the project assessment and control process, for management reviews; all other life cycle processes |
 | the quality goals | quality policy implemented | the quality assurance process; the project planning process, for the goals of the project |
-| the quality manual | quality policy implemented, evaluation criteria established, resources provided, results analysed | the quality assurance process; all life cycle processes |
 | the quality criteria | evaluation criteria established | the quality assurance process; the verification process; the validation process |
 | the quality measure | evaluation criteria established, policy improved | the measurement process; the quality assurance process; the life cycle model management process; the verification process; the project assessment and control process, for management reviews |
 | the acceptance criteria | evaluation criteria established, results analysed, policy improved | the quality assurance process |
 | the quality plan | quality policy implemented, policy improved | the quality assurance process |
 | the review plan | policy improved | the quality assurance process |
 | the review minutes | policy improved | the life cycle model management process; the quality assurance process |
-| the analysis report | results analysed, policy improved | organization management; this process, for the review of the quality policy and procedures |
+| the analysis report | results analysed, policy improved | the party that sets the rules on quality; this process, for the review of the policy and the procedure |
 | the corrective action register | results analysed, policy improved | the quality assurance process; the project assessment and control process |
 | the change request: for a corrective action on a controlled item | results analysed | the configuration management process |

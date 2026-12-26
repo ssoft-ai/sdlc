@@ -30,7 +30,7 @@ The acquirer, the other stakeholders and the participating parties of a technica
 | the software integration test plan | element verified | the architecture definition process; the design definition process; the implementation process; the integration process |
 | the system test plan | element verified, readiness confirmed | the integration process; the maintenance process, for the tests of the modified system |
 | the regression test plan | approach defined, element verified | the integration process |
-| the quality policy | approach defined, technical reviews held | the quality management process |
+| the quality management policy and procedure | approach defined, technical reviews held | the quality management process |
 | the quality plan | approach defined, technical reviews held | the quality assurance process |
 | the quality criteria | approach defined | the quality management process; the quality assurance process |
 | the quality measure | approach defined, technical reviews held | the quality management process; the measurement process |

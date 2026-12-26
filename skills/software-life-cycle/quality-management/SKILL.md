@@ -1,6 +1,6 @@
 ---
 name: quality-management
-description: Sets and improves the project's rules on quality - quality goals, readiness criteria, review requirements, pipeline checks - and acts when a goal is missed. Use when such a rule is established, changed or cancelled, rather than work checked against it; when duties for quality are defined; when quality assurance results or customer feedback are analysed; when a quality goal is missed or at risk.
+description: Sets and improves the rules on quality of a project or an organization - quality goals, readiness criteria, review requirements, thresholds, pipeline checks - and acts when a goal is missed. Use when such a rule is set, changed, loosened or cancelled; when it is settled who answers for quality; when the results of checks, complaints or the satisfaction of customers are looked at as a whole; when a quality goal is missed or at risk, or a fault keeps coming back. Not for checking work against these rules, for correcting a fault, or for rules on how work is done otherwise.
 metadata:
   sdlc-refines: software-life-cycle
   sdlc-level: process
@@ -8,30 +8,26 @@ metadata:
 
 # Quality management
 
-Force: a bare imperative is a duty - the work is wrong or harmful without it; "you should" lets
-you depart with a stated reason; "you may" grants a permitted option, not a duty.
+Force: a bare imperative is a duty - the work is wrong or harmful without it; "you should" lets you depart with a stated reason; "you may" grants a permitted option, not a duty.
 
-This skill refines `software-life-cycle` for the quality management process: products, services and
-the implementation of quality management meet the quality goals of the organization and of the
-project, meet the requirements of the customer and the users of the system, and achieve, as the records show, the satisfaction of the
-customer. Follow the organization's policy and procedures, where the organization
-has set them.
+This skill refines `software-life-cycle` for the quality management process: products, services and the work itself reach the quality their customers and users need, and the rules that lead there are kept fit.
+Follow the organization's policy and procedures for this process, where the organization has set them.
 
-The organization is whoever sets the project's rules on quality: the owner, the maintainers; where
-no other party sets them, the project. Quality assurance, part of quality management, checks the
-project's work against these rules; the measurement process defines the measures a criterion applies
-and how their data are collected; the infrastructure management process sets up the check a rule of
-this process needs in the automated build and verification system. Setting a threshold of a measure
-by which the project acts is also an act of the measurement process, and a measure a criterion needs
-that the project does not collect joins its set by an act of that process.
-
-| Term | For a rule on quality set or changed |
+| Term | Meaning |
 |---|---|
-| the rules on quality | the quality policy, goals and procedures and the quality evaluation criteria and methods, wherever the project records them: readiness criteria, the checks every change must pass, review requirements |
-| quality goal | what the rule is to achieve, stated so that its achievement can be checked |
-| quality evaluation criterion and method | the check measuring the achievement of the goal, with its threshold: a check every change must pass - a check at a decision gate, a static analysis check, a threshold of a measure, a review requirement |
+| organization | whoever sets the rules on quality, such as the owner or the maintainers; for a project that stands by itself, the project |
+| rule on quality | what the organization asks of its products or its work for the sake of their quality, wherever it is recorded, such as a goal, a criterion of readiness, a check each change has to pass or a review |
+| quality goal | what is to be reached, in a form by which one can tell whether it is |
+| quality criterion | the standard, the reference or the measure by which one tells that a goal is reached, with how it is checked |
 | customer | the acquirer; for a product published to everyone, its users |
-| quality manual | where the project records its rules on quality and makes them available |
+
+Leave these to another process:
+
+| Act | Process |
+|---|---|
+| work is checked against the rules on quality | quality assurance |
+| it is defined how a measure a criterion needs is taken | measurement |
+| a check is built into the pipeline or taken out of it | infrastructure management |
 
 ## Before the work
 
@@ -41,33 +37,35 @@ that the project does not collect joins its set by an act of that process.
 4. Read each file with yes by its path in the folder of its skill, not as a skill.
 5. Do not edit, change or judge anything until you have written these lines and read these files.
 6. Where the condition of a file you have not read comes to hold later, or a rule you carry out refers to that file, read it before going on.
-7. Where the condition of a file holds, apply its rules in addition to those of this file, or, for that situation, in place of the steps the table names after "instead of".
+7. Where the condition of a file holds, apply its rules in addition to those of this file.
 
 | Situation | File | Enters at |
 |---|---|---|
-| the quality policy or procedures are set as a whole, duties or authority for quality are assigned, resources for quality are provided, or the work needs a recorded quality policy the project lacks | `references/planning.md` | Goal |
-| quality assurance results, customer feedback, the state of quality improvements or the quality management process itself are analysed, the achievement of the quality goals is reviewed, or the quality policy is reviewed | `references/assessing.md` | instead of Customer's requirements to Information |
-| a quality goal is not achieved or is at risk, or an unacceptable risk to the reliable performance of the quality management process is found | `references/corrective-actions.md` | instead of Customer's requirements to Information |
-| the system is an AI system or includes one, as `software-life-cycle` defines one | `references/ai-system.md` | Goal; Criteria; Review of the policy of `references/assessing.md` |
-| the process is assessed or reported on | `references/process.md` | none: the file is consulted |
+| the rules on quality are set as a whole, or duties, authority or resources for quality are settled | `references/planning.md` | Goal; Into effect |
+| it is looked at how the products, the projects or the rules on quality do as a whole, such as by the results of checks, by complaints or in a regular review | `references/assessing.md` | none: a task of its own |
+| a quality goal is missed or at risk, or a fault keeps coming back | `references/corrective-actions.md` | none: a task of its own |
+| the system is an AI system or includes one, as `software-life-cycle` defines one | `references/ai-system.md` | Goal; Criterion |
+| the outcomes of the process are checked, assessed or reported on | `references/process.md` | none: the file is consulted |
 | the source of an input or the receiver of an output is named | `references/work-products.md` | any step |
 
-## A rule on quality set or changed
+## Setting a rule on quality
 
 Outcomes served: quality policy implemented, evaluation criteria established, resources provided.
 
-The common situation is a rule on quality established, changed or cancelled - "require an approving
-review by a maintainer for every change".
+Carry out these steps where a rule on quality is set, changed or cancelled.
 
 | Step | What the agent does |
 |---|---|
-| Customer's requirements | Base the rules on quality on the quality requirements the customer states and on the implicit ones of the customer's environment; an explicit request states its own |
-| Customer's environment | You may count all stakeholders, society as a whole, and the applicable legislation and regulations as part of the customer's environment |
-| Business strategy | You should base the quality policy and procedures on the business strategy for customer satisfaction |
-| Satisfaction strategy | Base the quality goals on the strategy for customer satisfaction |
-| Goal | Establish, on the basis of the business goals, ultimate and current quality goals for the processes and the projects whose achievement can be checked |
-| Project goals | You should establish quality goals for each project from the requirements of its stakeholders |
-| Criteria | Establish and record the quality evaluation criteria and methods - the standards, references and measures by which the achievement of the quality goals is measured and checked -, an agreement's acceptance criteria included |
-| Consistency | Check the new rule against the other rules of the project, the decisions taken and the agreement with the acquirer, and name each contradiction found for a decision |
-| Into effect | Put the rules on quality into effect, so that the project's processes are performed under them |
-| Information | Make the rules on quality available where they are applied, as the project's quality manual |
+| Reason | Find out which quality the rule is to protect or to raise, and for whom, and take what the request states as given |
+| Rules at hand | Where a rule covers the case nearly, change it rather than add another beside it |
+| Customer | Base the rule on what the customers ask of the quality, and on what they take for granted |
+| Wider circle | You may take into account also other stakeholders, society and the laws and regulations the requirements name |
+| Strategy | Bring the rule in line with how the organization means to satisfy its customers, and with its business goals |
+| Goal | State the goal the rule serves so that one can tell whether it is reached, for the end and, where it is far, for the time until then |
+| Goal of a project | You should take the goals of a project from the requirements of its stakeholders |
+| Criterion | Define and record the criterion by which the goal is checked, with its threshold where it has one |
+| Agreement | Take the acceptance criteria of an agreement into the criteria |
+| Consistency | Check the rule against the other rules, the decisions taken and the agreement with the acquirer, and name each contradiction for a decision |
+| Into effect | Put the rule into effect once it is decided, so that the work is done under it |
+| Information | Record the rule, and make it known and available where it is applied |
+| What rests on it | Bring in line with the rule what rests on it, such as a quality plan, a template or a check in the pipeline |

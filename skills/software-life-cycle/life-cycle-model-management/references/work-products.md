@@ -10,7 +10,7 @@ The assessment sponsor and those assessed are roles in the organization (`refere
 | Work product | Outcomes it serves | Source |
 |---|---|---|
 | the life cycle policy and procedure in force | rules established, processes maintained | this process |
-| the quality policy | rules established | the quality management process, for the standard processes |
+| the quality management policy and procedure | rules established | the quality management process, for the standard processes |
 | the requirement specification: the requirements of customers, regulatory bodies and applicable normative documents | processes maintained | the stakeholders of the organization |
 | the benchmarking data | processes maintained, improvements implemented | data of other organizations and of the industry |
 | the process description | processes maintained, improvements implemented | this process, for the descriptions in force |
@@ -41,7 +41,7 @@ The assessment sponsor and those assessed are roles in the organization (`refere
 | Work product | Outcomes it serves | Receiver |
 |---|---|---|
 | the life cycle policy and procedure | rules established, authority defined, processes maintained | the project planning process; the information management process; the acquisition process, for the rules on supplier selection and licences; all other life cycle processes |
-| the quality policy, put into effect as part of the standard processes | rules established | all life cycle processes |
+| the quality management policy and procedure: put into effect in the standard processes | rules established | all life cycle processes |
 | the process description | processes maintained, improvements implemented | the project planning process; the information management process; the infrastructure management process; the measurement process; the quality assurance process; all other life cycle processes |
 | the process repository | processes maintained, improvements implemented | the project planning process; the knowledge management process; the portfolio management process; the quality management process |
 | the life cycle model | rules established, processes maintained | the project planning process; the implementation process |
