@@ -14,4 +14,5 @@ Outcomes served: elements implemented, infrastructure maintained.
 | Storage | You should record in the handling and storage guide where, on which media and under which conditions the copies are kept |
 | Kept apart | You should keep a copy where a loss of the original does not reach it |
 | Trial | You should try at set occasions whether what was backed up can be restored |
-| Record | Record each backup and each recovery made in the backup record |
+| Copy to restore | Where something is to be restored, find the copy to take by the backup record |
+| Record | Record each backup and each recovery made in the backup record, a trial included |

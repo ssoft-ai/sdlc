@@ -134,6 +134,7 @@ Check the plan by the criteria below.
 | the risk management plan | says which services need a recovery plan |
 | the product operation guide | holds the everyday steps, a restore included, the plan refers to |
 | the problem management plan | says how an incident is handled until the plan is called for |
+| the backup record | shows which copies there are to restore from |
 | the incident report | tells how a failure went, and what the plan lacked |
 | the contract; the service level agreement | hold what is promised to the users |
 | the capacity plan | holds the capacity another place has to bear |

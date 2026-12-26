@@ -36,7 +36,7 @@ Where this process is the source or the receiver, the work product is the versio
 | the tracking system | elements obtained, elements implemented | the acquisition process; the supply process; the project assessment and control process; the risk management process; the configuration management process; the quality assurance process; the verification process; the validation process; the operation process, which keep records in it |
 | the configuration management library: its tool and its storage | elements obtained, elements implemented | the configuration management process |
 | the delivery record | elements implemented, infrastructure maintained | every process that uses the element |
-| the backup record | elements implemented, infrastructure maintained | the information management process |
+| the backup record | elements implemented, infrastructure maintained | this process, for a recovery; the information management process |
 | the handling and storage guide: storage locations, conditions and media, backup | elements implemented, infrastructure maintained | the configuration management process |
 | the infrastructure servicing record: the servicing done, the results of the checks and the list of spare parts, tools and accessories | infrastructure maintained | this process, for changes and servicing |
 | the infrastructure servicing record: the schedule | infrastructure maintained | every process that uses the infrastructure |
