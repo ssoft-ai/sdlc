@@ -60,6 +60,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [training-plan] Added the skill of the training plan
 - [training-documentation] Added the skill of the training documentation
 - [training-record] Added the skill of the training record
+- [acquisition-plan] Added the skill of the acquisition plan
 
 ### Changed
 
