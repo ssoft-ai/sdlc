@@ -141,7 +141,7 @@ Check the report by the criteria below.
 | the change request | passes a change the response needs to the process that owns what changes; its rejection starts the transition Rework, its change made and verified the transition Resolve |
 | the corrective action register | records the corrective actions of the report with their state; the problem reports form it where the project keeps the actions in them |
 | the evaluation report | holds the evaluation of the resolution that starts the transition Close |
-| the problem status report | reports the current status of the problem the report carries |
+| the problem status report | tells the state of all problems of a product, and refers to the report for a single one |
 | the configuration item | holds the product the problem lies in, in the release and the version the report names, and takes the change of its solution |
 | the quality record | may include the report, as evidence of the evaluation that found the problem |
 
