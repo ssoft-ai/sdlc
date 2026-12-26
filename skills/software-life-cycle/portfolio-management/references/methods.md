@@ -1,12 +1,15 @@
 # Portfolio management methods
 
-## Defining and authorizing projects
+## Setting the methods
 
 Outcomes served: opportunities qualified, projects sustained.
 
 | Step | What the agent does |
 |---|---|
-| Methods | Where the organization has recorded no portfolio management methods, establish them: the criteria and the parameters projects are evaluated by, the methods of systems analysis and evaluation of projects, and the normative documents that apply to managing the portfolio |
-| Methods for several projects | Where the organization has recorded no such methods and runs or plans other projects too, establish also the structure of the portfolio, the categories of its projects with the indicators and parameters of each, and the indicators of the portfolio that show each project's importance and investment attractiveness, an integral indicator among them |
-| Decision on the methods | Present the methods established with the output of the work for a decision. Once the decision is taken, record them |
-| What is missing | You should propose what the recorded portfolio management methods lack, and present it with the output of the work for decision |
+| Criteria | Establish the criteria and the parameters by which the projects are evaluated |
+| Ways of evaluating | Establish by which methods the projects are analysed as systems and evaluated |
+| Rules that apply | Name the normative documents that apply to the management of the portfolio |
+| Several projects | Where the organization runs or plans several projects, establish the structure of the portfolio and the categories of its projects, with the indicators and the parameters of each category |
+| Importance | For these, establish also the indicators of the portfolio that show how important each project is and how worthwhile the investment in it, an integral indicator among them |
+| Gaps | You should propose what the methods in force lack |
+| Decision | Present the methods for decision, and record them in the portfolio record once the decision is taken |

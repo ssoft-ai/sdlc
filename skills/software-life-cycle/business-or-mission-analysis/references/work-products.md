@@ -8,9 +8,9 @@ Organization management is the party within the organization that sets its strat
 
 | Work product | Outcomes it serves | Source |
 |---|---|---|
-| the organization's strategy: its concept of operations, strategic goals and plans | problem space defined, class selected | organization management |
-| the business goals | problem space defined, classes analysed | the portfolio management process |
-| the portfolio management methods: the portfolio's criteria for evaluating the classes | classes analysed | the portfolio management process |
+| the organization strategy: the concept of operations, the strategic goals and the plans | problem space defined, class selected | organization management |
+| the organization strategy: the business goals | problem space defined, classes analysed | the portfolio management process |
+| the portfolio record: the portfolio's criteria for evaluating the classes | classes analysed | the portfolio management process |
 | the analysis report: the values of the criteria for each class | classes analysed | the system analysis process |
 | the decision record: the selected solution class | class selected | the decision management process |
 | the stakeholder requirements | traceability established | the stakeholder needs and requirements definition process |
@@ -21,7 +21,7 @@ Organization management is the party within the organization that sets its strat
 | Work product | Outcomes it serves | Receiver |
 |---|---|---|
 | the system: an enabling system of the analysis | enabling systems available | the validation process, for the enabling system to be confirmed fit for its intended use |
-| the organization's strategy: the feedback on the selection | class selected | organization management |
+| the organization strategy: the feedback on the selection | class selected | organization management |
 | the market analysis report | problem space defined | the supply process; the acquisition process; the portfolio management process |
 | the product need assessment | every outcome | this process; the portfolio management process; the decision management process, for the selection of the class of solution; the stakeholder needs and requirements definition process; the acquisition process; the supply process |
 | the operational concept: preliminary | concepts defined | the architecture definition process; the stakeholder needs and requirements definition process |

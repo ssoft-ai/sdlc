@@ -13,8 +13,9 @@ The project's stakeholders are parties outside the project or within the organiz
 | the request for proposal | plans defined | the acquirer, where the project is the supplier |
 | the customer request | plans defined | the acquirer |
 | the contract | plans defined | the acquisition process; the supply process |
-| the commitment / agreement | resources requested, plans activated | the portfolio management process, for the project's authority; the human resource management process, for the commitment of resources |
-| the record of the portfolio decision | plans activated | the portfolio management process: the authorization, redirection, suspension, cancellation or closure of the project |
+| the project authorization record | plans defined, roles defined, plans activated | the portfolio management process, for the scope, the goals, the means and the authority of the project |
+| the commitment / agreement | resources requested, plans activated | the human resource management process, for the commitment of resources |
+| the portfolio record: the decisions on the project | plans activated | the portfolio management process: the authorization, redirection, suspension, cancellation or closure of the project |
 | the quality goals | plans defined | the quality management process |
 | the quality plan | plans defined | the quality assurance process |
 | the life cycle model | plans defined, resources requested | the life cycle model management process, for the organization's models; the implementation process, for the implementation model; this process |
