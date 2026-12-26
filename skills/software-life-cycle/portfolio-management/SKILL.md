@@ -89,19 +89,15 @@ You may leave out a step of this section or the next whose result the organizati
 Outcomes served: projects defined, resources allocated, authority defined.
 
 Carry out these steps once it is decided that a project is to be carried out; a request to start it is that decision.
-Record their results in the project authorization record.
 
 | Step | What the agent does |
 |---|---|
 | Not evaluated yet | Where the project has not been evaluated, do so by the steps Evaluation and Fit above |
-| Aim | Define the scope of the project, its goals, its objectives, the results expected and the stakeholder requirements it is to meet |
-| Outputs | You should define what it is to deliver |
-| Management | Define who manages it, with their duties, accountability and authority |
-| Team | Define the roles its team needs, with the responsibility, accountability and authority of each, and pass them to the human resource management process |
-| Means | Define the resources, the budget and the constraints of the project, and allocate to it what it needs to reach its goals |
-| Reporting | Define what is reported on it, and the milestones at which its execution is reviewed and directed |
+| Definition | Define in the project authorization record the scope of the project, what it is to reach, who manages it and with which authority, its team, its means and its limits, what is reported on it, and the milestones at which it is looked at |
+| Team | Pass the roles its team needs to the human resource management process |
+| Means | Allocate to it the resources and the budget it needs to reach its goals |
 | Plans | Have its plans, the technical ones included, developed and agreed by the project planning process |
-| Authorization | Have the organization authorize the project to begin carrying out these plans |
+| Authorization | Have the organization authorize the project to begin carrying out these plans, and record it in the project authorization record |
 
 ## Decisions and their record
 
