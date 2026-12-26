@@ -16,7 +16,7 @@ Outcomes served: requirements defined, elements specified, elements obtained, el
 | People and place | You should take into account physical factors, logistics and human factors, health and safety included |
 | Requirements of the system | Analyse which requirements of the system bear on the infrastructure, and record this in the analysis report |
 | What follows from them | Derive the infrastructure requirements from that analysis |
-| Assignment | Where the infrastructure is created or changed as a project of its own, record in the infrastructure requirements what is to be created or changed, and how it is to be accepted |
+| Assignment | Where the infrastructure is created or changed as a project of its own, record the assignment for it in the infrastructure requirements |
 | Design | Record in the infrastructure description how the whole is made up: its subsystems, their functions and boundaries, and their interfaces with the system |
 | Interfaces | Pass the interfaces with the system to the architecture definition process, as a change request where the architecture is accepted |
 | Setting up | You should plan how, when and in which configuration the infrastructure is set up |

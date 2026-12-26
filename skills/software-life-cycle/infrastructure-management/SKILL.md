@@ -63,11 +63,8 @@ Where only the infrastructure description or the asset register is to be drawn u
 | Step | What the agent does |
 |---|---|
 | Need | Find out which processes and people are to work with the element, and what they need of it; an explicit request states its own |
-| At hand already | Look first whether something the project has meets the need, as it is or changed |
-| Requirements | Record in the infrastructure requirements what the element is to support, which procedures, standards, environments, tools and techniques this takes, and what the element takes from the product and gives to it |
-| What they cover | Cover in them, as far as they bear on the element, matters such as security, throughput and data exchange, backup and recovery, remote access, the workplace and its equipment, the support of its users and its servicing |
-| Run by others | You should cover in them also the security of what others run for the project, such as a hosted service |
-| Acceptance | Record with them how it will be shown that the element meets them |
+| At hand already | Look first, in the asset register too where there is one, whether something the project has meets the need, as it is or changed |
+| Requirements | Record in the infrastructure requirements what the work asks of the element, and how it will be shown that the element meets it |
 | Project's requirements | Where the element calls for a change of the project's requirements, propose that change for decision |
 | Demands on the product | Pass what the infrastructure demands of the product, such as of its functions, its operation, the work on it or the exchange between the two, to the system/software requirements definition process as a change request |
 | Specification | Name each element needed, such as a tool, a service, hardware or a standard, with the configuration planned for it |
