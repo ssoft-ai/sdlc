@@ -16,7 +16,7 @@ The suppliers are the links of the supply chain the configuration management req
 | the configuration item | items managed, baselines established, changes managed, status maintained, audits performed, releases approved | the business or mission analysis process; the stakeholder needs and requirements definition process; the system/software requirements definition process; the architecture definition process; the design definition process; the system analysis process; the implementation process; the integration process; the verification process; the validation process; the supply process; the AI data engineering process, for the data sets, the data preparation scripts and their metadata |
 | the product: accepted | items managed | the acquisition process |
 | the acceptance record | items managed, status maintained, releases approved | the acquisition process, for the product accepted; the transition process; the operation process; the maintenance process; the disposal process |
-| the hardware resources register, the software assets register | items managed | the infrastructure management process |
+| the asset register | items managed | the infrastructure management process |
 | the verification strategy: an item for a baseline | items managed, baselines established | the verification process |
 | the validation strategy: an item for a baseline | items managed, baselines established | the validation process |
 | the transition strategy: an item for a baseline | items managed, baselines established | the transition process |

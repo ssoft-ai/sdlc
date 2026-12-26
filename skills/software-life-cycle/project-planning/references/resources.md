@@ -9,11 +9,11 @@ Outcomes served: plans defined, resources requested.
 | Subject | What the agent does |
 |---|---|
 | Resources | Define the resources for the tasks, and the infrastructure, the environment and the services the project needs |
-| Where they are recorded | Record the infrastructure the project needs in the infrastructure requirements, and its environment in the development environment plan |
+| Where they are recorded | Record the infrastructure the project needs in the infrastructure requirements, and its development environment in the infrastructure plan |
 | Infrastructure | You should name the capabilities needed of the infrastructure, such as facilities, tools, communications and information technology assets, with their availability and their allocation to tasks |
 | Enabling systems | You should name the requirements for the enabling systems at each stage |
 | Acquisition | Plan in the acquisition plan what is to be acquired from outside the project, such as products, services or materials, in which order and volume |
-| Delivery and support | Plan the delivery and the support of what is acquired in the logistics support plan |
+| Delivery and support | Plan the delivery and the support of what is acquired in the infrastructure plan |
 | Steps of the acquisition | You should provide in the acquisition plan, where needed, for steps such as the request for proposal, the supplier selection, the acceptance, the administration of the contract and its closure |
 
 ## Activating the project

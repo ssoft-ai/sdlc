@@ -1,23 +1,27 @@
-# Planning the infrastructure
+# The infrastructure as a whole
 
-## Establishing the infrastructure
+These rules add to Setting up or changing an element of `SKILL.md`.
+What is planned here is recorded in the infrastructure plan, where the file names no other place.
 
-Outcomes served: requirements defined, elements specified, elements obtained, elements
-implemented, infrastructure maintained.
+## Planning the infrastructure
+
+Outcomes served: requirements defined, elements specified, elements obtained, elements implemented.
 
 | Step | What the agent does |
 |---|---|
-| Context | You should consider the needs in the context of the organization's other projects and resources, its policy and its strategic plans |
-| Constraints | You should evaluate the business constraints and the dates that bear on the project |
-| Factors | You should take into account the project's plans and future business needs, physical factors, logistics and human factors, health and safety included |
-| Requirements analysis | Analyse the system requirements that bear on the infrastructure, record the analysis, and derive from it the infrastructure requirements |
-| Assignment | Record, where the infrastructure is created, changed or developed as a project of its own, the assignment for it: what is to be created or changed, the requirements it is to meet, and how it is to be accepted |
-| Definition | You should define and record the infrastructure so that it meets the requirements of the process that uses it, with regard to the appropriate procedures, standards, tools and techniques |
-| Design | Record the design of the infrastructure planned as a whole - its subsystems, their functions, boundaries and interfaces with the system - |
-| Interfaces | Pass the interfaces with the system to the architecture definition process, as a change request where the architecture is accepted, which that process decides |
-| Configuration management library | Where the configuration management library is set up, obtain and put into service, as infrastructure elements, the configuration management library that the configuration management process works with: its tool and its storage |
-| Plan | You should plan and record the formal establishment of the infrastructure and its configuration, with regard to functionality, performance, safety, security, availability, space requirements, equipment, costs and time constraints, as the development environment plan and the logistics support plan |
-| Infrastructure record | Keep, where the project needs it, a record of the infrastructure as a whole and of each element: its characteristics, its configuration and its state |
-| Backup | Where backup is set up, provide, as an infrastructure service, the backup and recovery the project's processes require, those of configuration items included, backing up and recovering what the configuration management process determines |
-| Backup record | Record each backup and each recovery made, where backup is provided |
-| Storage | You should record, where backup is provided, the storage locations, conditions and media of what is backed up, in the handling and storage guide |
+| Strategy | Settle how the environments, the tools and the services are created, changed and developed further |
+| Wider context | You should look at the needs together with the other projects and resources of the organization, its policy and its strategic plans |
+| Limits | You should evaluate the business constraints and the dates that bear on the project |
+| What is to come | You should take into account the plans of the project and what the business will need later |
+| People and place | You should take into account physical factors, logistics and human factors, health and safety included |
+| Requirements of the system | Analyse which requirements of the system bear on the infrastructure, and record this in the analysis report |
+| What follows from them | Derive the infrastructure requirements from that analysis |
+| Assignment | Where the infrastructure is created or changed as a project of its own, record in the infrastructure requirements what is to be created or changed, and how it is to be accepted |
+| Design | Record in the infrastructure description how the whole is made up: its subsystems, their functions and boundaries, and their interfaces with the system |
+| Interfaces | Pass the interfaces with the system to the architecture definition process, as a change request where the architecture is accepted |
+| Setting up | You should plan how, when and in which configuration the infrastructure is set up |
+| What the plan covers | You should cover in the plan the functionality, the performance, the safety, the security, the availability, the space, the equipment, the costs and the limits of time |
+| Plans at hand | Take into the plan the development environment and the logistics the project planning process has planned |
+| Gaps | You should propose what a recorded plan or strategy lacks |
+| Decision | Present the plan with its strategy for decision, and record it once the decision is taken |
+| Data on the elements | Where the project needs it, keep in the infrastructure description the characteristics, the configuration and the state of the whole and of each element |
