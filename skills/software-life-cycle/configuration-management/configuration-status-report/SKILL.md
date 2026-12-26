@@ -114,6 +114,7 @@ Check the report by the criteria below.
 | the configuration record | is what the report draws the status from |
 | the product release information | tells users what a release changes for them; the report states what the release is built from |
 | the release plan; the product release approval record | name the content the report shows as released |
+| the asset register | lists what the organization owns, with holder and licence, and not the versions a product is made from |
 | the change request; the modification request | are what the report states the status of under Changes |
 | the configuration management plan | sets which reports are made, when and for whom |
 | the delivery record; the installation record | show where a release was brought |

@@ -134,6 +134,7 @@ Check the register by the criteria below.
 | the information management plan | says which items there are, for whom, and how they are approved, reviewed and kept; the register tells how each stands |
 | the configuration status report | tells the state of the items under configuration management, code and builds among them |
 | the configuration record | holds the versions, the baselines and the changes of the items under configuration management, a document among them where it is controlled |
+| the asset register | lists the devices, the programs and the licences |
 | the communication record | shows that a receiver was told of a new version |
 | the user documentation | is among the items, with those who hold a copy |
 | the information security plan | sets the classes, and who may read what |
