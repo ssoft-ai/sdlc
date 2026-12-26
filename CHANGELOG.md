@@ -36,6 +36,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [user-notification] Added the skill of telling users of a change, a move or an end
 - [software-retirement-plan] Added the skill of the plan to shut down or withdraw software
 - [system-requirements-specification] Added the skill of the requirements of a whole system
+- [database-design] Added the skill of the design of a database and its schema
 
 ## [0.3.0] - 2026-12-23
 
