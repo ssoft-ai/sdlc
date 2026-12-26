@@ -36,6 +36,7 @@ Outcomes served: request prepared, supplier selected.
 | Step | What the agent does |
 |---|---|
 | Request | Prepare the request for proposal, with the requirements in it |
+| Whom to ask | Look into the preferred suppliers register, where the project keeps one, for those who could be asked and those who are not to be |
 | Sending | Have the request sent to the suppliers identified |
 | Those concerned | Tell those concerned within the organization that the acquisition is planned, through the channels the project uses |
 | Partners | You may add to the request an arrangement by which those along the supply chain share information on common technical and commercial problems |
