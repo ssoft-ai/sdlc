@@ -140,6 +140,7 @@ Check the report by the criteria below.
 | the review minutes | record a review that evaluates the status the report holds |
 | the progress report of a supplier | holds the status of the work a supplier does, which the report draws on |
 | the decision declaring the project complete | starts the transition Archive |
+| the reuse evaluation report | judges the reuse across the projects, and draws on what the report says under Reuse |
 | the configuration status report; the verification report | report the status of the configuration items or the results of verification, which the report may refer to |
 
 ## Example

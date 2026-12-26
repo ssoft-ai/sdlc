@@ -83,6 +83,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [asset-management-plan] Added the skill of how shared parts are taken in, kept and retired
 - [reuse-plan] Added the skill of what is reused across products, by whom and by when
 - [reuse-proposal] Added the skill of the proposal to reuse a shared part or to offer one
+- [reuse-evaluation-report] Added the skill of what reuse has brought and who uses what
 
 ### Changed
 
