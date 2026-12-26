@@ -143,6 +143,7 @@ Check the plan by the criteria below.
 | the resource requests | ask for the people and the means the plan names |
 | the human resource management plan | says how the people come to be there whom the plan needs |
 | the progress report | compares the work done with the plan |
+| the organizational structure description | says who leads whom and which role answers for what beyond the tasks of the project |
 | the change request | asks for a change of the plan in force |
 | the contract | sets what the plan has to keep to, where the work is done for an acquirer |
 

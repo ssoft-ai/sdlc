@@ -89,6 +89,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [human-resource-management-plan] Added the skill of the people needed and how they are found
 - [personnel-record] Added the skill of the record of a person and their assignments
 - [personnel-evaluation-record] Added the skill of expecting and judging the work of a person
+- [organizational-structure-description] Added the skill of who leads and who decides what
 
 ### Changed
 
