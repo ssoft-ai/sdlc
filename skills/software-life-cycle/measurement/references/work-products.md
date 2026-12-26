@@ -45,6 +45,6 @@ The acquirer is the other party to the agreement; the users of the product are t
 | the data and models for analysis | data collected, data analysed | the system analysis process, for the data of its analysis |
 | the analysis report | data collected, data analysed, information provided | every process that decides on the results |
 | the evaluation report | data collected, data analysed, information provided | every process that decides on the results |
-| the process performance report | data collected, data analysed | every process that decides on the results |
+| the measurement report, the process performance report | data collected, data analysed, information provided | every process that decides on the results |
 | the problem report | information provided | the quality assurance process |
 | the infrastructure requirements: for the enabling systems of the process | data collected | the infrastructure management process |

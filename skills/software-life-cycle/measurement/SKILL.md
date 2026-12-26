@@ -18,7 +18,7 @@ Follow the organization's policy and procedures for measurement, where the organ
 | measure | what is given a value by measuring, such as the share of the requirements the tests cover, the number of open defects or the build time |
 | information need | what someone has to know to decide on a goal, a risk or a problem, such as whether a release is ready; for a request, the question it asks |
 | measurement result | a value obtained by measuring and checked; any other value, such as an expectation or a value measured on another version than the one asked about, is an estimate |
-| information product | results with their interpretation that answer an information need, such as a report, a dashboard or a reply to the user |
+| information product | results with their interpretation that answer an information need, such as a measurement report, a dashboard or a reply to the user |
 | measurement users | those who decide by the information products, the user included |
 | measurement plan | what the project has recorded on its measures: which it collects, for whom, how and when |
 
