@@ -1,6 +1,6 @@
 ---
 name: asset-specification
-description: Forms and keeps the asset specification - the description of a part made to be reused, such as a shared library, a component, a design, a template, a data set or an agent skill, by which others decide whether it suits them and use it right -, such as the README of a shared package, a component page or a catalog entry, what it holds, its states, how it is checked, and an example. Use when an in-house part is prepared for other projects or teams; when its users keep asking what it does, what it needs, what they may change or where it does not fit; when a shared part gets a new version, a grade, a known fault or an end. Not for the design of a part inside a single product, for the full description of an API, for the rules by which shared parts are let in and dropped, nor for the request to use one.
+description: Forms and keeps the asset specification - the description of a part made to be reused, such as a shared library, a component, a design, a template, a data set offered to other teams or an agent skill, by which others decide whether it suits them and use it right -, such as the README of a shared package, a component page or a catalog entry, what it holds, its states, how it is checked, and an example. Use when an in-house part is prepared for other projects or teams; when its users keep asking what it does, what it needs, what they may change or where it does not fit; when a shared part gets a new version, a grade, a known fault or an end. Not for the design of a part inside a single product, for the full description of an API, for the rules by which shared parts are let in and dropped, nor for the request to use one.
 metadata:
   sdlc-refines: knowledge-management
   sdlc-level: work-product
@@ -146,6 +146,7 @@ Check the specification by the criteria below.
 | the asset use data | hold who uses which version |
 | the problem report; the change request | ask for a correction or a change of the asset |
 | the product release information | tells what a new version changes |
+| the data set description | tells where the data of a reusable data set come from and what was done with them, to which the specification refers |
 | the asset register | holds what the organization owns and where it is, not how it is reused |
 
 ## Example

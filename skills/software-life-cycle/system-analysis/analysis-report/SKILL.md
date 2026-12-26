@@ -139,6 +139,7 @@ Check the report by the criteria below.
 | the system analysis strategy | sets which questions are analysed, by which methods and with which rigor |
 | the requirements specification; the architecture description; the design description | take values and choices from the report, and refer to it as their ground; an analysis of the requirements themselves is a report too |
 | the capacity plan; the product need assessment; the risk record | rest on figures of the report |
+| the data set description | says what a data set is and how it came to be; the report says what an analysis of it showed |
 | the traceability record | holds the traces between the results and what they were used for |
 | the configuration item | is the report itself, where it stands in a baseline |
 
