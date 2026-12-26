@@ -66,7 +66,7 @@ You may leave out a step of this skill whose result the project already holds or
 | Checking by others | You should have an item others will act on without you, such as a manual, verified and validated with its readers by the verification and validation processes |
 | Approval | Where the project requires an approval, have the party it names, or the user where it names none, approve the item before it comes into force |
 | Own item | Do not approve an item you wrote |
-| Status | Keep visible in the item, or in the history of its place, which version is in force, since when and who approved it |
+| Status | Keep visible in the item, in the history of its place, or in the information item register, which version is in force, since when and who approved it |
 
 ## Restricted information found
 
