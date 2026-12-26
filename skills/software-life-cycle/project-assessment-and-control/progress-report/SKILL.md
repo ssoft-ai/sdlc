@@ -134,6 +134,7 @@ Check the report by the criteria below.
 | the analysis report | holds the investigation and the analysis of a significant deviation the report records |
 | the communication record | records to whom and when the report is issued, where the project records it apart |
 | the problem report | carries a problem the report tracks, referred to under Problems |
+| the problem status report | tells the state of all known problems of a product, which the report can sum up |
 | the corrective action register | tracks the actions the report states, referred to under Actions |
 | the change request | carries a change of a plan approved earlier, referred to under Plan changes |
 | the decision record | holds a decision the report summarizes, where the project records it apart |
