@@ -106,6 +106,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [information-item-register] Added the skill of the list of documents and their versions
 - [document-template] Added the skill of templates for documents, issues and merge requests
 - [service-management-plan] Added the skill of the plan of running a service
+- [customer-request] Added the skill of a request or a complaint of a customer
 
 ### Changed
 
