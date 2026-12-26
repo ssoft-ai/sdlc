@@ -128,7 +128,8 @@ Check the plan by the criteria below.
 | the maintenance strategy; the product release information | tell the end of support, which the plan has to agree with |
 | the user notification | tells the users of the retirement |
 | the installation plan | brings the replacement into use |
-| the configuration record; the acceptance record | record what was removed and that the retirement was accepted |
+| the disposal record | records what was done with each thing, what shows it, and what is left |
+| the acceptance record | records that the retirement was accepted |
 
 ## Example
 
