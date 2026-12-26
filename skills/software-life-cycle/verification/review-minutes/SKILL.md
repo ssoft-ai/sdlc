@@ -13,7 +13,7 @@ Force: a bare imperative is a duty - the work is wrong or harmful without it; "y
 This skill refines `verification` for its work product, the review minutes - "the minutes" below: the record of a review held - a process or a meeting in which work products, a service, an activity or a process are presented to the parties concerned for comment or approval - of whatever kind, such as a technical review, a management review, a joint review of the parties to an agreement, an inspection, a walk-through, a code review or a review meeting of an audit.
 They take the form the project keeps the records of its reviews in, such as a document, an entry of the tracker or the comments, threads and approvals of a merge request, where these hold their elements or refer to them.
 They are the same work product whatever process holds the review, such as the verification process for a technical review or the project assessment and control process for a management review; the rules of holding the review stay with that process.
-The evaluation report, the acceptance record and the contract review record are other work products.
+The evaluation report, the acceptance record, the contract review record and the meeting minutes, which record a meeting that reviews nothing, are other work products.
 The terms and the tasks of `verification` apply to the minutes, with those of the process holding the review where another process holds it; the rules below add what concerns the minutes themselves.
 
 ## Before the work
