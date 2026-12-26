@@ -19,6 +19,7 @@ Build outputs, local settings and credentials are kept out by `.gitignore`.
 - Someone other than the author approves each change of `main`.
 - A maintainer approves each release.
 - A maintainer grants write access to the repository.
+- Olga Smirnova sees that this section is followed.
 
 ## Identification
 
@@ -47,21 +48,29 @@ A line of work is deleted once it is merged and no open request targets it.
 ## Baselines
 
 `main` after each merge, and each release tag.
+The host tells everyone who follows the repository of each of them.
 
 ## Change control
 
-1. The change has an issue with the criteria it is to meet.
+1. The change has an issue with the criteria it is to meet and the parts of the service it affects.
 2. A merge request carries the change; the pipeline builds and tests it.
 3. Someone other than the author approves it.
 4. It is merged by a merge commit.
+5. The issue shows the state of the change, and is closed once its criteria are met on the test server.
 
 ## Urgent changes
 
 A fault that stops booking in production may be merged on the word of a maintainer once the pipeline passes; the review follows the next working day.
 
+## Failed changes
+
+A change that fails after its merge is reverted by a merge request of its own, on the word of a maintainer.
+A release that fails is taken back as its release plan says.
+
 ## Change records
 
 A commit message has a subject of at most 72 characters, a body with the reason, and the line `issue: <key>`.
+The history of `main` is the record of the changes; the merge itself brings it up to date.
 
 ## Releases
 
@@ -73,7 +82,11 @@ A commit message has a subject of at most 72 characters, a body with the reason,
 
 ## Activities
 
-The changes are controlled at each merge request, the releases at each tag, the audit before each release.
+| Activity | When | Starts from | Leaves |
+|---|---|---|---|
+| change control | at each merge request | the issue | the merge commit |
+| release control | at each tag | the merge request of the release, merged | the release page |
+| audit | before each release | the changelog and the merge requests | a comment in the merge request of the release |
 
 ## Status accounting
 
@@ -82,7 +95,7 @@ The release page lists the merge requests of each release.
 
 ## Audits
 
-Before a release, a maintainer checks that each entry of the changelog has its merge request; what is missing is added before the tag.
+Before a release, a maintainer checks that each entry of the changelog has its merge request; what is missing is noted in the merge request of the release and added before the tag.
 
 ## Storage
 

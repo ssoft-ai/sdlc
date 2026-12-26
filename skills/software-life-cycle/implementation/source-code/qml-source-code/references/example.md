@@ -21,8 +21,8 @@ Item {
 
     signal deviceActivated(index: int)
 
-    implicitHeight: layout.implicitHeight
     implicitWidth: layout.implicitWidth
+    implicitHeight: layout.implicitHeight
 
     ColumnLayout {
         id: layout
@@ -37,20 +37,20 @@ Item {
         ListView {
             id: view
 
-            Layout.fillHeight: true
-            Layout.fillWidth: true
-            currentIndex: -1
-            implicitHeight: contentHeight
             implicitWidth: 240
+            implicitHeight: contentHeight
+            Layout.fillWidth: true
+            Layout.fillHeight: true
+            currentIndex: -1
             model: root.devices
 
             delegate: ItemDelegate {
                 required property int index
                 required property string name
 
+                width: ListView.view.width
                 highlighted: ListView.isCurrentItem
                 text: name
-                width: ListView.view.width
 
                 onClicked: view.currentIndex = index
             }

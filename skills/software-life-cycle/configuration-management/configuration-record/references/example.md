@@ -34,6 +34,16 @@ Replace the content with that of the record at hand.
 | PG | PostgreSQL 16 | third-party: the database of the service | its documentation | high | the container platform of the company; provided by the IT department |
 | SB | Spring Boot 3.3 on Java 21 | third-party: the framework and the runtime of SI-2, DD-5 | their documentation | high | in IMG; Maven Central and the Java 21 base image of the container platform |
 
+Under configuration management since: the commit that added the item to `main`; for IMG, PG and SB, the commit that first named it in `deploy/` or in the build.
+
+## Structure
+
+IMG is built from SI-1 to SI-5 and SB; SDD-2 and DBD-1 belong to SI-2.
+
+## Access
+
+The items in the repository are open to change, by a merge request into `main`; the tags and the images are read only.
+
 ## Versions
 
 | Item | In baseline 1.4.0, of 2026-12-01; earlier changes in the history of `main` | Later versions |
@@ -69,15 +79,23 @@ Replace the content with that of the record at hand.
 
 ## Releases
 
-| Release | Built from | Date | Approval | Delivered | Archive |
+| Release | Built from | Changes | Date | Approval | Archive |
 |---|---|---|---|---|---|
-| 1.4.0 | baseline 1.4.0 | 2026-12-02 | 2026-12-01, above | the image and the deployment description to the container platform of the company on 2026-12-02; the delivery record of 1.4.0 | the tag in the repository; the image in the image registry of the company |
+| 1.4.0 | baseline 1.4.0 | release 1.3.2, as the release notes of 1.4.0 list | 2026-12-02 | 2026-12-01, above | the tag in the repository; the image in the image registry of the company |
+
+## Deliveries
+
+| Release | Delivered | By | Result |
+|---|---|---|---|
+| 1.4.0 | the image and the deployment description to the container platform of the company on 2026-12-02; the delivery record of 1.4.0 | the deployment description in `deploy/` of tag `v1.4.0` | in production since 2026-12-02 and not taken back; it led to #214 |
 
 ## Software items
 
 The service is built and delivered as the container image IMG.
 
 - Source: the items of tag `v1.4.0`.
+- Configuration files: the deployment description in `deploy/` of tag `v1.4.0`.
+- Released and archived by: the release criteria of the release plan of 1.4.0; the handling and storage guide.
 - Executable object code: `room-booking:1.4.0`, digest `sha256:4f9c2e7a...`.
 - Build: the job `build-image` of the pipeline, run on the tag, as `README.md`, section "Build", describes.
 - Integrity: the container platform pulls the image by its digest, and the digest is checked against this record before each deployment.
