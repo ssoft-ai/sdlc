@@ -37,7 +37,7 @@ Carry out these steps before the project commits itself to anything.
 | What is offered | Compare a request for a service with the service catalog, where there is one |
 | No catalog | Where the project offers several services and no service catalog describes them, you should propose one |
 | Criteria | Set the criteria for taking a request on, by the business goals or by how the project supplies |
-| Evaluation | Evaluate the request, or the contract the acquirer proposes, against these criteria, record the evaluation, and leave the decision to the user |
+| Evaluation | Evaluate the request, or the contract the acquirer proposes, against these criteria, record the evaluation in the contract review record, and leave the decision to the user |
 
 ## The response
 

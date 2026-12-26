@@ -42,7 +42,7 @@ Outcomes served: technical reviews held, report made.
 | Analysis | Analyse the review minutes and record the analysis in an analysis report: identify the problems and the risks, propose the resolution of the review results, and determine the priority of the actions |
 | Risks | Record the risks the review finds and pass them to the risk management process |
 | Outcome | Record the results of the review as planned, with the evaluation of its adequacy - acceptance, non-acceptance or conditional acceptance of its results -, in the review minutes |
-| Contract review | Record the results of a review an agreement provides for in a contract review record as well |
+| Contract review | Where a review an agreement provides for looks at the agreement itself, record what it finds on it in the contract review record as well |
 | Distribution | Distribute the results, and make them available to all the participating and interested parties |
 | Agreed outcome | Present the outcome of the review, the responsibility for its action items and their criteria for closure for the agreement of the participating parties, and record the answer |
 | Actions | Track the action items to closure in the corrective action register, and report and record the changes of the work products and processes they bring |

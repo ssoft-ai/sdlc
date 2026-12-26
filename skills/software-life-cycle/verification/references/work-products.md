@@ -85,6 +85,6 @@ The acquirer, the other stakeholders and the participating parties of a technica
 | the communication record | report made, readiness confirmed, technical reviews held | the acquirer and the other stakeholders; the participating parties of the review |
 | the review minutes: with the evaluation of the adequacy of the review | technical reviews held, evidence provided | the project assessment and control process, for the results of the technical reviews; the participating parties of the review |
 | the analysis report | technical reviews held | the participating parties of the review |
-| the contract review record: beside the review minutes, of a technical review an agreement provides for | technical reviews held | the participating parties of the review |
+| the contract review record: beside the review minutes, where a technical review looks at an agreement | technical reviews held | the participating parties of the review |
 | the risk record: the risks a technical review finds | technical reviews held | the risk management process |
 | the configuration item: the baseline, the verification strategy | evidence provided, traceability established | the configuration management process |
