@@ -10,7 +10,7 @@ The acquirer is the other party to the agreement; the users of the product are t
 |---|---|---|
 | the quality management policy and procedure | needs defined | the quality management process |
 | the customer request | needs defined, measures defined | the acquirer |
-| the measurement plan | every outcome | this process, for the plan in force |
+| the measurement plan | every outcome | this process, for the plan in force; the continuous validation process, for what is watched of an AI model in use |
 | the process control plan | data collected, data analysed | this process, for the plan in force |
 | the process description | needs defined, data collected, information provided | the life cycle model management process |
 | the field measure | measures defined, data collected, data analysed | the operation process; the maintenance process, for the failure data, the other operational data, the costs and the trends of maintenance |
