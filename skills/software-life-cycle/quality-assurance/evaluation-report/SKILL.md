@@ -1,6 +1,6 @@
 ---
 name: evaluation-report
-description: Forms and keeps the evaluation report, an audit report included - how far a product, a process, a tool, a supplier or a way of working meets given criteria, on what evidence, with what findings -, what it holds, its states, how it is checked, and an example. Use when a repository, a dependency, a team's practice or a document is assessed, audited or scored against rules, a standard or a checklist, and the result is to be told; when it is asked how well something complies or where it falls short; when an audit is answered or its findings are closed. Not for how mature or capable a way of working is by a scale, the results of tests, the findings of a review of a change, choosing among options, nor for the status of a project.
+description: Forms and keeps the evaluation report, an audit report included - how far a product, a process, a tool, a supplier or a way of working meets given criteria, on what evidence, with what findings -, what it holds, its states, how it is checked, and an example. Use when a repository, a dependency, a team's practice or a document is assessed, audited or scored against rules, a standard or a checklist, and the result is to be told; when it is asked how well something complies or where it falls short; when an audit is answered or its findings are closed. Not for how mature or capable a way of working is by a scale, the note that a single check was done, the results of tests, the findings of a review of a change, choosing among options, nor for the status of a project.
 metadata:
   sdlc-refines: quality-assurance
   sdlc-level: work-product
@@ -138,6 +138,7 @@ Check the report by the criteria below.
 | the quality plan; the audit plan | set what is evaluated, when and against what |
 | the problem report | carries a finding to its resolution |
 | the verification report; the validation report | tell whether a product meets its requirements or serves its use |
+| the quality record | is the evidence of a single check, on which a result of the report can rest |
 | the review minutes | hold the findings of a review meeting, one of an audit included |
 | the process assessment report | tells by a scale how well a process is carried out |
 | the decision record | chooses among options an evaluation has compared |
