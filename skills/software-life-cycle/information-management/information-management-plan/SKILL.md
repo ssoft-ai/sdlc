@@ -130,6 +130,7 @@ Check the plan by the criteria below.
 | the information security plan | says how restricted information is protected |
 | the user documentation | is written and kept as the plan says |
 | the standard for code | sets the form of the code, comments included |
+| the communication procedure | says how those concerned hear from each other, meetings and notices included |
 | the communication record | shows who received an item |
 | the contract | names the documents the acquirer is owed |
 
