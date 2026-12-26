@@ -10,7 +10,7 @@ Outcomes served: strategy defined, knowledge developed.
 
 | Step | What the agent does |
 |---|---|
-| Strategy | Set and record the purpose, the scope, the goals and the goals on the way, and the policy by which projects apply assets |
+| Strategy | Set what the organization wants of reuse and the policy by which projects apply assets, and record both in the reuse plan |
 | Program | Define the program and what supports it |
 | Sponsor | Name the sponsor |
 | Participants | Identify the participants and their roles |
@@ -24,7 +24,7 @@ Outcomes served: strategy defined, knowledge developed.
 | Potential | Assess for each domain what reuse can bring |
 | Recommendations | Recommend from both assessments how to refine the strategy and the plan |
 | Means of reuse | Improve skills, technologies, processes, structure and measures of reuse step by step, together with those concerned, such as acquirers, suppliers, developers, operators and maintainers |
-| Plan | Make, record and keep up a plan of the program with its means and procedures |
+| Plan | Make and keep up the reuse plan, with the means and the procedures of the program |
 | Plan evaluated | Evaluate whether the plan is complete, feasible and able to carry out the strategy |
 | Steering involved | You should involve those who steer the program in the evaluation |
 | Plan reviewed | Have the plan reviewed with those who steer the program and the managers concerned |

@@ -11,7 +11,7 @@ Outcomes served: taxonomy defined, knowledge developed.
 
 | Step | What the agent does |
 |---|---|
-| Plan | Plan the engineering of the domain, and carry it out by the plan |
+| Plan | Plan the engineering of the domain in the reuse plan, and carry it out by the plan |
 | Forms | Select the forms in which models, architectures and descriptions are written and the domain is classified, by the standards of the organization on reuse, and record them |
 | Procedures | Define how problems and change requests for the assets are received and settled, and how the asset manager hears of it |
 | Alongside | You may engineer the domain while products are developed and maintained with its assets |
