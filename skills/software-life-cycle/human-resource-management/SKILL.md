@@ -74,7 +74,7 @@ Carry out these steps where a role or a task needs someone.
 | Access rights | Pass the granting of the rights the role needs to the information management and the infrastructure management processes |
 | Agreement | Record the agreement under which the person works, where there is one, such as an employment contract or a contributor agreement |
 | Security | Tell the person which threats to information bear on the role and what they answer for, and give them what they need to keep to the security policy |
-| Security recorded | Record what they were told and given |
+| Security recorded | Record what they were told and given in the personnel record |
 | Others engaged | Inform and equip in the same way a stakeholder of the system the organization engages |
 | Plan | Pass the staffing and the training the project needs to the project planning process |
 | Mix | You should check that trained people of each kind the planned work needs are there in time |
@@ -98,6 +98,6 @@ Outcomes served: skills developed.
 
 | Subject | What the agent does |
 |---|---|
-| Records | Keep for each person of the personnel a record of skills, completed training and evaluations of work |
+| Records | Keep for each person of the personnel the personnel record, the training record with their skills and completed training, and the personnel evaluation record |
 | Place of records | Keep these records only where, and open only to whom, the policy of the organization or its decision allows |
 | Public places | Do not put them into anything open to the public, such as an issue or a file of a public repository |
