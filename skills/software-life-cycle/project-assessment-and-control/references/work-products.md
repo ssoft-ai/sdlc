@@ -24,7 +24,7 @@ None of them is a process.
 | the contract | assessment results available, progress analysed | the acquisition process; the supply process |
 | the commitment / agreement | assessment results available, deviations analysed, status communicated, goals achieved | the acquisition process; the supply process |
 | the quality measure | assessment results available, progress analysed | the quality management process; the measurement process |
-| the quality plan | assessment results available, progress analysed | the quality assurance process: the project's quality assurance plan |
+| the quality plan | assessment results available, progress analysed | the quality assurance process |
 | the quality policy | assessment results available, progress analysed | the quality management process |
 | the review plan | assessment results available, progress analysed | this process, from the strategy for assessment and control |
 | the risk management plan | assessment results available, progress analysed | the project planning process; the risk management process |
