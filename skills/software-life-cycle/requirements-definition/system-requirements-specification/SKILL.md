@@ -140,6 +140,7 @@ Check the specification by the criteria below.
 | the software requirements specification | refines the requirements allocated to a software element and traces to them |
 | the system element description | takes the requirements allocated to an element that is not software of the project |
 | the interface requirements | hold the requirements of an interface where they are recorded apart |
+| the infrastructure requirements | hold what follows from it for what the work on the system is done with |
 | the verification plan | plans the evidence that the system meets it, by the methods it names |
 | the validation plan | plans the evidence that the system serves its use |
 | the analysis report | holds the results of the steps Analysis and Evaluation on it |
