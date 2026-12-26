@@ -126,6 +126,7 @@ Check the agreement by the criteria below.
 | Work product | Relation to the agreement |
 |---|---|
 | the contract | is what it is a part of, or stands beside |
+| the service catalog | describes the service among all that are offered, and gives its levels in short |
 | the service report | tells what was reached |
 | the measurement plan; the service level measure | say how the figures are gathered, and hold them |
 | the customer support procedure | says how users get help within the times agreed |
