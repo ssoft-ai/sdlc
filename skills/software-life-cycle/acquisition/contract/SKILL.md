@@ -1,6 +1,6 @@
 ---
 name: contract
-description: Forms and keeps the contract - what two parties have agreed on a product or a service, such as what is done, by when, for what, how it is accepted and what holds when things go otherwise -, such as a development or freelance contract, a statement of work, an order, a maintenance agreement or an agreement between two teams of a company, on the side of the one who orders as of the one who supplies, what it holds, its states, how it is checked, and an example. Use when an agreement is drafted, read before signing, changed or ended. Not for the licence of a library, for an offer or a request for one, or for the service levels alone.
+description: Forms and keeps the contract - what two parties have agreed on a product or a service, such as what is done, by when, for what, how it is accepted and what holds when things go otherwise -, such as a development or freelance contract, a statement of work, an order, a maintenance agreement or an agreement between two teams of a company, on the side of the one who orders as of the one who supplies, what it holds, its states, how it is checked, and an example. Use when an agreement is drafted, concluded or changed. Not for judging whether to sign one, for closing one that is over, for the licence of a library, for an offer or a request for one, or for the service levels alone.
 metadata:
   sdlc-refines: acquisition
   sdlc-level: work-product

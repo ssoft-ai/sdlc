@@ -19,7 +19,7 @@ The stakeholders are the individuals and organizations with an interest in the d
 | the analysis question | alternatives evaluated | this process |
 | the decision record | alternatives evaluated, course selected, rationale recorded | this process, for a decision taken earlier; the process whose decision it is, for a decision taken that it brings back |
 | the decision record: the selected solution class | course selected, rationale recorded | this process |
-| the proposal review record | course selected | the supply process |
+| the contract review record: of a proposal | course selected | the supply process |
 
 ## Outputs
 
@@ -32,4 +32,4 @@ The stakeholders are the individuals and organizations with an interest in the d
 | the analysis question | alternatives evaluated | the system analysis process |
 | the decision record | alternatives evaluated, course selected, rationale recorded | the process whose decision it is; the design definition process, for a selection among design alternatives; the architecture definition process, for the selection of the architecture; the stakeholders |
 | the decision record: the selected solution class | course selected, rationale recorded | the business or mission analysis process |
-| the proposal review record | course selected | the supply process; the acquisition process |
+| the contract review record: of a proposal | course selected | the supply process; the acquisition process |
