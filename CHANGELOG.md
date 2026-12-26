@@ -47,6 +47,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [user-documentation] Added the skill of telling users how a product is used
 - [information-security-plan] Added the skill of how a project protects its data
 - [information-management-plan] Added the skill of how a project keeps its documents
+- [measurement-plan] Added the skill of what a project measures and for which decision
 
 ### Changed
 
