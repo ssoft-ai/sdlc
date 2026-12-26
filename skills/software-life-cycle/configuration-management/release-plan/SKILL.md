@@ -136,6 +136,7 @@ Check the plan by the criteria below.
 | the product release criteria | are met before the release is approved, referred to under Release criteria |
 | the product release approval record | records the approval of the release prepared by the plan |
 | the transition strategy; the installation plan | set how the release is installed and put into operation, referred to where they hold a step of the plan |
+| the delivery instructions | say how the release reaches those who receive it |
 | the configuration record; the delivery record | record the release and its delivery once made |
 | the configuration status report | states what the release holds against the releases before it |
 | the product release information | tells the readers of the release what it changes for them, from the content and the known errors of the plan |
