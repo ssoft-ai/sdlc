@@ -142,6 +142,7 @@ Check the plan by the criteria below.
 | the reuse plan | says when the project has to reuse an asset, and which assets there are for it |
 | the communication procedure | says who hears what, when and by which means, where this does not stand in the plan |
 | the resource request | asks for the people and the means the plan names |
+| the commitment record | holds what others have promised to the project, and until when |
 | the human resource management plan | says how the people come to be there whom the plan needs |
 | the progress report | compares the work done with the plan |
 | the organizational structure description | says who leads whom and which role answers for what beyond the tasks of the project |

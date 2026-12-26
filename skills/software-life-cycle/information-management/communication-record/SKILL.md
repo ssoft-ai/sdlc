@@ -1,6 +1,6 @@
 ---
 name: communication-record
-description: Forms and keeps the communication record - what was said, written or sent, between whom, when and by which means, whether it arrived, and what was asked, answered or promised -, such as a note of a phone call, a filed mail or chat, a log of who got a notice, or the correspondence with a customer or a supplier, what it holds, its states, how it is checked, and an example. Use when a call, a talk or a chat is to be noted down; when it is to be shown who was told of a change, a failure or a document and when; when a message comes back or nobody answers; when it is asked what was promised to someone, or whether they agreed. Not for writing the notice itself, for the minutes of a meeting people were invited to, for a decision with its reasons, nor for the rules on who is told what.
+description: Forms and keeps the communication record - what was said, written or sent, between whom, when and by which means, whether it arrived, and what was asked, answered or promised -, such as a note of a phone call, a filed mail or chat, a log of who got a notice, or the correspondence with a customer or a supplier, what it holds, its states, how it is checked, and an example. Use when a call, a talk or a chat is to be noted down; when it is to be shown who was told of a change, a failure or a document and when; when a message comes back or nobody answers; when it is asked what someone was told, what a customer or a supplier was promised, or whether they agreed. Not for writing the notice itself, for the minutes of a meeting people were invited to, for a decision with its reasons, for people, time or a duty promised to a project, nor for the rules on who is told what.
 metadata:
   sdlc-refines: information-management
   sdlc-level: work-product
@@ -130,6 +130,7 @@ Check the record by the criteria below.
 | the customer request | is what a customer asks for, followed to its answer |
 | the change request | carries a change somebody has asked for in the exchange |
 | the contract | says which messages between the parties have to be in writing |
+| the commitment record | holds a promise inside the organization that a project relies on, to which an exchange can have led |
 
 ## Example
 

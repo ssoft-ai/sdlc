@@ -114,6 +114,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [agreement-closure-record] Added the skill of closing an agreement
 - [preferred-suppliers-register] Added the skill of approved, possible and removed suppliers
 - [resource-request] Added the skill of asking for people, money and other means
+- [commitment-record] Added the skill of what was promised to a project inside a company
 
 ### Changed
 

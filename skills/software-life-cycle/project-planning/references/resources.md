@@ -23,5 +23,5 @@ Outcomes served: resources requested.
 | Subject | What the agent does |
 |---|---|
 | Requests | Request each resource and service needed from the party that provides it, in a resource request, the resources for risk management included |
-| Commitment | Record each request with the commitment given for it |
+| Commitment | Record the commitment given for each request with the request, or in a commitment record the request refers to |
 | Transfer | Record the resources transferred to the project |

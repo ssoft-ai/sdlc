@@ -61,6 +61,6 @@ The assessment sponsor and those assessed are roles in the organization (`refere
 | the backup record | processes maintained | the information management process |
 | the communication record | processes maintained, improvements implemented | the assessment sponsor; the stakeholders |
 | the improvement proposal | improvements implemented | this process, for improvement |
-| the commitment / agreement: the commitment of resources | improvements implemented | this process, for the improvement actions |
+| the commitment record | improvements implemented | this process, for the improvement actions |
 | the goals: the improvement goals | improvements implemented | this process, for confirming the effects |
 | the improvement plan | improvements implemented | the project planning process; the quality management process |

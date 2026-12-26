@@ -1,6 +1,6 @@
 ---
 name: personnel-record
-description: Forms and keeps the personnel record, or personnel file - which roles and tasks a person is assigned to, since when, with how much of their time and which authority, on which terms they work, what they are qualified for, and the personal data the organization needs -, such as an entry in a personnel tool or a staff list, what it holds, its states, how it is checked, and an example. Use when someone joins, takes over or gives up a role, moves to another project or leaves, and this is written down; when it is asked who is assigned to what and with how much time; when data on a person are entered, corrected, shown to someone or deleted. Not for the detail of what someone has learned, for judging how well someone works, for planning whom to hire, for the roles of a team as a whole, nor for the accounts of a product's users.
+description: Forms and keeps the personnel record, or personnel file - which roles and tasks a person is assigned to, since when, with how much of their time and which authority, on which terms they work, what they are qualified for, and the personal data the organization needs -, such as an entry in a personnel tool or a staff list, what it holds, its states, how it is checked, and an example. Use when someone joins, takes over or gives up a role, moves to another project or leaves, and this is written down; when it is asked who is assigned to what and with how much time; when data on a person are entered, corrected, shown to someone or deleted. Not for the detail of what someone has learned, for judging how well someone works, for planning whom to hire, for settling with someone what a new duty asks and gives, for the roles of a team as a whole, nor for the accounts of a product's users.
 metadata:
   sdlc-refines: human-resource-management
   sdlc-level: work-product
@@ -139,6 +139,7 @@ Check the record by the criteria below.
 | the human resource management plan | says which roles are to be filled, and by when |
 | the project plan | says which people the work needs; the record says how much of their time is given to it |
 | the commitment / agreement | is what the person has agreed to, such as an employment contract, and what the terms refer to |
+| the commitment record | holds what was agreed with the person on a role or a duty beside the contract |
 | the information security plan | says who grants and ends access, and what everyone has to be told |
 
 ## Example
