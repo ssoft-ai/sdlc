@@ -130,6 +130,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [backup-record] Added the skill of what was backed up and restored
 - [organization-strategy] Added the skill of where an organization wants to go
 - [portfolio-record] Added the skill of all projects side by side and their order
+- [project-authorization-record] Added the skill of the go-ahead for a project
 
 ### Changed
 
