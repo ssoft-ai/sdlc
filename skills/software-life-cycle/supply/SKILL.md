@@ -66,7 +66,7 @@ The common situation is a new release of the product delivered to its acquirer o
 | Composition | Compose the release of what the agreement covers, such as the software and hardware products of a system, a software product alone, or a service |
 | Programming tools | Where the agreement states programming tools, include them in the release |
 | Baseline | Build the release from the baselines of the product, its user documentation and its designs |
-| Documentation | Include in the release the user documentation, the release notes and the configuration status report: the items and versions it is built from |
+| Documentation | Include in the release the user documentation, the product release information, such as release notes, and the configuration status report: the items and versions it is built from |
 | Support terms | Define the type, the level and the duration of support for the release, taking those the agreement or an earlier release set, and communicate them |
 | Channel | Define the delivery mechanism and channel - a public distribution place, a medium, a server - by the needs of the receiver and of the end user |
 | Packaging | Prepare the packaging of the release for its delivery channel and write the delivery instructions for the receiver |
