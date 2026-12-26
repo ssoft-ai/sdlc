@@ -28,7 +28,7 @@ The supplier, the potential suppliers and the stakeholders are parties, not proc
 | the proposal | supplier selected | the supplier |
 | the process assessment report: of the supplier's processes | supplier selected | the supplier |
 | the evaluation report: of an audit held at the supplier | supplier selected | the supplier |
-| the proposal review record | supplier selected | the decision management process |
+| the contract review record: of a proposal | supplier selected | the decision management process |
 | the contract, the commitment / agreement: a draft, the licence, the terms of service | agreement established, obligations satisfied | the supplier |
 | the service level agreement: of a service the supplier runs | agreement established, product accepted | the supplier |
 | the change request | agreement established | the supplier; the project assessment and control process; the portfolio management process, for a redirection, a suspension or a cancellation |

@@ -1,6 +1,6 @@
 ---
 name: proposal
-description: Forms and keeps the proposal - what a supplier offers to someone who asked for it, with the solution, the price, the dates and what they rest on -, such as a quote, a bid, an offer, an estimate for a customer or the answer to a tender, what it holds, its states, how it is checked, and an example. Use when a customer asks what something would cost or how long it would take; when a tender or a request for proposal is answered; when an offer is changed after a talk, or it is looked at before it goes out. Not for asking others for offers, for the agreement that follows, for a proposal to change the product or a decision among colleagues.
+description: Forms and keeps the proposal - what a supplier offers to someone who asked for it, with the solution, the price, the dates and what they rest on -, such as a quote, a bid, an offer, an estimate for a customer or the answer to a tender, what it holds, its states, how it is checked, and an example. Use when a customer asks what something would cost or how long it would take; when a tender or a request for proposal is answered; when an offer is changed after a talk. Not for judging whether an offer may go out, for asking others for offers, for the agreement that follows, for a proposal to change the product or a decision among colleagues.
 metadata:
   sdlc-refines: supply
   sdlc-level: work-product
@@ -130,7 +130,7 @@ Check the proposal by the criteria below.
 |---|---|
 | the request for proposal | is what it answers |
 | the contract | takes over what was accepted |
-| the proposal review record | holds why it was decided to answer, and on which terms |
+| the contract review record | holds why it was decided to answer, and on which terms |
 | the project plan | is formed from it once it is accepted |
 
 ## Example
