@@ -12,7 +12,7 @@ Force: a bare imperative is a duty - the work is wrong or harmful without it; "y
 
 This skill refines `human-resource-management` for its work product, the training record - "the record" below: what is known of the skills of a person and how they came by them.
 It takes the form the organization keeps such records in, such as an entry in a personnel tool, a file for each person or a table for a team; a skill matrix is a view of several records.
-The training plan, the personnel evaluation record and the training evaluation report are other work products.
+The training plan, the personnel record, the personnel evaluation record and the training evaluation report are other work products.
 The terms and the tasks of `human-resource-management` apply to it; the rules below add what concerns the record itself.
 
 ## Before the work
