@@ -101,7 +101,7 @@ Move the contract between its states only by the transitions below.
 | Conclude | the persons authorized by each side | the draft passes the checks below and both sides accept it | the acceptance of both recorded, such as by the signatures, and those told who have to carry it out |
 | Change | both sides, by the way the contract sets | something agreed has to change | the change accepted by both and recorded with the contract, and its date |
 | Drop | the agent, on the word of the side it works for | a side no longer wants the agreement | the reason recorded, and the other side told |
-| Close | the agent, on the decision of the side it works for | what each side owed is done and no point is open | the closure recorded, and the other side told |
+| Close | the agent, on the decision of the side it works for | what each side owed is done and no point is open | the agreement closure record closed, and the other side told |
 | Terminate | the side that has the right to, or both | a reason the contract names has come, or both want it | the end declared in the form the contract sets, and what is still owed, returned or handed over listed |
 
 ## Work
@@ -145,6 +145,7 @@ Check the contract by the criteria below.
 | the acceptance plan; the acceptance record | carry out what it says on acceptance |
 | the change request | asks for a change of it |
 | the contract review record | tells how it was checked before it was agreed |
+| the agreement closure record | shows that what it asks of both sides is done |
 | the project plan | carries out the part of the project |
 
 ## Example
