@@ -9,18 +9,9 @@ Outcomes served: constraints provided, elements disposed.
 
 | Step | What the agent does |
 |---|---|
-| Plan | Develop and record the software retirement plan |
-| Its items | Have the plan carry each item of the table below |
+| Plan | Where the end takes steps, such as a shutdown or a move of the users, develop and record the software retirement plan |
 | Users | Include the participation of the users in the actions the plan sets |
 | Plan passed | Where a new product replaces the withdrawn element, pass the plan to the operation process, for the transition to the new product and the parallel operation |
-
-| The software retirement plan carries |
-|---|
-| the end of full or partial support after the period the plan sets |
-| the archiving of the software product and of its documentation |
-| the responsibility for every support matter left for the future |
-| the transition to a new software product, where one is needed |
-| open access to copies of the archived data |
 
 ## Performing disposal
 
