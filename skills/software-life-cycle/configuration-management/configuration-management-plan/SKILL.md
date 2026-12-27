@@ -57,7 +57,7 @@ An element another plan or a procedure works out needs only a reference to it.
 | Status accounting | always | where the status of the items and their changes is kept, how a change is followed from its request to its closure, and the reports of the status |
 | Measures | the project follows how its configuration management goes | each measure that shows the state of its activities, with how it is obtained |
 | Audits | always | the audits or other evaluations of the configuration, with their time or event, the criteria they are held against, and how a deficiency is recorded, reported and corrected; or the finding that none is needed |
-| Storage | always | where the items are kept, and how they are backed up, archived, retrieved and deleted, or a reference to the guide that holds it |
+| Storage | always | where and with which tool the items are kept, and how they are backed up, archived, retrieved and deleted, or a reference to the guide that holds it |
 | Suppliers | the product holds items of suppliers | how their items and their changes are identified and taken over |
 | Means | the work by the plan needs something not at hand, such as money, a tool or a skill | each, with what it costs and who provides it, training included |
 
