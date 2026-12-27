@@ -1,6 +1,6 @@
 ---
 name: software-test-procedure
-description: Forms and keeps the software test procedure - the instructions for setting up, running and evaluating the tests of software against its requirements, such as a test procedure specification or a test script -, what it holds, its states from draft through check and baseline to retirement, how it is checked, and a typical form of it. Use when tests of software - unit, integration, system or qualification tests, run by hand or as a test script - or their test cases and steps are written, ordered, reviewed, baselined, revised, disabled or retired; when a test case or an expected result of it would be added, changed or removed; when a test depends on the clock, the order or another test, uses a mock, a stub or a fake, or passes without proving anything; when what it must hold or its state is in question. Not for running the tests, recording or reporting their results, planning the testing, or the tests of an installation.
+description: Forms and keeps the software test procedure - the instructions for setting up, running and evaluating the tests of software against its requirements, such as a test procedure, test design or test case specification or a test script -, what it holds, its states from draft through check and baseline to retirement, how it is checked, and a typical form of it. Use when tests of software - unit, integration, system or qualification tests, run by hand or as a test script - or their test cases, test data and steps are written, ordered, reviewed, baselined, revised, disabled or retired; when a test case or an expected result of it would be added, changed or removed; when a test depends on the clock, the order or another test, uses a mock, a stub or a fake, or passes without proving anything; when what it must hold or its state is in question. Not for running the tests, recording or reporting their results, planning the testing, or the tests of an installation.
 metadata:
   sdlc-refines: verification
   sdlc-level: work-product
@@ -12,6 +12,8 @@ Force: a bare imperative is a duty - the work is wrong or harmful without it; "y
 
 This skill refines `verification` for its work product, the software test procedure - "the procedure" below: the detailed instructions for setting up, running and evaluating the tests of a software element against its requirements, the system included where the software is the system: the test cases it runs in their order of execution, the actions that set up their preconditions and those that wrap up after the run.
 It takes the form the project keeps its tests in, such as a document, a test procedure specification, or a test script a tool runs, whose code, names and comments hold its elements or refer to them.
+The test design specification, the test case specification and the test data may stand in the procedure or apart from it.
+Kept apart, each is this work product for its scope, and holds the elements that scope needs.
 It is the same work product whatever process forms it, such as the implementation process for the tests of the units or the integration process for those of a software item.
 A test procedure of a system holding other elements, such as hardware or manual operations, or of an installation, is another work product.
 The terms and the tasks of `verification` apply to it; the rules below add what concerns the procedure itself.
@@ -46,7 +48,10 @@ An element the project records for its procedures together, such as in the plan 
 | Schedule | always | when the procedure is run, such as at each build or before each release, and the date by which the testing it carries is to be completed; or a reference to where the project records them, such as the verification plan |
 | Responsible | always | who carries out and completes the procedure, a person or a role, or the tool that runs it with whoever answers for its runs; or a reference to where the project names them |
 | Preconditions | always | what holds before the first step, such as the environment, the configuration of the test item, the enabling systems, the test data and the state of the test item, and the actions that set up each of them |
-| Test cases | always | each test case the procedure runs, in its order of execution, with an identifier and what it tests, as Requirements tested names it, and its preconditions where they add to those of the procedure; its input values and its expected results held in the procedure, or referred to in the test case specification that holds them |
+| Conduct | the test is a qualification test | the general requirements for conducting it, such as who attends, what stays unchanged during the run and what is kept of it |
+| Test data | the test takes data prepared for it | the values, or where they stand; the limits within which they are valid; and the test cases that take them |
+| Test cases | always | each test case the procedure runs, in its order of execution, with an identifier and what it tests, as Requirements tested names it; its input values and its expected results held in the procedure, or referred to in the test case specification that holds them |
+| Needs of a test case | a test case needs more than the procedure sets up for all, or rests on another | its preconditions, its environment, its special handling and the test case it depends on |
 | Steps | always | each step, numbered or ordered as the script runs it, with the action of the tester or the tool and the result expected of it, and the test case it carries out |
 | Evaluation | always | how a result is evaluated: the criteria by which a test case and the procedure as a whole pass or fail, such as a result matching the expected one within a tolerance |
 | Wrap-up | a run leaves what is to be restored or removed, such as data, a state of the test item or a resource held | each action after the run that restores or removes it |
@@ -161,7 +166,7 @@ Check the procedure by the criteria below, whatever process forms it.
 | the software item; the software product | are the test items of the procedures of integration and qualification testing |
 | the test item transmittal report | passes the test item, with its version, to the testing the procedure carries |
 | the verification strategy; the verification plan, a test plan included | set the actions the procedure carries out, their scope, their methods and their schedule, and what is repeated after a change |
-| the test design specification | holds the test conditions the test cases of the procedure are derived from |
+| the test design specification | holds the test conditions the test cases of the procedure are derived from, where the project keeps them apart |
 | the test case specification | holds the test cases the procedure runs, with their input values and expected results, where the project keeps them apart |
 | the test data | holds the data the preconditions and the test cases take, where the project keeps them apart |
 | the test log | records each run of the procedure and its results |

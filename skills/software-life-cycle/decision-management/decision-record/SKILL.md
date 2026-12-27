@@ -11,6 +11,7 @@ metadata:
 Force: a bare imperative is a duty - the work is wrong or harmful without it; "you should" lets you depart with a stated reason; "you may" grants a permitted option, not a duty.
 
 This skill refines `decision-management` for its work product, the decision record - "the record" below: the record of a decision `decision-management` requires, in the form the project keeps its decisions in, such as a document, a file of its own beside the work, a comment on the change request that opened the work or an entry of the tracker.
+The decision making criteria, such as the criteria for a selection, are a part of it or stand apart.
 The terms and the tasks of `decision-management` apply to it; the rules below add what concerns the record itself, in whatever form it takes.
 
 ## Before the work
@@ -37,7 +38,8 @@ Hold in the record each element below whose condition holds, complete as its las
 |---|---|---|
 | Identification | always | an identifier no other decision record of the project carries, and a title naming the decision and what it concerns |
 | Circumstances | always | the problem, the adverse trend or the opportunity that requires the decision, with its category where the strategy sets one, as the step Circumstances of `decision-management` names them, and how it was resolved once the step Tracking reports on the decision |
-| Criteria | the decision needs an analysis of alternatives | the criteria the alternatives are evaluated against, each with its acceptable values and with the desired value and the weight the step Desired values and weights gives it; or a reference to the decision making criteria where they are recorded apart |
+| Criteria | the decision needs an analysis of alternatives | each criterion the alternatives are evaluated against, such as a technical limit, an effect on the surroundings, a risk or the cost over the whole life; with how its value is obtained, its acceptable values, and the desired value and the weight the step Desired values and weights gives it; or a reference to the decision making criteria where they are recorded apart |
+| Comparison | the alternatives are compared by more than one criterion | how the values are combined, such as by a weighted sum |
 | Alternatives | the decision needs an analysis of alternatives | each alternative considered, with its evaluation against each criterion; where no other alternative is real, the reason the step Other alternatives gives |
 | Recommendation | an alternative is recommended | the alternative recommended, with its grounds |
 | Decision | the decision is taken | the alternative selected and the course of action it sets |

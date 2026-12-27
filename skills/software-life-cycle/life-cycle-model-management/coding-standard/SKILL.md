@@ -1,6 +1,6 @@
 ---
 name: coding-standard
-description: Forms and keeps the coding standard - the conventions a project sets for its source code, such as names, file layout, order of members, format, comments and the choice among equal forms of the language -, what it holds, its states from draft through approval to replacement, how it is checked, and a typical form of it. Use when a coding standard, a code style or the settings of a formatter or a linter are written, adopted, changed or found missing; when code of a project differs in style from file to file and a common form is wanted; when it is in question which code a convention binds. Not for writing code under the standard in force.
+description: Forms and keeps the coding standard - the conventions a project sets for its source code, such as names, file layout, order of members, format, comments, common types and error codes, and the choice among equal forms of the language -, what it holds, its states from draft through approval to replacement, how it is checked, and a typical form of it. Use when a coding standard, a code style or the settings of a formatter or a linter are written, adopted, changed or found missing; when code of a project differs in style from file to file and a common form is wanted; when it is in question which code a convention binds. Not for writing code under the standard in force.
 metadata:
   sdlc-refines: life-cycle-model-management
   sdlc-level: work-product
@@ -37,15 +37,20 @@ Hold in the standard each element below whose condition holds, complete as its l
 | Element | Required where | Complete when it holds |
 |---|---|---|
 | Scope | always | the languages and the code the standard covers, and the code it leaves out, such as generated code and the code of other parties |
-| Language | always | the version of each language, and the parts of the language or of its library the project does not use, with the reason |
-| Tools | a tool formats or checks the code | each tool with its version, the file that holds its settings, and the command that runs it |
+| Language | always | the version of each language, the compilers or the interpreters the code is written for, and the parts of the language or of its library the project does not use, with the reason |
+| Compatibility | the code has to work with something the project does not change with it, such as a database system, a platform, existing software or a device | each, with its versions |
+| Tools | the project works on the code with a tool, such as a formatter, an analyser, a data dictionary or a modelling tool | each tool with its version, and, where it has them, the file that holds its settings and the command that runs it |
 | Names | always | the form of the names of each kind of entity, such as types, functions, variables, constants and files, and the abbreviations admitted |
 | Files | always | what a file holds, how it is named and where it stands, and the order of its parts |
 | Format | no tool sets the format | the layout of the code, such as the indentation, the length of a line, the spaces and the braces |
 | Order of members | the language groups members, such as in a class or an object | the order of the groups and of the members within them |
 | Choice of forms | the language gives equal forms for the same thing | the form the project uses, such as for failures, initialization or the declaration of a type |
+| Common definitions | the project uses the same data structures, types, classes, messages or codes in several places | those that are standard for it, the error messages and their codes included, and where they stand |
+| Interfaces | the interfaces the code provides follow a common form | the standard for each kind, such as with users, with other systems and with devices |
+| Qualities | the project sets rules of its own for the security, the performance, the reliability or another quality of its code | each rule |
 | Comments | always | what is commented and what is not, the form of a comment, and the form of the documentation of an interface |
 | Tests | the tests follow conventions of their own | the names and the layout of the tests |
+| Storage | always | where the source code and the object code are kept and how they are obtained, or the reference to the configuration management plan |
 | Departures | always | how a departure is permitted and marked in the code, such as by a comment that turns off a check with its reason |
 | Existing code | code written before the standard departs from it | which code the standard binds, and when the other code is brought in line |
 
@@ -95,7 +100,7 @@ Do the work on the standard by the tasks of `life-cycle-model-management`; the s
 | State | Where the means the project keeps the standard in do not show the state of a version, record the state with it |
 | Practice | Before writing a rule, establish the practice from the code, the settings of its tools and the other rules of the project |
 | Undecided | Where the practice differs from file to file, present the forms found with your recommendation, and leave the choice to the user |
-| Choice alone | Hold in the standard only a choice among forms equally right, and not a rule that keeps code correct in any project |
+| Choice alone | Hold in the standard only what the project has chosen, such as a form among those equally right or a limit of its own, and not a rule that keeps code correct in any project |
 | Tools first | You should leave to the settings of a tool, such as a formatter, an analyser or the compiler, each rule it can hold |
 | Other rules | You should write in the standard only the rules no tool can hold |
 | Example | You should show a rule by a short example of code where words alone leave its form open |
@@ -111,7 +116,7 @@ Check the standard by the criteria below.
 | Content | Check that each element whose condition holds stands in the standard, complete as Content states |
 | Agreement | Check that no rule contradicts what else binds the code, such as another rule of the project, the settings of a tool or the version of the language |
 | Settings | Run each tool with its settings on the code the standard binds; passed where the tool accepts the settings and the result agrees with the standard |
-| Decidable | Check that a reviewer can decide from the code alone whether it follows each rule |
+| Decidable | Check that a reviewer can decide from the code, or from the result of a tool or a measurement the standard names, whether the code follows each rule on it |
 
 ## Relations
 

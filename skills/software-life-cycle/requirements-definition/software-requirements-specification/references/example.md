@@ -50,12 +50,24 @@ Criticality: high, where a failure stops the booking of rooms; low otherwise.
 |---|---|---|---|---|---|
 | B-1 | The service charges each booking to the department of the employee and reports the cost of each department to the office manager | should | low | the facility costs are split by department | StR-8 |
 
+### Critical performance measures
+
+- StR-6, the service answers whenever a room is needed: F-3, 95% of the requests within 1 s; Q-1, available 99.5% of working hours; P-2, at most 5 minutes of downtime for an update.
+- StR-3, a room is booked in passing: E-1, at most 3 steps.
+
 ### Interfaces
 
 | Id | Requirement | Priority | Criticality | Rationale | Traces to |
 |---|---|---|---|---|---|
 | I-1 | The service reads users and departments from the directory over LDAPS | must | high | no other user list to keep | StR-1 |
 | I-2 | The service offers its bookings to calendar clients as an iCalendar feed | could | low | employees plan in their calendars | StR-5 |
+
+### What the sides share
+
+| Interface | Relation | Shared, and its form | Time and order |
+|---|---|---|---|
+| I-1 | the directory leads, the service only reads | the name and the department of an employee, as an entry of the directory | read at each sign-in |
+| I-2 | the service leads, the calendar client only reads | the room and the time of each booking, with no names, as an iCalendar feed | none critical |
 
 ### Software elements
 
@@ -161,6 +173,6 @@ Not applicable: the service runs at a site of its own and nothing is adapted per
 
 | Id | Requirement | Priority | Criticality | Rationale | Traces to |
 |---|---|---|---|---|---|
-| P-1 | The service is delivered as a container image with a deployment description | must | low | the platform runs containers only | StR-11 |
+| P-1 | The service is delivered as a container image, kept in the image registry of the company, with a deployment description | must | low | the platform runs containers only and takes its images from there | StR-11 |
 | P-2 | An update keeps the bookings and causes at most 5 minutes of downtime out of working hours | must | high | updates must not cancel meetings | StR-6 |
 ````

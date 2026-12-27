@@ -31,9 +31,25 @@ Run by hand in a current desktop browser.
 ## Preconditions
 
 - Staging runs the release candidate under test: check its version on the start page.
-- Load the data set `booking-staging` by the job `load-staging-data` of the pipeline: the rooms R-305 and R-306 bookable, the booking rule of 15 to 480 minutes, no booking from 2027-01-12 to 2027-01-14.
+- Load the data set `booking-staging` by the job `load-staging-data` of the pipeline.
 - Set the browser to the office time zone, Europe/Berlin; the times below are in that zone.
 - Sign in as the test employee `test.booker` of the test directory.
+
+## Conduct
+
+- The release candidate, the settings of staging and the booking rule stay unchanged from the first step to the last; where one of them changes, the run begins anew.
+- No other test runs on staging meanwhile.
+- The test log keeps who ran the procedure, when, and the version of the candidate.
+
+## Test data
+
+The data set `booking-staging` holds the rooms R-305 and R-306, bookable, and the booking rule of 15 to 480 minutes.
+It holds no booking from 2027-01-12 to 2027-01-14 and is valid for slots within these days alone.
+All test cases take it.
+
+## Needs of a test case
+
+TC-5 needs the booking TC-1 stores.
 
 ## Test cases
 

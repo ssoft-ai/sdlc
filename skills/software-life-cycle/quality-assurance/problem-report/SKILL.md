@@ -1,6 +1,6 @@
 ---
 name: problem-report
-description: Forms and keeps the problem report, the report of a problem or a nonconformity found, such as a bug report, a nonconformance report or a corrective action request - what it holds, its states from open through analysed and resolved to closed, how it is checked, and a typical form of it. Use when a bug, a defect or a nonconformity is filed as an issue or a report, or such a report is triaged, updated, deferred, resolved, merged as a duplicate or closed; when what it must hold or its state is in question. Not for analysing the problem, deciding the response to it or making the fix.
+description: Forms and keeps the problem report, the report of a problem or a nonconformity found, such as a bug report, a defect report, a test incident report, a list of defects, a nonconformance report or a corrective action request - what it holds, its states from open through analysed and resolved to closed, how it is checked, and a typical form of it. Use when a bug, a defect or a nonconformity is filed as an issue or a report, or such a report is triaged, updated, deferred, resolved, merged as a duplicate or closed; when what it must hold or its state is in question. Not for analysing the problem, deciding the response to it or making the fix.
 metadata:
   sdlc-refines: quality-assurance
   sdlc-level: work-product
@@ -12,6 +12,7 @@ Force: a bare imperative is a duty - the work is wrong or harmful without it; "y
 
 This skill refines `quality-assurance` for its work product, the problem report - "the report" below: the report of a problem or of a nonconformity, such as a bug report or a vulnerability report, also called a nonconformance report or a corrective action request, in which the step Problem recorded of `quality-assurance` records the problem; a report may consolidate other problem reports.
 It takes the form the project keeps its problem reports in, such as an issue of a tracker, an entry of a register or a document.
+A defect report, a list of defects and a test incident report, which reports an anomaly met in a test, are forms of it.
 The terms and the tasks of `quality-assurance` apply to it; the rules below add what concerns the report itself, in whatever form it takes.
 
 ## Before the work
@@ -48,14 +49,16 @@ Hold in the report each element below whose condition holds, complete as its las
 | Severity | always | the severity of the problem on the scale the project sets, such as critical, major or minor, and its impact |
 | Classification | the problem is classified by the scheme of categories and priorities or by other attributes | the category and the priority the scheme gives the problem, and each other attribute it is classified by |
 | Related | the problem relates to another report, a request or a fix, or the report consolidates other problem reports | a reference to each: the similar problems reported earlier, the related defect reports, customer requests, recurring problems and fixes, the change requests passed for the problem, and each problem report the report consolidates |
+| Known error | the cause is found or a way around is known, and the problem stays for now | that it is a known error, since when, and the way around where there is any, or the reference to it |
 | Additional information | information on the problem stands outside the report, such as a log or a file | each item, attached or referred to; a dump of a process, which holds its data, named by where its owner keeps it and never attached |
 | Analysis | the problem is analysed | the cause found, with the evidence that confirms it, such as an experiment, or marked as unconfirmed, the impact evaluated, the response options where the analysis names them, and the response decided with the resolution or the corrective action recommended, with what the organization's internal analysis adds; or a reference to the analysis report where it holds them |
 | Prevention | the problem is analysed | the lessons learned for preventing problems of its kind, or why none is recorded |
-| Responsible | the problem is assigned for correction | the person or the group responsible for correcting it |
+| Responsible | the problem is assigned to someone | the person or the group responsible for analysing it, for correcting it and for checking the resolution, as far as each is assigned; and, where the project estimates this, how hard the analysis and the correction are |
 | Corrective actions | a corrective action is determined | each corrective action, the person or the organization responsible for it, its due date and its state |
 | Planned resolution | the resolution is agreed | the release or the releases the problem is to be fixed in, where a release carries the fix, and the expected date of closure |
-| Closure criteria | the resolution is agreed | the criteria the evaluation of the resolution applies to the problem, and the actions that check the resolution again, such as the tests run again |
+| Closure criteria | the resolution is agreed | the criteria the evaluation of the resolution applies to the problem, and the actions that check the resolution again, such as the tests run again, with who performs them and by when |
 | Solution | a solution is applied, temporary or permanent | each solution, marked temporary or permanent; the change it made, where it changes the product, and the release or the version that carries it; who is responsible for it, with the evidence that shows it approved and implemented |
+| Temporary solution | a temporary solution is given to those who use the product | the releases it fits; the limits of its use; what it adds to the operation; its steps, with those to install it, to back up before it and to take it back; and how one checks that it works |
 | Deferral | a decision has deferred the resolution | the decision, who took it and its reason, and the release, the date or the condition on which the resolution resumes; once resumed, the reason |
 | Closure | the report is closed | the date, and how the report was closed: resolved, with a reference to the evaluation report; without its resolution, with the decision, who took it and its reason; or consolidated, with a reference to the report kept for the problem |
 
@@ -130,7 +133,7 @@ Check the report by the criteria below.
 |---|---|
 | the problem management plan | records the problem resolution process the report follows: its activities, its categories and priorities, the tracking and the time limits |
 | the incident report | records an incident that, raised to a problem, the report carries |
-| the defect report; the test incident report | report a defect, or an anomaly met in a test, that the report carries into problem resolution, and are referred to among its related reports |
+| a defect report or a test incident report kept apart from it | reports a defect, or an anomaly met in a test, that the report carries into problem resolution, and is referred to among its related reports |
 | the customer request | raises or relates to the problem, and is referred to among its related requests |
 | a problem report it consolidates | is referred to by the report, and is closed with a reference to it |
 | the analysis report | holds the analysis of the problem, where it is recorded apart from the report |
