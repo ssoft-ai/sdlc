@@ -28,7 +28,7 @@ Outcomes served: plans defined, roles defined.
 | Scope of the authority | Cover in the authority the legally responsible positions and persons the records name, such as those for the design, safety, certification or accreditation |
 | Risks in the plans | Cover in the plans the quantified risks of the tasks and the process, with the response to the main ones |
 | Quality in the plans | Cover in the plans the quality assurance actions for the whole project, the safety of the environment and of the infrastructure included |
-| Communication plan | Cover in the project plan how information is exchanged between the participants and with the stakeholders |
+| Communication plan | Cover in the project plan, or in a communication procedure it refers to, how information is exchanged between the participants and with the stakeholders |
 | Changes in the plans | Cover in the plans the handling of changes: how they are identified, agreed and approved, how the versions of documents and outputs are kept, and how the stakeholders learn of them |
 | Project reviews | You should set the intervals between the project's reviews by the organization's policy, the significance for the business, the criticality of the system, and the time and technical risks |
 
