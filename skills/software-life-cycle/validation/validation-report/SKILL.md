@@ -1,6 +1,6 @@
 ---
 name: validation-report
-description: Forms and keeps the validation report - whether a product, tried with its users or in their work, serves its use, on what evidence, what failed and what follows -, such as the findings of a usability session, the result of a beta or a pilot, or a summary of users' feedback on a trial, what it holds, its states, how it is checked, and an example. Use when notes, recordings, answers or figures of a trial with users are summed up; when it is asked whether the users coped, whether a feature is ready for them or what a beta showed; when such a result is presented for acceptance. Not for the results of tests against requirements, planning a trial, nor for the report of a defect.
+description: Forms and keeps the validation report - whether a product, tried with its users or in their work, serves its use, on what evidence, what failed and what follows -, such as the findings of a usability session, the result of a beta or a pilot, or a summary of users' feedback on a trial, what it holds, its states, how it is checked, and an example. Use when notes, recordings, answers or figures of a trial with users are summed up; when it is asked whether the users coped, whether a feature is ready for them or what a beta showed; when such a result is presented for acceptance. Not for the results of tests against requirements, the checks of an AI model in use, planning a trial, nor for the report of a defect.
 metadata:
   sdlc-refines: validation
   sdlc-level: work-product
