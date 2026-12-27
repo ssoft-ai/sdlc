@@ -27,7 +27,7 @@ The party that sets the rules on quality is a party within the organization, not
 | the assessment data | results analysed, policy improved | the quality assurance process; the life cycle model management process, from process assessment |
 | the quality record | policy improved | the quality assurance process |
 | the evaluation report: of an audit | policy improved | the quality assurance process; the project assessment and control process, from audits |
-| the assessment report | policy improved | the life cycle model management process, from process assessment |
+| the process assessment report | policy improved | the life cycle model management process, from process assessment |
 | the evaluation report | results analysed, policy improved | the quality assurance process |
 | the process improvement report | results analysed, policy improved | the life cycle model management process |
 | the review minutes | policy improved | this process, from earlier reviews; the project assessment and control process, from the reviews of the project |

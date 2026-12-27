@@ -26,7 +26,7 @@ The supplier, the potential suppliers and the stakeholders are parties, not proc
 | the supplier selection criteria | request prepared, supplier selected | this process, under the supplier management procedure |
 | the request for proposal | request prepared, supplier selected | this process, from the preparation for the acquisition |
 | the proposal | supplier selected | the supplier |
-| the assessment report: of the supplier's processes | supplier selected | the supplier |
+| the process assessment report: of the supplier's processes | supplier selected | the supplier |
 | the evaluation report: of an audit held at the supplier | supplier selected | the supplier |
 | the proposal review record | supplier selected | the decision management process |
 | the contract, the commitment / agreement: a draft, the licence, the terms of service | agreement established, obligations satisfied | the supplier |
@@ -54,7 +54,7 @@ The supplier, the potential suppliers and the stakeholders are parties, not proc
 | the supplier management procedure | request prepared, supplier selected, obligations satisfied | this process, for the selection criteria; the infrastructure management process, for the selection of the supplier of an infrastructure element |
 | the supplier selection criteria | request prepared, supplier selected | the potential suppliers, in the request for proposal; the decision management process |
 | the request for proposal | request prepared, supplier selected | the potential suppliers |
-| the proposal, the assessment report, the evaluation report: of an audit of the supplier | supplier selected | the decision management process |
+| the proposal, the process assessment report, the evaluation report: of an audit of the supplier | supplier selected | the decision management process |
 | the supplier evaluation report | supplier selected, product accepted | the decision management process; the project assessment and control process; the risk management process |
 | the preferred suppliers register | supplier selected | this process, for later supplier selection |
 | the review minutes: of each joint review with the supplier | agreement established | the project assessment and control process |
