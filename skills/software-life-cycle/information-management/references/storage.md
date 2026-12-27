@@ -1,19 +1,21 @@
-# Keeping stored information
+# Keeping, archiving and disposing
 
-## Performing information management
+## Checking and removing an item
 
-Outcomes served: information handled, status recorded.
+Outcomes served: information handled, status recorded, information available.
 
 | Subject | What the agent does |
 |---|---|
-| Obsolete documents | Keep an obsolete document from unintended use |
-| Obsolete marked | Mark an obsolete document that is retained as obsolete |
-| Review | Review stored information on the period or the event the maintenance actions of `references/planning.md` set: check its state, consider the need to copy or migrate it to another medium, and keep it current, complete and valid |
-| Review record | Record each review of stored information with what it found, the state of the security of the information included |
-| Retirement grounds | Keep the information that justifies the decisions taken at the retirement of the system |
-| Archive | Archive the information designated for it - for audit, the preservation of knowledge and the closure of the project -, the project's results and reports in the environment the contract defines and, on the disposal of the system, the information gathered over its whole life included |
-| Archive media | Choose the media, the location and the protection of the archive by the periods of retention and retrieval, the organization's policy, the agreements and the legislation the request, the requirements or the records state |
-| After closure | Retain the needed items after the closure of the project as agreed |
-| Before disposal | Evaluate, from the records, the legal status of the information and the retention period it requires before disposing of it |
-| Disposal | Dispose of unwanted, unreliable, invalid, corrupted or unverifiable information by the organization's policy and the requirements of security and privacy |
-| Disposal record | Record what was disposed of, when and by what decision |
+| Review as a whole | Review the items the request or the plan names for whether each is still complete, true, available, protected and of use |
+| Record of the review | Record what the review found, where the next review will look for it |
+| Can be restored | Check by the records of the backup that the items the project must not lose can be restored |
+| Another place or format | Where items are moved to another place or format, compare what arrived with what was there before the old place is given up |
+| What is archived | Define from the plan, the agreement and the needs of those who come later, such as an auditor, which items are archived, and present the choice for a decision where neither the plan nor the agreement sets it |
+| At the end | Archive at the end of a project its results and reports, and at the retirement of a system what justifies the decisions taken on it |
+| Means of the archive | Choose the medium, the place and the protection of the archive by how long it is kept and how fast it has to be found |
+| Archive read back | Check that an archived item can be found and read |
+| Unneeded | Propose to dispose of items nobody needs, or whose content is wrong or cannot be verified |
+| Before disposal | Before items are disposed of for good, find in the plan and the records how long each has to be kept and who may still need it |
+| Disposal | Dispose of items for good only on a decision, which the plan may give for a kind of item |
+| No remains | Where restricted information is disposed of, cover its copies too, and name to the user those you cannot reach |
+| Record of the disposal | Record what was disposed of, when and on whose decision |

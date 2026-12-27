@@ -50,6 +50,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [architecture-definition] Had a change to the accepted architecture decided on before it is made
 - [project-planning] Had a plan and its changes decided on before the work follows them
 - [risk-management] Had each risk followed from its finding to its closing, with who decides on it
+- [information-management] Gave checking and removing an item, and a leaked secret, their own steps
 
 ## [0.3.0] - 2026-12-23
 
