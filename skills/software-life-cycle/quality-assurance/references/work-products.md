@@ -60,4 +60,4 @@ The stakeholders are those informed of the results of the evaluations and of the
 | the evaluation report | evaluations performed, results provided | the quality management process; the life cycle model management process |
 | the problem status report | results provided | the stakeholders |
 | the problem management plan | procedures implemented | every process whose work is evaluated |
-| the improvement opportunity | evaluations performed | the life cycle model management process |
+| the improvement proposal | evaluations performed | the life cycle model management process |

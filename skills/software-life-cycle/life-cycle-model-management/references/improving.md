@@ -9,7 +9,7 @@ Outcomes served: improvements implemented.
 | Sources | Look for what could be improved in what the project and its surroundings show, such as in assessments, audits, incidents, the satisfaction of customers, measures, costs and the lessons of finished projects |
 | Current state | Analyse how the work is done today where something calls for an improvement or puts a goal at risk |
 | Cause | Look for the cause in the way the work is done, not in the person who did it |
-| Improvement | Record each possible improvement with the reason for it, what it is expected to bring and what is lost without it |
+| Improvement | Record each possible improvement in an improvement proposal |
 | Goals | Set the goals of the improvement by what the organization needs |
 | Priority | Put the goals and the improvements in order, with the reason |
 | Plan | Plan the changes, so that each can be judged by itself |
