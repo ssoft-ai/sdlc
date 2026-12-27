@@ -11,7 +11,7 @@ The acquirer, the users, the personnel of operation and maintenance, and the oth
 | the maintenance strategy in force | elements available, needs reported | this process |
 | the product release strategy | elements available | the project planning process |
 | the release plan | elements available | the project planning process |
-| the installation and servicing plan | elements available | the transition process, for the servicing it sets |
+| the installation plan | elements available | the transition process, for the servicing it leaves to be done |
 | the installation guide | needs reported | the transition process, for replicating a problem on an environment set up as the system in use is |
 | the implementation procedure | elements available | the implementation process, for building the system in use again |
 | the system: installed and in operation | elements available, needs reported | the transition process |
@@ -39,7 +39,7 @@ The acquirer, the users, the personnel of operation and maintenance, and the oth
 | the maintenance strategy | elements available, needs reported | the disposal process |
 | the product release strategy | elements available | the supply process, where the product is supplied under an agreement; the disposal process |
 | the release plan | elements available | the configuration management process |
-| the installation and servicing plan: of the modifications | elements available | the transition process |
+| the installation plan: of the modifications | elements available | the transition process |
 | the maintenance constraints | constraints identified | the system/software requirements definition process; the architecture definition process; the design definition process |
 | the analysis question: the trade-offs of maintenance and logistics | constraints identified | the system analysis process, for their evaluation |
 | the analysis report | constraints identified, needs reported | the decision management process, for the decision support on the trade-offs of maintenance and logistics and for the decision on a modification option |
