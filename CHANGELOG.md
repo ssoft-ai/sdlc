@@ -71,6 +71,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [cmake-implementation-procedure] Added the skill of builds with CMake
 - [github-implementation-procedure] Added the skill of GitHub Actions
 - [javascript-source-code] Added the skill of JavaScript source code
+- [quicktest-software-test-procedure] Added the skill of tests of QML components with Qt Quick Test
 
 ### Changed
 
