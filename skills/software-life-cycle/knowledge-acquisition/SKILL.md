@@ -1,6 +1,6 @@
 ---
 name: knowledge-acquisition
-description: Elicits the knowledge of the domain and of the problem an AI model is built from - studying publications, analysing data, interviewing or observing experts -, within a scope and criteria set first, stored and traced to its sources. Use when the rules, facts or expertise a heuristic or rule-based model is to encode must be gathered, or the understanding of the domain that guides the data and the development of a machine learning model; when experts, stakeholders or the literature of a domain are consulted to build a model. Not for preparing the data sets themselves, nor for knowledge kept for the organization at large.
+description: Finds out what an AI model has to know of its field - the rules of a rule-based system, what a prompt tells a language model, what one must understand to choose training data - from experts, documents and data, and keeps it with its sources. Use when an expert is interviewed or observed, or guidelines, papers or data are studied, for a model; when what they say is written down as rules or facts to be encoded; when it is asked where a rule of a model comes from; when sources disagree, or what a model rests on has changed. Not for preparing data sets, for coding the rules, for finding out what users need, nor for keeping for colleagues what a project's own people have learned.
 metadata:
   sdlc-refines: software-life-cycle
   sdlc-level: process
@@ -8,23 +8,25 @@ metadata:
 
 # Knowledge acquisition
 
-Force: a bare imperative is a duty - the work is wrong or harmful without it; "you should" lets
-you depart with a stated reason; "you may" grants a permitted option, not a duty.
+Force: a bare imperative is a duty - the work is wrong or harmful without it; "you should" lets you depart with a stated reason; "you may" grants a permitted option, not a duty.
 
-This skill refines `software-life-cycle` for the knowledge acquisition process of an AI system: the
-knowledge needed to build its models is obtained, for a machine learning model as for a heuristic
-model. Carry out its tasks under the organization's policy and procedures, where set.
+This skill refines `software-life-cycle` for the knowledge acquisition process of an AI system: what its models have to be built from is found out, kept, and can be followed back to where it came from.
+Follow the organization's policy and procedures for this process, where the organization has set them.
 
-The knowledge this skill acquires is the knowledge of the domain and of the problem that building
-the models needs. The knowledge, skills and assets of the organization at large, the elements of an
-AI system included, are managed by the knowledge management process; the data of a machine learning
-model are collected and prepared by the AI data engineering process.
-
-| Term | For knowledge acquired to build a model |
+| Term | Meaning |
 |---|---|
-| source of knowledge | a publication or another document, data, or a person holding the knowledge: a domain expert, a stakeholder |
-| scope and criteria of knowledge acquisition | the domain and the aspect of it the knowledge concerns, and how current the knowledge has to be |
-| knowledge engineer | the role that usually takes part in knowledge acquisition, whoever the project assigns to it |
+| knowledge | what one has to know of the domain and of the problem to build a model, such as the rules an expert decides by |
+| source | where the knowledge comes from: a document, data, or a person who has it, such as an expert or another stakeholder |
+| acquired knowledge | what the project has recorded of the knowledge, such as a page or a file beside the rules |
+| expert | a person who knows the domain, such as someone who does the work the model is to take over |
+
+Leave these to another process:
+
+| Act | Process |
+|---|---|
+| data a model is trained or tested on are collected and prepared | AI data engineering |
+| the knowledge is brought into a form a model computes with, such as rules, probabilities or a prompt | implementation; for a model in use, maintenance |
+| what the project's own people have learned is kept for others | knowledge management |
 
 ## Before the work
 
@@ -38,38 +40,42 @@ model are collected and prepared by the AI data engineering process.
 
 | Situation | File | Enters at |
 |---|---|---|
-| the process is assessed or reported on | `references/process.md` | none: the file is consulted |
+| the outcomes of the process are checked, assessed or reported on | `references/process.md` | none: the file is consulted |
 | the source of an input or the receiver of an output is named | `references/work-products.md` | any step |
 
-## Defining the knowledge needed
-
-Outcomes served: knowledge identified.
-
-| Step | What the agent does |
-|---|---|
-| Scope | Define the scope and the criteria of knowledge acquisition before any other task of this skill, taking into account the requirements of the model |
-| Sources | Find the sources from which the knowledge the scope names can be extracted or obtained |
-| Selection | Select the sources from which the knowledge the scope names can be acquired under its criteria |
-| Way | You may acquire the knowledge by research, by involving domain experts, or by combining them |
-
-## Eliciting and collecting the knowledge
+## Gathering the knowledge
 
 Outcomes served: knowledge identified, knowledge stored.
 
+You may leave out a step of this skill whose result the project already holds or whose subject the work does not touch.
+
 | Step | What the agent does |
 |---|---|
-| Elicitation | Acquire the knowledge from the sources selected so as to elicit it: study the publications, analyse the data, interview or observe the experts |
-| Collection | Collect the knowledge of the domain and of the problem the scope names by study, by interviews or another elicitation method, by data analysis, by acquiring documented knowledge, by involving the stakeholders who hold the knowledge, or by a combination of these |
-| Data analysis | You may draw, in collecting and refining the knowledge, on the analysis of data that the AI data engineering process does |
-| Reuse | You should consider, in collecting the knowledge, reusing the knowledge of proven typical solutions applicable to developing the model |
+| Scope | Define first, from the requirements of the model, which domain and which aspect of it the knowledge has to cover |
+| Criteria | Define what the knowledge has to meet, such as how current it has to be |
+| At hand already | You should look for knowledge that earlier work has gathered, such as on proven solutions that suit the model |
+| Sources | Find the sources that can give the knowledge, such as publications, data or experts |
+| Selection | Select those that can give it under the criteria |
+| Elicitation | Draw the knowledge out of each source in a way that suits it, such as by studying a publication, analysing data, or interviewing or observing an expert |
+| Talks | Where you cannot speak with a person yourself, prepare the questions for someone who does |
+| Real cases | You should have experts asked how they decided real cases, doubtful ones and exceptions included |
+| Confirmed | Have a person confirm what you wrote down from their words, or mark it as not confirmed |
+| Data | Where data are a source, you may have them prepared and analysed by the AI data engineering process |
+| Own knowledge | Treat what you know of the domain yourself as supposed until a source confirms it |
+| Contradiction | Where sources contradict each other, present what each says to the user, or to whoever answers for the domain, for the decision on what holds |
+| Gaps | Tell the user what of the scope no source has given |
 
-## Managing the results of knowledge acquisition
+## Keeping and passing on the knowledge
 
 Outcomes served: knowledge stored, traceability ensured.
 
 | Step | What the agent does |
 |---|---|
-| Results | Manage the results of knowledge acquisition - the scope and criteria, the sources selected and the knowledge collected -, storing them in the place the project names, or in one you propose where none is named |
-| Traceability | Keep each piece of knowledge collected traceable to its source and to the scope and criteria it was acquired under |
-| Passing on | Pass the knowledge acquired to the processes that build the model: the implementation process, which after acquisition formalises it within a heuristic model, procedurally or declaratively, so that the algorithms of the model can use it - the conversion into a form a knowledge-based system can process further -, and develops a machine learning model under its guidance; the maintenance process, which updates a heuristic model by it; the AI data engineering process, which selects and prepares the data of a machine learning model by it |
-| Sharing | You may share the knowledge collected for the project with other project teams through the knowledge management process: the repositories where sets of knowledge are kept and the registries recording the use of each set |
+| Record | Record as the acquired knowledge the scope, the criteria, the sources selected and what was found out |
+| Place | Where the project names no place for it, propose one |
+| Traceability | Keep each piece of knowledge traceable to its source and to the scope and the criteria it was acquired under |
+| Supposed | Mark what is concluded or supposed rather than said by a source |
+| Single pieces | You should state each piece so that it can be checked and encoded by itself, such as a rule with its condition and its exceptions |
+| Changes | Where a source, the scope or a criterion changes, check the knowledge that rests on it and correct what no longer holds |
+| Passing on | Pass the knowledge, and each change of it, to those who build or update the model by it or prepare its data |
+| Sharing | You may offer it to other projects through the knowledge management process |

@@ -133,6 +133,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [information-management] Stated what a document of each kind holds, such as its issuer and terms
 - [infrastructure-management] Gave access rights and switching off their own steps
 - [portfolio-management] Left each decision on a project to the owner, with advice
+- [knowledge-acquisition] Had a model's rules told from what is only supposed
 
 ### Fixed
 
