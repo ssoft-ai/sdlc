@@ -38,7 +38,7 @@ Where this process is the source or the receiver, the work product is the versio
 | the delivery record | elements implemented, infrastructure maintained | every process that uses the element |
 | the backup record | elements implemented, infrastructure maintained | the information management process |
 | the handling and storage guide: storage locations, conditions and media, backup | elements implemented, infrastructure maintained | the configuration management process |
-| the infrastructure servicing record: the results of the checks and the list of spare parts, tools and accessories | infrastructure maintained | this process, for changes and servicing |
+| the infrastructure servicing record: the servicing done, the results of the checks and the list of spare parts, tools and accessories | infrastructure maintained | this process, for changes and servicing |
 | the infrastructure servicing record: the schedule | infrastructure maintained | every process that uses the infrastructure |
 | the corrective action register | infrastructure maintained | the quality assurance process |
 | the change request: the constraints the infrastructure places on the system and the requirements on their interaction | requirements defined | the system/software requirements definition process |
