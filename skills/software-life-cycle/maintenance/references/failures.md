@@ -10,7 +10,8 @@ Outcomes served: elements available, data recorded.
 |---|---|
 | Failure identification | Where a nonconformity is found in the system, perform failure identification actions |
 | Procedures | Carry out the procedures for correcting random faults and for the scheduled replacement of system elements, taking the instructions for operating the system from the product operation guide the operation process provides |
-| Isolation | Isolate a random fault top-down to the planned level of replacement, repair, revision or reconfiguration of the element, and take the corrective actions |
+| Isolation | Isolate a random fault top-down to the planned level of replacement, repair, revision or reconfiguration of the element |
+| Correction | Take the corrective actions at that level |
 | Repair verified | Have the verification process verify that the repaired system operates correctly |
 | Record of the actions | Record the actions for evaluating the service life of the elements |
 | Restoration | After a failure of the system, whatever its cause, restore the system to operational status |

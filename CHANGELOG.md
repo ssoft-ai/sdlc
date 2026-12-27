@@ -168,6 +168,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ### Fixed
 
 - [catalog] Added elements missing in the skills of plans, records, reports, tests and standards
+- [software-life-cycle] Kept notes meant for the user out of what the readers of a document get
+- [change-request] Kept the correction of a vulnerability out of public view until its release
+- [source-code] Held sizes from outside against the data, and kept the byte order of a format
 
 ## [0.3.0] - 2026-12-23
 

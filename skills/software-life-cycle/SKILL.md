@@ -26,6 +26,9 @@ work or the processes the work draws on. What the rules below have
 you name, the decisions on reference files apart, is what the user needs to decide or know, such as a missing
 decision, the options at a decision gate, the decisions a change affects.
 
+In what the project keeps or sends, name whoever is to act or to read as the project does, such as by the person, the team or the role, and not by a process only these skills name.
+Call a rule the project's only where the project states it; for a rule of these skills, give as the reason what goes wrong without it.
+
 Where the work at hand may be covered by a narrower skill, find that skill and load it.
 Where the work forms or restructures a document the project keeps, such as a plan, a report or a specification, find and load the skill of the information management process as well.
 
@@ -205,6 +208,27 @@ Where that could change while the answer of the output stays the same, reword th
 For example, "the internal function `parseDate` rejects an empty string" in an acceptance criterion becomes wrong once the function is renamed, while "an empty date is rejected" still holds.
 Likewise, "sessions are kept in Redis" belongs in a design, and "a session survives a restart" in a requirement.
 
+## What the reader of an output needs
+
+Keep out of the output what only the user needs, such as a word on its review, a question to the user or a place to be filled in, and put it to the user beside the output.
+Where a reader of the output needs something you tell the user in order to act rightly, such as that a date is not confirmed, say it in the output as well.
+Take the elements a skill asks for as what the reader has to find in the output, not as its headings.
+Say each thing once, where the reader needs it.
+Leave out a heading or a line that would only say that something does not apply.
+Where a source shows that something is absent, say so where the reader would otherwise assume it or look for it, such as a level of service that is not promised.
+Fill no element with what no source gives, such as a record or a reason you suppose.
+Leave such an element out, name it to the user, and write that it is not known only where a reader of the output has to know that.
+An element left out for that reason does not fail the check of the content.
+Where something the output needs is not settled, such as who keeps it or a limit, propose it, and name who decides on it and by when.
+Put the proposal into the output, marked as one, where its readers decide on it, and otherwise to the user.
+Say nothing in the output of how it was made or of the files you had, unless its readers rely on that.
+For what is waited for, name who asks for it, by when, and what is done where it does not come.
+For what is paused or put off, say on which day or at which event it is looked at again, and, where the readers need it, by whom.
+State nothing as done or in use that is still to be done; say that it is planned, and who has to do it.
+Begin an output somebody decides by with what they have to decide, and the answer to a question with the answer.
+Where something has to be kept from the readers of an output, and that it exists as well, let nothing in the output point to it, and tell the user of it.
+In an output already in use, change what the occasion asks for, and add an element only where its lack does harm.
+
 ## Particular cases
 
 Where the work has to cover a case that what stands, such as a requirement, a design or a piece of code, does not cover, generalize or simplify what stands to cover it, provided that the result stays within the work, leaves the other cases right and is no harder to follow than an addition for that case alone.
@@ -219,7 +243,7 @@ Before an output of the project your work formed or changed reaches the user or 
 Correct each finding of that review that proves right.
 After that review, have reviewed only a correction that goes beyond what its finding names, not the whole output.
 With the output, name to the user each finding you did not correct.
-Where no such reviewer is at hand, review the output yourself and say so with the output.
+Where no such reviewer is at hand, review the output yourself and say so to the user.
 Hold each review another rule requires as well; a review that meets both rules counts for both.
 
 ## Decisions within the work

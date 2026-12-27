@@ -106,7 +106,7 @@ systems available.
 | Plan | Develop and record the integration plan for combining the elements, building on the plan the project has recorded for it and on the test requirements and the software integration schedule the architecture definition, design definition and implementation processes provided |
 | Tests | Develop the criteria for verifying the conformance of each element to the requirements allocated to it, the interfaces between the elements included, and describe the tests of each element and of each integrated software item, the checks of the interfaces included: the requirements under test, the input data, the elements the test needs and the criteria |
 | Enabling systems | Identify and plan the enabling systems and services integration needs |
-| Their requirements | You should define the requirements for the enabling systems and for the interfaces with them |
+| Their requirements | Define the requirements for the enabling systems and for the interfaces with them |
 | Their changes | You should identify the changes the enabling systems need to support integration, and pass the need for them to the stakeholders who manage those enabling systems |
 | Inputs for requirements | Identify the inputs for the requirements of the enabling systems and of the system elements that enable integration |
 | Infrastructure requirements | Pass the inputs for the requirements of the enabling systems as infrastructure requirements to the infrastructure management process |

@@ -130,13 +130,15 @@ A facility named below without a namespace is that of the standard library, or i
 | Parts of a sequence | Before taking a part of a sequence by an operation that does not check it, such as `subspan`, `first` or `remove_prefix`, check `offset <= size()` and `count <= size() - offset`, as `offset + count` can wrap |
 | Sequences | Keep a sequence in a container, `vector` by default and `array` for a fixed size, never in a C array |
 | Elements | You should keep elements by value, unless they are polymorphic or must keep their address |
-| Known number of elements | You should call `reserve` before a loop that fills an empty container with a known number of elements |
+| Known number of elements | You should call `reserve` before a loop that fills an empty container with a number of elements the program itself determines, such as the size of another container |
+| Number from outside | Reserve or resize a container by a number read from outside, such as from a file or a message, only up to what the data that are there can hold |
 | Algorithms | You should use an algorithm or a view of `ranges` rather than a loop written by hand |
 | Container from a view | You should build a container from a view by `ranges::to` |
 | Text output | Format text by a function that checks the arguments against the format, such as `format`, never by `printf` and its family |
 | Any number of arguments | Take any number of arguments by a variadic template, never by `...` of C |
 | Raw bytes | Hold raw bytes as `byte` |
-| Values from raw bytes | Read a value from raw bytes by `bit_cast` or `memcpy`, never through a pointer of another type |
+| Values from raw bytes | Read a value from raw bytes by `bit_cast` or `memcpy`, or put it together from its bytes, never through a pointer of another type |
+| Byte order | Where a format sets the order of the bytes of a number, put the number together in that order, such as by shifting each byte after widening it to the type of the result, as `bit_cast` and `memcpy` take the order of the machine |
 | Clocks | Measure an interval by `steady_clock` |
 | Macros | You should write a macro only for what the language gives no other means, such as an export attribute or the selection of a platform |
 | Attributes of a compiler | You should write an attribute of a compiler through a macro of a header of the project |
