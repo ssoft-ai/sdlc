@@ -68,6 +68,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [supplier-management-procedure] Added the skill of the supplier management procedure
 - [proposal] Added the skill of the proposal
 - [service-level-agreement] Added the skill of the service level agreement
+- [cmake-implementation-procedure] Added the skill of builds with CMake
 
 ### Changed
 
