@@ -14,7 +14,7 @@ provided.
 | Information needs | Define, with the strategy, the information needs of the technical, organizational and management processes and set their priority |
 | Grounds of the needs | Base the information needs on the business goals of the organization, the goals of the project, the risks identified and the other factors of the project's and the system's decisions |
 | Set of measures | Select or develop the measures that satisfy those needs and record them with their units, the measures for evaluating the architecture included |
-| Procedures | Define the procedures for data collection, analysis, access and reporting, and, where customer satisfaction is measured, the customer satisfaction survey - whom to ask, what data, the time to answer |
+| Procedures | Define the procedures for data collection, analysis, access and reporting, and, where customer satisfaction is measured, the customer satisfaction survey |
 | Evaluation criteria | Define, with the strategy, the criteria for evaluating the measurement results, the information products and the measurement process, which `references/evaluation.md` applies |
 | Resources | Define and consider the resources for the measurement tasks, and provide them once approved |
 | Supporting tools | Define and plan the enabling systems, services or technologies the measurement needs - tools for collecting, storing and analysing data -, and provide for their acquisition and putting into service once the decision on them is taken |

@@ -29,6 +29,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [incident-report] Added the skill of the incident report and the post-mortem
 - [customer-support-procedure] Added the skill of the support page and the way of complaints
 - [service-report] Added the skill of the report on how a service did in a period
+- [customer-satisfaction-survey] Added the skill of surveys and ratings of a product
 
 ## [0.3.0] - 2026-12-23
 
