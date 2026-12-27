@@ -9,7 +9,7 @@ Outcomes served: people provided, skills developed, workforce sustained.
 | Step | What the agent does |
 |---|---|
 | Need | Define which teams the projects and the organization need |
-| Structure and rules | Define how each team is made up and by which rules it works, and record it in the organizational structure documents |
+| Structure and rules | Define how each team is made up and by which rules it works, and record it in the organizational structure description |
 | Authority | Give the team the authority its role needs, and record it |
 | Its part | Let the team know its part in the project and what success means, so that its members share the aim |
 | Means | Give it the means to communicate and to work with other teams |

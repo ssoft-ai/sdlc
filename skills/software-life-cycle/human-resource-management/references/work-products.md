@@ -42,7 +42,7 @@ The party that leads the organization, the personnel and the project teams with 
 | the commitment / agreement | people provided, conflicts resolved | the project planning process, for the commitment of resources |
 | the personnel record | people provided, skills developed | the project planning process, for staffing |
 | the communication record | people provided | the project teams and their management: the agreement on the interaction of teams |
-| the organizational structure documents | people provided | the party that leads the organization; the project planning process |
+| the organizational structure description | people provided | the party that leads the organization; the project planning process; the portfolio management process |
 | the employment contract | people provided | the person; the party that leads the organization |
 | the revocation of a leaving person's access rights | people provided | the information management process; the infrastructure management process |
 | the report on the project's execution: the evaluation of the process and of how the personnel bear on the system | people provided, skills developed | the party that leads the organization; the project assessment and control process |

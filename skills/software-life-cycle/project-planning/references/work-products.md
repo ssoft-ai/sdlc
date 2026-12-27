@@ -29,7 +29,7 @@ The project's stakeholders are parties outside the project or within the organiz
 | the risk record: the responses selected | plans defined | the risk management process |
 | the human resource management plan | plans defined, roles defined, resources requested | the human resource management process |
 | the human resource needs analysis | roles defined, resources requested | the human resource management process |
-| the organizational structure documents | roles defined | the human resource management process |
+| the organizational structure description | roles defined | the human resource management process |
 | the personnel evaluation record | roles defined | the human resource management process |
 | the personnel record | roles defined | the human resource management process |
 | the training plan | roles defined | the human resource management process |
