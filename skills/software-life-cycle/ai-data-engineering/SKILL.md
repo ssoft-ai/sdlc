@@ -109,7 +109,7 @@ Outcomes served: training data prepared, test data prepared, automated processes
 | Form | Bring the data into the form and the values the model takes |
 | By a script | You should prepare the data by a script that can be run again rather than by hand |
 | Script tested | You should test the preparation, by automated tests where it is automated |
-| Automated processes | Identify each automated process that extracts, transforms or loads the data |
+| Automated processes | Identify each automated process that extracts, transforms or loads the data, and name it in the data set description |
 | Passing on | Make each data set available where the model is trained, tuned or tested, in the format it takes there |
 
 ## Describing, keeping and deleting the data
@@ -118,11 +118,7 @@ Outcomes served: artifacts prepared, data deleted.
 
 | Step | What the agent does |
 |---|---|
-| Data set description | Record each data set in a data set description when you make it, and change the description with the data set |
-| Origin | State in it where the data first came from, such as a model or an agent that made them up, who owns them, and why and on what grounds they were made and collected |
-| Influences | State in it the people, the organizations, the systems and the processes that influenced the data |
-| History | State in it how the data were processed, changed, stored and moved, with the automated processes and the scripts that did it, so that an error can be followed back to its origin |
-| Generated metadata | You may have a generative model write metadata from the patterns it finds in operational data |
+| Data set description | Record each data set in a data set description from the moment you make it or take it in, and change the description with the data set |
 | Configuration | Place the data sets, their descriptions and the scripts under configuration management |
 | Deletion | Delete data in time, once neither a use, such as returning to an earlier version of the model, nor a rule requires keeping them |
 | Deadline | Delete them no later than the date a rule that binds them sets |
