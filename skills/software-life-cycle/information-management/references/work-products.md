@@ -32,6 +32,7 @@ The stakeholders are those information is provided to; the acquirer is the other
 | the information security plan | information available | every process that handles restricted information |
 | the template | representations defined | every process that produces documents |
 | the information items | information handled, status recorded, information available | the stakeholders; every process whose information items are managed |
+| the information item register | status recorded, information available | every process that uses the information items; the stakeholders who hold a copy |
 | the user documentation | information handled | the users of the product and those who help them |
 | the communication procedure | representations defined, information available | the stakeholders who inform each other by it |
 | the communication record | information handled, information available | the stakeholders who receive the items; the measurement process, for the receivers of its results |
