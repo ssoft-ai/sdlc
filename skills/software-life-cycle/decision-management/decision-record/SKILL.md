@@ -117,6 +117,7 @@ Check the record by the criteria below.
 | the decision making criteria | the alternatives in the record are evaluated against them |
 | the alternative solution | is considered and evaluated in the record |
 | the analysis report | holds the analysis the evaluation in the record rests on |
+| the portfolio record | lists the decisions on which projects are carried out, and may refer to the record |
 | the change request | passes a change the decision makes to an accepted output of another process |
 | the configuration item: the architecture baseline | holds the decision records on the architecture |
 | a later decision record | changes the decision, refers to the record and supersedes it |

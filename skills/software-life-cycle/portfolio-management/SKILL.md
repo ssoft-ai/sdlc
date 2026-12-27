@@ -22,7 +22,7 @@ Follow the organization's policy and procedures for this process, where the orga
 | project manager | whoever the organization has lead the project; where it names nobody, the owner |
 | agreement | the contract or the order the project delivers under; for a project that has none, its goals and expected results as recorded |
 | organization strategy | what the organization has recorded of its business goals, its priorities and the limits of its means |
-| portfolio record | the list of the projects with their states, the decisions on them, and the portfolio management methods, by which the organization judges its projects; for a single project, a page where it keeps its decisions is enough |
+| portfolio record | the list of the projects with their states, the decisions on them, and the portfolio management methods, by which the organization judges its projects |
 
 The authorization of a project is the decision that opens its work, and a change of course, a pause or a cancellation is a decision at a gate, by the rules of `software-life-cycle`.
 You should treat a change of existing software that needs a project of its own, such as an extension or a modernization, as a new project, whose authorization opens its development stage.
@@ -72,6 +72,7 @@ You may leave out a step of this section or the next whose result the organizati
 | No strategy set | Where the organization has set nothing, take what the user states for the work |
 | Opportunities | Identify which new or changed capabilities or missions the organization could take up; an explicit request names its own |
 | Where to look | You should look for them also in the strategy of the organization, in its operational concept, and in an analysis of what is missing or possible |
+| Proposed before | You should look in the portfolio record whether the project was proposed before, and what was decided then |
 | Known needs | You should take over a need the business or mission analysis process or the stakeholder needs and requirements definition process has identified, rather than define it anew |
 | Business needs | Analyse and record as the market analysis report which business need or opportunity each potential project answers, in which new or changing field, and with which chances and risks there |
 | Methods | Evaluate the potential projects by the portfolio management methods |
@@ -109,6 +110,6 @@ Outcomes served: opportunities qualified, projects defined, authority defined, p
 | Subject | What the agent does |
 |---|---|
 | Decision | Where a decision on a project or on the portfolio is still open, leave it to the organization, and present it with its grounds, the options and what you recommend |
-| Its record | Record each such decision in the portfolio record, with who took it and on what grounds |
-| Projects | Keep in the portfolio record every project with its state: those recommended, the potential ones with their priority, those under way with their latest assessment, those paused, to be stopped or closed, those rejected or not recommended for another reason, and those waiting for information |
+| Its record | Record each such decision in the portfolio record |
+| Projects | Keep every project in the portfolio record, the potential ones and those turned down included |
 | Passed on | Tell the project manager, where that is not the user, what was defined for and decided on the project, and keep the message as the communication record |
