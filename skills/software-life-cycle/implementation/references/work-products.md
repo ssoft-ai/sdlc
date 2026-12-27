@@ -40,6 +40,7 @@ Where this process is the source, the work product is the previous version the p
 | the disposal constraints: on the implementation methods | element implemented | the disposal process |
 | the source code: the software units and databases | constraints identified, element implemented, element packaged or stored, traceability established | this process |
 | the test data | element implemented, model working | this process; the AI data engineering process, for testing a model |
+| the AI model description: the experiments made already | model working, model building documented | this process |
 | the test case specification | element implemented | this process |
 | the build list | element implemented, element packaged or stored | this process; the integration process |
 | the implementation procedure in force | element implemented, element packaged or stored | this process |
@@ -61,6 +62,7 @@ Where this process is the source, the work product is the previous version the p
 | the system element: the implemented element | element implemented | the integration process |
 | the software element: an implemented element, a working model of an AI system included | element implemented, model working | the integration process; the verification process |
 | the source code: the software units and databases | constraints identified, element implemented, element packaged or stored, traceability established | the integration process; the verification process; the maintenance process |
+| the AI model description | model working, model building documented | the verification process, for what a model was built from and chosen by; the maintenance process, for updating the model; the continuous validation process, for the results of the test and the known limits; the knowledge management process, for the experiments to be shared |
 | the software item | element implemented, element packaged or stored | the integration process; the verification process |
 | the product | element implemented, element packaged or stored | the supply process; the integration process, for the implemented elements |
 | the build list | element implemented, element packaged or stored | the integration process; the verification process |
@@ -75,4 +77,4 @@ Where this process is the source, the work product is the previous version the p
 | the test incident report | element implemented | the quality assurance process, for problem resolution; the verification process |
 | the review minutes: of the code reviews of unit testing | element implemented | the verification process |
 | the traceability record | element implemented, traceability established | the verification process; the quality assurance process |
-| the configuration item: the baseline of the implemented elements, a model of an AI system with the record of how it was built included | element packaged or stored, model building documented | the configuration management process |
+| the configuration item: the baseline of the implemented elements, a model of an AI system with its AI model description included | element packaged or stored, model building documented | the configuration management process |

@@ -10,4 +10,4 @@ Outcomes served: knowledge developed, knowledge available.
 | Subject | What the agent does |
 |---|---|
 | Data and scripts | You should consider keeping the elements of the AI system, such as its data sets and the scripts that prepare them, as knowledge assets |
-| Experiments | You should record each experiment, so that no one has to repeat it and later improvements can build on it |
+| Experiments | You should let those who work on similar models find the experiments the AI model description records, so that no one has to repeat them and later improvements can build on them |

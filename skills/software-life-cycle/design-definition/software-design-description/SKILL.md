@@ -130,6 +130,7 @@ Check the description by the criteria below, in addition to the step Evaluation 
 | the asset specification | tells what such an element does, what it needs and where it does not fit |
 | the traceability record | records the traces of its design entities |
 | the test design specification | holds the test requirements of the software units the description designs |
+| the AI model description | says how a model in the software was built and what it can do; the design covers the software around it |
 | the source code | records the software units coded to it |
 | the change request | raises a change the transition Revise takes into it, or passes to another process a change the design needs in an output of that process |
 | the configuration item: the design baseline | holds each baselined version of it |
