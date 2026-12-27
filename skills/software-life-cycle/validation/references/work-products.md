@@ -1,7 +1,7 @@
 # Work products of validation
 
 The outcomes are those `references/process.md` names. Where this process is the source, the work
-product is a record validation made at an earlier step, such as the problem reports it follows to
+product is one validation made at an earlier step, such as the problem reports it follows to
 their resolution. The acquirer and the other stakeholders are parties outside the life cycle: the
 validation plan directs the reports to them, the results are made available to them, and they
 accept the validation.
@@ -23,6 +23,7 @@ accept the validation.
 | the traceability record | validation performed, evidence provided, traceability established | the stakeholder needs and requirements definition process; the system/software requirements definition process |
 | the corrective action register | validation performed, results recorded, evidence provided | the quality assurance process |
 | the tracking system | validation performed, results recorded, evidence provided | the infrastructure management process |
+| the validation procedure | validation performed, evidence provided | this process |
 | the problem report | results recorded | this process, for the problems it follows to their resolution |
 | the test data | validation performed, evidence provided | the AI data engineering process, for validating the system a model is part of |
 
@@ -34,6 +35,7 @@ accept the validation.
 | the quality criteria: the criteria of the quality characteristics validated | criteria defined | the quality assurance process |
 | the validation strategy: the validation methods, techniques and tools | validation performed | the configuration management process, for the baseline |
 | the validation plan | criteria defined, validation performed | the project planning process, which integrates the tasks of the process into the project plans |
+| the validation procedure | validation performed, evidence provided | this process |
 | the validation constraints | constraints identified | the stakeholder needs and requirements definition process |
 | the infrastructure requirements: for the enabling systems of the process | enabling systems available | the infrastructure management process |
 | the quality record | criteria defined, validation performed | the quality assurance process |
