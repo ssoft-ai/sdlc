@@ -135,6 +135,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [portfolio-management] Left each decision on a project to the owner, with advice
 - [knowledge-acquisition] Had a model's rules told from what is only supposed
 - [ai-data-engineering] Had test data kept out of the data a model learns from
+- [continuous-validation] Had the user decide on updating a model in use
 
 ### Fixed
 
