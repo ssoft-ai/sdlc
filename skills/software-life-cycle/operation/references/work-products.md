@@ -62,5 +62,5 @@ and the supplier organization are parties outside the life cycle.
 | the customer satisfaction survey | customer supported | the quality management process |
 | the customer satisfaction data | customer supported | the quality management process; the measurement process; the supplier organization; the customers |
 | the customer satisfaction report | customer supported | the quality management process; the supplier organization |
-| the service level performance | customer supported | the acquirer |
+| the service report | performance monitored, customer supported | the acquirer; the customers; the quality management process |
 | the retirement request | customer supported | the disposal process |

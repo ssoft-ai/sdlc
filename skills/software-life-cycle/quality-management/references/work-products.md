@@ -22,6 +22,7 @@ organization's policy and procedures.
 | the review plan in force | policy improved | this process |
 | the contract | results analysed | the acquisition process; the supply process |
 | the customer satisfaction data | results analysed | the acquirer and the users of the product; the supply process, for feedback and complaints; the operation process, for satisfaction with the services of the system; the maintenance process, for satisfaction with support and maintenance |
+| the service report | results analysed | the operation process |
 | the customer satisfaction survey | results analysed | the operation process |
 | the customer satisfaction report | results analysed | the operation process |
 | the assessment data | results analysed, policy improved | the quality assurance process; the life cycle model management process, from process assessment |
