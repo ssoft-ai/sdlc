@@ -27,4 +27,4 @@ Outcomes served: knowledge available.
 | Step | What the agent does |
 |---|---|
 | Suitability | Evaluate whether the asset suits the use it is proposed for |
-| Answer | Return the evaluation to the process that proposed it, such as architecture definition or implementation, which decides |
+| Answer | Record the evaluation in the reuse proposal, and return it to the process that proposed it, such as architecture definition or implementation, which decides |
