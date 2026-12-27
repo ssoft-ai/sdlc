@@ -9,7 +9,8 @@ The suppliers are the links of the supply chain the configuration management req
 | Work product | Outcomes it serves | Source |
 |---|---|---|
 | the configuration management plan in force | items managed, baselines established, changes managed, status maintained, audits performed, releases approved, requirements distributed | this process |
-| the release plan | items managed, status maintained, releases approved | the project planning process, for the dates of delivery; the maintenance process, for the maintenance releases |
+| the release plan | items managed, status maintained, releases approved | this process, for the plan in force; the maintenance process, for the maintenance releases |
+| the project plan: the dates of delivery | items managed, releases approved | the project planning process |
 | the handling and storage guide | items managed, status maintained, releases approved | this process, for the guide in force; the infrastructure management process, for storage and backup |
 | the product configuration | items managed, baselines established | the architecture definition process: the elements and their place in the architecture |
 | the configuration item | items managed, baselines established, changes managed, status maintained, audits performed, releases approved | the business or mission analysis process; the stakeholder needs and requirements definition process; the system/software requirements definition process; the architecture definition process; the design definition process; the system analysis process; the implementation process; the integration process; the verification process; the validation process; the supply process; the AI data engineering process, for the data sets, the data preparation scripts and their metadata |
@@ -34,7 +35,7 @@ The suppliers are the links of the supply chain the configuration management req
 | the delivery record | changes managed, status maintained, releases approved | the supply process; the transition process; the operation process |
 | the installation record | releases approved | the supply process; the transition process; the operation process |
 | the infrastructure description | items managed | the infrastructure management process |
-| the handling of changes: how changes are identified, agreed and approved, and how the versions of documents and outputs are kept | changes managed | the project planning process |
+| the project plan: the handling of changes, the versions of documents and outputs included | changes managed | the project planning process |
 
 ## Outputs
 

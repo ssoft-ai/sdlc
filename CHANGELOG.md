@@ -44,6 +44,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ### Changed
 
 - [architecture-definition] Had a change to the accepted architecture decided on before it is made
+- [project-planning] Had a plan and its changes decided on before the work follows them
 
 ## [0.3.0] - 2026-12-23
 
