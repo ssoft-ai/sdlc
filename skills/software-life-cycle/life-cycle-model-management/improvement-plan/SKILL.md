@@ -1,6 +1,6 @@
 ---
 name: improvement-plan
-description: Forms and keeps the plan for improving how work is done - what is to become better, why, what is changed and how one will tell that it helped -, such as a process improvement plan, the actions of a retrospective, a plan for shorter waiting times or for following a standard, what it holds, its states, how it is checked, and an example. Use when improvements of a way of working, a process or a service are put in order, planned, tried or followed; when what a retrospective, an audit or an assessment calls for is to be carried out. Not for raising or judging a single idea, for new functions of a product, for correcting a fault, or for reporting what an improvement brought.
+description: Forms and keeps the plan for improving how work is done - what is to become better, why, what is changed and how one will tell that it helped -, such as a process improvement plan, the actions of a retrospective, a plan for shorter waiting times or for following a standard, what it holds, its states, how it is checked, and an example. Use when improvements of a way of working, a process or a service are put in order, planned, tried or followed; when the changes of the way of working that a retrospective, an audit or an assessment calls for are to be carried out. Not for raising or judging a single idea, for new functions of a product, for correcting a fault or following the actions against it, or for reporting what an improvement brought.
 metadata:
   sdlc-refines: life-cycle-model-management
   sdlc-level: work-product
