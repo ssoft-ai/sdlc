@@ -11,8 +11,7 @@ The acquirer, the other stakeholders and the participating parties of a technica
 | the system requirements | approach defined, element verified, readiness confirmed, evidence provided, traceability established | the system/software requirements definition process |
 | the software requirements specification | approach defined, element verified | the system/software requirements definition process |
 | the acceptance criteria for testing the software product | approach defined, element verified | the system/software requirements definition process |
-| the system architectural design | element verified, evidence provided, traceability established | the architecture definition process |
-| the high level software design | approach defined, element verified | the architecture definition process |
+| the architecture description | approach defined, element verified, evidence provided, traceability established | the architecture definition process |
 | the software design description | element verified, evidence provided, traceability established | the design definition process |
 | the system element description | element verified, evidence provided | the design definition process |
 | the database design | element verified, evidence provided, traceability established | the design definition process |

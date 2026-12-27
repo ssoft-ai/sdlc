@@ -11,7 +11,7 @@ The acquirer is the other party to the agreement, from which the customer's requ
 | the context of use, the operational scenarios and the operational concept | system described | the stakeholder needs and requirements definition process |
 | the stakeholder requirements | requirements defined, traceability established | the stakeholder needs and requirements definition process |
 | the domain model | requirements defined | the knowledge management process |
-| the system architectural design | system described, requirements defined | the architecture definition process |
+| the architecture description | system described, requirements defined | the architecture definition process |
 | the verification constraints | requirements defined | the verification process |
 | the implementation constraints | requirements defined | the implementation process |
 | the integration constraints | requirements defined | the integration process |

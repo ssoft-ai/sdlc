@@ -6,9 +6,8 @@ The outcomes are those `references/process.md` names.
 
 | Work product | Outcomes it serves | Source |
 |---|---|---|
-| the system architectural design | characteristics defined, requirements allocated | the architecture definition process |
+| the architecture description | characteristics defined, requirements allocated, interfaces defined, artifacts developed | the architecture definition process |
 | the system element | characteristics defined, requirements allocated | the architecture definition process |
-| the high level software design | characteristics defined, interfaces defined, artifacts developed | the architecture definition process |
 | the software item | characteristics defined | the architecture definition process |
 | the database design | characteristics defined, artifacts developed | the architecture definition process |
 | the customer manual: the preliminary user documentation | artifacts developed | the architecture definition process |

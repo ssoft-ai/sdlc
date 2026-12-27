@@ -10,7 +10,7 @@ metadata:
 
 Force: a bare imperative is a duty - the work is wrong or harmful without it; "you should" lets you depart with a stated reason; "you may" grants a permitted option, not a duty.
 
-This skill refines `design-definition` for its work product, the software design description - "the description" below: the design artifact recording the design of a software item or of an interface, from the decisions taken for the item as a whole and its software architectural design down to the detailed design of the software units its code is built from.
+This skill refines `design-definition` for its work product, the software design description - "the description" below: the design artifact recording the design of a software item or of an interface, from the decisions taken for the item as a whole and the components the architecture description gives it down to the detailed design of the software units its code is built from.
 The terms and the tasks of `design-definition` apply to it; the rules below add what concerns the description itself, in whatever form the project keeps it, such as a document, a set of models and diagrams or design files beside the code.
 
 ## Before the work
@@ -38,9 +38,9 @@ Hold in the description each element below whose condition holds, complete as it
 |---|---|---|
 | Identification | always | the software item or the interface it describes, as the step Scope decides, and the version of the description |
 | Item-wide decisions | always | the design decisions taken for the software item as a whole - on its behaviour as its users see it in meeting its requirements, its internal implementation aside, and on the selection and the design of the software units it is built of -, each with the rationale the step Rationale of `design-definition` gives it |
-| Structure | always | the decomposition of the software item into design entities: its software architectural design, and each software component detailed down to the software units that can be coded, compiled and tested; with the important properties of each entity and the relations among the entities |
+| Structure | always | the decomposition of the software item into design entities: the components the architecture description gives it, and each of them detailed down to the software units that can be coded, compiled and tested; with the important properties of each entity and the relations among the entities |
 | Requirements allocation | always | the requirements of the software item allocated to its software components, and those of each component to its software units, each refined as far as the design of the details needs |
-| Traceability | always | the trace of each design entity to the components of the software architectural design and to the software requirements it realizes, and of each software unit to the requirements of the software item |
+| Traceability | always | the trace of each design entity to the components of the architecture description and to the software requirements it realizes, and of each software unit to the requirements of the software item |
 | Concept of execution | always | the flow of data and the flow of control among the design entities, and a reference to each timing constraint known to bear on them |
 | Interfaces | always | each interface identified - the external interfaces of the software item, those of its components to the item, those between related components and between related units, and any other -, each with its detailed design and its characteristics |
 | Interfacing entities | always | each entity that passes data, instructions or information to the software item or its design entities or receives them, such as a system, a subsystem, a configuration item, a user, hardware, other software or a manual operation; what passes each way, and the characteristics of its interface |
@@ -91,7 +91,7 @@ Move a version of the description between its states only by the transitions bel
 | Form | the agent | the decision opening the design of a software item or an interface the project keeps no description for, an explicit request naming a design decision included | the first version in the place the step Rationale of `design-definition` names, with its identification and the design known |
 | Evaluate | the agent | each element whose condition holds is recorded | the results of the step Evaluation of `design-definition` recorded, no problem left open, and the checks below passed |
 | Review | those conducting the reviews the step Reviews of `design-definition` requires | the version is evaluated | the review minutes of each review passed |
-| Rework | the agent | a problem is found in a version not yet baselined, a review not passed included, or a work product the description is built to or traces to changes in a way that bears on the design, such as the software requirements specification or the high level software design | the problem or the change recorded, and the parts of the design it concerns open to change |
+| Rework | the agent | a problem is found in a version not yet baselined, a review not passed included, or a work product the description is built to or traces to changes in a way that bears on the design, such as the software requirements specification or the architecture description | the problem or the change recorded, and the parts of the design it concerns open to change |
 | Baseline | the agent, through the configuration management process | the version has passed its reviews | the baseline identified with its version, and the version passed to the receivers `design-definition` names for it |
 | Revise | the agent | a change of the baselined design is decided, whatever raised it, such as a change request, a defect found in the implementation or the verification, or a new baseline of a work product the description is built to that the design no longer meets | a new version in Draft holding the change, the change named; the baselined version stays in force until the new version is baselined |
 | Supersede | the agent, through the configuration management process | a later version of the description is baselined | the version marked superseded, kept with its baseline |
@@ -122,7 +122,7 @@ Check the description by the criteria below, in addition to the step Evaluation 
 |---|---|
 | the software requirements specification | its requirements are allocated to the design entities of the description, which trace to them |
 | the interface requirements | are met by the interfaces the description designs |
-| the high level software design | records the software components and their top-level interfaces, which the description takes and details down to the software units |
+| the architecture description | records the software components and their top-level interfaces, which the description takes and details down to the software units |
 | the database design | is designed apart, to the requirements on the database the description holds |
 | the decision record | records a selection among design alternatives that a decision of the description rests on |
 | the reusable object | is an element the description reuses or provides for reuse |

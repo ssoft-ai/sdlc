@@ -2,7 +2,7 @@
 
 The outcomes are those `references/process.md` names.
 The stakeholders are the individuals and organizations with an interest in the system, who agree to the architecture and to whom it is communicated.
-The processes that work to the architecture receive it as the system architectural design, the system element, the high level software design, the software item and the database design.
+The processes that work to the architecture receive it as the architecture description, of the system or of a software item, the system element, the software item and the database design.
 
 ## Inputs
 
@@ -46,9 +46,8 @@ The processes that work to the architecture receive it as the system architectur
 | the infrastructure requirements, for the enabling systems of the process | enabling systems available | the infrastructure management process |
 | the change request | concerns addressed, concepts allocated | the system/software requirements definition process; the stakeholder needs and requirements definition process |
 | the risks the evaluation of the candidates finds | candidates evaluated | the risk management process |
-| the system architectural design | concerns addressed, context defined, views developed, concepts allocated, elements defined | the system/software requirements definition process; the design definition process; the implementation process; the integration process; the verification process; the transition process |
+| the architecture description | concerns addressed, viewpoints developed, context defined, views developed, concepts allocated, elements defined, aligned with the requirements, traceability developed, baseline achieved | the system/software requirements definition process; the design definition process; the implementation process; the integration process; the verification process; the transition process |
 | the system element | views developed, concepts allocated, elements defined, traceability developed | the design definition process; the implementation process |
-| the high level software design | context defined, views developed, elements defined, baseline achieved, traceability developed | the design definition process; the implementation process; the integration process; the verification process |
 | the software item | views developed, elements defined, baseline achieved | the design definition process; the implementation process |
 | the database design | views developed, elements defined, baseline achieved | the design definition process |
 | the customer manual: the preliminary user documentation | aligned with the requirements | the design definition process |
