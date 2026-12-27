@@ -40,7 +40,7 @@ The acquirer, the other stakeholders and the participating parties of a technica
 | the test item transmittal report | element verified | the integration process |
 | the customer manual | element verified | the implementation process; the integration process |
 | the review minutes | element verified, technical reviews held | the implementation process, for the code reviews of unit testing; the integration process, for the technical review of the integrated software item; this process, for the previous technical reviews |
-| the verification results | element verified | the architecture definition process, for the verification of the architecture |
+| the verification report | element verified | the architecture definition process, for the verification of the architecture |
 | the test log | element verified, evidence provided | the implementation process; the integration process |
 | the test incident report | element verified, report made | the implementation process; the integration process |
 | the quality record | element verified, report made | the quality assurance process |
@@ -74,7 +74,7 @@ The acquirer, the other stakeholders and the participating parties of a technica
 | the software product | element verified | the transition process, for installation and acceptance support of the product prepared after qualification; the integration process, for system integration |
 | the system | element verified, readiness confirmed, enabling systems available | the transition process; the validation process, for the verified system and for an enabling system of verification to be confirmed fit for its intended use |
 | the customer manual | element verified | the transition process, as part of the deliverable product; the maintenance process; the disposal process |
-| the verification results | element verified, report made, evidence provided | the acquirer and the other stakeholders; the quality assurance process; the integration process, at receipt; the configuration management process, for the baseline; the validation process, for the results of qualification testing taken as evidence of validation |
+| the verification report | element verified, readiness confirmed, report made, evidence provided | the acquirer and the other stakeholders; the quality assurance process; the integration process, at receipt; the configuration management process, for the baseline; the validation process, for the results of qualification testing taken as evidence of validation |
 | the test log | element verified, evidence provided | this process, for the records of the results |
 | the quality record | element verified, report made, evidence provided | the quality assurance process |
 | the test incident report | element verified, report made | the quality assurance process, for problem resolution |

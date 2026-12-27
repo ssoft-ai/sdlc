@@ -138,7 +138,7 @@ Check the request by the criteria below.
 | the contract | is changed by a request whose Scope names it, and sets how the parties to it raise and decide such changes |
 | the decision record | holds the decision on the request, where the project records it apart |
 | the configuration record | records the change with its reason, its authority and the decision on it, referring to the request |
-| the verification results; the review minutes; the test log | hold the verification of the change that starts the transition Verify |
+| the verification report; the review minutes; the test log | hold the verification of the change that starts the transition Verify |
 | the product release approval record | records the approval of the release that carries the change, where the Decision places the change in a release |
 | the configuration status report | reports the status of the requests and of the changes they carry |
 
