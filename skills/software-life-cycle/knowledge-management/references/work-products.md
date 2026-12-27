@@ -1,11 +1,9 @@
 # Work products of knowledge management
 
-The outcomes are those `references/process.md` names. Where this process is the source and the
-receiver, the work product is the version in force that the process updates, or passes from a task
-of knowledge management to a later task. The users of an asset, the experts and users of knowledge,
-and the participants of the reuse program are roles in the organization, not processes. "All life
-cycle processes" means every process of the life cycle takes the work product: what is distributed
-across the organization reaches each of them.
+The outcomes are those `references/process.md` names.
+Where this process is the source and the receiver, the work product is the version in force that it updates, or passes from a task of it to a later task.
+The users of an asset, those who know or need something, the participants of the reuse program and the party that leads the organization are parties, not processes.
+"All life cycle processes" means that every process of the life cycle takes the work product.
 
 ## Inputs
 
@@ -19,7 +17,7 @@ across the organization reaches each of them.
 | the reuse plan in force | knowledge developed, knowledge available | this process |
 | the knowledge repository | strategy defined, knowledge available | this process; the human resource management process, for the skills it records |
 | the acquired knowledge | knowledge developed | the knowledge acquisition process, for the knowledge an AI model is built from, to be shared among project teams |
-| the communication record | knowledge available, use analysed | the experts and users of knowledge, for feedback |
+| the communication record | knowledge available, use analysed | those who know or need something, for feedback |
 | the domain representation standard in force | taxonomy defined | this process |
 | the domain model in force | strategy defined, taxonomy defined | this process |
 | the domain architecture in force | strategy defined, taxonomy defined | this process |
@@ -42,7 +40,7 @@ across the organization reaches each of them.
 | the asset use data | strategy defined, knowledge available, use analysed | this process, from monitoring the use of assets |
 | the analysis report | knowledge developed | the disposal process, for the operating knowledge and the experience of a system withdrawn |
 | the process repository | use analysed | the life cycle model management process |
-| the lessons learned: on risks, on the project's work | knowledge developed | the risk management process; the project assessment and control process |
+| the knowledge management record: the lessons learned on risks and on the work of the project | knowledge developed | the risk management process; the project assessment and control process |
 
 ## Outputs
 
@@ -56,7 +54,7 @@ across the organization reaches each of them.
 | the audit report | strategy defined | the portfolio management process |
 | the reuse plan | knowledge developed, knowledge available | the project planning process, for the assets the project applies |
 | the knowledge repository | strategy defined, knowledge available | the human resource management process; all life cycle processes, which apply knowledge; the knowledge acquisition process, for the knowledge earlier projects collected and the knowledge of proven typical solutions |
-| the knowledge item | knowledge available | all life cycle processes, which apply knowledge |
+| the knowledge management record | knowledge available | all life cycle processes, which apply knowledge |
 | the communication record | knowledge available, use analysed | the users of an asset, for notifications; the participants of the reuse program |
 | the domain representation standard | taxonomy defined | this process, for the domain models and the domain architecture |
 | the domain model | strategy defined, taxonomy defined | the system/software requirements definition process, for the requirements of the domain's products |
@@ -75,6 +73,6 @@ across the organization reaches each of them.
 | the asset use data | strategy defined, knowledge available, use analysed | this process, for the readiness assessment, the revaluation of assets and the assessment of the program; the measurement process |
 | the reuse evaluation report | knowledge developed, knowledge available, use analysed | the portfolio management process |
 | the process repository | use analysed | the life cycle model management process, for the lessons learned |
-| the evaluation of the process: its competitive advantages, methods and technologies that raise effectiveness, know-how and innovations, and results of the systems analysis | use analysed, knowledge applied | organization management; the portfolio management process |
+| the evaluation of the process: its competitive advantages, methods and technologies that raise effectiveness, know-how and innovations, and results of the systems analysis | use analysed, knowledge applied | the party that leads the organization; the portfolio management process |
 | the risks found in the evaluation | use analysed | the risk management process |
 | the change request: for a change of a knowledge asset under configuration management | knowledge available | the configuration management process |
