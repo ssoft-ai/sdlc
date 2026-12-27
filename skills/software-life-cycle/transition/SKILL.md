@@ -147,7 +147,7 @@ Outcomes served: site prepared, installed and capable, people trained, ready for
 | Needs | You should leave to the validation process the evaluation of whether the system satisfies the stakeholders' needs |
 | Sustained | Demonstrate with the enabling systems that the system performs its functions sustainably, checking the readiness of the enabling systems for the operational state |
 | Readiness | Review the system for operational readiness, confirming that the software product is ready for use in its intended environment, and record the conclusion |
-| Readiness basis | You should base the review on the demonstration of the functions, the validation results, the demonstration of sustainability, and the criteria for operational use and the result of the operational testing the operation process provides, where it has tested the release |
+| Readiness basis | You should base the review on the demonstration of the functions, the validation report, the demonstration of sustainability, and the criteria for operational use and the result of the operational testing the operation process provides, where it has tested the release |
 | Commissioning | Once the review concludes the system ready, commission it for operation, for its use as intended in the customer's environment |
 
 ## Managing transition results
