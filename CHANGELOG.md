@@ -88,6 +88,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [domain-model] Added the skill of the words, rules and variations of a field
 - [human-resource-management-plan] Added the skill of the people needed and how they are found
 - [personnel-record] Added the skill of the record of a person and their assignments
+- [personnel-evaluation-record] Added the skill of expecting and judging the work of a person
 
 ### Changed
 
