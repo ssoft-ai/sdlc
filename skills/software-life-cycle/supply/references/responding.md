@@ -34,6 +34,8 @@ Carry out these steps before the project commits itself to anything.
 | Earlier requirements | You should resolve each difference from a requirement of the acquirer known before |
 | Feasibility | Say that a study is needed first where no firm price or date can be given |
 | Its results | Rest the price and the date on the first results of such a study, where one is held, and name these among the assumptions |
+| What is offered | Compare a request for a service with the service catalog, where there is one |
+| No catalog | Where the project offers several services and no service catalog describes them, you should propose one |
 | Criteria | Set the criteria for taking a request on, by the business goals or by how the project supplies |
 | Evaluation | Evaluate the request, or the contract the acquirer proposes, against these criteria, record the evaluation, and leave the decision to the user |
 
