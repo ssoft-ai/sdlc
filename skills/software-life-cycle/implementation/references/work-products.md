@@ -16,6 +16,7 @@ Where this process is the source, the work product is the previous version the p
 | the software element: an existing item for reuse | element implemented | this process |
 | the software design description | element implemented, traceability established | the design definition process |
 | the system element description | element implemented | the design definition process |
+| the interface description | element implemented | the design definition process |
 | the database design | element implemented | the design definition process |
 | the test design specification | element implemented | the design definition process |
 | the customer manual: the user documentation | element implemented | the design definition process |

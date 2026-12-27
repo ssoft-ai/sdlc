@@ -19,7 +19,7 @@ You may apply the process iteratively at each level of the system hierarchy.
 | system element | a part of the system that can be implemented to meet specified requirements: in software, a software item, component or unit, a unit being separately compilable code; hardware; a manual operation |
 | accepted design | the design a decision has accepted, as the project records it |
 | design characteristic | a measurable attribute of the element that its implementation embodies, such as a data structure, an interface, a resource limit or a tolerance |
-| design artifact | the record of the design characteristics in the form the implementation technology requires, such as a detailed design, an interface specification or a database schema |
+| design artifact | the record of the design characteristics in the form the implementation technology requires, such as a detailed design, an interface description or a database schema |
 | design enabler | a model, an algorithm, an equation, a calculation, a formal expression, a parameter value, a pattern or a heuristic the design characteristics rest on |
 | technology of an element | what the element is implemented with, such as a language, a platform, an off-the-shelf component or a storage |
 | non-developmental item | an element obtained rather than developed |
@@ -79,6 +79,7 @@ The tasks apply whenever a system element is designed or its accepted design is 
 | Interfaces | Refine or define the interfaces between the system elements and with external entities |
 | Basis of interfaces | You should take into account the design characteristics, interfaces and interactions of the element with other elements, refining the interfaces the architecture defined to the level of its intent and defining those it has not |
 | Interface detail | Develop and record a detailed design of the external interfaces of the element and of the interfaces between its components and between its units, detailed enough to code from without further information |
+| Interface between sides | Where the sides of an interface are built or changed apart, record it in the interface description |
 | Artifacts | Establish the design artifacts, detailed to the level the implementation is built from, the composite components the element's technology needs included |
 | Database | Develop and record a detailed design of the database, where the element has one |
 | Artifact form | Formalize the design characteristics of the element through the design artifacts its implementation technology requires, such as a layout for electronics, a database for software, documents for an operator role or exported data files for mechanics |

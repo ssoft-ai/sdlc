@@ -134,7 +134,7 @@ Outcomes served: system integrated, internal interfaces checked, external interf
 | Checks | Check the interfaces, the selected functions and the critical quality characteristics of each configuration assembled |
 | Testing | Test each element assembled and each integrated software item against the criteria, on the operational platform or its equivalent, so that each combination satisfies the requirements of the element or of the software item it forms |
 | Their scope | Have the checks cover the external and the internal interfaces |
-| Detailed verification | You should have the verification process verify the interfaces in detail against the interface requirements |
+| Detailed verification | You should have the verification process verify the interfaces in detail against the interface requirements and the interface description |
 | Regression | Where an element, a software unit, or the requirements, the design or the code it rests on change, perform regression testing of the integrated elements under the regression strategy |
 | User documentation | Update the user documentation as necessary |
 
