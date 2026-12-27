@@ -164,6 +164,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [knowledge-acquisition] Had a model's rules told from what is only supposed
 - [ai-data-engineering] Had test data kept out of the data a model learns from
 - [continuous-validation] Had the user decide on updating a model in use
+- [catalog] Had each work product written briefly and for its readers, not by a list of elements
 
 ### Fixed
 

@@ -21,14 +21,14 @@ Where a rule of the project on its change records disagrees with a rule of this 
 
 | Step | What the agent does |
 |---|---|
-| Subject | State in the first line what the change does, not the symptom, the title of the request or the files |
+| Subject | Name in the first line neither the symptom nor the title of the request nor the files |
 | Corrections | Describe a correction by the behaviour it restores, not by the code that restores it |
-| Reason | State what the change itself does not show: the problem, the cause where it corrects a failure, why this way was taken rather than the one a reader would expect, and the effects a user or another part will notice |
+| Reason | Where the first line does not say it all, give of these what the change does not show: the problem, the cause where it corrects a failure, why this way was taken rather than the one a reader would expect, and the effects a user or another part will notice |
 | Error corrected | Where the failure shows a message, quote the line of it by which the failure is searched for |
 | Breaking change | Name in the description a change that breaks what relies on the product, such as on an interface, a format of stored data or a supported platform |
 | Figures | Give the figure and how it was measured behind each statement on a measured property, such as speed, memory or size |
 | Verification | You should state how the change was checked where that is not obvious |
-| Left out | Leave out a list of the files changed, the course of the work, such as attempts and requests of a review, and whole logs |
+| Left out | Leave out whole logs |
 | Truth | Describe the change as it is entered, not what a later change will bring |
 | Description made untrue | Where a correction makes the description untrue, correct the description |
 | Facts | Write a fact in place of a judgement, such as "from 120 ms to 80 ms" in place of "faster" |

@@ -24,7 +24,7 @@ Where the rules of `change-request` are not in the conversation, load that skill
 |---|---|
 | Identification | `iid`, the number the project shows, counted apart for issues and merge requests; the field `id` is another number, which the paths of the API do not take |
 | Priority, Category | the labels and the milestone |
-| Description, Rationale, Impact | the description, in the form of the template under `.gitlab/` where the project has one |
+| Problem, Changes, Decisions, Checks | the description, in the form of the template under `.gitlab/` where the project has one; in an issue, a comment for Evaluation, Decision and Done |
 | Related | `Closes #<iid>` in the description, which closes the issue at the merge into the default branch |
 | Implementation | the commits and the pipeline of the merge request |
 | Decision | an approval; where the project does not let the author approve, a comment of the user that states it |

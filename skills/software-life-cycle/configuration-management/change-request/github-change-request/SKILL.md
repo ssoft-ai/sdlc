@@ -34,7 +34,7 @@ This skill refines `change-request` for a change request kept on GitHub as a pul
 |---|---|
 | Identification | the number, which issues and pull requests of a repository share |
 | Priority, Category | the labels, the type and the milestone |
-| Description, Rationale, Impact | the body, in the form of the template under `.github/` where the repository has one |
+| Problem, Changes, Decisions, Checks | the body, in the form of the template under `.github/` where the repository has one; in an issue, a comment for Evaluation, Decision and Done |
 | Related | `Closes #<n>` in the body of the pull request, which links the issue, and closes it at the merge, only where the pull request is aimed at the default branch |
 | Implementation | the commits and the checks of the pull request |
 | Decision | a review that approves; for a pull request of the user's own, which GitHub does not let its author approve, a comment of the user that states the approval |

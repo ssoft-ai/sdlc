@@ -10,141 +10,86 @@ metadata:
 
 Force: a bare imperative is a duty - the work is wrong or harmful without it; "you should" lets you depart with a stated reason; "you may" grants a permitted option, not a duty.
 
-This skill refines `requirements-definition` for its work product, the software requirements specification - "the specification" below: the record of the requirements the software meets, of the software product where it is the system, or of a software element or a configuration item of a larger system.
-The product requirements of software that is the system are this work product.
-The interface requirements of the software may stand in the specification or apart from it.
-Kept apart, they are this work product for their scope, and hold the elements that scope needs.
-The terms and the tasks of `requirements-definition` apply to it; the rules below add what concerns the specification itself.
+This skill refines `requirements-definition` for its work product, the software requirements specification - "the specification" below: what a piece of software has to do and how well, whether it is a system of its own or an element of a larger one.
+
+## Purpose
+
+It takes the form the project keeps its requirements in, such as a document, a file or records in the tracker; the product requirements of software that is the system are this work product, and so are its interface requirements where they are kept apart, for their scope.
+By it whoever builds knows what is wanted, whoever tests when it is met, and those who agree to it what they will get and what not.
+It serves the outcomes system described, requirements defined, requirements analysed and traceability established.
 
 ## Before the work
 
 1. Where the rules of `requirements-definition` are not in the conversation, load that skill first.
-2. Before your next edit or other act that changes or judges something, such as a commit, a finding of a review or an assessment, decide for each reference file of this skill named under a condition whether that condition holds, by what you have read and what you will do.
-3. Write the decisions in a message to the user before that act, not in your final message: a line for each reference file with its skill, its name, yes or no, and the reason.
-4. Read each file with yes by its path in the folder of its skill, not as a skill.
-5. Do not edit, change or judge anything until you have written these lines and read these files.
-6. Where the condition of a file you have not read comes to hold later, or a rule you carry out refers to that file, read it before going on.
-7. Where the condition of a file holds, apply its rules in addition to those of this file.
+2. Before your first edit or judgement, decide for each file below whether its condition holds, and write the decisions in a message to the user, not the final one: a line for each file with yes or no and the reason.
+3. Read each file with yes before that edit or judgement, and apply its rules in addition to those of this file.
+4. Where a condition comes to hold later, or a rule refers to a file, read it before going on.
 
-## Purpose
-
-The specification states what the software is to do and how well, so that the software is designed, built, verified and accepted to the same requirements.
-It serves the outcomes system described, requirements defined, requirements analysed and traceability established.
-It is read by the receivers `requirements-definition` names for it, by the validation process where the software is the system, which validates the system against it, and by the stakeholders who agree it.
-
-## Content
-
-Hold in the specification each element below whose condition holds, complete as its last column states.
-
-| Element | Required where | Complete when it holds |
-|---|---|---|
-| Identification | always | the software it covers, as the step Scope decides, and the version of the specification |
-| Requirement | always | each requirement, with an identifier no other requirement of the specification carries; its priority of implementation and its criticality; the rationale and the trace the steps Requirement and Traceability of `requirements-definition` give it |
-| Traceability methods | always | the methods and the tools by which traceability is established from the system requirements to the system architecture, the software requirements, the software architecture, the software items and the software units |
-| Functions | always | the functions and capabilities of the product and its functional requirements, with the performance - its critical maximum and minimum limits included -, the physical characteristics and the environmental conditions under which the software is used |
-| Business, organizational and user requirements | the software is the system, or the stakeholder requirements set such requirements for the software element | the business, organizational and user requirements the software meets |
-| Critical performance measures | the software is the system, and the stakeholder requirements set measures of effectiveness | for each such measure, the requirements and the technical and quality values it depends on, each with the value to be reached |
-| Interfaces | always | the internal and external interfaces, with the system, the hardware, communications, the users, other software and the processes the software takes part in, each with its requirements |
-| What the sides share | an interface is required | how the sides are related, the criteria and the format of what they share, and each time or order that is critical |
-| Software elements | the requirements call for software elements or constrain the structure of the software | the software elements required, the relations among them and the constraints on the structure of the software |
-| Quality | always | the quality characteristics the software is to have, reliability among them |
-| Criticality | the software bears on the criticality of the system | the requirements that follow from the criticality of the system and of its functions |
-| Safety | the software can cause harm or is to prevent it | the safety requirements, those on the methods of operation and support, the environmental influences and the harm to personnel included |
-| Security | the software holds or passes sensitive information, or is exposed to a threat | the security characteristics required, and the threats to sensitive information they answer |
-| Ergonomics | people operate or use the software | the human-factors requirements: manual operations, human-equipment interaction, the constraints on personnel, the areas that need concentrated attention and are sensitive to human error and training, the intended interaction of people with the software, and the level of usability desired |
-| Data | the software keeps, reads or passes data | the description of the data and the requirements for the database, the constraints on its design included |
-| Error handling and recovery | the software is to handle errors or recover from failures | the errors and failures the software is to handle, its response to each, and the recovery required |
-| Design constraints | the step Constraints of `requirements-definition` defines constraints for the software | each constraint and each requirement on the design of the software, with its source, such as an agreement or another process, and with what it asks of the design, such as access for maintenance, an accuracy that can be verified or parts that can be taken apart at disposal |
-| Assumptions and dependencies | the requirements rest on an assumption, or the product depends on another product, a service or a party | each assumption and each dependency |
-| Standards and procedures | the work on the software is to follow a standard or a procedure, those of design and test included | the references to those standards and procedures |
-| Statutory and regulatory requirements | the request, the requirements or the records state a law or a regulation that applies to the software | the statutory and regulatory requirements the software meets, each with the law or the regulation it comes from |
-| Requirements from reviews | a review of the agreement or of the requirements raises a requirement or an issue | each requirement and issue raised, with the review it comes from |
-| Qualification | always | the requirements for testing and qualifying the software: by which method and under which conditions each requirement is shown met |
-| Acceptance | the product is delivered or accepted | the acceptance requirements, the installation and the acceptance of the delivered product at its operation and maintenance sites included |
-| Site adaptation | the software is adapted to a site where it is installed or run | what is adapted at each site, and the requirements for that adaptation |
-| User documentation and training | the software has users | the requirements for user documentation and for training |
-| User operations | users operate the software | the user operations and the requirements for their execution |
-| Delivery and upkeep | always | the requirements for the packaging, storage, installation, operation, support, update and maintenance of the product, the user maintenance requirements included |
-
-You should specify the quality characteristics of the software under a quality model.
-
-Where the software is the system, you may hold in the specification the requirements for the infrastructure and the enabling systems its life cycle needs, resources and tools included.
-
-## States
-
-```mermaid
-stateDiagram-v2
-    [*] --> Draft: Form
-    Draft --> Evaluated: Evaluate
-    Evaluated --> Agreed: Agree
-    Evaluated --> Draft: Rework
-    Agreed --> Draft: Rework
-    Agreed --> Baselined: Baseline
-    Baselined --> Draft: Revise
-    Draft --> Retired: Retire
-    Evaluated --> Retired: Retire
-    Agreed --> Retired: Retire
-    Baselined --> Retired: Retire
-    Retired --> [*]
-```
-
-| State | The version of the specification |
+| Condition | File |
 |---|---|
-| Draft | is being formed or revised; its new and changed requirements are not yet evaluated |
-| Evaluated | has its requirements analysed and evaluated, the results recorded, no problem left open |
-| Agreed | is agreed by the stakeholders concerned and has passed the reviews it requires |
-| Baselined | is accepted, baselined and communicated; the work using the requirements works to this version |
-| Retired | is no longer in force, and is kept with its baselines as a record |
+| an agreement, a standard or the user asks for an element the form below does not hold, or you review a specification | `references/elements.md` |
+| the work itself evaluates, agrees, baselines, revises or retires a specification, or changes one already evaluated | `references/states.md` |
+| a change in the specification reaches another document, or a change elsewhere reaches the specification | `references/relations.md` |
+| you form a specification and the project sets no form of its own | `references/example.md` |
 
-## Transitions
+## Form
 
-Move the specification between its states only by the transitions below.
+Use these parts and no others, unless the project sets another form.
 
-| Transition | Performed by | Starts when | Completed by |
-|---|---|---|---|
-| Form | the agent | the decision opening the definition of the requirements of software the project keeps no specification for, an explicit request naming a requirement included; for a software element of a larger system, the architecture description identifying the element and the system requirements allocated to it | the specification in the place the project keeps the requirements, with its identification and the requirements known |
-| Evaluate | the agent | each element whose condition holds is recorded | the results of the steps Analysis and Evaluation of `requirements-definition` recorded, no problem left open, and the checks below passed |
-| Agree | the stakeholders concerned, the user or the acquirer among them; the reviewers `requirements-definition` names for the technical and the management review, where it requires these reviews; the agent, who presents the specification for agreement and records the answer | the specification is evaluated and fed back to the stakeholders concerned | the record of the agreement and the review minutes of the reviews passed |
-| Rework | the agent | a problem is found in a version not yet baselined, or a work product it takes its requirements from or traces to changes | the problem recorded, and the requirements it concerns open to change |
-| Baseline | the agent, through the configuration management process | the specification is agreed | the baseline identified with its version, and the record of its communication to the parties who work to it |
-| Revise | the agent | a change of a requirement or a new requirement is approved, whatever raised it | the change recorded in the configuration record, and a new version in Draft holding the change; the baselined version stays in force until the next baseline |
-| Retire | the agent, on the decision that retires the specification | the software it covers is retired, the work it serves is stopped at a decision gate, or another specification takes over its requirements | the specification marked no longer in force, kept with its baselines where the project keeps its records |
+| Part | Holds |
+|---|---|
+| Title and line | the software covered, and the system it belongs to where that is larger; version and state; where the links to design and tests are kept |
+| Opening, a few lines | who uses it for what; where settled, which requirements decide whether it is good enough, and what it will not do |
+| Requirements, tables by what people do with it and what it runs on | for each: its identifier; what happens, when, how well; its priority, where settled; where it comes from; how it is shown met. Failures, data, security, speed, platform, delivery and upkeep are rows too |
+| Other systems | for each: which side leads, what is exchanged, where that is described |
+| What it rests on | each assumption, and what changes where it does not hold |
+
+- Where somebody would otherwise change the requirement wrongly, give its reason in the row; keep any other apart.
+- Where only some requirements are asked for, give their rows alone.
+- Write only what you were given or what follows from it.
+- Deal with what is missing by "What the reader of an output needs" in `software-life-cycle`: propose what is still to be decided, never what happened, what was said or why somebody decided.
+- Leave out a part or a column that would stay empty, and do not write that there is nothing.
 
 ## Work
 
-Do the work on the specification by the tasks of `requirements-definition`; the steps below add what forming and keeping the specification need.
+Do the work on the specification by the tasks of `requirements-definition`; the rules below add what it takes to write the specification well.
 
-| Step | What the agent does |
-|---|---|
-| Scope | Decide which software the specification covers, and record it: the software product where it is the system, otherwise a software element or a configuration item of the system |
-| State | Where the means the project keeps the specification in do not show its state, record the state with it |
+- Say what somebody outside the software can see: who does what, or what happens when, and what comes of it.
+- Put a single demand into a row: where half of it could be met, split it.
+- Give a limit with its unit, what happens at and beyond it, and for a time or a share the load, the period and where it is measured.
+- Replace words such as "fast", "support", "if possible" or "etc." by what they stand for.
+- Ask for each function what happens when the input is wrong, two do it at once, a neighbour does not answer or it breaks off halfway; make a row of each answer that matters.
+- Where a value is not settled, leave it open in the row with who settles it, if known, and offer a proposal apart; baseline no such row.
+- Where a rule has several conditions, add an example or a table of the cases.
+- Use a single word for a thing throughout, that of the users, and explain it where they differ on it.
+- Where the software exists already, do not take what it does for what is required: ask whether it is wanted.
+- You should look through a quality model, such as reliability, security, usability and maintainability, for what nobody has named, and write a row only for what matters here.
+- Name the way to show a requirement met so that it would fail where the requirement is missed.
+- Refer to the description of an interface by its version, and do not copy it.
+- Do not make everything a must: ask what would be left out first.
+
+Where you change a specification still in draft:
+
+- Put what is new where the old stood, and take the old out.
+- Go through the whole text for what no longer holds because of it, the promises, the figures and the days included, and correct it.
+- Write no list of changes into it, unless the project keeps one there; tell the user in the reply what changed and what follows from it.
+
+Change one evaluated or agreed by the transition Rework of `references/states.md`, and one baselined by Revise.
+Keep the identifier of a requirement that changes, and never give that of one taken out to another.
+Name to the user the parts of the design, the tests and the documents linked to what has changed.
+
+Where you judge a specification made by somebody else:
+
+- Say first whether it can be used as it is, and what has to change before that.
+- Give each point once: what is wrong, what comes of it and what to put in its place, the gravest first; leave out what changes nothing in the verdict.
+- Do not retell it: whoever asked has it before them.
 
 ## Checks
 
-Check the specification by the criteria below, in addition to the steps Analysis, Characteristics and Evaluation of `requirements-definition`.
-
-| Criterion | What the agent does |
-|---|---|
-| Content | Check that each element whose condition holds stands in the specification, complete as Content states |
-| Uniqueness | Check that no requirement repeats another |
-
-## Relations
-
-| Work product | Relation to the specification |
-|---|---|
-| the stakeholder requirements | its requirements trace to them; where the software is the system, it answers them |
-| the system requirements specification | where the software is an element of a larger system, it refines those allocated to the element and traces to them; where the software is the system, it holds them |
-| the architecture description, of the larger system | identifies the software elements and allocates to each the requirements its specification takes |
-| the interface requirements | it holds the requirements of the interfaces of the software, or refers to them where they are recorded apart |
-| the acceptance criteria for testing the software product | are defined from it |
-| the architecture description, of the software; the software design description; the database design | are built to it, and their elements trace to its requirements |
-| the traceability record | records the traces of its requirements |
-| the analysis report | records the results of analysing and evaluating it |
-| the customer request; the change request | raise the changes the transition Revise takes into it |
-| the configuration record | records each change of it with its decision |
-| the communication record | records the communication of each baselined version and the feedback on it |
-| the configuration item: the baseline of the requirements | holds each baselined version of it |
-
-## Example
-
-Where you form the specification or change its structure and the project sets no form of its own, read `references/example.md` and follow its form.
+1. For each day, limit, duty and reason, search the text for a second place that states it, and cut that place down to a pointer or take it out; the opening may name an identifier.
+2. Take out what whoever builds, tests or agrees to the software cannot use: a person who has no part in it, the way it is built where nothing binds it, a story of the past beyond the few words a rule needs as its reason.
+3. See for each requirement that two people would agree on whether it is met.
+4. See that no requirement repeats or contradicts another, and that each need it comes from is met.
+5. Play the main use through, with a failure in the middle: each step has its requirement.
+6. See that no figure, priority or source stands there that nobody has given.
+7. Take out every word on the text itself, such as what it was made from or what is not in it, unless its readers rely on it, such as on the state of the specification; what the user has to know of that goes into the reply.

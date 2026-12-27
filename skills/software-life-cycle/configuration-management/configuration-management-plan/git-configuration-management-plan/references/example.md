@@ -1,6 +1,6 @@
 # Typical rules for branches and commits in git
 
-The example below holds the parts of a configuration management plan that git shapes, as a section of a guide for contributors.
+The example below holds the rules git shapes; the plan itself keeps the form of `configuration-management-plan`.
 Its rules are choices: another project may choose otherwise, and none of them binds before the project adopts it.
 Replace the names with those of the project at hand.
 

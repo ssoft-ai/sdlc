@@ -57,4 +57,4 @@ This skill refines `configuration-management-plan` for a project kept in git: it
 
 ## Example
 
-Where you form the plan and the project has none to follow, read `references/example.md` and follow its form.
+Where you form the plan and the project has none to follow, read `references/example.md`, and put each of its rules into the step where one needs it; only what no step can hold, such as the form of a message, stands in a section of its own that the step names.

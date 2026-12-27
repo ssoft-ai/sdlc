@@ -41,8 +41,8 @@ This skill refines `coding-standard` for code in C++: it holds the choices the l
 | Step | What the agent does |
 |---|---|
 | Failures | Establish before the other choices whether the project uses exceptions, as the forms of construction and of results follow from it |
-| Style as a base | You should take a style clang-format knows by `BasedOnStyle` and set only what differs from it |
-| Version | State the version of clang-format, as versions lay out the same code differently |
+| Style as a base | Name the published style the settings begin with by `BasedOnStyle` |
+| Version | State how the editors and the pipeline get the version of clang-format the settings are for |
 | Included order | Where the tool sorts the includes, set it so that the own header of a source file stays first |
 | Header before others | Put a header that has to come before others, such as `<winsock2.h>` before `<windows.h>`, into a block of its own above them, and set `IncludeBlocks: Preserve`, as the tool can otherwise merge the blocks and sort them together |
 

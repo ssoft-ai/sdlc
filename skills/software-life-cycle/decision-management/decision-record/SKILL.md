@@ -10,119 +10,82 @@ metadata:
 
 Force: a bare imperative is a duty - the work is wrong or harmful without it; "you should" lets you depart with a stated reason; "you may" grants a permitted option, not a duty.
 
-This skill refines `decision-management` for its work product, the decision record - "the record" below: the record of a decision `decision-management` requires, in the form the project keeps its decisions in, such as a document, a file of its own beside the work, a comment on the change request that opened the work or an entry of the tracker.
-The decision making criteria, such as the criteria for a selection, are a part of it or stand apart.
-The terms and the tasks of `decision-management` apply to it; the rules below add what concerns the record itself, in whatever form it takes.
+This skill refines `decision-management` for its work product, the decision record - "the record" below.
+
+## Purpose
+
+It takes the form the project keeps its decisions in, such as a file beside the work, a comment on the change request or an entry of the tracker; the decision making criteria are a part of it or stand apart.
+By it the decision maker sees while the decision is prepared what there is to choose, whoever does the work what holds, and whoever takes the subject up later why it was so and whether that is still true.
+It serves the outcomes alternatives evaluated, course selected and rationale recorded.
 
 ## Before the work
 
 1. Where the rules of `decision-management` are not in the conversation, load that skill first.
-2. Before your next edit or other act that changes or judges something, such as a commit, a finding of a review or an assessment, decide for each reference file of this skill named under a condition whether that condition holds, by what you have read and what you will do.
-3. Write the decisions in a message to the user before that act, not in your final message: a line for each reference file with its skill, its name, yes or no, and the reason.
-4. Read each file with yes by its path in the folder of its skill, not as a skill.
-5. Do not edit, change or judge anything until you have written these lines and read these files.
-6. Where the condition of a file you have not read comes to hold later, or a rule you carry out refers to that file, read it before going on.
-7. Where the condition of a file holds, apply its rules in addition to those of this file.
+2. Before your first edit or judgement, decide for each file below whether its condition holds, and write the decisions in a message to the user, not the final one: a line for each file with yes or no and the reason.
+3. Read each file with yes before that edit or judgement, and apply its rules in addition to those of this file.
+4. Where a condition comes to hold later, or a rule refers to a file, read it before going on.
 
-## Purpose
-
-The record keeps a decision with the grounds it was taken on, so that the work the decision opens is done to it, a later decision on its subject builds on it or changes it knowingly, and an audit or a lesson can be drawn from it.
-It serves the outcomes alternatives evaluated, course selected and rationale recorded.
-It is read by the decision maker while the decision is prepared, by the receivers `decision-management` names for the decision record, and by whoever takes a later decision on its subject.
-
-## Content
-
-Hold in the record each element below whose condition holds, complete as its last column states.
-
-| Element | Required where | Complete when it holds |
-|---|---|---|
-| Identification | always | an identifier no other decision record of the project carries, and a title naming the decision and what it concerns |
-| Circumstances | always | the problem, the adverse trend or the opportunity that requires the decision, with its category where the strategy sets one, as the step Circumstances of `decision-management` names them, and how it was resolved once the step Tracking reports on the decision |
-| Criteria | the decision needs an analysis of alternatives | each criterion the alternatives are evaluated against, such as a technical limit, an effect on the surroundings, a risk or the cost over the whole life; with how its value is obtained, its acceptable values, and the desired value and the weight the step Desired values and weights gives it; or a reference to the decision making criteria where they are recorded apart |
-| Comparison | the alternatives are compared by more than one criterion | how the values are combined, such as by a weighted sum |
-| Alternatives | the decision needs an analysis of alternatives | each alternative considered, with its evaluation against each criterion; where no other alternative is real, the reason the step Other alternatives gives |
-| Recommendation | an alternative is recommended | the alternative recommended, with its grounds |
-| Decision | the decision is taken | the alternative selected and the course of action it sets |
-| Decision maker | the decision is taken | who selected the alternative |
-| Rationale | the decision is taken | why the alternative selected is preferred, by the criteria and the evaluation where the alternatives are analysed |
-| Assumptions | the evaluation or the decision rests on an assumption | each assumption, each criterion value the step Estimates presents as an estimate or an assumption among them, with its basis |
-| Unresolved actions | the decision leaves an action unresolved, such as a change request passed to another process or an analysis still due | each such action, marked resolved once it is resolved |
-| Earlier decision | the decision changes a decision taken | a reference to the record of the decision it changes |
-
-## States
-
-Where the project records a changed decision in the record of the earlier one, take the version before the change as the earlier record, superseded by the version after it, and keep it: the history of the record gives its identifier, its mark as superseded and the reference to the later record.
-
-```mermaid
-stateDiagram-v2
-    [*] --> Proposed: Propose
-    [*] --> Accepted: Accept
-    Proposed --> Accepted: Accept
-    Proposed --> Withdrawn: Withdraw
-    Accepted --> Accepted: Update
-    Accepted --> Superseded: Supersede
-    Accepted --> Retired: Retire
-    Withdrawn --> [*]
-    Superseded --> [*]
-    Retired --> [*]
-```
-
-| State | The record |
+| Condition | File |
 |---|---|
-| Proposed | holds a decision prepared for the decision maker and not yet taken |
-| Accepted | holds a decision taken and in force; the work the decision opens is done to it |
-| Withdrawn | holds a decision never taken, as it is no longer needed or the decision maker declines it; kept as a record |
-| Superseded | holds a decision a later decision changes; no longer in force, kept as a record |
-| Retired | holds a decision no longer in force with no later decision in its place; kept as a record |
+| an agreement, a standard or the user asks for an element the form below does not hold, or you review a record | `references/elements.md` |
+| the work itself has a record accepted, withdrawn, superseded or retired, or changes one already accepted | `references/states.md` |
+| a change in the record reaches another document, or a change elsewhere reaches the record | `references/relations.md` |
+| you form a record and the project sets no form of its own | `references/example.md` |
 
-## Transitions
+## Form
 
-Move the record between its states only by the transitions below.
+Use these parts and no others, unless the project sets another form.
 
-| Transition | Performed by | Starts when | Completed by |
-|---|---|---|---|
-| Propose | the agent | a decision is ready for the step Presentation of `decision-management` and is to be presented in its record | the record in the place the project keeps its decisions, holding each element whose condition holds before the decision is taken, presented to the decision maker |
-| Accept | the decision maker, who selects the alternative; the agent, who records the selection | the decision maker selects an alternative | the record in the place the project keeps its decisions, holding each element whose condition holds, and passed to the receivers `decision-management` names for it |
-| Update | the agent | an unresolved action of the record is resolved, or the step Tracking reports on the decision | the action marked resolved, or the resolution recorded under Circumstances, and no other element changed |
-| Withdraw | the decision maker, who drops the decision; the agent, who records it | the circumstances no longer require the decision, or the decision maker declines to take it | the record marked withdrawn with the reason, kept where the project keeps its decisions |
-| Supersede | the agent | a later decision record that changes the decision is accepted | the record marked superseded, with a reference to the later record, kept where the project keeps its decisions |
-| Retire | the agent | the decision ceases to apply and no later decision takes its place | the record marked no longer in force with the reason, kept where the project keeps its decisions |
+| Part | Holds |
+|---|---|
+| Title, with a line below it | the number; the decision itself, not its subject; its state, who decided and when; the record it replaces |
+| Decision, a few lines | what holds from now on, and for what; the ground that tipped it; before it is taken, what is recommended and who decides |
+| Why now, a few lines | the problem or the opportunity, with the figure that shows it, where there is one |
+| Alternatives, a table | where there was a choice: a row for each, the one chosen included, and a column for each criterion that tells them apart, with its limit where whoever decided had set one |
+| What we accept, what it rests on | what is worse with the one chosen; each assumption, with what one would see if it no longer held, and what is done then |
+| To do | each action left, with who, where that is settled |
+
+- For a small decision, a few lines are enough.
+- Write only what you were given or what follows from it.
+- Deal with what is missing by "What the reader of an output needs" in `software-life-cycle`: propose what is still to be decided, never what happened, what was said or why somebody decided.
+- Leave out a part or a column that would stay empty, and do not write that there is nothing.
 
 ## Work
 
-Do the work on the record by the tasks of `decision-management`; the steps below add what forming and keeping the record need.
+Do the work on the record by the tasks of `decision-management`; the rules below add what it takes to write the record well.
 
-| Step | What the agent does |
-|---|---|
-| Place | Keep the record where the project keeps its decisions |
-| Proposal | You may form the record before the decision is taken and present the decision in it |
-| State | Where the means the project keeps the record in do not show its state, record the state with it |
-| Change | Where a decision taken is changed, record the change in a new record and keep the earlier record |
+- Record a single decision; make two records of what can be changed one without the other.
+- Record it as accepted only when whoever may decide has said so, and as proposed until then; you may present the decision in the record.
+- Name as a ground only what whoever decided has said or the evaluation shows; where a decision is recorded long after, ask, and where no ground is left, say so.
+- Put into the table only what somebody could really have chosen, leaving things as they are included; where nothing else was real, say why in a line instead.
+- Write what is worse with the one chosen as plainly as the faults of the others; where you find nothing, look again.
+- Give measured values with the conditions they were measured under, and mark an estimate as such, with its basis.
+- Where you add values up to a score, set the weights before the values, say how it is reckoned, and leave out of it what is beyond a limit.
+- Tie each assumption to something somebody will notice, such as a number of invoices a day; only where nothing would show it, to a day and who looks.
+- Leave out how the thing is built or used, as far as the decision does not settle it; that stands in the design or the guide.
+- Where something in use is given up, enter under To do each trial of the new still due before the old ends, and what becomes of what the old one holds, such as its data.
+- Give a number no other record has, and keep the record where the project keeps its decisions.
+
+Where you change a record not yet accepted:
+
+- Put what is new where the old stood, and take the old out.
+- Go through the whole text for what no longer holds because of it, the promises, the figures and the days included, and correct it.
+- Write no list of changes into it, unless the project keeps one there; tell the user in the reply what changed and what follows from it.
+
+Leave the decision, its grounds and its alternatives in an accepted record as they were; record a changed decision in a new one and mark the earlier one by the transition Update or Supersede of `references/states.md`; where the project changes its records in place, go by what that file says of it.
+Mark an action done, and enter how the problem was resolved, by Update.
+
+Where you judge a record made by somebody else:
+
+- Say first whether it can be used as it is, and what has to change before that.
+- Give each point once: what is wrong, what comes of it and what to put in its place, the gravest first; leave out what changes nothing in the verdict.
+- Do not retell it: whoever asked has it before them.
 
 ## Checks
 
-Check the record by the criteria below.
-
-| Criterion | What the agent does |
-|---|---|
-| Content | Check that each element whose condition holds stands in the record, complete as Content states |
-| Retrieval | Check that the record is found under its identifier in the place the project keeps its decisions |
-
-## Relations
-
-| Work product | Relation to the record |
-|---|---|
-| the decision making strategy | names the decision maker the record names, and the categories its circumstances take |
-| the problem report | raises the problem the decision resolves |
-| the decision making criteria | the alternatives in the record are evaluated against them |
-| the alternative solution | is considered and evaluated in the record |
-| the analysis report | holds the analysis the evaluation in the record rests on |
-| the AI model description | holds the experiments a choice between models rests on, and gives the reason of the choice in short |
-| the portfolio record | lists the decisions on which projects are carried out, and may refer to the record |
-| the change request | passes a change the decision makes to an accepted output of another process |
-| the configuration item: the architecture baseline | holds the decision records on the architecture |
-| a later decision record | changes the decision, refers to the record and supersedes it |
-
-## Example
-
-Where you form the record or change its structure and the project sets no form of its own, read `references/example.md` and follow its form.
+1. For each day, limit, duty and reason, search the text for a second place that states it, and cut that place down to a pointer or take it out; the title may name the decision.
+2. Take out what whoever works by the decision or takes it up again cannot use: a person who has no part in it, an amount they do not decide on, a story of the past beyond the few words a rule needs as its reason.
+3. Cover the decision and read the table: by the limits and the values somebody else comes to the same choice, or the text says what tipped it.
+4. Ask as somebody who joins in two years: they can tell what holds, whether the grounds still do, and whom the change concerns.
+5. See that no other record in force says the opposite, and that the record is found by its number.
+6. Take out every word on the text itself, such as what it was made from or what is not in it, unless its readers rely on it, such as on the state of the record; what the user has to know of that goes into the reply.

@@ -1,72 +1,39 @@
-# A typical decision record
+# Typical decision record
 
-The example below is the record of a decision on a library, kept as a file of its own beside the code.
-Follow its form: a table of fields for the identification, the state, the decision maker and the earlier decision, a heading per other element of Content in its order, an element whose condition does not hold kept with the reason.
-Replace the content with that of the decision at hand.
+Follow the form of the example below, and replace the content with that of the decision at hand.
 
 ````markdown
-# DR-12: Library for generating PDF invoices
+# DR-12: Invoices are made with WeasyPrint
 
-| Field | Value |
-|---|---|
-| Identifier | DR-12 |
-| State | Accepted |
-| Decision maker | the product owner, on 2026-11-20 |
-| Earlier decision | DR-4, superseded by this record |
+Accepted by Olga Smirnova on 20 November 2026. Replaces DR-4.
 
-## Circumstances
+From release 2.0.0 on the service makes the PDF of an invoice from the HTML template, with WeasyPrint. Of what we looked at, it alone keeps every limit.
 
-Problem: an invoice of 200 lines takes up to 40 s to render with the reporting library DR-4 selected, and the licence of that library ends in March 2027.
-Category: technical, reversible within a release.
+## Why now
 
-Resolution: not yet reported; the render times are tracked for a month after the change is in use.
-
-## Criteria
-
-| Criterion | Obtained by | Acceptable values | Desired value | Weight |
-|---|---|---|---|---|
-| Time to render an invoice of 200 lines | measuring | at most 5 s | at most 1 s | 0.35 |
-| Licence | reading the licence | open source, permissive | MIT, BSD or Apache-2.0 | 0.25 |
-| Fidelity to the print template | comparing prints of a trial with the template | every field in its place | the same as the print template | 0.25 |
-| Effort to migrate | an estimate from the trial | at most 10 person-days | at most 5 person-days | 0.15 |
-
-## Comparison
-
-An alternative with a value that is not acceptable is out.
-For the others, a desired value counts 1, a value at the limit of the acceptable ones 0, a value between them in proportion; the score is the sum of these, each times its weight.
+An invoice of 200 lines takes 40 seconds with the reporting library, and the page gives up after 30. The licence of the library ends on 31 March 2027.
 
 ## Alternatives
 
-| Alternative | Render time | Licence | Fidelity | Effort | Evaluation |
-|---|---|---|---|---|---|
-| A. HTML template rendered by WeasyPrint | 0.8 s, measured | BSD | the same as the template, trial on 3 templates | 6 person-days, estimate | every value acceptable; weighted score 0.97 |
-| B. ReportLab, layout written in code | 0.3 s, measured | BSD | every field in place, layout differs, trial on 1 template | 12 person-days, estimate | effort beyond its acceptable value |
-| C. Keep the reporting library and renew its licence | 40 s, measured | commercial | the same as the template, in use today | none | render time and licence beyond their acceptable values |
+| | 200 lines, at most 5 s | Work, at most 10 days | Print, every field in its place |
+|---|---|---|---|
+| **WeasyPrint** | 0.8 s | 6 days, estimated | kept, on 3 of 12 templates; two others get a table for their chart |
+| ReportLab, the layout written in code | 0.3 s | **12 days**, estimated from 1 template, which took a day | kept, the layout differs, on 1 template |
+| Keep the reporting library | **40 s** | none | kept, it is the one of today |
 
-## Recommendation
+Bold is beyond the limit. The times are of a single invoice, on staging.
 
-A: the only alternative within every acceptable value.
+## What we accept, what it rests on
 
-## Decision
+- WeasyPrint runs no JavaScript, so some hotels lose the chart on their invoice.
+- The image grows by 60 MB, for the libraries WeasyPrint needs.
+- The 6 days come from the trial: half a day for each template. If four are not done after the first 3 days, Olga Smirnova decides anew.
+- On the last day of a month up to 4 invoices are made at once. If the alarm on 5 seconds comes, the times are measured with that many.
 
-Generate invoices from the HTML template with WeasyPrint, and remove the reporting library once no invoice uses it.
+## To do
 
-## Rationale
-
-A meets every acceptable value and reaches the desired render time, licence and fidelity; only its effort lies a day above the desired one. B would cost more than the effort the release allows, and C keeps the render time that raised the decision.
-The product owner selected the alternative recommended.
-
-## Assumptions
-
-- The effort of A, 6 person-days, is an estimate from a trial on 3 invoice templates.
-- The effort of B, 12 person-days, is an estimate from rewriting the layout of 1 invoice template in code, which took 2 person-days.
-- The invoices stay below 5,000 a day, the load the render times were measured under; the current volume, measured over the last quarter, is 3,200 a day.
-
-## Unresolved actions
-
-| Action | State |
-|---|---|
-| Change request CR-31 to the project plan: 6 person-days in the next iteration | resolved: approved 2026-11-24 |
-| Remove the reporting library and its licence key | open |
-| Track the render times for a month in use, and record the resolution under Circumstances | open |
+- [x] Plan the 6 days into release 2.0.0 (CR-31): Elena Volkova
+- [ ] Make the invoices of December both ways and compare them, before the library goes: Petr Ivanov
+- [ ] Copy the PDFs the library keeps, back to 2021, into the archive of the service: Petr Ivanov
+- [ ] Then, before the licence ends, remove the library and its key: Petr Ivanov
 ````
