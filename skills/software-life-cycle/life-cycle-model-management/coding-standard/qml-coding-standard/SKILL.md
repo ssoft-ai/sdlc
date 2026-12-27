@@ -42,7 +42,8 @@ This skill refines `coding-standard` for code in QML: it holds the choices the l
 |---|---|
 | Order by the tool | Choose between `NormalizeOrder`, by which `qmlformat` sorts the members, and `GroupAttributesTogether`, by which it sets the order of the groups and leaves that inside a group to the project |
 | Another order | Where the project wants another order of the groups, turn off `NormalizeOrder` and `GroupAttributesTogether` |
-| Sorted imports | Check, before `SortImports` is set, that no type name stands in more than a module the file imports, as the order of the imports decides which is taken |
+| Sorted imports | Check, before `SortImports` is set, that no type name stands in more than a module the file imports, as the order of the imports can decide which is taken |
+| Semicolons | Set `SemicolonRule` by what the code of the project does, as `qmlformat` adds semicolons by default |
 
 ## Checks
 

@@ -72,6 +72,10 @@ The commands are written for a POSIX shell.
 | Missing label | Create a missing label by `gh label create` before using it, as `--label` with an unknown label creates no issue |
 | Version merged | Pass to `--match-head-commit` the whole `headRefOid` of the version checked, as a shortened hash is refused |
 | Pushed state | Push before the merge, as GitHub merges the branch as it was pushed |
+| Change for a vulnerability | In a public repository, make the change in the temporary private fork of the draft advisory under the tab Security, as a branch and a pull request are public at once |
+| Tests for a vulnerability | Run its tests locally before the merge, as no checks run in the private fork |
+| Merge for a vulnerability | Have it merged only when the corrected version can follow at once, as the merged commit is public too |
+| Place of that merge | Have the user merge it on the page of the advisory, the place GitHub has for the pull requests of a private fork |
 | Refused merge | Where GitHub refuses the form of the merge, read what governs it, such as the settings of the repository, its rulesets and the protection of the branch |
 | Change of the settings | Leave a change of what governs the repository, such as its settings, its rulesets or the protection of a branch, to the user |
 | Checks required | Use `--admin`, which passes by the protection of the branch, only on a decision that names it |

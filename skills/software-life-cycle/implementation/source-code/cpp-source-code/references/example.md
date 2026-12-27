@@ -1,8 +1,9 @@
 # A typical C++ component
 
 The example below is a component of a small telemetry library: a unit that takes a frame from the bytes received from a device.
-Follow its form: a header that compiles on its own and holds only what the users need; the failures as a closed set in the result type; the constants and the helper hidden in the source file; each size checked before the access it protects.
-The views it returns refer to the input and are valid as long as its bytes are, which the documentation of the library states.
+Follow its form: a header that compiles on its own and holds only what the users need; the failures as a closed set, in the form the project reports them; the constants and the helper hidden in the source file; each size checked before the access it protects.
+It is written in C++23. Where the build sets an older standard or the project throws exceptions, report the failures as the project does, not by `expected`.
+The views it returns refer to the input, as its callers keep the input as long as they use the frame. Where a caller can free the input earlier, return objects that own their data, such as a `string` or a `vector`.
 Replace the content with that of the code at hand.
 
 `include/telemetry/frame.h`:

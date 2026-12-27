@@ -59,4 +59,5 @@ This skill refines `review-minutes` for a review held in a merge request on GitL
 | Reading the change | Read `glab api projects/:id/merge_requests/<iid>`, `glab mr diff <iid>`, and `glab api projects/:id/merge_requests/<iid>/discussions --paginate`, as the API gives 20 at a time |
 | Version in place | Read the code in a worktree of its own: `git fetch origin merge-requests/<iid>/head`, then `git worktree add --detach <folder> <head_sha>` |
 | Sent at once | Keep back what is not confirmed, as all but a draft note reaches the readers at once, such as `glab mr note`, `glab mr approve` and a `POST` to `notes` or `discussions` |
+| Resolving | Resolve a discussion by `resolved=true` only when that is confirmed, as everyone sees it at once; to hold the resolution back, give `resolve_discussion=true` with a draft reply |
 | No draft notes | Where `draft_notes` answers `404`, leave nothing on the merge request, and give the findings in the answer |

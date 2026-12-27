@@ -68,6 +68,7 @@ The commands are written for a POSIX shell.
 | Output of the API | Filter it by a command of its own, as `glab api` has no `--jq` |
 | Merge requests on each other | Aim each at the branch of the one below by `--target-branch` |
 | Change for a confidential issue | Make the change for a confidential issue in a private fork in the same namespace, as a merge request of a public project is public |
+| Public step for a confidential issue | Open the merge request from the private fork to the public project only when the corrected version can follow at once, as it shows the commits to everyone |
 | Order of merging | Merge the merge requests that build on each other from the lowest up with `--remove-source-branch`, as GitLab aims the next ones at the target of the merged one only where the merge itself deletes the branch, and at most four of them |
 | Aimed elsewhere | After the merge, read the `target_branch` of each merge request that was aimed at the merged branch, and correct it by `glab mr update <iid> --target-branch <target>` where it is still that branch |
 | Local branch | Delete the local branch apart, as the merge leaves it |

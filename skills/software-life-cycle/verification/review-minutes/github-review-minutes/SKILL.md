@@ -59,4 +59,5 @@ This skill refines `review-minutes` for a review held in a pull request on GitHu
 | Reading the change | Read `gh pr view <n> --json title,body,baseRefName,headRefOid,commits,closingIssuesReferences`, `gh pr diff <n>` and `gh pr checks <n>` |
 | Version in place | Read the code in a worktree of its own: `git fetch origin pull/<n>/head`, then `git worktree add --detach <folder> <headRefOid>` |
 | Sent at once | Keep back what is not confirmed, as all but a pending review reaches the readers at once, such as `gh pr review`, `gh pr comment`, `gh api .../reviews` with the field `event` and `gh api .../comments/<id>/replies` |
+| Resolving | Resolve a thread only when that is confirmed, as everyone sees it at once, a pending review or not |
 | Threads | Answer a comment in its thread, not by a comment on the pull request |

@@ -54,7 +54,7 @@ This skill refines `source-code` for code in QML of Qt 6: it holds what the lang
 | Bound components | From Qt 6.4, start a new file with `pragma ComponentBehavior: Bound` |
 | Existing files | Add that pragma to an existing file only together with the change that has each of its delegates receive the model data by `required` properties |
 | Commit of the pragma | Commit the pragma added to an existing file and the change of its delegates together, in a commit of their own before that of a change of behaviour |
-| Data under the pragma | Use nothing the view gives the delegate that the delegate does not declare, such as `modelData`, `index` or a role, as it stops working under the pragma, and `qmllint` gives the same warning with and without it |
+| Data under the pragma | Use nothing the view gives the delegate that the delegate does not declare, such as `modelData`, `index` or a role, as it stops working under the pragma, and without it as soon as the delegate has a `required` property, and `qmllint` gives the same warning with and without it |
 | Delegate data | Declare in a delegate a `required` property for each role it uses, or for each property of the objects of a JavaScript array, or `required property <type> modelData` where the model has no roles |
 | Index of a delegate | Where a delegate uses its index, declare `required property int index` in it |
 | Whole model object | Declare `required property var model` only where the name of a role is taken by a property of the delegate, or to change the model before Qt 6.10, as it hides which roles the delegate needs |
@@ -63,6 +63,8 @@ This skill refines `source-code` for code in QML of Qt 6: it holds what the lang
 | Changes from Qt 6.10 | Where a delegate changes the data of the model from Qt 6.10 on, set `delegateModelAccess: DelegateModel.ReadWrite` on the view and assign the `required` property |
 | Changes before Qt 6.10 | Where a delegate changes the data of the model before Qt 6.10, assign `model.<role>` |
 | Bindings | Set a value that depends on others by a binding, as an assignment in a handler removes the binding |
+| Change inside an array | After a change inside a JavaScript array or object a `var` property holds, assign the property a new one, as no binding sees such a change |
+| Control moved by the user | See that a control the user moves, such as a `Slider`, shows the value of its source again where the source does not take the new one, such as by setting the binding again by `Qt.binding` in the handler of the move |
 | Switched bindings | Where a binding holds only under a condition, use a `Binding` object with `when` |
 | Pure bindings | Let a binding change nothing |
 | Binding loops | Let a binding depend on nothing it affects |
@@ -74,7 +76,7 @@ This skill refines `source-code` for code in QML of Qt 6: it holds what the lang
 | Direction | You should have a child tell its parent of a change by a signal |
 | Change of a child | You should have a parent ask a child for a change by its property or function |
 | Start | Use `Component.onCompleted` only for an action that needs the complete object, never for a value a binding can give |
-| Size | Give a reusable component an implicit size |
+| Size | Give a reusable component an implicit size, by a value of your own where its content has none, such as the height of a `ListView` |
 | Placement | Leave to the user of a reusable component all that sizes or places it, such as its width, its anchors or its `Layout` properties |
 | States | You should hold the `states` of a reusable component in a child or in a `StateGroup`, not on its root object, as the states a user sets are added to those of the root object and share its property `state` |
 | New components | You should move a part of the tree into a component of its own where it is repeated or has a state and handlers of its own, not to lessen the nesting |

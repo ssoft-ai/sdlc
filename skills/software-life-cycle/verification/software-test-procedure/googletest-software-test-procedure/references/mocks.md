@@ -11,6 +11,7 @@
 | Test item in the fixture | Where the fixture holds the test item, set expectations in no test of it, or create the test item in the test |
 | Arguments | Match by `_` an argument the requirement does not name |
 | Uninteresting calls | You should wrap a mock in `NiceMock` |
+| Call that must not come | Where a test shows that a call does not come, expect it with `Times(0)`, as a mock without an expectation lets it pass |
 | Strict mocks | You should wrap a mock in `StrictMock` only where a call the test does not expect must fail it |
 | Bare expectations | Add no bare `EXPECT_CALL` against the warning of an uninteresting call, as it expects a call |
 | Number of calls | Leave out `Times()` where the actions give the number |

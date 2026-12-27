@@ -45,6 +45,7 @@ This skill refines `software-test-procedure` for tests written with the test run
 | Table of values | Where the same steps run over a table of values, write a loop that calls `test` with a description of its own for each value |
 | Replaced functions | Where the test item takes no double as a parameter and the work is not to change that, replace a method by `t.mock.method`, which the runner restores after the test |
 | Timers and the clock | Where a test replaces timers or the clock, replace them by `t.mock.timers`, and move them by `tick()` |
+| Modules that keep a timer | Where a module keeps `setTimeout` in a variable of its own, load it anew in each test after the timers are replaced: an ES module by `await import('<file>?<n>')` with another `<n>` each time, a CommonJS module by `require` after `delete require.cache[require.resolve('<file>')]`, as `import` gives the same CommonJS module again |
 | Files | Create the files of a test in a directory of its own made by `mkdtemp` under `os.tmpdir()` |
 | Removal of files | Remove that directory in `t.after`, or in `after` where the tests of the file share it |
 | Direct calls | You should test the logic by a call of the function the module exports |
@@ -55,7 +56,7 @@ This skill refines `software-test-procedure` for tests written with the test run
 | Test script | Where the runner finds the tests by their names, give `node --test` in the test script of the project no path and no glob |
 | Glob | Where the runner does not find the tests by their names, give `node --test` in the test script a glob in double quotes, so that Node.js and not the shell expands it |
 | TypeScript | Where tests are in `.ts` files, check that the runner finds them, as it does only where Node.js strips the types |
-| Unfinished tests | Mark no test that must pass as `todo`, as its failure does not fail the run |
+| Unfinished tests | Mark as `todo` only an unfinished test, or one whose failure is a defect reported, naming the report, as its failure does not fail the run |
 
 ## Checks
 
