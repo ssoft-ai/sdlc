@@ -64,6 +64,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [request-for-proposal] Added the skill of the request for proposal
 - [contract] Added the skill of the contract
 - [acceptance-plan] Added the skill of the acceptance plan
+- [acceptance-record] Added the skill of the acceptance record
 
 ### Changed
 
