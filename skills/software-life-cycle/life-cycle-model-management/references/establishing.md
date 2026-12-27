@@ -13,7 +13,7 @@ You may leave out a subject the work of the project has no use for.
 | Processes | Establish the processes for all the work the project does, with the purpose of each and where it applies |
 | Working together | Define how the processes act on each other, such as which result of a process another waits for |
 | Tools | Name the tools and the methods the processes are applied with |
-| Quality policy | Put into effect in the processes the quality policy the quality management process sets |
+| Quality | Put into effect in the processes the quality management policy and procedure |
 | Description | Describe each process as those who carry it out need it, such as its tasks, its work products and what is expected of its performance |
 | Place | Record the processes, and how they are applied in special cases, in a place the project names |
 | Roles | Define for each process who performs, who checks and who decides, with what each answers for and is entitled to |
