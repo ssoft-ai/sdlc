@@ -149,5 +149,5 @@ Outcomes served: results recorded, evidence provided, traceability established.
 | Report | Make the validation results available in the validation report to the acquirer, the customer and the other stakeholders, by the procedure for forwarding reports the validation plan sets, and record what was made available, to whom and when |
 | Traceability | Maintain and record the traceability of the validated elements |
 | Traceability extent | Keep it bidirectional throughout the life cycle, between the validated elements and the stakeholder needs and requirements each confirms, the validation strategy, the architecture, the design and the system requirements |
-| Baseline | Maintain the key information items selected for baselines |
+| Baseline | Change an information item of this process that stands in a baseline only through change control, and do so when what it describes changes |
 | Baseline candidates | You should offer the validation strategy, the typical baseline item of this process, and the other information items of validation, such as the validated revision and its validation report, to the configuration management process as candidates for the baseline, which that process identifies, establishes and maintains |

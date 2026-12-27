@@ -61,7 +61,7 @@ The tasks apply whenever a change of a configuration item is proposed, decided, 
 | Evaluation | Coordinate, analyse, evaluate and categorize each request, and have it decided - accepted and implemented, or rejected and closed -, recording the evaluation and the decision with the request |
 | Impact | Evaluate for each request the impact of the change on the project's plans, costs, benefits, risks, quality and dates, stating "none" for each it does not affect |
 | Risks forecast | Forecast the risks of the change |
-| Process as a system | Analyse the process as a system |
+| Process as a system | Analyse how the change and the work of making it act on the other items, on the changes under way and on the work of those who rely on them, and record it with the evaluation |
 | Need against impact | You should compare in the evaluation the need for the change with its impact |
 | Performer | Assign for each change the performer responsible for presenting and implementing it |
 | Approval | Submit each request for analysis and approval to the party that decides it, such as a configuration control board the strategy names |

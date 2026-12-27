@@ -106,7 +106,7 @@ The tasks apply whenever the system in use is maintained, whatever process found
 | Tracking | You should have the reporting of the incidents and the problems, with the actions taken, tracked by incident management under the quality assurance process |
 | Traceability | Maintain and record the traceability of the maintenance elements, and pass the traceability record to the verification and the quality assurance processes |
 | Traceability extent | Keep it bidirectional throughout the life cycle, between the maintenance actions, the system elements and the life cycle artifacts |
-| Baseline | Maintain the key information items selected for baselines |
+| Baseline | Change an information item of this process that stands in a baseline only through change control, and do so when what it describes changes |
 | Baseline candidates | You should offer the maintenance plans, the life cycle support plans and the other information items of maintenance to the configuration management process as candidates for the baseline, which that process identifies, establishes and maintains |
 | Satisfaction | Monitor the customer's satisfaction with the support and the maintenance of the system, and record the customer satisfaction data |
 | Its data | You should pass the customer satisfaction data to the quality management process |
