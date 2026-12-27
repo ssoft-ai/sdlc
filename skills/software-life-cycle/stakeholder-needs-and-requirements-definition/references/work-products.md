@@ -10,7 +10,9 @@ are elicited and with whom requirements are agreed; neither is a process.
 
 | Work product | Outcomes it serves | Source |
 |---|---|---|
-| the preliminary life cycle concepts, the problem and opportunity space and the selected solution class | context defined | the business or mission analysis process |
+| the product need assessment | context defined | the business or mission analysis process |
+| the life cycle concepts: the operational concept and others | context defined | the business or mission analysis process |
+| the selected solution class: the decision record | context defined | the business or mission analysis process |
 | the commitment / agreement | context defined, constraints identified | the acquisition process; the supply process |
 | the customer request | context defined, constraints identified, agreement achieved | the acquirer; the stakeholders |
 | the validation constraints | constraints identified | the validation process |
@@ -24,7 +26,7 @@ are elicited and with whom requirements are agreed; neither is a process.
 | Work product | Outcomes it serves | Receiver |
 |---|---|---|
 | the system: an enabling system of the definition | enabling systems available | the validation process, for the enabling system to be confirmed fit for its intended use |
-| the product needs assessment | needs defined | the acquisition process |
+| the product need assessment | needs defined | the acquisition process |
 | the context of use, the operational scenarios and the operational concept | context defined | the system/software requirements definition process |
 | the life cycle concepts: the operational concept and others | context defined | the architecture definition process |
 | the analysis question: the problem, its goals and the fidelity required | requirements defined | the system analysis process |

@@ -8,6 +8,7 @@ The outcomes are those `references/process.md` names.
 |---|---|---|
 | the business goals | response given | the portfolio management process |
 | the market analysis report | response given | the business or mission analysis process; the portfolio management process |
+| the product need assessment | response given | the business or mission analysis process |
 | the selected solution class: the decision record | response given | the business or mission analysis process |
 | the request for proposal | response given | the acquirer |
 | the communication record: with the acquirer | response given, obligations satisfied | the acquirer |

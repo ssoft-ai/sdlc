@@ -10,7 +10,7 @@ later one.
 | the business goals | request prepared, supplier selected | the portfolio management process |
 | the market analysis report | request prepared | the business or mission analysis process |
 | the selected solution class: the decision record | request prepared | the business or mission analysis process |
-| the product needs assessment | request prepared | the stakeholder needs and requirements definition process |
+| the product need assessment | request prepared | the business or mission analysis process; the stakeholder needs and requirements definition process |
 | the stakeholder requirements | request prepared, product accepted | the stakeholder needs and requirements definition process |
 | the product requirements and the service requirements | request prepared, agreement established | the system/software requirements definition process; the supplier, for the requirements it developed |
 | the infrastructure requirements, for an infrastructure element acquired | request prepared | the infrastructure management process |
@@ -44,7 +44,7 @@ later one.
 
 | Work product | Outcomes it serves | Receiver |
 |---|---|---|
-| the product needs assessment | request prepared | the decision management process |
+| the product need assessment | request prepared | the decision management process |
 | the stakeholder requirements, the product and service requirements, the infrastructure requirements, the system element description, the asset specification | request prepared, agreement established | the supplier, in the request for supply and in the agreement |
 | the acceptance criteria | request prepared, agreement established, product accepted | the supplier, in the request for supply and in the agreement; the quality management process |
 | the analysis report: the options compared and the analysis of the supplier's progress | request prepared, product accepted | the decision management process; the project assessment and control process |
