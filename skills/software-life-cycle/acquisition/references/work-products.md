@@ -33,7 +33,7 @@ The supplier, the potential suppliers and the stakeholders are parties, not proc
 | the service level agreement: of a service the supplier runs | agreement established, product accepted | the supplier |
 | the change request | agreement established | the supplier; the project assessment and control process; the portfolio management process, for a redirection, a suspension or a cancellation |
 | the customer request: a new or changed requirement | agreement established | the stakeholders |
-| the meeting support record: the meeting agenda and minutes | product accepted | the supplier |
+| the meeting minutes: with the agenda | product accepted | the supplier |
 | the progress report | product accepted, obligations satisfied | the supplier |
 | the review minutes: of the acceptance reviews the transition process supports | request prepared, product accepted | the transition process |
 | the tracking system | product accepted, obligations satisfied | the infrastructure management process |
@@ -62,7 +62,7 @@ The supplier, the potential suppliers and the stakeholders are parties, not proc
 | the commitment / agreement: a commitment or the accepted licence and terms of service | agreement established | the supplier; the project assessment and control process; the stakeholder needs and requirements definition process; the implementation process |
 | the change request | agreement established | the supplier; the configuration management process; the project planning process |
 | the communication record: with the supplier | supplier selected, product accepted, obligations satisfied | the supplier |
-| the meeting support record: the meeting agenda and minutes | product accepted | the supplier |
+| the meeting minutes: with the agenda | product accepted | the supplier |
 | the progress report | product accepted, obligations satisfied | the project assessment and control process |
 | the review minutes | request prepared, product accepted | the project assessment and control process |
 | the data and the open items for the supplier | obligations satisfied | the supplier |
