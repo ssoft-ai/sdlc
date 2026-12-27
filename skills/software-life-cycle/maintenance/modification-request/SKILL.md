@@ -97,7 +97,7 @@ Move the request between its states only by the transitions below, recording wit
 
 | Transition | Performed by | Starts when | Completed by |
 |---|---|---|---|
-| Submit | the agent, or whoever else records the request, such as its requester | a request to modify the system in use reaches maintenance from the acquirer, a user or a process, such as an explicit request of the user or the analysis of a problem that calls for an enhancement | the request in the place the project keeps its modification requests, holding each element whose condition holds, and the requester given the feedback the procedures for the requests set |
+| Submit | the agent, or whoever else records the request, such as its requester | a request to modify the system in use reaches maintenance from the acquirer, a user or a process, such as an explicit request of the user or the analysis of a problem that calls for an enhancement | the request in the place the project keeps its modification requests, holding each element whose condition holds, and the requester given the feedback the maintenance strategy or the problem management plan sets |
 | Analyse | those who analyse the request, the agent among them | the steps from Analysis to Options of `maintenance` are complete for the request, and the step Record of analysis has recorded their results | the Classification and the Priority confirmed or corrected by the analysis, the Analysis and the Recommendation recorded, and the request presented to those who decide on it |
 | Approve | the party that approves the option; the agent, who records the approval | the approval of an option of the request is obtained as the step Approval of `maintenance` requires | the Decision recorded |
 | Confirm | the agent, with the verification process | the modification is carried out, and the step Confirmation of `maintenance` shows its criteria met, with each requirement for closing the request that the Expected response holds | the Confirmation recorded |
@@ -113,7 +113,7 @@ Do the work on the request by the tasks of `maintenance`; the steps below add wh
 
 | Step | What the agent does |
 |---|---|
-| Place | Keep the request where the project keeps its modification requests, under the procedures the step Problem procedures of `maintenance` defines |
+| Place | Keep the request where the project keeps its modification requests, as the maintenance strategy or the problem management plan sets |
 
 ## Checks
 
@@ -130,7 +130,7 @@ Check the request by the criteria below.
 |---|---|
 | the customer request | the broader request of a customer, such as for new development or for information; its request to modify the system in use is a modification request |
 | the problem report | records a problem the request relates to, such as one it corrects or whose analysis raised it, and is referred to under its Related |
-| the maintenance procedure | sets how the requests are received, recorded and tracked and how their requesters receive feedback, with the schemes of identifiers, categories and priorities the request takes |
+| the maintenance strategy; the problem management plan | set how the requests are received, sorted and tracked, and how their requesters receive feedback |
 | the configuration item | holds the release and the version the request concerns, and takes the modification |
 | the analysis report | holds the request with the results of its analysis, its options and the chosen solution, where the project records the analysis apart from the request |
 | the configuration record | records the decision on the option, as the step Decision record of `maintenance` requires |

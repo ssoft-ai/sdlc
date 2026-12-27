@@ -1,6 +1,6 @@
 ---
 name: customer-support-procedure
-description: Forms and keeps the customer support procedure - how the users of a product get help, from whom, by which channel and how fast, and how their questions, requests and complaints are answered -, such as a support page, a help section of a readme or the handbook of a support team, what it holds, its states, how it is checked, and an example. Use when it is to be said where users ask for help, what is supported and until when; when a support channel, its hours or its answers are set up or changed; when requests go unanswered or it is unclear who answers; when complaints need a way of their own. Not for answering a particular request, the way of a bug inside the project, nor for how the product is used.
+description: Forms and keeps the customer support procedure - how the users of a product get help, from whom, by which channel and how fast, and how their questions, requests and complaints are answered -, such as a support page, a help section of a readme or the handbook of a support team, what it holds, its states, how it is checked, and an example. Use when it is to be said where users ask for help and what they get help with; when a support channel, its hours or its answers are set up or changed; when requests go unanswered or it is unclear who answers; when complaints need a way of their own. Not for answering a particular request, the way of a bug inside the project, nor for how the product is used.
 metadata:
   sdlc-refines: operation
   sdlc-level: work-product

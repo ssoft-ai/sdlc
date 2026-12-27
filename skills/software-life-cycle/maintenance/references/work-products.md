@@ -37,7 +37,7 @@ The acquirer, the users, the personnel of operation and maintenance, and the oth
 | Work product | Outcomes it serves | Receiver |
 |---|---|---|
 | the system: an enabling system of maintenance | enabling systems available | the validation process, for the enabling system to be confirmed fit for its intended use |
-| the maintenance strategy | elements available, needs reported | the disposal process |
+| the maintenance strategy | elements available, needs reported | the disposal process; the acquirer and the users, for the versions supported |
 | the product release strategy | elements available | the supply process, where the product is supplied under an agreement; the disposal process |
 | the release plan | elements available | the configuration management process |
 | the installation plan: of the modifications | elements available | the transition process |
