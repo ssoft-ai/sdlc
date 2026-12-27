@@ -51,6 +51,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [product-need-assessment] Added the skill of a case for or against building something
 - [operational-concept] Added the skill of the operational concept
 - [stakeholder-requirements] Added the skill of the stakeholder requirements
+- [life-cycle-policy-and-procedure] Added the skill of the rules all work of a project follows
 
 ### Changed
 
