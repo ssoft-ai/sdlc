@@ -1,6 +1,7 @@
 # An AI system
 
-These rules add to `SKILL.md` for an AI system, as `SKILL.md` defines one. For an element of an AI
+These rules add to `SKILL.md` for an AI system.
+Do not treat a system as an AI system on the ground that the agent doing the work is itself an AI. For an element of an AI
 system that is traditional software or a traditional information system, you may do the work
 without them.
 
@@ -12,6 +13,12 @@ without them.
 | knowledge acquisition | locating, collecting and refining knowledge, and converting it into a form a knowledge-based system can process further |
 | data drift | operational data departing from the data the model was trained on |
 | concept drift | a change bearing on the outcome the model is meant to give |
+
+## The choice of an AI system
+
+Where a concept being considered would make the system an AI system, have the
+chosen concept state whether the system is to be an AI system or a traditional one, and present that choice for the decision at the gate of Concept after the feasibility study, with the
+requirements, the risks, the business needs and the stakeholders' needs it rests on.
 
 ## Stages
 
@@ -92,8 +99,8 @@ technical failures.
 
 You should specify the requirements of an AI system iteratively and flexibly - specification,
 demonstration prototype, refinement -, with knowledge specifications, behaviour modelling and design
-for usability. A gap or an unforeseen situation found in use is a changed condition, as `SKILL.md`
-treats one.
+for usability. A gap or an unforeseen situation found in use is a changed condition, as
+"What waits for a decision" of `SKILL.md` treats one.
 
 When you present to stakeholders the decisions of a system using a machine learning model, or
 the test results of a model, state that those decisions are probabilistic and not always

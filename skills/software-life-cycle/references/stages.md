@@ -1,7 +1,7 @@
 # Outputs of the stages
 
-Under the default life cycle model the exit criteria of a stage rest on these outputs, as
-`SKILL.md` states.
+Under the default life cycle model the exit criteria of a stage rest on these outputs, as `references/life-cycle.md`
+states.
 
 ## Outputs of every stage
 
