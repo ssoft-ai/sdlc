@@ -73,6 +73,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [javascript-source-code] Added the skill of JavaScript source code
 - [quicktest-software-test-procedure] Added the skill of tests of QML components with Qt Quick Test
 - [cpp-interface-description] Added the skill of C++ interfaces and of what a change of them breaks
+- [gitlab-implementation-procedure] Added the skill of GitLab CI/CD pipelines
 
 ### Changed
 
