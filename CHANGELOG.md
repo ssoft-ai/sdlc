@@ -140,6 +140,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - [handling-and-storage-guide] Added the skill of where things are kept and got back
 - [retirement-request] Added the skill of asking to take something out of use
 - [disposal-record] Added the skill of what was removed and what is left
+- [build-list] Added the skill of what a build was put together from
 
 ### Changed
 
