@@ -19,8 +19,8 @@ Outcomes served: obligations satisfied, responsibility transferred.
 | Payment | Confirm to the acquirer that the payment, or whatever else was agreed in return, was received |
 | Acceptance | Have the acceptance of each delivery documented as the agreement says, and keep the acceptance record of the acquirer |
 | Transfer | Hand the product and the responsibility for it over to the acquirer, or to whom the agreement names |
-| Transfer recorded | Record what was handed over, such as source code, access or operation, to whom and when |
-| What stays | You should name what the project still answers for afterwards, such as a warranty |
+| Transfer recorded | Record the transfer in the delivery record |
+| What stays | Name what the project still answers for afterwards, such as a warranty |
 | Open points | Name each point that keeps the agreement open |
 | Closure | Close the agreement once the deliveries are accepted, the payment is confirmed, the transfer is done and no point is open |
 | Record of closure | Give the acquirer the record of closure |

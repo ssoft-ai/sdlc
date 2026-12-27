@@ -73,5 +73,5 @@ The acquirer is a party, not a process.
 | the installation record | product provided | the acquirer; the configuration management process |
 | the problem report | product provided | the acquirer; the quality assurance process |
 | the confirmation of payment | obligations satisfied | the acquirer |
-| the record of transfer | responsibility transferred | the acquirer or the party the agreement names |
+| the delivery record: the record of a transfer | responsibility transferred | the acquirer or the party the agreement names |
 | the record of closure of the agreement | obligations satisfied | the acquirer; the portfolio management process |

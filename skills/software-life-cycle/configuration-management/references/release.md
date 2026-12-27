@@ -12,6 +12,6 @@ Outcomes served: releases approved.
 | Approval record | Record the approval of each release, with the release criteria checked, in the product release approval record |
 | Status report | You should give with a release the configuration status report comparing it with the earlier releases |
 | Tracking | Track and manage the releases and the deliveries |
-| Delivery record | Record each delivery - what was delivered, to whom and when - in the delivery record |
+| Delivery record | Record each delivery in the delivery record |
 | Master copies | Keep master copies of the code and the documentation for the whole life of the product |
 | Every element | Keep master copies of every system element that can be copied for the whole life of the system, and handle, store, pack and deliver the elements according to the policy of the organizations involved |
