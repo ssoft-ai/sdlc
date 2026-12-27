@@ -1,6 +1,6 @@
 ---
 name: acquisition-plan
-description: Forms and keeps the acquisition plan - what a project obtains from others, why that way, from whom, by when, for how much and how it is accepted -, such as a make-or-buy paper for a need already decided on, a procurement or sourcing plan or a few lines on a tool to be bought, what it holds, its states, how it is checked, and an example. Use when it is planned to buy, order or have something built; when it is laid down how a supplier will be chosen, watched and paid; when a budget for an order is asked for. Not for the request sent to suppliers, for the agreement with one, for the comparison of libraries for a small need, or for the plan of the project as a whole.
+description: Forms and keeps the acquisition plan - what a project obtains from others, why that way, from whom, by when, for how much and how it is accepted -, such as a make-or-buy paper for a need already decided on, a procurement or sourcing plan or a few lines on a tool to be bought, what it holds, its states, how it is checked, and an example. Use when it is planned to buy, order or have something built; when it is laid down how a supplier will be chosen, watched and paid; when it is worked out what an order costs and how it is paid. Not for the request sent to suppliers, for the agreement with one, for the comparison of libraries for a small need, or for the plan of the project as a whole.
 metadata:
   sdlc-refines: acquisition
   sdlc-level: work-product
