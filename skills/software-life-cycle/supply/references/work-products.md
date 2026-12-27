@@ -7,7 +7,7 @@ The acquirer is a party, not a process.
 
 | Work product | Outcomes it serves | Source |
 |---|---|---|
-| the business goals | response given | the portfolio management process |
+| the organization strategy: the business goals | response given | the portfolio management process |
 | the market analysis report | response given | the business or mission analysis process; the portfolio management process |
 | the product need assessment | response given | the business or mission analysis process |
 | the decision record: the selected solution class | response given | the business or mission analysis process |

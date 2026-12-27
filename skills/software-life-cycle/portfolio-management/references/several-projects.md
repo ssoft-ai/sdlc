@@ -1,22 +1,24 @@
 # Several projects
 
-## Defining and authorizing projects
+These rules add to `SKILL.md` and to `references/assessing.md`.
 
-Outcomes served: projects defined, resources allocated, projects sustained.
+## Choosing and starting projects among others
+
+Outcomes served: opportunities qualified, projects defined, resources allocated.
 
 | Step | What the agent does |
 |---|---|
-| Categories | Group the projects of the portfolio, the potential ones included, into the categories of the portfolio management methods, and keep the record of the portfolio by category |
-| Balance | Calculate and balance the resources and the budgets among the selected projects, and record their aggregated allocation to the projects approved |
-| Interactions | Identify the interactions and interdependencies between projects that each project needs to manage or support, enabling systems and system elements used by other projects too included |
-| Enterprise architecture | You should understand each project in the context of the enterprise architecture: the interactions and constraints it places on the project |
-| Measures | You should keep a store of measures and measurements common to all projects, as an element of portfolio management |
+| Categories | Where the portfolio management methods set categories, group the projects by them, the potential ones included, and keep the portfolio record by them |
+| Balance | Calculate the resources and the budgets of the selected projects together, balance them, and record how they are divided among the projects approved |
+| Dependencies | Identify for each project the interactions with other projects it has to manage or support, such as an enabling system or a system element that both use |
+| Wider architecture | You should see each project in the context of the enterprise architecture, for the interactions and the limits this sets it |
+| Common measures | You should keep a common store of measures and measurements for all projects |
 
-## Assessing the portfolio
+## The portfolio as a whole
 
 Outcomes served: projects sustained, projects redirected or terminated.
 
 | Step | What the agent does |
 |---|---|
-| Priorities | Refine the priorities of the projects by the integral indicator of the portfolio management methods, or by a need of the organization recorded with its grounds |
-| Optimization | Optimize and balance the portfolio so that it best meets the strategic goals of the organization within its constraints, refining the composition of the portfolio and the allocation of resources and budget among its projects, each change presented for decision |
+| Priorities | Refine the priorities of the projects by the integral indicator of the methods, or by a need of the organization with its grounds |
+| Best use | Refine which projects the portfolio holds, and how resources and budget are divided among them, so that it reaches the strategic goals best within its limits |

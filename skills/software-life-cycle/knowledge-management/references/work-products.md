@@ -9,7 +9,7 @@ The users of an asset, those who know or need something, the participants of the
 
 | Work product | Outcomes it serves | Source |
 |---|---|---|
-| the business goals | strategy defined | the portfolio management process |
+| the organization strategy: the business goals | strategy defined | the portfolio management process |
 | the asset management plan in force, the asset management strategy in force | strategy defined, taxonomy defined | this process |
 | the reuse strategy in force | strategy defined, knowledge developed, knowledge available, use analysed | this process |
 | the reuse policy in force | strategy defined, knowledge developed, knowledge available | this process |

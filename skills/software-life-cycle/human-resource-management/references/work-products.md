@@ -22,7 +22,7 @@ The party that leads the organization, the personnel and the project teams with 
 | the training record in force | people provided, skills developed | this process |
 | the training evaluation report | people provided, skills developed | this process, from the evaluation of the benefit of training |
 | the personnel record in force | people provided, skills developed | this process |
-| the roles of the project team, with the responsibility, accountability and authority of each; the need for knowledge and competence in AI | skills identified, people provided | the portfolio management process |
+| the project authorization record: the roles of the project team, with the responsibility, accountability and authority of each, and the need for knowledge and competence in AI | skills identified, people provided | the portfolio management process |
 
 ## Outputs
 
