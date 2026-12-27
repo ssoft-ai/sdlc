@@ -14,7 +14,7 @@ The project's stakeholders are parties outside the project or within the organiz
 | the customer request | plans defined | the acquirer |
 | the contract | plans defined | the acquisition process; the supply process |
 | the project authorization record | plans defined, roles defined, plans activated | the portfolio management process, for the scope, the goals, the means and the authority of the project |
-| the commitment / agreement | resources requested, plans activated | the human resource management process, for the commitment of resources |
+| the commitment record | roles defined, resources requested | the human resource management process |
 | the portfolio record: the decisions on the project | plans activated | the portfolio management process: the authorization, redirection, suspension, cancellation or closure of the project |
 | the quality goals | plans defined | the quality management process |
 | the quality plan | plans defined | the quality assurance process |
@@ -61,6 +61,7 @@ The project's stakeholders are parties outside the project or within the organiz
 | the infrastructure plan: the development environment, the delivery and the support the project needs | plans defined, resources requested | the infrastructure management process |
 | the resource request: the project's need for personnel | roles defined, resources requested | the human resource management process |
 | the resource request: the project's need for funds | resources requested | the portfolio management process |
+| the commitment record | roles defined, resources requested | the project assessment and control process |
 | the project plan: the handling of changes | plans defined, plans activated | every process that carries out the project's work under its plans; the configuration management process, for the versions of documents and outputs |
 | the documentation requirements | plans defined | the information management process |
 | the acquisition plan | plans defined, resources requested | the acquisition process; the infrastructure management process; the knowledge management process |

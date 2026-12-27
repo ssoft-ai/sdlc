@@ -21,6 +21,7 @@ None of them is a process.
 | the contract review record | assessment results available, deviations analysed, actions defined | the supply process |
 | the contract | assessment results available, progress analysed | the acquisition process; the supply process |
 | the commitment / agreement | assessment results available, deviations analysed, status communicated, goals achieved | the acquisition process; the supply process |
+| the commitment record | assessment results available, resources assessed | the project planning process |
 | the quality measure | assessment results available, progress analysed | the quality management process; the measurement process |
 | the quality plan | assessment results available, progress analysed | the quality assurance process |
 | the quality management policy and procedure | assessment results available, progress analysed | the quality management process |
