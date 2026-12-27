@@ -1,19 +1,12 @@
 # Supplying an AI system
 
-These rules add to `SKILL.md` where the product supplied is an AI system, as `software-life-cycle`
-defines one, under an agreement the parties negotiate.
-
-## Establishing and maintaining the agreement
+These rules add to The response of `references/responding.md` and to Making the agreement of `references/agreement.md`.
 
 Outcomes served: response given, agreement established.
 
-When you prepare the response to a request or establish the agreement, you should propose
-that the project and the acquirer negotiate and agree:
+You should propose to the acquirer to agree on:
 
-- a proof of concept, to start the development of the AI system before it is deployed;
-- the provision, collection or acquisition of data sets sufficient for machine learning;
-- the monitoring of the AI system in operation, in case its performance starts to change with the
-  operational data, the measures to stop such a change, or the monitoring together with those
-  measures;
-- the analysis and the improvement of the AI system to remove any deviation from the required
-  performance.
+- a proof of concept, before the AI system is developed for use;
+- who provides, collects or acquires data sufficient for machine learning;
+- how the AI system is watched in use for a performance that changes with the data it meets, and what is done against it;
+- how the AI system is analysed and improved where it departs from the performance required.
