@@ -39,7 +39,7 @@ party whose accountability and authority this process defines.
 | the stakeholder requirements | opportunities qualified, projects sustained, projects redirected or terminated | the project planning process |
 | the commitment / agreement | opportunities qualified | the project planning process, for the project's authority |
 | the project plan, authorized | resources allocated, authority defined, projects sustained, projects redirected or terminated | the project planning process |
-| the risk management plan | projects sustained, projects redirected or terminated | the risk management process, with the risks an assessment finds, those specific to AI included |
+| the risk record: the risks of the portfolio and those an assessment finds | projects sustained, projects redirected or terminated | the risk management process |
 | the portfolio management methods | opportunities qualified, projects sustained | organization management, for decision; the business or mission analysis process, for the portfolio's criteria |
 | the record of the portfolio: the projects recommended, under way with their assessments, potential with their priority, rejected, to be stopped or otherwise not recommended, awaiting information for analysis, closed | opportunities qualified, projects defined, resources allocated, projects sustained, projects redirected or terminated, projects closed | organization management |
 | the roles of the project team, with the responsibility, accountability and authority of each; the need for knowledge and competence in AI | authority defined, resources allocated | the human resource management process |

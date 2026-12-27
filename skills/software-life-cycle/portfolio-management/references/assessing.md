@@ -13,7 +13,7 @@ Outcomes served: projects sustained, projects redirected or terminated.
 | Deviations | Identify promptly where the current indicators of a project or of the portfolio depart from the planned ones, pass the corrective actions on a project to the project assessment and control process, and record those on the portfolio as a change request of the portfolio |
 | Record | Record each assessment with its grounds in the review minutes, and the project's assessment in the record of the portfolio, a project to be stopped marked as such |
 | Report | Report each assessment to the organization as the progress report of the project, with a report on the execution of the portfolio as a whole where it holds other projects too |
-| Risks | Pass the risks to a project that the assessment finds to the risk management process, for its risk management plan |
+| Risks | Pass the risks to a project that the assessment finds to the risk management process, for its risk register |
 | Process departures | Name each departure from the life cycle policy, processes and procedures that the assessment finds to the life cycle model management process, for the process repository |
 | Portfolio change | Record each proposed change of the portfolio - a project added, removed or corrected, a priority changed, resources reallocated among projects - as a change request of the portfolio, and present it for decision |
 | Decision record | Record each decision of this file, such as a continuation, a redirection, a suspension, a cancellation or a change of the portfolio, with who decided and its grounds, as the record of the portfolio decision |

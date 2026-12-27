@@ -27,8 +27,8 @@ None of them is a process.
 | the quality plan | assessment results available, progress analysed | the quality assurance process |
 | the quality policy | assessment results available, progress analysed | the quality management process |
 | the review plan | assessment results available, progress analysed | this process, from the strategy for assessment and control |
-| the risk management plan | assessment results available, progress analysed | the project planning process; the risk management process |
-| the risk mitigation plan | assessment results available, progress analysed | the risk management process |
+| the risk management plan | assessment results available, progress analysed | the risk management process |
+| the risk record: the responses | assessment results available, progress analysed | the risk management process |
 | the customer request | assessment results available, progress analysed | the acquirer |
 | the configuration record | progress analysed, actions defined, progress agreed | the configuration management process, for the baseline the acquirer is to consent to |
 | the training record | roles assessed | the human resource management process |

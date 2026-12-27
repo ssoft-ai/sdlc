@@ -16,7 +16,7 @@ The outcomes are those `references/process.md` names.
 | the personnel evaluation record | response given | the human resource management process |
 | the proposal review record | response given | the decision management process, for the decision on the proposal |
 | the risk management plan | agreement established | the risk management process |
-| the risk analysis report | response given, agreement established, obligations satisfied | the risk management process |
+| the risk record | response given, agreement established, obligations satisfied | the risk management process |
 | the record of meeting the licence conditions: of the third-party components the product includes | agreement established, product provided | the acquisition process |
 | the change request | agreement established | the acquirer; the project assessment and control process; the portfolio management process, for a redirection, a suspension or a cancellation |
 | the meeting support record: the meeting agenda and minutes | obligations satisfied | the acquirer |
@@ -44,7 +44,7 @@ The outcomes are those `references/process.md` names.
 | the stakeholder requirements | response given, product provided | the stakeholder needs and requirements definition process |
 | the proposal review record | response given | the decision management process |
 | the supplier proposal response: the response to the request | response given | the acquirer |
-| the risk analysis report | response given, agreement established, obligations satisfied | the risk management process |
+| the risk record | response given, agreement established, obligations satisfied | the risk management process |
 | the contract review record: of the review of the contract and of each joint review | agreement established | the project assessment and control process |
 | the contract | agreement established | the acquirer; the project assessment and control process; the project planning process; the quality management process; the transition process; the operation process; the verification process, for the technical reviews; the validation process, for who performs the validation and the duties the agreement sets |
 | the commitment / agreement: a commitment or the licence and the published terms of support | agreement established | the acquirer; the project assessment and control process; the stakeholder needs and requirements definition process; the implementation process |

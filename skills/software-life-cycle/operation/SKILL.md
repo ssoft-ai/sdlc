@@ -26,7 +26,7 @@ under the organization's policy and procedures, where set.
 | operational environment | the environment the system is used in, such as the servers or the cloud resources that run it, or the users' machines |
 | operator | a person or an organization that performs the operations of the system; the agent, where the operator functions are assigned to it |
 | operator action | an action on the system in its operational environment, such as stopping or starting a service, a switch to a backup mode, a restoration from a copy, a contingency operation or a step of an operating procedure |
-| operating procedure | an approved instruction for a case of operation, such as an incident instruction, a recovery plan or a continuity plan |
+| operating procedure | an approved instruction for a case of operation, such as an incident instruction or a recovery plan |
 | operation strategy | the approach to operation and support the project records: the duties of the operators and of support, the environments and the constraints of operation, the operational standards, the operating procedures, the limits of the performance parameters and the plan of operation |
 | performance parameter | a measure of the system or of its services with the permissible limits the operation strategy sets, such as an error rate, a response time or an availability |
 | criteria for operational use | the criteria by which the conformance of the system to the agreed requirements is shown and each release is evaluated in its operational testing |
@@ -138,7 +138,7 @@ delivered, performance monitored, customer supported.
 | Criteria passed | Give the product operation guide, with the criteria for operational use, to the operators and the users, to the maintenance process, and to the transition process for its readiness review, and pass the criteria to the quality assurance process as quality criteria |
 | Risks of use | Identify and record the risks of the use of the product |
 | Risk monitoring | Monitor the risks of use continuously while the product is put into service and while it is operated, by the risk measures the risk management process provides |
-| Risks passed | Pass the risks of use to the risk management process in a risk analysis report and a risk category report |
+| Risks passed | Pass the risks of use to the risk management process as risk records |
 | Support service | Where no service is established through which the customers report problems, raise questions and receive assistance, establish one |
 | Support procedure | Record how the users and the operators get support in the customer support procedure, and give it to the transition process and, where the product is supplied under an agreement, to the supply process |
 
@@ -162,7 +162,7 @@ Outcomes served: enabling systems available, services delivered, performance mon
 | Limits | Identify and record each case where a performance parameter falls outside its permissible limits |
 | Their causes | You should look for the cause of unacceptable performance in all that bears on it, such as an error in the software, its configuration, its load, the elements worn past their service life, and the effect of the operational environment on the system and on the personnel, turnover, stress and operator fatigue included |
 | Contingency | Where necessary, perform contingency operations |
-| Contingency conduct | Perform a contingency operation by the pre-established procedures, such as the recovery plan the risk management process provides, often together with the continuity plan, its steps and the shutdown of system elements where it requires them included |
+| Contingency conduct | Perform a contingency operation by the pre-established procedures, such as the recovery plan the risk management process provides, with its steps for going on with the work meanwhile and the shutdown of system elements where it requires them |
 | Incident | Where an operational incident arises, take the actions the approved operating procedures prescribe for it, to restore normal operation |
 
 ## Managing operation results
