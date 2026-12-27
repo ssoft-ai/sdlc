@@ -50,7 +50,7 @@ The processes that work to the architecture receive it as the architecture descr
 | the system element | views developed, concepts allocated, elements defined, traceability developed | the design definition process; the implementation process |
 | the software item | views developed, elements defined, baseline achieved | the design definition process; the implementation process |
 | the database design | views developed, elements defined, baseline achieved | the design definition process |
-| the customer manual: the preliminary user documentation | aligned with the requirements | the design definition process |
+| the user documentation: preliminary | aligned with the requirements | the design definition process |
 | the software integration test plan: the preliminary test requirements and the software integration schedule | baseline achieved | the design definition process; the integration process; the verification process |
 | the verification report | candidates evaluated | the verification process |
 | the communication record | baseline achieved | the stakeholders |
