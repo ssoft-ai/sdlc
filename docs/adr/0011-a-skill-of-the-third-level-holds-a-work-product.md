@@ -32,9 +32,10 @@ A work product takes the name that suits its work, chosen with ISO/IEC/IEEE 1528
 assessment model and ISO/IEC 5338 as references, and carries it alike in every skill; a skill of the
 level carries the name of its work product.
 
-A skill of the level is complete as ADR-0004 has every skill: it holds every element
-ISO/IEC/IEEE 15289, the life cycle standards and the standards refining its process give its work
-product, and loses a line only on evidence.
+A skill of the level teaches to make its work product well: brief, useful to its readers, and free
+of what they cannot use. Its `SKILL.md` holds the workflow and the rules by which the content is
+told right from wrong. The rest stands in its references, the elements the standards give the work
+product complete, as ADR-0004 states.
 
 A statement stands by its subject, not by the process performing the work it describes. A statement
 holding only for a particular work product stands in the skill of that work product. A statement
@@ -60,6 +61,11 @@ This record supersedes ADR-0010.
   repeated among them.
 - **A skill per kind of work done on every work product, such as a review or debugging.** Its
   criteria for each work product would be listed case by case, which ADR-0008 rules out.
+- **The elements as the body of the skill.** On tasks written for the measurement, documents formed
+  by such skills were longer by about a quarter than those formed without a skill and met about as
+  many criteria.
+- **The form of a document in `SKILL.md`.** Measured so, but of use only where a document is formed
+  and the project sets no form. There the agents opened a reference file named under that condition.
 - **Work products in the `references/` of their process skills.** Leaves a language or a tool with
   no work product to refine, and loads every work product of a process wherever the process
   applies.
@@ -73,6 +79,9 @@ This record supersedes ADR-0010.
 
 ## Consequences
 
+- Measured on documents before the workflow was required, skills with rules and a form giving each
+  fact a place of its own met more criteria than those with the elements; with a form whose parts
+  overlap they did not. A steady gain over the ancestors of the skill alone is not shown.
 - The rules of a work product are found in its skill. A method's rules are spread over the work
   products it shapes.
 - Each skill of the level is filed against `docs/requirements/skill.md` under its work product, and

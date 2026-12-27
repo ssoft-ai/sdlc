@@ -53,10 +53,16 @@ metadata:
 
 ## What a skill holds
 
-- A line stands in a skill because the work of that skill needs it; where it came from is no
-  reason for it to stand there. Need is never judged by reading the skill: a process skill holds
-  every item of its process, and a work-product skill every element of its work product
-  (`catalog.md`).
+- `SKILL.md` teaches the work: its workflow, and the rules by which its result is told to be right.
+  A line stands there because the work needs it; where it came from is no reason.
+- Each step of the workflow states what it takes, what it gives and what holds before the next
+  begins. The workflow states what has to exist before the work, and what the agent does where that
+  is missing. A language-or-tool skill holds what it changes of the workflow it refines.
+- A rule by which content is told to be right leads different readers of the same text to the same
+  answer.
+- What the standards list stands in the reference files, complete: every item of its process in a
+  process skill, every element of its work product in a work-product skill (`catalog.md`).
+  `SKILL.md` takes from it what a step or a rule needs.
 - A statement stands in the most general skill whose work it belongs to. A statement whose subject
   is a particular work product, language or tool stands in the skill of that subject, and in no
   other skill. The `description` may still use any word a request for the skill's work carries.
@@ -67,10 +73,9 @@ metadata:
   who acts, what is done, to what, under which condition, with which criterion or result, each
   member of an enumeration, each limit and each exception. A line may carry items where each can
   be restored from it whole.
-- A line meeting every other requirement of this file is removed only on a trace of a real task
-  showing it unused, misleading or in conflict with another line, and the change removing it
-  cites that trace. No such line is removed before the skeleton is complete. The size of a skill
-  is never capped.
+- An item of the reference material is removed only on a trace of a real task showing it unused,
+  misleading or in conflict with another, and the change removing it cites that trace. No such item
+  is removed before the skeleton is complete. The size of a skill is never capped.
 - A statement holding alike for the work products of several processes, such as how a review or
   debugging is done, stands in the skill of the process whose purpose it serves.
 - A rule a development method sets holds where the project has chosen the method; a method takes
@@ -80,8 +85,7 @@ metadata:
 - Where a list of cases in a skill is not fixed, the skill states what the cases share and gives the
   cases as examples, such as after "such as".
 - A skill may hold what no standard states, such as a convention, a practice of the field or the
-  command of a tool, where its work needs it. It contradicts none of the life cycle standards,
-  ISO/IEC/IEEE 15289 and the standards refining its process.
+  command of a tool, where its work needs it.
 - A skill holds in any project of any user. It names no source of its rules - no standard,
   clause or document - and no remark on a rule's source or its verification. It names no file,
   branch or path of this repository outside its own folder, and no rule of it relies on a part
@@ -102,28 +106,47 @@ metadata:
 | Part | Holds |
 |---|---|
 | Purpose | the goal of performing the process, stated in a sentence |
+| Workflow | the steps by which the process is performed on the work at hand, and the decisions taken on the way |
+| Checks | the rules, holding alike for the outputs of the process, by which they are told right from wrong |
 | Outcomes | the outcomes the life cycle standards give the process; each named and observable as an artifact produced, a change of state or a constraint met |
-| Activities and tasks | how the outcomes are reached, the base practices of the process among the tasks; each task tied to the outcomes it contributes to |
+| Activities and tasks | the activities and tasks the life cycle standards give the process, its base practices among them; each task tied to the outcomes it contributes to |
 | Inputs | the work products the process uses, each with the outcomes it serves and its source: the process or the party outside the life cycle it comes from |
 | Outputs | the work products the process produces, each with the outcomes it serves and its receiver: the process or the party outside the life cycle it passes to |
 
-Inputs and Outputs stand in the skill's `references/work-products.md`, under the headings
+Purpose, Workflow and Checks stand in `SKILL.md`, the other parts in reference files. Inputs and
+Outputs stand in the skill's `references/work-products.md`, under the headings
 `## Inputs` and `## Outputs`, each a table whose first column, headed "Work product", names
 the work product and whose last column, headed "Source" or "Receiver", names where it comes
 from or goes to.
 
 ## Parts of a work-product skill
 
+`SKILL.md` holds the parts every work on the product needs:
+
 | Part | Holds |
 |---|---|
 | Purpose | what the work product is for, the outcomes it serves and who reads it |
-| Content | the elements the work product holds, each with the condition under which it is required and what makes it complete |
-| States | the states the work product passes through from its creation to its disposal |
-| Transitions | each transition between its states: who performs it, the result that completes it and the condition that starts it, such as a change of state of another work product |
-| Work | how the work on the work product is done, its forming first: the steps and the decisions taken on the way |
-| Checks | the criteria a check or a review of the work product applies to it |
-| Relations | the work products it relates to, with the relation to each |
-| Example | where the work product takes a form an example can show: a typical example of it, which the agent follows where the project sets no form of its own |
+| Work | the workflow of the work product: the steps by which it is formed and by which one already formed is changed, the rules by which its parts are written well and the decisions taken on the way |
+| Checks | the rules by which its content is told right from wrong, held against it before it is handed over |
+
+The references hold the parts read under a condition:
+
+| Part | Holds | Read where |
+|---|---|---|
+| Form | the few parts the work product takes, each with what stands in it; for a work product that is no document, how it is laid out; where an example can show it, a typical example | the agent forms one and the project sets no form of its own |
+| Content | the elements of the work product, each with the condition under which it is required and what makes it complete | an agreement, a standard or the user asks for particular elements |
+| States | the states the work product passes through from its creation to its disposal | the work approves, issues, replaces or ends the work product, or changes one already approved or issued |
+| Transitions | each transition between its states: who performs it, the result that completes it and the condition that starts it, such as a change of state of another work product | as the states |
+| Relations | the work products it relates to, with the relation to each | a change in the work product reaches another, or a change in another reaches it |
+
+- The rules name what the readers of the work product act or decide on, and keep out what they do
+  not, and what belongs to a work product made to fulfil it: a statement that another right
+  implementation would make untrue.
+- The rules, and not the form alone, say what a fact has to state to be complete, such as who does
+  a task and by when.
+- The form gives each fact a place of its own; a part that needs it elsewhere refers to it.
+- The form names only what nearly every such work product needs. An element it leaves out
+  counts as missing only where an agreement, a standard or the user asks for the elements.
 
 States and Transitions should be given as a state machine diagram where an agent follows it more
 readily than prose.
@@ -138,12 +161,12 @@ work product stands in its own documentation and in no skill.
 | Part | Holds |
 |---|---|
 | Purpose | the language or the tool, the work product, and the work the skill applies to |
+| Form | the parts the language or the tool sets, their order, and a typical example |
 | Content | the construct, the field or the file that carries an element of the work product |
 | States | how the tool shows a state of the work product |
 | Transitions | the command or the act that performs a transition, and the result that shows it completed |
 | Work | the constructs and the commands to use or to avoid in the steps of the work |
 | Checks | the criteria the language or the tool adds, and the command that runs a check, with the result that passes it |
-| Example | a typical example of the work product in the language or the tool |
 
 ## Files and references
 
@@ -160,6 +183,18 @@ work product stands in its own documentation and in no skill.
 - A file of the skill, outside the folders of the skills it holds, is reached through
   `SKILL.md`, which names it by its path from the skill's folder, `<directory>/<file>`, alone in
   backticks, the directory standing directly inside the skill's folder.
-- Nothing is repeated across the files of a skill.
+- Nothing is repeated across the files of a skill, apart from what `SKILL.md` takes from the
+  reference material.
 - A skill refers in backticks to no skill outside its chain of `sdlc-refines`: it names neither
   a skill below it nor a skill beside it.
+
+## Review of a skill
+
+- A review carries out the workflow on a task of the kind the skill is for, with nothing but the
+  skill, the skills above it and the material of the task. A step that cannot be carried out as
+  written, or that gives nothing a later step or a reader uses, is a finding.
+- It holds the rules against a right result and a wrong one. A wrong result the rules let pass, and
+  a right one they turn down, are findings.
+- It compares the reference files with the standards last. A missing item is a finding on the
+  reference files and no reason to lengthen the workflow.
+- Agreement with the standards is no reason to accept a skill.

@@ -42,5 +42,5 @@ sources; it stays outside the skills.
 
 - A skill names no source, and a line is argued from the work it serves, not from where it
   came from.
-- What the work needs cannot yet be told apart from what it does not; until it can, a skill
-  holds its process in full, as ADR-0004 states.
+- What the work needs cannot yet be told apart from what it does not; until it can, the
+  reference files of a skill hold the items of its process in full, as ADR-0004 states.
