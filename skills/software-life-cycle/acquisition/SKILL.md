@@ -103,4 +103,4 @@ Carry out these steps for whatever is taken into the project, off the shelf or o
 | Presenting it | Do not present as acceptable what has an unmet condition or criterion no decision names |
 | Acceptance record | Record what was accepted, with its version and its source, when and by what decision, such as in the commit that adds a library |
 | Configuration | Place what was accepted under configuration management, for which the project answers from then on |
-| Register | Keep the supplier or the product in the list of those approved, where the project keeps one |
+| Register | Keep the supplier or the product approved in the preferred suppliers register, where the project keeps one |
