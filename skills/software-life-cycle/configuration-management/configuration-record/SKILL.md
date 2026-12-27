@@ -14,7 +14,7 @@ This skill refines `configuration-management` for its work product, the configur
 It holds each item under configuration management with its characteristics, its versions and its status, the baselines, each change of an item or a baseline with its reason and its authority, the approvals and the authorizations, the releases and the actions performed on the items, so that the history of each item is kept and each baseline can be restored.
 The change history of an item and the change control record, which holds the decisions on the changes, are parts of it.
 It takes the form the project keeps its configuration information in, such as the history of its version control system with the reviews of its merges and the tags of its baselines, a register of the items, a change log or a configuration management database, alone or together.
-The configuration status information is what it holds; the configuration status report, such as a changelog or release notes, reports from it and is another work product, as are the configuration items themselves, the change request, the product release approval record and the delivery record, to which it refers.
+The configuration status information is what it holds; the configuration status report reports from it and is another work product, as are the product release information, the configuration items themselves, the change request, the product release approval record and the delivery record, to which it refers.
 The terms and the tasks of `configuration-management` apply to the record; the rules below add what concerns the record itself, in whatever form it takes.
 
 ## Before the work

@@ -9,6 +9,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ### Added
 
 - [release-plan] Added the skill of the release plan
+- [product-release-information] Added the skill of changelogs, release notes and upgrade guides
 
 ## [0.3.0] - 2026-12-23
 
