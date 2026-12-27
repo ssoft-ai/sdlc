@@ -46,6 +46,6 @@ The suppliers are the links of the supply chain the configuration management req
 | the configuration item | items managed, baselines established, changes managed, status maintained, audits performed, releases approved | every process whose outputs are configuration items; the supply process; the continuous validation process, for the model, its earlier versions and the data it was trained on |
 | the change request: an agreed change, or a change the work needs in an accepted output of another process | changes managed | the implementation process; the design definition process; the process whose accepted output the change concerns |
 | the configuration record | items managed, baselines established, changes managed, status maintained, audits performed, releases approved | every process whose outputs are configuration items; the knowledge management process; the project assessment and control process; the quality assurance process |
-| the configuration status report | status maintained, audits performed | the stakeholders; the knowledge management process, for the users of assets |
+| the configuration status report | status maintained, audits performed | the stakeholders; the supply process, for the delivery; the knowledge management process, for the users of assets |
 | the product release approval record | status maintained, releases approved | the transition process; the supply process, for the delivery |
 | the delivery record | changes managed, status maintained, releases approved | the acquirer |
