@@ -7,7 +7,7 @@ Follow its form, and replace the names and the versions with those of the projec
 ````markdown
 # QML coding standard
 
-Approved by Olga Smirnova, maintainer, on 2026-11-02; earlier versions in the history of this file.
+Approved by Olga Smirnova, maintainer, on 2026-11-02.
 
 ## Scope
 
@@ -26,19 +26,6 @@ Qt 6.12.
 
 Both are those of Qt 6.12.
 
-`.qmlformat.ini`:
-
-```ini
-[General]
-IndentWidth=4
-MaxColumnWidth=120
-SortImports=true
-GroupAttributesTogether=true
-ObjectsSpacing=true
-FunctionsSpacing=true
-SingleLineEmptyObjects=true
-```
-
 `NormalizeOrder` stays off, as it sorts the members in another order.
 
 ## Names
@@ -49,7 +36,7 @@ SingleLineEmptyObjects=true
 
 ## Files
 
-- The imports stand in the order `qmlformat` gives them, with an empty line between the modules of Qt and those after them.
+- The imports stand in the order `qmlformat` gives them.
 - A module of Qt has no alias, except where its names collide with those of another: `import QtQuick.Templates as T` beside `import QtQuick.Controls`.
 
 ## Order of members
@@ -80,11 +67,6 @@ SingleLineEmptyObjects=true
 
 A comment says why, where the code cannot say it.
 
-## Storage
-
-The code is kept in this repository, the applications built from it with their release.
-The code is obtained by a clone of this repository, an application from the page of its release.
-
 ## Departures
 
 A warning is turned off for a line, with the reason above it:
@@ -99,3 +81,17 @@ text: hostName // qmllint disable unqualified
 The standard binds new and changed lines.
 A file that `qmlformat` changes outside the change at hand is not formatted as a whole; it is brought in line in a commit that changes nothing else.
 ````
+
+The settings, `.qmlformat.ini`:
+
+```ini
+[General]
+IndentWidth=4
+MaxColumnWidth=120
+SortImports=true
+SemicolonRule=always
+GroupAttributesTogether=true
+ObjectsSpacing=true
+FunctionsSpacing=true
+SingleLineEmptyObjects=true
+```

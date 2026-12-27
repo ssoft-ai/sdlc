@@ -7,7 +7,7 @@ Follow its form, and replace the names and the versions with those of the projec
 ````markdown
 # C++ coding standard
 
-Approved by Olga Smirnova, maintainer, on 2026-11-02; earlier versions in the history of this file.
+Approved by Olga Smirnova, maintainer, on 2026-11-02.
 
 ## Scope
 
@@ -24,48 +24,14 @@ C++23, built with GCC 12, Clang 19 or Visual Studio 2022, or a later version of 
 | clang-format 22 | `.clang-format` | `git clang-format <base>` for a change; `clang-format -i <files>` for a commit that formats whole files |
 | clang-tidy 22 | `.clang-tidy` | `clang-tidy -p build <files>` |
 
-`.clang-format`:
-
-```yaml
-BasedOnStyle: LLVM
-IndentWidth: 4
-ColumnLimit: 100
-PointerAlignment: Left
-AccessModifierOffset: -4
-AllowShortFunctionsOnASingleLine: Empty
-IncludeBlocks: Preserve
-SpacesBeforeTrailingComments: 2
-```
-
-`.clang-tidy`:
-
-```yaml
-Checks: '-*,bugprone-*,performance-*,-performance-enum-size,modernize-use-override,readability-identifier-naming'
-CheckOptions:
-  readability-identifier-naming.ClassCase: CamelCase
-  readability-identifier-naming.StructCase: CamelCase
-  readability-identifier-naming.EnumCase: CamelCase
-  readability-identifier-naming.ConceptCase: CamelCase
-  readability-identifier-naming.FunctionCase: lower_case
-  readability-identifier-naming.VariableCase: lower_case
-  readability-identifier-naming.ParameterCase: lower_case
-  readability-identifier-naming.EnumConstantCase: lower_case
-  readability-identifier-naming.NamespaceCase: lower_case
-  readability-identifier-naming.MemberCase: lower_case
-  readability-identifier-naming.MacroDefinitionCase: UPPER_CASE
-  readability-identifier-naming.PrivateMemberCase: lower_case
-  readability-identifier-naming.PrivateMemberSuffix: _
-```
+`requirements-dev.txt` installs both in these versions, for the editors and the pipeline.
 
 ## Names
 
-| Entity | Form | Example |
-|---|---|---|
-| type, concept | `CamelCase` | `FrameReader` |
-| function, variable, constant, static data member, enumerator, namespace | `lower_case` | `parse_frame`, `max_payload_size` |
-| private data member that is not static | `lower_case_` | `payload_` |
-| macro | `UPPER_CASE` with the name of the library | `TELEMETRY_EXPORT` |
-| file | `lower_case` after its main type or function | `frame_reader.h` |
+`.clang-tidy` holds the forms. Beyond them:
+
+- a macro begins with the name of the library: `TELEMETRY_EXPORT`;
+- a file is `lower_case` after its main type or function: `frame_reader.h`.
 
 ## Files
 
@@ -121,11 +87,6 @@ Functions: those that create an object, constructors and assignments, the destru
 - The value under test stands first: `EXPECT_EQ(actual, expected)`.
 - Names of gMock come in by `using ::testing::Return;`, not by `using namespace ::testing;`.
 
-## Storage
-
-The code is kept in this repository, the libraries built from it in the package registry of the project.
-The code is obtained by a clone of this repository, a library from that registry.
-
 ## Departures
 
 A check is turned off for a line with its reason: `// NOLINTNEXTLINE(bugprone-easily-swappable-parameters): the order is that of the protocol`.
@@ -135,3 +96,38 @@ A check is turned off for a line with its reason: `// NOLINTNEXTLINE(bugprone-ea
 The standard binds new and changed lines.
 A file is formatted as a whole only in a commit that changes nothing else.
 ````
+
+The settings, `.clang-format`:
+
+```yaml
+BasedOnStyle: LLVM
+IndentWidth: 4
+ColumnLimit: 100
+PointerAlignment: Left
+AccessModifierOffset: -4
+AllowShortFunctionsOnASingleLine: Empty
+IncludeBlocks: Preserve
+SpacesBeforeTrailingComments: 2
+```
+
+`.clang-tidy`:
+
+```yaml
+Checks: '-*,bugprone-*,performance-*,-performance-enum-size,modernize-use-override,readability-identifier-naming'
+CheckOptions:
+  readability-identifier-naming.ClassCase: CamelCase
+  readability-identifier-naming.StructCase: CamelCase
+  readability-identifier-naming.EnumCase: CamelCase
+  readability-identifier-naming.ConceptCase: CamelCase
+  readability-identifier-naming.FunctionCase: lower_case
+  readability-identifier-naming.VariableCase: lower_case
+  readability-identifier-naming.ParameterCase: lower_case
+  readability-identifier-naming.EnumConstantCase: lower_case
+  readability-identifier-naming.NamespaceCase: lower_case
+  readability-identifier-naming.MemberCase: lower_case
+  readability-identifier-naming.MacroDefinitionCase: UPPER_CASE
+  readability-identifier-naming.PrivateMemberCase: lower_case
+  readability-identifier-naming.PrivateMemberSuffix: _
+  readability-identifier-naming.TypeAliasCase: CamelCase
+  readability-identifier-naming.UnionCase: CamelCase
+```

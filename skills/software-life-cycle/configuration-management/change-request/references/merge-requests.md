@@ -9,7 +9,6 @@ Where a rule of the project on merge requests disagrees with a rule of this file
 |---|---|
 | Whole request | Offer a change that meets each criterion of the item it answers |
 | Part of a request | Where the change cannot meet each criterion of the item it answers, have the item split first, and answer the part |
-| Purpose of its own | You should offer apart the changes that can be reviewed, merged and reverted apart |
 | Current target | Before offering the change, put it onto the current version of the line it is to enter |
 | Checked | Offer the change once the checks the project declares pass on it as it stands, or name the check that fails and why |
 | Unfinished | Where the change is offered before it is finished, mark the merge request as a draft |
@@ -18,14 +17,8 @@ Where a rule of the project on merge requests disagrees with a rule of this file
 
 | Step | What the agent does |
 |---|---|
-| Title | State in the title what the change achieves, with the identifier of the item it answers where there is one |
-| Problem | State what is wrong or missing, what it costs and when it occurs, or, where the change answers no problem, its purpose |
-| Changes | State what changes for a user or for another part, not the files, which the difference shows |
-| Decisions | State each decision a reviewer would ask about, with the constraint that settled it |
-| Checks made | Name each check with a result that can be observed |
 | Passed checks | Mark a check as passed only once it has passed on the change |
-| Effects | Name what others have to do because of the change, such as those who use a changed interface |
-| Not done | Name what the change leaves undone or unchecked |
+| Not done | Name what the change leaves undone |
 | Passing figures | You should leave out a figure the next change makes wrong, such as the number of tests or the identifier of a change not yet merged |
 | Agreement | Bring the title and the description in line with the change after each correction of it |
 
@@ -46,7 +39,3 @@ Where a rule of the project on merge requests disagrees with a rule of this file
 | Upper requests | Where merge requests build on each other, check each upper one again on what it stands on once the one below it is merged |
 | Merged line | Leave no open merge request aimed at a deleted line: aim it at the line it is to enter before the deletion, unless the host does so |
 | Result | Establish by the state of the merge request and the target line that the merge took place, not by the exit status of a command alone |
-
-## Example
-
-Where you describe a merge request and the project has no form of its own, read `references/merge-request-example.md` and follow its form.

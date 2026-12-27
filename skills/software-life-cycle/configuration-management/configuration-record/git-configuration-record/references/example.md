@@ -9,7 +9,7 @@ A correction:
 ```text
 fix(booking): keep a slot that crosses midnight
 
-A slot from 23:30 to 00:30 is refused as too short: its length is
+A slot from 23:30 to 00:30 is refused with INVALID_SLOT: its length is
 computed from the times of the day, so it comes out negative.
 Compute the length from the full timestamps. The limits of 15 and
 480 minutes stay as they are.

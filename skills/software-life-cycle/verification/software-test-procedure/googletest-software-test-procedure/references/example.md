@@ -1,7 +1,7 @@
 # A typical test file
 
 The example below holds the unit tests of a function that takes a frame from the bytes received from a device: a length of 2 bytes, at most 1024, then the payload of that length.
-Follow its form: a suite named after the unit; a name stating the condition or the outcome; the input, the call and the evaluation apart; `ASSERT_*` before the value is accessed; the rejected inputs in a table, each with its name; the limits written from the requirement, not taken from the code.
+Follow its form: a suite named after the unit; a name stating the condition and the outcome; the input, the call and the evaluation apart; `ASSERT_*` before the value is accessed; the rejected inputs in a table, each with its name; the limits written from the requirement, not taken from the code.
 Replace the content with that of the test at hand.
 
 ```cpp
@@ -28,7 +28,7 @@ using ::testing::IsEmpty;
 
 constexpr std::byte operator""_b(unsigned long long value) { return static_cast<std::byte>(value); }
 
-TEST(ParseFrameTest, ReturnsPayloadAndBytesAfterIt) {
+TEST(ParseFrameTest, SplitsLongerInputIntoPayloadAndRest) {
     constexpr std::array input{0x00_b, 0x02_b, 0x07_b, 0x08_b, 0x09_b};
 
     const auto frame{parse_frame(input)};

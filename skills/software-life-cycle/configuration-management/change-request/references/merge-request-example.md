@@ -2,6 +2,7 @@
 
 The example below belongs to a small web service that names the item answered in the title.
 Follow its form: the problem without the solution; what changes for a user; the decisions with their constraints; the checks with a result that can be observed.
+A small change takes the form of the second one.
 Replace the content with that of the change at hand.
 
 ````markdown
@@ -28,4 +29,10 @@ The night shift of the operations team cannot book a room, and splits each booki
 - [x] On staging, a booking from 23:00 to 01:00 is accepted and shown in the list of the day it starts on.
 
 Not checked: the night of the change to winter time, which the office excludes by its calendar.
+````
+
+````markdown
+# 223: The review checklist asks for tests across midnight
+
+Twice a wrong length of a booking passed the review, as nobody asked for such a test (#198, #214). The checklist now asks for one.
 ````

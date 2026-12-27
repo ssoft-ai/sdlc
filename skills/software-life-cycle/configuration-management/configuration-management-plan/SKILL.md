@@ -10,132 +10,82 @@ metadata:
 
 Force: a bare imperative is a duty - the work is wrong or harmful without it; "you should" lets you depart with a stated reason; "you may" grants a permitted option, not a duty.
 
-This skill refines `configuration-management` for its work product, the configuration management plan - "the plan" below: the rules by which a project identifies its configuration items, controls their changes, records their status and audits them, with those responsible for it.
-It takes the form the project keeps its rules in, such as a document, a section of the project plan, or the guide for contributors with the settings of the version control system and its host.
-A change management plan, a policy and a procedure of configuration or change management are parts or forms of it.
-The terms and the tasks of `configuration-management` apply to it; the rules below add what concerns the plan itself.
+This skill refines `configuration-management` for its work product, the configuration management plan - "the plan" below: the rules by which a project names its items, brings changes into them, releases them and keeps their history.
+
+## Purpose
+
+It takes the form the project keeps its rules in, such as a page, a section of the project plan, or the guide for contributors with the settings of the version control system and its host; a policy or a procedure of change management is a form of it.
+Whoever changes the project, the agent included, sees by it what to do next, whoever approves what to look for, a supplier how its items are taken over.
+It serves the outcomes items managed, baselines established and requirements distributed.
 
 ## Before the work
 
 1. Where the rules of `configuration-management` are not in the conversation, load that skill first.
-2. Before your next edit or other act that changes or judges something, such as a commit, a finding of a review or an assessment, decide for each reference file of this skill named under a condition whether that condition holds, by what you have read and what you will do.
-3. Write the decisions in a message to the user before that act, not in your final message: a line for each reference file with its skill, its name, yes or no, and the reason.
-4. Read each file with yes by its path in the folder of its skill, not as a skill.
-5. Do not edit, change or judge anything until you have written these lines and read these files.
-6. Where the condition of a file you have not read comes to hold later, or a rule you carry out refers to that file, read it before going on.
-7. Where the condition of a file holds, apply its rules in addition to those of this file.
+2. Before your first edit or judgement, decide for each file below whether its condition holds, and write the decisions in a message to the user, not the final one: a line for each file with yes or no and the reason.
+3. Read each file with yes before that edit or judgement, and apply its rules in addition to those of this file.
+4. Where a condition comes to hold later, or a rule refers to a file, read it before going on.
 
-## Purpose
-
-The plan lets everyone who changes the project identify, change, combine and release its items alike, so that each version can be traced and restored.
-It serves the outcomes items managed, baselines established and requirements distributed.
-It is read by everyone who changes a configuration item, the agent included, by those who approve changes and releases, and by the suppliers whose items the product holds.
-
-## Content
-
-Hold in the plan each element below whose condition holds, complete as its last column states.
-An element another plan or a procedure works out needs only a reference to it.
-
-| Element | Required where | Complete when it holds |
-|---|---|---|
-| Scope | always | the product and the items the plan covers, and what is kept out of configuration management |
-| Responsibility | always | who approves a change, a baseline and a release, who grants access to the items, who sees that the plan is followed, and how they relate to the others who work on the items, such as the suppliers |
-| Board | a board or another group decides on changes | its purpose, its members and how they join it, what it may decide, how it works, and by which steps it accepts or refuses a request |
-| Identification | always | how each kind of item, version, baseline and release is named, such as the scheme of version numbers and tags |
-| Classes of items | items are handled differently by their kind | each class, what belongs to it, and how it is handled, such as by change control, by the rules of a release or by storage alone |
-| Lines of development | the project develops in more than a line | each kind of line with its purpose, the line it starts from and the line it enters; how a line is named; and when it is deleted |
-| Dependent lines | the project lets a line start from a line not yet merged | how such a line is moved once the line below it changes or is merged, and in which order the lines are merged |
-| Rewriting | the means of version control can rewrite the history of a published line | which lines may be rewritten after publication, by whom and until when; for a baseline, that it is never rewritten without a decision |
-| Baselines | always | each baseline the project establishes, the event or the criteria that establish it, and who is told when it is established or changed |
-| Change control | always | how a change is requested, recorded, analysed for what it affects and approved; the checks that verify and validate it before it enters a baseline; and how it is combined with the baseline, such as by a merge commit |
-| Substantial changes | changes go different ways by their weight | by what a change counts as substantial, and which way the changes of each weight go |
-| Urgent changes | the project admits a change outside the regular control | what counts as urgent, who authorizes it, and what is made up for afterwards |
-| Failed changes | always | how a change that fails once it is made is taken back or corrected, and who decides on it |
-| Change records | always | the form of the record of a change, such as that of a commit message, how the record refers to the request, and how the configuration data are brought up to date once the change is made |
-| Releases | the project makes releases | the criteria a release meets, the steps that make it, and who performs and who approves each; and where the product release information is kept, such as in a changelog |
-| Activities | always | the activities and the procedures of configuration management, each with the time or the event it is performed at, what it starts from and what it leaves |
-| Status accounting | always | where the status of the items and their changes is kept, how a change is followed from its request to its closure, and the reports of the status |
-| Measures | the project follows how its configuration management goes | each measure that shows the state of its activities, with how it is obtained |
-| Audits | always | the audits or other evaluations of the configuration, with their time or event, the criteria they are held against, and how a deficiency is recorded, reported and corrected; or the finding that none is needed |
-| Storage | always | where and with which tool the items are kept, and how they are backed up, archived, retrieved and deleted, or a reference to the guide that holds it |
-| Suppliers | the product holds items of suppliers | how their items and their changes are identified and taken over |
-| Means | the work by the plan needs something not at hand, such as money, a tool or a skill | each, with what it costs and who provides it, training included |
-
-## States
-
-The states below belong to a version of the plan.
-
-```mermaid
-stateDiagram-v2
-    [*] --> Draft: Form
-    [*] --> Draft: Revise
-    Draft --> Approved: Approve
-    Draft --> Withdrawn: Withdraw
-    Approved --> Superseded: Supersede
-    Approved --> Withdrawn: Withdraw
-    Superseded --> [*]
-    Withdrawn --> [*]
-```
-
-| State | The version of the plan |
+| Condition | File |
 |---|---|
-| Draft | is being formed or changed and binds no work |
-| Approved | is in force |
-| Superseded | is replaced by a later approved version, and kept as a record |
-| Withdrawn | is no longer proposed or in force, with no version in its place, and kept as a record |
+| an agreement, a standard or the user asks for an element the form below does not hold, or you review a plan | `references/elements.md` |
+| the work itself approves, revises, replaces or withdraws a plan, or changes one already approved | `references/states.md` |
+| a change in the plan reaches another document, or a change elsewhere reaches the plan | `references/relations.md` |
+| you form a plan and the project sets no form of its own | `references/example.md` |
 
-## Transitions
+## Form
 
-Move a version of the plan between its states only by the transitions below.
+Use these parts and no others, unless the project sets another form.
 
-| Transition | Performed by | Starts when | Completed by |
-|---|---|---|---|
-| Form | the agent | the user asks for the plan, or agrees to form it where the project has none | a draft in the place the project keeps its rules |
-| Revise | the agent | a rule of the plan in force is missing, wrong or to be changed | a draft taken from the version in force, naming the change and its reason |
-| Approve | the party that decides on the rules of the project; the agent, who records the decision | the draft passes the checks below and is presented for the decision | the decision recorded, the version in force, and those it binds informed |
-| Supersede | the agent | a later version is approved | the earlier version retrievable |
-| Withdraw | the party that decides on the rules of the project; the agent, who records the decision | a decision drops the draft, or ends the plan, such as on the retirement of the product | the decision recorded, the version retrievable |
+| Part | Holds |
+|---|---|
+| Title and opening | what the rules cover and what stays out; whether they are proposed, or approved by whom, since when; who sees that they are followed, where named |
+| From a request to the baseline, numbered steps | up to closing the request: the line a change starts from and its name; how its record is worded; what has to pass; who approves; how it is combined |
+| When it goes otherwise | for a change that is urgent, failed or rests on one not yet merged: what to do, who decides |
+| A release, steps, where the project makes them | what has to be true before; how the version is named; who makes it, who approves; where one reads what it holds |
+| Access and keeping, a few lines | who grants access; where items and history lie; backup, restoring and how long kept, where settled |
+
+- Put a rule into the step where one needs it, not into a list.
+- Write only what you were given or what follows from it.
+- Deal with what is missing by "What the reader of an output needs" in `software-life-cycle`: propose what is still to be decided, never what happened, what was said or why somebody decided.
+- Leave out a part or a column that would stay empty, and do not write that there is nothing.
 
 ## Work
 
-Do the work on the plan by the tasks of `configuration-management`; the steps below add what forming and keeping the plan need.
+Do the work on the plan by the tasks of `configuration-management`; the rules below add what it takes to write the plan well.
 
-| Step | What the agent does |
-|---|---|
-| Practice | Before writing a rule, establish the practice the project already follows from its history, its settings and its other rules |
-| No plan | Where the work meets a question the plan has to answer and the project has no plan, propose the rule for the case at hand, and the forming of the plan |
-| Undecided | Mark as a proposal what the practice leaves open, and present it for the decision |
-| State | Where the means the project keeps the plan in do not show the state of a version, record the state with it |
-| Extent | You should give the plan the extent the project needs, such as a few lines for a project of a few people |
-| Enforced rules | You should have a tool check or enforce a rule where a tool can, such as a protected branch |
-| Named tool | You should name in the plan the tool that enforces a rule |
-| Line names | You should name a line by the result of its work, with the request it serves where there is one |
-| Work under way | State in a changed rule what holds for what was begun or named before it, such as open lines, open requests and existing tags |
+- Before you write a rule, establish the practice from the history, the settings and the other rules of the project; ask where they contradict each other, and propose, marked so, what they leave open.
+- Where the work meets a question no plan answers, propose a rule for the case, and the forming of a plan.
+- You should keep it to what the project needs, such as a few lines for a few people.
+- Ask for no more hands than there are: where nobody else can approve, say what stands in for that, such as the pipeline.
+- You should have a tool enforce a rule where one can, such as a protected branch, and name it with the rule.
+- You should name a line by the result of its work, with any request it serves.
+- Give each line that stays open a purpose no other serves, and say how a correction made on one reaches the others.
+- Say which published lines may be rewritten, by whom and until when; let a baseline be rewritten only on a decision.
+- Let the urgent way shorten the waiting, never the record, and say what is made up for by when.
+- Have a failed change taken back or corrected by a new one, and say what cannot be taken back so, such as data already converted.
+- Say how a version is numbered, and what raises which part; let a published version never be moved or used again.
+- Say what holds for work begun before a new rule, such as open lines and existing tags.
+- Say when items and records are held against each other, by whom, and what becomes of a gap; or that this is not needed.
+
+Where you change a plan not yet approved:
+
+- Put what is new where the old stood, and take the old out.
+- Go through the whole text for what no longer holds because of it, the promises, the figures and the days included, and correct it.
+- Write no list of changes into it, unless the project keeps one there; tell the user in the reply what changed and what follows from it.
+
+Change an approved plan by the transition Revise of `references/states.md`.
+
+Where you judge a plan made by somebody else:
+
+- Say first whether it can be used as it is, and what has to change before that.
+- Give each point once: what is wrong, what comes of it and what to put in its place, the gravest first; leave out what changes nothing in the verdict.
+- Do not retell it: whoever asked has it before them.
 
 ## Checks
 
-Check the plan by the criteria below.
-
-| Criterion | What the agent does |
-|---|---|
-| Content | Check that each element whose condition holds stands in the plan, complete as Content states |
-| Agreement | Check that the plan agrees with the settings of the tools that carry it out and with the other rules of the project |
-| Sufficiency | Check that a newcomer can take a change from its start to a release by the plan alone |
-
-## Relations
-
-| Work product | Relation to the plan |
-|---|---|
-| the project plan | sets the schedule and the resources the plan follows, or holds the plan as a part |
-| the configuration item; the product configuration | are identified by the rules of the plan |
-| the change request | is evaluated, approved and completed as the plan provides |
-| the configuration record | is kept in the form and the place the plan sets |
-| the configuration status report | reports the status as the plan provides |
-| the release plan | schedules the releases made by the rules of the plan |
-| the handling and storage guide | holds the storage, the backup and the recovery, where the plan refers to it |
-| the contract; the agreement with a supplier | sets requirements on configuration management the plan meets or passes on |
-| the decision record | holds the decision that approves, changes or withdraws the plan, where the project records it apart |
-
-## Example
-
-Where you form the plan or change its structure and the project sets no form of its own, read `references/example.md` and follow its form.
+1. For each day, limit, duty and reason, search the text for a second place that states it, and cut that place down to a pointer or take it out; a step may name a limit another part explains.
+2. Take out what whoever works by it cannot use: a person who has no part in it, the setup of a tool they only use, a story of the past beyond the few words a rule needs as its reason.
+3. Take a change, an urgent one and a failed release through it as a newcomer: nothing has to be asked.
+4. Hold it against the settings of the tools and the other rules of the project, and name each difference.
+5. See that whoever relies on a baseline hears of each.
+6. Take out every word on the text itself, such as what it was made from or what is not in it, unless its readers rely on it, such as on the state of the plan; what the user has to know of that goes into the reply.
