@@ -22,6 +22,7 @@ Carry out its tasks under the organization's policy and procedures for decision 
 Do not select an alternative in the decision maker's place, except as the next sentence permits.
 
 You may select, with no analysis of alternatives, within the work a request opened, where the selection binds the project to nothing beyond that work, contradicts no decision taken and is reversible within that work, such as a name, the order of steps or the internal structure of a change.
+Going on by an option until the decision, by the rules of `software-life-cycle` on waiting, selects no alternative.
 
 A decision not yours to select needs an analysis of alternatives, unless changing it later costs little and undoes no accepted work.
 Ask the decision maker for a decision that needs no such analysis by a question that carries the recommended answer and its grounds.
@@ -58,7 +59,7 @@ The tasks apply whenever the work meets a decision that needs analysis of altern
 | Naming | Name a decision that needs analysis of alternatives as soon as the work meets it, before the work selects an alternative |
 | Circumstances | Name the problem, the adverse trend or the opportunity that requires the decision, and its category where the strategy sets categories |
 | Problems and opportunities | You should record, classify and communicate, in time and objectively, the problems, opportunities and the alternative courses of action that can resolve them and predetermine the outcome |
-| Other work | You may go on, until the decision, with the work it does not affect |
+| Other work | Until the decision, go on with the work by the rules of `software-life-cycle` on waiting |
 | Stakeholders | Name the stakeholders whose experience and knowledge the decision needs - the owner of the affected part, a domain expert - and involve them |
 | Expert evaluation | Obtain from the stakeholders involved the expert evaluation that the analysis and the decision require |
 | Strategy of the decision | Select and announce for each decision who decides, how and with what rigor |
