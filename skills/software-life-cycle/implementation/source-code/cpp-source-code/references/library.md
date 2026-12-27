@@ -13,3 +13,4 @@
 | Binary interface | Where users link to the library without a rebuild, take each change that breaks a program built with the earlier version, such as of a class layout, a virtual function or a signature, as a change of the interface |
 | Forward header | Give a library whose types others name in their headers a header of forward declarations, such as `<telemetry/fwd.h>`, as they may not declare them on their own |
 | Platforms | You should keep the code of each platform in a source file of its own behind a common header, chosen by the build |
+| Features of the compiler | Where the library is built by compilers of which some lack a feature, ask for the feature by its macro, such as `__cpp_lib_expected`, and not for the version of a compiler |
