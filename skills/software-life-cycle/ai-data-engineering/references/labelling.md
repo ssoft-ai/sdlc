@@ -1,16 +1,14 @@
-# Labelling the data
+# Labelling
 
-These rules add to `SKILL.md` where desired output values are assigned to samples of the data -
-usually by people, or with a tool. Labelling, or annotation, is a special form of acquiring the data: it gives
-each sample the output the model is to produce for it.
-
-## Labelling and annotating the data
+## Finding and getting the data
 
 Outcomes served: data identified, training data prepared, test data prepared.
 
-| Step | What the agent does |
+| Subject | What the agent does |
 |---|---|
-| Controlled labelling | Label the data under a strictly controlled process, so that the subjectivity of the labellers brings no bias or noise into the labels |
-| Labellers | Have the data labelled only by labellers whose competence in the domain of the labels and training in the labelling tool a record shows |
-| Review | You should have the labelling results reviewed and corrected to the extent the risk of the application calls for |
-| Labelling tools | Where a tool assists the labelling, you should assess the status of the tool - its features and functions and its proper validation - so that the labelled data are of high quality |
+| Instructions | Write down how a sample is labelled, with examples and with what to do about a doubtful one, so that the labels do not depend on who gives them |
+| Labellers | Where people label the data, have it done by those who know the domain and have been trained in the labelling tool |
+| Labels by an agent | Where you label, or a model does, say so, and have someone who knows the domain check samples of the labels |
+| Agreement | You should have some samples labelled by several people independently, and settle where they differ |
+| Review | You should have the labels reviewed and corrected as far as the risk of the application calls for it |
+| Tool | Where a tool helps with the labelling, you should assess whether its functions suit the work and whether it has been properly validated |

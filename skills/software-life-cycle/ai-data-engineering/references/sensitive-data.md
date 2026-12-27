@@ -1,23 +1,22 @@
-# Personal and sensitive data
+# Data on people and other sensitive data
 
-These rules add to `SKILL.md` where the data include personal data or other sensitive data - data to
-be protected from unauthorised access, internal or external.
+## Finding and getting the data
 
-## Complying in the use of personal data
+Outcomes served: personal data compliant.
 
-Outcomes served: personal data compliant, data deleted.
-
-| Step | What the agent does |
+| Subject | What the agent does |
 |---|---|
-| Compliance | Record and use the personal data within the data only as the laws and regulations the request, the requirements or the records state permit |
-| Removal or de-identification | Remove by filtering, or de-identify by anonymisation, the data whose holding breaches the personal data protection the request, the requirements or the records state |
+| Personal data | Record and use personal data only as the request, the requirements and the records of the project allow, the laws they state included |
+| Data not to be held | Remove the data these do not allow to be held, or change them so that nobody can be recognized, in the data as you obtained them too |
+| Data not needed | Remove the sensitive data the model does not need |
+| Access | Protect the rest against attack and against access by anyone not entitled to it, inside and outside, such as through a public repository, wherever the data are kept or used, the AI system included |
+| Privacy | Where the data can harm people by what they reveal, such as when data on the same person come together from several sources, apply methods that preserve privacy, such as pseudonyms or aggregation |
 
-## Protecting sensitive data
+## Looking into the data
 
-Outcomes served: personal data compliant, artifacts prepared.
+Outcomes served: training data prepared, test data prepared.
 
-| Step | What the agent does |
+| Subject | What the agent does |
 |---|---|
-| Unneeded sensitive data | Remove by filtering the sensitive data the model does not rely on |
-| Attack surface | Where the AI system relies on sensitive data, protect against attack and against unauthorised access, internal or external, the elements of this process, such as the data store, as well as the AI system |
-| Privacy-preserving methods | Where the data raise security or personal-data risks, as data about individuals coming from various sources do, handle them with care and apply privacy-preserving methods |
+| Fairness | Check that the behaviour the data teach is balanced over the attributes by which the requirements forbid discrimination, such as sex or ethnic origin |
+| Attributes left out | Do not take the removal of such an attribute as enough, since others, such as an address, can stand for it |
