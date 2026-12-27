@@ -1,9 +1,8 @@
 # Work products of measurement
 
-"This process" as a source or a receiver is a task of measurement passing the work product to a
-later one. The acquirer is the other party to the agreement; the users of the product are those
-whose satisfaction is measured; the external sources are other organizations and the industry, which
-benchmarking data come from.
+The outcomes are those `references/process.md` names.
+Where this process is the source and the receiver, the work product is the version in force that the process updates.
+The acquirer is the other party to the agreement; the users of the product are those whose satisfaction is measured; the external sources are other organizations and the industry.
 
 ## Inputs
 
@@ -11,6 +10,7 @@ benchmarking data come from.
 |---|---|---|
 | the quality policy | needs defined | the quality management process |
 | the customer request | needs defined, measures defined | the acquirer |
+| the measurement plan | every outcome | this process, for the plan in force |
 | the process description | needs defined, data collected, information provided | the life cycle model management process |
 | the field measure | measures defined, data collected, data analysed | the operation process; the maintenance process, for the failure data, the other operational data, the costs and the trends of maintenance |
 | the process measure | data collected, data analysed | the life cycle model management process |
@@ -31,7 +31,8 @@ benchmarking data come from.
 
 | Work product | Outcomes it serves | Receiver |
 |---|---|---|
-| the process description | information provided | the life cycle model management process, for the improvements of the measurement process |
+| the measurement plan | every outcome | this process |
+| the change request: an improvement of the process description | information provided | the life cycle model management process |
 | the field measure | data collected, data analysed | every process that decides on the results |
 | the process measure | data collected, data analysed, information provided | the life cycle model management process; the quality assurance process |
 | the project measure | data collected, data analysed, information provided | the project assessment and control process |

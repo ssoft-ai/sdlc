@@ -14,7 +14,8 @@ cycle processes" means every process of the life cycle takes or gives the work p
 | the quality policy | rules established | the quality management process, for the standard processes |
 | the requirement specification: the requirements of customers, regulatory bodies and applicable normative documents | processes maintained | the stakeholders of the organization |
 | the benchmarking data | processes maintained, improvements implemented | data of other organizations and of the industry |
-| the process description | processes maintained, improvements implemented | this process, for the descriptions in force; the measurement process, for improvements of the measurement process |
+| the process description | processes maintained, improvements implemented | this process, for the descriptions in force |
+| the change request: an improvement of the process description | improvements implemented | the measurement process |
 | the process repository | processes maintained, improvements implemented | this process; the portfolio management process; the quality management process, for the quality procedures; the knowledge management process, for the lessons of the reuse program |
 | the software development methodology in force | processes maintained | this process |
 | the process measure | processes maintained, improvements implemented | the measurement process |
