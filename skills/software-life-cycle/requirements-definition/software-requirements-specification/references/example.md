@@ -48,7 +48,7 @@ Criticality: high, where a failure stops the booking of rooms; low otherwise.
 
 | Id | Requirement | Priority | Criticality | Rationale | Traces to |
 |---|---|---|---|---|---|
-| B-1 | The service charges each booking to the department of the employee | should | low | the facility costs are split by department | StR-8 |
+| B-1 | The service charges each booking to the department of the employee and reports the cost of each department to the office manager | should | low | the facility costs are split by department | StR-8 |
 
 ### Interfaces
 
@@ -148,7 +148,7 @@ Not applicable: the service runs at a site of its own and nothing is adapted per
 
 | Id | Requirement | Priority | Criticality | Rationale | Traces to |
 |---|---|---|---|---|---|
-| U-1 | A help page explains booking, changing and cancelling a booking | should | low | no training is planned for employees | StR-3 |
+| U-1 | A help page explains how a room is booked | should | low | no training is planned for employees | StR-3 |
 | U-2 | The office manager gets a guide to keeping rooms and reading the cost report | must | low | the manager keeps the rooms | StR-8 |
 
 ### User operations

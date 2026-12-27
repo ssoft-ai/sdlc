@@ -17,7 +17,7 @@ Replace the content with that of the request at hand.
 | Classification | enhancement; perfective; concerns the software and its requirements; set at the submission, confirmed by the analysis |
 | Priority | P3: in the next minor release; set at the submission, confirmed by the analysis |
 | Planned release | 1.5.0 |
-| Responsible | Ivan Petrov, Booking API team |
+| Responsible | Ivan Petrov, Reservation API team |
 
 ## Description
 
@@ -31,7 +31,7 @@ The shift books from the desktop browsers of the office; the browser plays no pa
 
 ## Affected systems
 
-The software item SI-2 Booking API - the unit C2.1 SlotValidator and the component C3 Storage -, and SI-3 Administration, where the office manager keeps the rooms and the booking rule.
+The software item SI-2 Reservation API - the unit C2.1 SlotValidator and the component C3 Storage -, and SI-3 Administration, where the office manager keeps the rooms and the booking rule.
 No interface with another system: the web client SI-1 and the calendar feed SI-4 show the bookings as stored.
 
 ## Impact
@@ -68,7 +68,7 @@ Firm requirements, set by the analysis on 2026-12-14:
 
 ## Related
 
-- #214 "Booking API rejects a booking that crosses midnight": its closure criteria keep a booking longer than 480 minutes, such as from 23:00 to 07:30, rejected as F-1 requires; this request carries the need of the night shift for such a booking.
+- #214 "Reservation API rejects a booking that crosses midnight": its closure criteria keep a booking longer than 480 minutes, such as from 23:00 to 07:30, rejected as F-1 requires; this request carries the need of the night shift for such a booking.
 - CR-47, the change request for option 1, passed to configuration management on 2026-12-15.
 
 ## Workaround
@@ -85,7 +85,7 @@ Scope: 3 units, a table of DBD-1 and SI-3; 4 person-days, estimated from the cha
 
 Criticality: performance, none - C2.1 reads the maximum with the room, with no further call, and F-3 holds; safety, none; security, the maximum is set in SI-3 alone, by the office manager.
 
-Resources: Ivan Petrov, 4 person-days in iteration 25, within the budget of the Booking API team; no further funding.
+Resources: Ivan Petrov, 4 person-days in iteration 25, within the budget of the Reservation API team; no further funding.
 Work under way: CA-1 and CA-2 of #214 change C2.1 too and finish on 2026-12-18, before this work starts.
 
 Costs: immediate, 4 person-days; long-term, none beyond keeping the column; managing the change, the review of CR-47 and its place in release 1.5.0, 0.5 person-days.
@@ -98,7 +98,7 @@ Schedules: release 1.5.0 keeps its date; no other item moves.
 
 Tests and evaluation: unit tests of C2.1 with a room marked for shift work and a room not marked; the system test of "Book a room" with 510 and 730 minutes in R-410 and 510 minutes in a room not marked; the acceptance by the office manager on staging.
 
-The analysis rests on the software requirements specification 1.3, the software design description 2.1 of the Booking API and the booking rule in production, each current on 2026-12-14.
+The analysis rests on the software requirements specification 1.3, the software design description 2.1 of the Reservation API and the booking rule in production, each current on 2026-12-14.
 
 Options:
 
@@ -114,7 +114,7 @@ Approve option 1: it meets the need within 4 person-days and keeps the bound of 
 
 ## Decision
 
-Option 1 approved by Elena Volkova, product owner of the Room booking service, on 2026-12-15, on the grounds the Recommendation gives; recorded in the configuration record, entry CC-19.
+Option 1 approved by Maria Sokolova, product owner of the Room booking service, on 2026-12-15, on the grounds the Recommendation gives; recorded in the configuration record, entry CC-19.
 
 ## Confirmation
 

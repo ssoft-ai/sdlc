@@ -10,14 +10,14 @@ Replace the content with that of the request at hand.
 | Field | Value |
 |---|---|
 | Identifier | CR-44 |
-| Tracking | register of change requests of the Room booking service; labels `fix` and `booking-api`; iteration 24 of the Booking API team |
-| Requested by | the problem resolution of #214, for its corrective actions CA-1 and CA-2; filed by the coding agent at the request of Ivan Petrov, maintainer of the Booking API, ivan.petrov@example.com |
+| Tracking | register of change requests of the Room booking service; labels `fix` and `booking-api`; iteration 24 of the Reservation API team |
+| Requested by | the problem resolution of #214, for its corrective actions CA-1 and CA-2; filed by the coding agent at the request of Ivan Petrov, maintainer of the Reservation API, ivan.petrov@example.com |
 | Dates | opened 2026-12-11; evaluated 2026-12-12; approved 2026-12-12; verified 2026-12-17 |
 | State | Verified |
 | Priority | P2: in the next patch release, as #214 |
 | Criticality | major, as the severity of #214: no room can be booked across midnight, which the night shift of the operations team needs; needed in release 1.4.1, before 2026-12-22, the expected closure of #214 |
 | Category | corrective; minor: a change within a software unit and its tests, no interface and no requirement changed |
-| Responsible | Ivan Petrov, Booking API team, who presents and implements the change; the code written by the coding agent |
+| Responsible | Ivan Petrov, Reservation API team, who presents and implements the change; the code written by the coding agent |
 
 ## Description
 
@@ -31,10 +31,10 @@ With the change, a room is booked across midnight in a booking of its own, and t
 
 ## Scope
 
-- Altered: the unit C2.1 SlotValidator of the software item SI-2 Booking API, file `booking-api/src/main/java/com/example/booking/core/SlotValidator.java`, as release 1.4.0 holds it, and its unit tests.
+- Altered: the unit C2.1 SlotValidator of the software item SI-2 Reservation API, file `booking-api/src/main/java/com/example/booking/core/SlotValidator.java`, as release 1.4.0 holds it, and its unit tests.
 - Altered: TP-3 Book a room, version 3, baselined for release 1.4.0, which gains the test cases across midnight.
 - No other item: C2.2 BookingService calls C2.1 through IF-7, and C3.2 gives it the rule in force through IF-8, IF-7 and IF-8 unchanged; F-1 and the software design description 2.1, which describes C2.1 by the length of a slot, unchanged.
-- System affected: the Room booking service; the web client SI-1 shows what the Booking API returns.
+- System affected: the Room booking service; the web client SI-1 shows what the Reservation API returns.
 
 ## Assumptions and constraints
 
@@ -52,7 +52,7 @@ As expected at the submission:
 
 ## Related
 
-- #214 "Booking API rejects a booking that crosses midnight": the problem report whose response, option 1 of its analysis, needs the change; its corrective actions CA-1 and CA-2 carry it.
+- #214 "Reservation API rejects a booking that crosses midnight": the problem report whose response, option 1 of its analysis, needs the change; its corrective actions CA-1 and CA-2 carry it.
 - CR-47, for option 1 of #221: changes C2.1 again, for release 1.5.0, after this change.
 
 ## Evaluation
@@ -62,7 +62,7 @@ Evaluated by Ivan Petrov and the coding agent on 2026-12-12.
 Analysis: the change replaces the computation of the length of a slot in C2.1 and nothing else.
 
 Items and products affected: C2.1, its unit tests and TP-3 Book a room.
-Resources: 1 person-day of the Booking API team.
+Resources: 1 person-day of the Reservation API team.
 
 Verification: before the merge, the unit tests of C2.1 with those CA-2 adds, the unit tests of C2.2, the code review in the merge request and the technical review of TP-3 version 4; before release 1.4.1, the run of TP-3 Book a room on the release candidate.
 
@@ -82,7 +82,7 @@ Recommended: approve.
 
 ## Decision
 
-Approved by Elena Volkova, product owner of the Room booking service, who decides the changes of its releases, on 2026-12-12, on the grounds the Evaluation gives: the change of C2.1, its unit tests and TP-3 Book a room, to enter the branch the project releases from and release 1.4.1.
+Approved by Maria Sokolova, product owner of the Room booking service, who decides the changes of its releases, on 2026-12-12, on the grounds the Evaluation gives: the change of C2.1, its unit tests and TP-3 Book a room, to enter the branch the project releases from and release 1.4.1.
 Recorded in the configuration record, entry CC-18.
 
 ## Implementation
