@@ -17,10 +17,10 @@ Outcomes served: requirements defined, elements specified, elements obtained, el
 | Requirements of the system | Analyse which requirements of the system bear on the infrastructure, and record this in the analysis report |
 | What follows from them | Derive the infrastructure requirements from that analysis |
 | Assignment | Where the infrastructure is created or changed as a project of its own, record the assignment for it in the infrastructure requirements |
-| Design | Record in the infrastructure description how the whole is made up: its subsystems, their functions and boundaries, and their interfaces with the system |
+| Design | Record the design of the whole in the infrastructure description |
 | Interfaces | Pass the interfaces with the system to the architecture definition process, as a change request where the architecture is accepted |
 | Setting up | You should plan in the infrastructure plan how, when, at what cost and in which configuration the infrastructure is set up |
 | Plans at hand | Take into the plan the development environment and the logistics the project planning process has planned |
 | Gaps | You should propose what a recorded plan or strategy lacks |
 | Decision | Present the infrastructure plan, its strategy included, for decision, and record it once the decision is taken |
-| Data on the elements | Where the project needs it, keep in the infrastructure description the characteristics, the configuration and the state of the whole and of each element |
+| Data on the elements | Where the project needs it, keep the data sheet of the whole and of each element in the infrastructure description |
