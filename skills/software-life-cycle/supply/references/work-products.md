@@ -16,7 +16,7 @@ The acquirer is a party, not a process.
 | the stakeholder requirements | response given, product provided | the acquirer; the stakeholder needs and requirements definition process |
 | the product requirements and the service requirements | response given, agreement established | the acquirer; the system/software requirements definition process |
 | the personnel evaluation record | response given | the human resource management process |
-| the proposal review record | response given | the decision management process, for the decision on the proposal |
+| the contract review record: of a proposal | response given | the decision management process, for the decision on the proposal |
 | the risk management plan | agreement established | the risk management process |
 | the risk record | response given, agreement established, obligations satisfied | the risk management process |
 | the record of meeting the licence conditions: of the third-party components the product includes | agreement established, product provided | the acquisition process |
@@ -46,7 +46,7 @@ The acquirer is a party, not a process.
 |---|---|---|
 | the communication record: with the acquirer | response given, obligations satisfied | the acquirer |
 | the stakeholder requirements | response given, product provided | the stakeholder needs and requirements definition process |
-| the proposal review record | response given | the decision management process |
+| the contract review record: of a proposal | response given | the decision management process |
 | the proposal: the response to the request | response given | the acquirer |
 | the risk record | response given, agreement established, obligations satisfied | the risk management process |
 | the contract review record | agreement established | the project assessment and control process |

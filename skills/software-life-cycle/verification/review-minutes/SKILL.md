@@ -125,7 +125,7 @@ Check the minutes by the criteria below.
 | the problem report | carries a problem the review finds into problem resolution, and is referred to under Findings |
 | the corrective action register | tracks the action items of the minutes to closure |
 | the analysis report | holds the analysis of the minutes: the problems and the risks identified, the resolution proposed and the priority of the actions |
-| the contract review record | holds the results of a review an agreement provides for |
+| the contract review record | holds what a review found on an agreement |
 | the decision record | holds a decision the review takes, where the project records it apart |
 | the change request | passes a change the review calls for in an accepted output to the process that owns it |
 | the communication record | records to whom and when the minutes are made available, where the project records it apart |
