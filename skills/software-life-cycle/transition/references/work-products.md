@@ -2,7 +2,7 @@
 
 The outcomes are those `references/process.md` names. Where this process is the source or the
 receiver, the work product is one transition produced at an earlier step, such as the strategy it
-installs by or the test procedure it demonstrates the installation by. The acquirer, as `SKILL.md`
+installs by or the system test procedure it demonstrates the installation by. The acquirer, as `SKILL.md`
 defines it, is a party outside the life cycle.
 
 ## Inputs
@@ -18,7 +18,7 @@ defines it, is a party outside the life cycle.
 | the user notification: of the retirement | installed and capable | the disposal process |
 | the installation plan | installed and capable | this process; the maintenance process, for the installation of a modification |
 | the installation guide | installed and capable | this process |
-| the test procedure: of the installation | installed and capable, ready for operation | this process |
+| the system test procedure: of the installation | installed and capable, ready for operation | this process |
 | the training plan | people trained, ready for operation | the human resource management process |
 | the handling and storage guide | installed and capable | the configuration management process |
 | the software product: the product prepared after qualification | installed and capable, ready for operation | the verification process |
@@ -44,7 +44,7 @@ defines it, is a party outside the life cycle.
 | the transition strategy | installed and capable | the configuration management process, for the baseline; the project planning process, for the order and the dates it sets in the project plan |
 | the installation plan | installed and capable | the operation process; the maintenance process |
 | the installation guide | installed and capable | the acquirer; the operation process; the maintenance process |
-| the test procedure: of the installation | installed and capable, ready for operation | this process, for the demonstration of the installation |
+| the system test procedure: of the installation | installed and capable, ready for operation | this process, for the demonstration of the installation |
 | the system: the installed system | installed and capable, enabling systems available | the operation process; the maintenance process; the disposal process; the validation process, for the installed system in its operational environment and for an enabling system of transition to be confirmed fit for its intended use |
 | the user documentation | installed and capable, people trained | the acquirer; the operation process |
 | the product configuration | installed and capable | the acquirer; the operation process |
