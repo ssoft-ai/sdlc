@@ -23,14 +23,20 @@ The acquirer, the users, the personnel of operation and maintenance, and the oth
 | the change request | elements available, needs reported | the acquirer and the users; the continuous validation process, for an update of an AI model that a significant deviation calls for |
 | the validation log | needs reported | the continuous validation process, for the deviations of an AI model in use |
 | the stakeholder requirements | needs reported | the stakeholder needs and requirements definition process |
-| the system requirements | needs reported | the system/software requirements definition process |
+| the system requirements specification | needs reported | the system/software requirements definition process |
 | the software requirements specification | elements available, needs reported | the system/software requirements definition process |
-| the system test plan | elements available | the integration process |
+| the verification plan: the system test plan | elements available | the integration process |
 | the information management plan: for the documentation of a product in maintenance | elements available | the information management process |
 | the user documentation: updated during qualification testing | elements available | the verification process |
 | the acquired knowledge | elements available | the knowledge acquisition process, for updating a heuristic model |
 | the training data | elements available | the AI data engineering process, for retraining the model |
 | the test data | elements available | the AI data engineering process, for testing a retrained model |
+| the release plan | elements available | the configuration management process |
+| the product release information | elements available | the configuration management process |
+| the architecture description | elements available, needs reported | the architecture definition process |
+| the interface description | elements available, needs reported | the design definition process |
+| the software design description | elements available, needs reported | the design definition process |
+| the source code: the software units and databases | elements available, needs reported | the implementation process |
 
 ## Outputs
 
@@ -51,7 +57,7 @@ The acquirer, the users, the personnel of operation and maintenance, and the oth
 | the problem report | needs reported, data recorded | the quality assurance process, for problem resolution; the project assessment and control process, for the problems and for the analysis of the anomalies; the decision management process, for the decision on a modification option |
 | the change request | elements available, needs reported | the configuration management process; the knowledge management process, for a change to a reusable asset; the AI data engineering process, for new training data or a changed data preparation; the process whose accepted output the work changes |
 | the system: modified, or repaired after a failure | elements available | the transition process, for the modified system; the verification process |
-| the system test plan | elements available | the verification process |
+| the verification plan: the system test plan | elements available | the verification process |
 | the test incident report | elements available | the quality assurance process, for problem resolution |
 | the traceability record | elements available | the verification process; the quality assurance process |
 | the acceptance plan | elements available | the party that accepts the modification: the acquirer, where the agreement has it accept |
@@ -64,3 +70,4 @@ The acquirer, the users, the personnel of operation and maintenance, and the oth
 | the field measure: the failure data, the other operational data, the costs and the trends | data recorded | the measurement process; the personnel of operation and maintenance, for the trends; the knowledge management process, for sharing the trends with the other projects that create or use similar systems |
 | the customer satisfaction data | data recorded | the quality management process |
 | the monitoring metrics: the measures of an AI model in use, developed from the factors found to affect its performance once in use | needs reported | the continuous validation process |
+| the modification request | needs reported | this process, which carries it out; the acquirer and the users, for the response |

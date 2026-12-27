@@ -23,10 +23,10 @@ The party that sets the rules on quality is a party within the organization, not
 | the customer satisfaction data | results analysed | the acquirer and the users of the product; the supply process, for feedback and complaints; the operation process, for satisfaction with the services of the system; the maintenance process, for satisfaction with support and maintenance |
 | the service report | results analysed | the operation process |
 | the customer satisfaction survey | results analysed | the operation process |
-| the customer satisfaction report | results analysed | the operation process |
+| the evaluation report: of the satisfaction of customers | results analysed | the operation process |
 | the assessment data | results analysed, policy improved | the quality assurance process; the life cycle model management process, from process assessment |
 | the quality record | policy improved | the quality assurance process |
-| the audit report | policy improved | the quality assurance process; the project assessment and control process, from audits |
+| the evaluation report: of an audit | policy improved | the quality assurance process; the project assessment and control process, from audits |
 | the assessment report | policy improved | the life cycle model management process, from process assessment |
 | the evaluation report | results analysed, policy improved | the quality assurance process |
 | the process improvement report | results analysed, policy improved | the life cycle model management process |

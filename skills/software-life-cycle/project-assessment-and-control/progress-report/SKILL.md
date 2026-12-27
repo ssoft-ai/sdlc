@@ -122,7 +122,7 @@ Check the report by the criteria below.
 
 | Work product | Relation to the report |
 |---|---|
-| the project plan; the schedule; the work breakdown structure | set the tasks, the milestones, the dates, the resources and the budget the report states the status against, named under Plans |
+| the project plan | sets the tasks, the milestones, the dates, the resources and the budget the report states the status against, named under Plans |
 | the contract | sets the reports the project owes the acquirer: their content, their dates and their receivers |
 | the project measure; the process performance data; the quality measure | hold the measured values the report states as actual |
 | the tracking system | holds the state of the tasks, the problems and the actions the report states |

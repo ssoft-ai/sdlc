@@ -32,7 +32,6 @@ Outcomes served: technical reviews held, element verified, evidence provided.
 | Products reviewed | Present in the review evidence that the products or services are complete, conform to the accepted standards and specifications, adhere to the established schedules and are ready for the next planned activity |
 | Changes reviewed | Present in the review evidence that the changes of the products or services are properly implemented and affect only the areas the configuration management process identified |
 | Conduct reviewed | Present in the review evidence that the products or services are developed, operated or maintained under the project's plans, schedules, standards and guidelines |
-| Review minutes | Record the results of the review in the review minutes as planned |
 
 ## Managing verification results
 
@@ -42,7 +41,7 @@ Outcomes served: technical reviews held, report made.
 |---|---|
 | Analysis | Analyse the review minutes and record the analysis in an analysis report: identify the problems and the risks, propose the resolution of the review results, and determine the priority of the actions |
 | Risks | Record the risks the review finds and pass them to the risk management process |
-| Outcome | Record the results of the review, with the evaluation of its adequacy - acceptance, non-acceptance or conditional acceptance of its results -, in an acceptance record |
+| Outcome | Record the results of the review as planned, with the evaluation of its adequacy - acceptance, non-acceptance or conditional acceptance of its results -, in the review minutes |
 | Contract review | Record the results of a review an agreement provides for in a contract review record as well |
 | Distribution | Distribute the results, and make them available to all the participating and interested parties |
 | Agreed outcome | Present the outcome of the review, the responsibility for its action items and their criteria for closure for the agreement of the participating parties, and record the answer |

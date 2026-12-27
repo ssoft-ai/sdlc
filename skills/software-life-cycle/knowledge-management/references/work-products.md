@@ -51,7 +51,7 @@ The users of an asset, those who know or need something, the participants of the
 | the reuse strategy | strategy defined, knowledge developed, knowledge available, use analysed | this process, for identifying domains, running the program and assessing it |
 | the reuse policy | strategy defined, knowledge developed, knowledge available | the architecture definition process; the implementation process, each applying assets |
 | the assessment report | strategy defined | the portfolio management process, for the decision on the program |
-| the audit report | strategy defined | the portfolio management process |
+| the evaluation report: of an audit | strategy defined | the portfolio management process |
 | the reuse plan | knowledge developed, knowledge available | the project planning process, for the assets the project applies |
 | the knowledge repository | strategy defined, knowledge available | the human resource management process; all life cycle processes, which apply knowledge; the knowledge acquisition process, for the knowledge earlier projects collected and the knowledge of proven typical solutions |
 | the knowledge management record | knowledge available | all life cycle processes, which apply knowledge |
@@ -74,5 +74,5 @@ The users of an asset, those who know or need something, the participants of the
 | the reuse evaluation report | knowledge developed, knowledge available, use analysed | the portfolio management process |
 | the process repository | use analysed | the life cycle model management process, for the lessons learned |
 | the evaluation of the process: its competitive advantages, methods and technologies that raise effectiveness, know-how and innovations, and results of the systems analysis | use analysed, knowledge applied | the party that leads the organization; the portfolio management process |
-| the risks found in the evaluation | use analysed | the risk management process |
+| the risk record: the risks found in the evaluation | use analysed | the risk management process |
 | the change request: for a change of a knowledge asset under configuration management | knowledge available | the configuration management process |

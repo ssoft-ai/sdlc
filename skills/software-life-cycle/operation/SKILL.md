@@ -199,7 +199,7 @@ Outcomes served: customer supported.
 | Effectiveness | Monitor each resolution of a request for its effectiveness |
 | Satisfaction | Determine, at the period the strategy or the agreement sets, or, where neither sets one, at a period you propose with the strategy, to what degree the services of the system satisfy the customers' needs, assessing on an ongoing basis their satisfaction with the quality of the product and with the service provided |
 | Customers asked | Where the assessment puts questions to the customers, form a customer satisfaction survey for it |
-| Satisfaction record | Record the assessment in the customer satisfaction data and the customer satisfaction report |
+| Satisfaction record | Record the assessment in the customer satisfaction data and the evaluation report |
 | Its sources | You may base the assessment on such data as operational data, surveys, interviews and studies |
 | End users | Where the end users of the product are not the customer, you should assess the satisfaction of the customer and of the end users alike |
 | Its use | You should analyse the results, identify the actions that restore and improve operation for long-term customer satisfaction, and present those actions for the agreement of the stakeholders or their representatives where that is beneficial, recording the answer |

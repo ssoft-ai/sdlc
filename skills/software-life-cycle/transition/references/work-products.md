@@ -12,7 +12,7 @@ defines it, is a party outside the life cycle.
 | the contract | installed and capable, people trained | the supply process; the acquisition process |
 | the project plan: the order and the dates of transition | installed and capable | the project planning process |
 | the stakeholder requirements | installed and capable, ready for operation | the stakeholder needs and requirements definition process |
-| the system requirements | constraints identified, installed and capable, ready for operation, traceability established | the system/software requirements definition process |
+| the system requirements specification | constraints identified, installed and capable, ready for operation, traceability established | the system/software requirements definition process |
 | the software requirements specification | installed and capable | the system/software requirements definition process |
 | the architecture description | installed and capable, traceability established | the architecture definition process |
 | the user notification: of the retirement | installed and capable | the disposal process |
@@ -32,6 +32,7 @@ defines it, is a party outside the life cycle.
 | the product operation guide: the criteria for operational use | ready for operation | the operation process |
 | the acceptance record: the result of the operational testing | ready for operation | the operation process |
 | the problem report | ready for operation | the acquirer |
+| the release plan | installed and capable | the configuration management process |
 
 ## Outputs
 

@@ -116,7 +116,6 @@ Check the record by the criteria below.
 | the alternative solution | is considered and evaluated in the record |
 | the analysis report | holds the analysis the evaluation in the record rests on |
 | the change request | passes a change the decision makes to an accepted output of another process |
-| the selected solution class | is held in a decision record: the record of the class of solution selected |
 | the configuration item: the architecture baseline | holds the decision records on the architecture |
 | a later decision record | changes the decision, refers to the record and supersedes it |
 

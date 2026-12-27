@@ -10,19 +10,11 @@ The stakeholders, those who decide on risks included, are parties outside the pr
 |---|---|---|
 | the project plan | risks identified | the project planning process |
 | the risk management plan | every outcome | this process, for the plan in force |
-| the risks to the reliable provision of the infrastructure | risks identified, risks analysed | the infrastructure management process |
-| the risks of the human factor found | risks identified, risks analysed | the human resource management process |
-| the risks found in the evaluation | risks identified, risks analysed | the knowledge management process |
-| the unacceptable risks found, with the information to respond to them | risks identified, risks analysed | the project assessment and control process |
-| the risks of an acquisition | risks identified, risks analysed | the acquisition process |
 | the intentions of parties acting against the system | risks identified, risks analysed | the stakeholder needs and requirements definition process |
-| the risks the evaluation of the candidates finds | risks identified, risks analysed | the architecture definition process |
 | the supplier evaluation report | risks identified | the acquisition process |
-| the risk record | risks identified, risks analysed, responses selected, responses implemented, risk state measured | this process; the supply process; the operation process, for the risks of use; the portfolio management process, for the risks of the portfolio and those an assessment finds |
+| the risk record | risks identified, risks analysed, responses selected, responses implemented, risk state measured | this process; the supply process; the operation process, for the risks of use; the portfolio management process, for the risks of the portfolio and those an assessment finds; the infrastructure management process, for the risks to the reliable provision of the infrastructure; the human resource management process, for the risks of the human factor; the knowledge management process, for the risks its evaluation finds; the project assessment and control process, for the unacceptable risks found, with the information to respond to them; the acquisition process, for the risks of an acquisition; the architecture definition process, for the risks the evaluation of the candidates finds; the verification process, for the risks a technical review finds; the AI data engineering process, for the risks the data raise |
 | the decisions on risks | responses selected | the stakeholders |
 | the tracking system | every outcome | the infrastructure management process |
-| the risks a technical review finds | risks identified, risks analysed | the verification process |
-| the risks the data raise: bias, data poisoning, security and personal data | risks identified, risks analysed | the AI data engineering process |
 
 ## Outputs
 
