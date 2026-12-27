@@ -102,18 +102,11 @@ delivered, performance monitored, customer supported.
 | Strategy | Where the project has recorded an operation strategy that covers the system and its operational environment, follow it |
 | New strategy | Where no recorded strategy covers them, define and record the operation strategy - the duties, the environments and the constraints of operation and support -, with the operational standards and the plan of operation, and carry out that plan |
 | Missing parts | Add to a recorded strategy the parts operation needs and it lacks |
+| New or changed service | Where a service is new, or a change alters much of how it is run or supported or of what was agreed on it, you should propose, before it is offered or made, a service management plan for it or a revision of the one in force |
 | Strategy decision | Before you follow a strategy you defined, or a part you added to a recorded one, have it decided |
-| Strategy content | You should define in the strategy the approaches, the work schedules, the resources and what operation specifically requires |
+| Strategy content | Form the strategy as the service management plan, or as a document the plan refers to |
 | Capacity | Where the load expected may exceed what the service is known to carry and no capacity plan covers it, you should propose one with the output of the work |
 | Capacity passed | Where a capacity plan is in force, pass it to the infrastructure management process |
-| Strategy scope | You may include in the strategy the suitability of the services as they are put in place, perform as intended and are withdrawn, with their coordination with the earlier, parallel or continuing services of other systems |
-| Operators planned | You may include in the strategy the staffing and the work schedules of the operators |
-| Modifications planned | You may include in the strategy the release and re-acceptance criteria and the schedules of the modifications that sustain or enhance the services |
-| Modes planned | You may include in the strategy the approach to the modes of operation in the concept of operations, normal and for the contingencies foreseen |
-| Measures planned | You may include in the strategy the performance measures that give insight into the levels of performance |
-| Safety planned | You may include in the strategy the operational and occupational safety of the operators and of the other persons using the system or in contact with it, under the safety rules |
-| Environment planned | You may include in the strategy the protection of the environment and the sustainability of operation |
-| Threats monitored | You may include in the strategy the monitoring of changes in the threats, with the results of the monitoring of operation |
 | Service requirements | Where the acquirer sets the service requirements, record those the strategy serves |
 | Added service requirements | Where the strategy adds service requirements to those the acquirer sets, give them to the acquirer |
 | Constraints | Identify and record the constraints operation places on the system that are to enter the system requirements, the architecture or the design |

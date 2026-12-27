@@ -21,7 +21,7 @@ The suppliers are the links of the supply chain the configuration management req
 | the validation strategy: an item for a baseline | items managed, baselines established | the validation process |
 | the transition strategy: an item for a baseline | items managed, baselines established | the transition process |
 | the integration strategy: an item for a baseline | items managed, baselines established | the integration process |
-| the operation strategy: an item for a baseline | items managed, baselines established | the operation process |
+| the service management plan: the operation strategy, an item for a baseline | items managed, baselines established | the operation process |
 | the disposal strategy: an item for a baseline | items managed, baselines established | the disposal process |
 | the verification report | baselines established, changes managed | the verification process, for the baseline |
 | the validation report | baselines established, changes managed | the validation process, for the baseline |
