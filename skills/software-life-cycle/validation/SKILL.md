@@ -139,7 +139,7 @@ Outcomes served: results recorded, evidence provided, traceability established.
 | Anomalies | Look for anomalies in all that the results rest on, such as the validation strategy, the enabling systems, the execution of validation and the definition of the system |
 | Source of an anomaly | Name the source of each anomaly found |
 | Anomaly analysis | You should have the project assessment and control process analyse the data of the anomalies for their root cause, corrective actions, improvements and lessons learned |
-| Problems | Identify and record the problems validation detects and the operational incidents met |
+| Problems | Record each problem validation detects in a problem report and each operational incident met in an incident report |
 | Problems passed on | Pass the incidents, the problems and the nonconformities found to the problem resolution of the quality assurance process, so that each problem is resolved and each nonconformity eliminated |
 | Problems resolved | Follow each of them to its resolution before concluding that the item has passed validation |
 | Resolution | You should leave the resolution of the problems to the quality assurance and project assessment and control processes, and the changes of the requirements, the architecture, the design or the system elements to the other technical processes |

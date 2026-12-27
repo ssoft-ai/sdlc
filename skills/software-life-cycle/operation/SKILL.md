@@ -173,7 +173,7 @@ Outcomes served: services delivered, performance monitored, customer supported.
 | Anomalies | Look for anomalies in all that the results rest on, such as the operation strategy, the enabling systems, the execution of operation and the definition of the system |
 | Source of an anomaly | Name the source of each anomaly found |
 | Anomaly analysis | You should have the project assessment and control process analyse the data of the anomalies for their root cause, corrective actions, improvements and lessons learned |
-| Problems | Record each operational incident and problem. Pass them to the problem resolution of the quality assurance process. Ensure that each is resolved |
+| Problems | Record each operational incident in an incident report and each problem in a problem report. Pass them to the problem resolution of the quality assurance process. Ensure that each is resolved |
 | Resolution | You should leave the resolution of the problems to the quality assurance and project assessment and control processes, and the changes of the requirements, the architecture, the design or the system elements to the other technical processes |
 | Changes | Pass to the maintenance process each problem report that calls for a correction, a function or a feature omitted before, or an improvement of the system |
 | Temporary solution | Where a reported problem has a temporary solution until its permanent correction is released, make that solution available to whoever reported the problem, with the conditions of its use |

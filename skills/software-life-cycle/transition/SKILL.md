@@ -162,7 +162,7 @@ Outcomes served: ready for operation, traceability established.
 | Divergence | Where the interaction between the system, its operational environment and the systems enabling its use diverges from what was expected, take corrective actions, have the requirements changed through a change request, or do these together |
 | Anomaly analysis | You should have the project assessment and control process analyse the data of the anomalies for their root cause, corrective actions, improvements and lessons learned |
 | Defects | Where an anomaly is a defect of an accepted requirement, architecture or design, pass the correction you propose for it as a change request to the process that owns that output: the system/software requirements definition, the architecture definition or the design definition process |
-| Problems | Record the operational incidents and the problems met. Pass them to the problem resolution of the quality assurance process. Follow each to its resolution |
+| Problems | Record each operational incident met in an incident report and each problem in a problem report. Pass them to the problem resolution of the quality assurance process. Follow each to its resolution |
 | Resolution | You should leave the resolution of the problems to the quality assurance and project assessment and control processes, and the changes of the requirements, the architecture, the design or the system elements to the other technical processes |
 | Repetition | After a correction, repeat the steps of transition it affects |
 | Traceability | Maintain and record the traceability of the transitioned elements: which version of which element is installed in which environment, and when |
