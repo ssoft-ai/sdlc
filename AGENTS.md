@@ -1,7 +1,7 @@
 # AGENTS.md - SDLC
 
-SDLC is a catalog of skills in the open Agent Skills format that carries an agent through
-software development the way the industry standards describe it.
+SDLC is a catalog of skills in the open Agent Skills format that teach an agent to do the work of
+software development well.
 
 An agent working in this repository should follow `CONTRIBUTING.md`, the requirements in
 `docs/requirements/` and the accepted decision records in `docs/adr/`.
