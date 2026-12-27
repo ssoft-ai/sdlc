@@ -34,6 +34,7 @@ Follow the organization's policy and procedures for information management, wher
 | how the project keeps its information is set or changed, such as "set up how we keep our documentation", or a kind of item it does not have yet is introduced | `references/planning.md` | Plan in force |
 | information goes to readers it did not reach before, such as by a publication or a changed access, or it is asked who may read it | `references/distribution.md` | Restricted information |
 | items are archived, deleted so that they cannot be had back, moved to another place or format, or reviewed as a whole | `references/storage.md` | Still true; What still holds |
+| an item that stands as a document of its own, such as a plan, a procedure, a report, a description or a specification, is formed or its structure is changed | `references/documents.md` | Form |
 | an item of a tracker, such as an issue or a ticket, is written or changed | `references/tracker-items.md` | Form |
 | the system is an AI system or includes one, as `software-life-cycle` defines one | `references/ai-system.md` | Restricted information |
 | the outcomes of the process are checked, assessed or reported on | `references/process.md` | none: the file is consulted |
