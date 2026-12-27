@@ -55,7 +55,7 @@ People who build by it get a short description, such as a section of the readme:
 
 ## Work
 
-Do the work on the procedure by the tasks of `implementation`; the rules below add what it takes to write the procedure well.
+Do the work on the procedure by the workflow of `implementation`; the rules below add what it takes to write the procedure well.
 
 - Find out first how the element is built now, by hand included.
 - You should have people and the pipeline build by the same script, so that a failure can be repeated.

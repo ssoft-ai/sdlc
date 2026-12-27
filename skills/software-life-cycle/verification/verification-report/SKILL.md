@@ -51,7 +51,7 @@ Use these parts and no others, unless the plan or the receiver sets another form
 
 ## Work
 
-Do the work on the report by the tasks of `verification`; the rules below add what it takes to write the report well.
+Do the work on the report by the workflow of `verification`; the rules below add what it takes to write the report well.
 
 - Take each result from the record of the run, never from what was to be expected.
 - Hold the number of checks that ran against the number there are: one skipped, not found or broken off has not passed, though the run is green.

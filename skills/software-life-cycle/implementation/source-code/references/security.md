@@ -1,6 +1,6 @@
 # Code that protects data and access
 
-These rules add to the steps of Work where the code takes data from outside the process, puts data into a text that is interpreted, such as a command, a query or markup, or protects something from those not entitled to it, such as by a secret, cryptography or a restriction of access.
+These rules add to those of `SKILL.md` where the code takes data from outside the process, puts data into a text that is interpreted, such as a command, a query or markup, or protects something from those not entitled to it, such as by a secret, cryptography or a restriction of access.
 
 | Step | What the agent does |
 |---|---|

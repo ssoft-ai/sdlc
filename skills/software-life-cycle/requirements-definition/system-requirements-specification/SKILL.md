@@ -53,7 +53,7 @@ Use these parts and no others, unless the project sets another form.
 
 ## Work
 
-Do the work on the specification by the tasks of `requirements-definition`; the rules below add what it takes to write the specification well.
+Do the work on the specification by the workflow of `requirements-definition`; the rules below add what it takes to write the specification well.
 
 - Say what the whole does, whatever part does it; leave what follows only from the division into parts to the architecture.
 - Give a time for the whole way, from what somebody does to what they get, and how many of the cases keep it, not split among the parts.

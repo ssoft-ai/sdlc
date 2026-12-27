@@ -5,8 +5,8 @@ Functions, quality, safety, security, ergonomics, data, error handling, constrai
 Where the software is the system, you may hold in it the requirements for the infrastructure and the enabling systems its life cycle needs.
 The form leaves out: Critical performance measures, Software elements, Standards and procedures, Requirements from reviews, Site adaptation.
 Such an element is required only where an agreement, a standard or the user asks for it.
-The last column lists what an element can hold; what the form of `SKILL.md` does not ask for is required only under the same condition.
-In a review of the specification, report an element as missing only by these rules, and hold the specification against the form, the rules and the checks of `SKILL.md` as well.
+The last column lists what an element can hold; what `references/form.md` does not ask for is required only under the same condition.
+In a review of the specification, report an element as missing only by these rules, and hold the specification against the rules and the checks of `SKILL.md` as well.
 
 | Element | Required where | Complete when it holds |
 |---|---|---|

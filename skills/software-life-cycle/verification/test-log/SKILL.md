@@ -50,7 +50,7 @@ Use these parts and no others, unless the project sets another form.
 
 ## Work
 
-Do the work on the log by the tasks of `verification`; the rules below add what it takes to write the log well.
+Do the work on the log by the workflow of `verification`; the rules below add what it takes to write the log well.
 
 - Write each result when it is seen; mark an entry made later, or from the word of somebody else.
 - Read the version from the item that is running, not from the plan or a message.

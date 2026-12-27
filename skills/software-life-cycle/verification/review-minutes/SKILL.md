@@ -53,7 +53,7 @@ Use these parts and no others, unless the project sets another form or keeps the
 
 ## Work
 
-Do the work on the minutes by the tasks of `verification`, and of the process holding the review where another holds it; the rules below add what it takes to write the minutes well.
+Do the work on the minutes by the workflow of `verification`, and of the process holding the review where another holds it; the rules below add what it takes to write the minutes well.
 
 - Keep the minutes where the project keeps the records of its reviews, such as with what was reviewed or in the merge request.
 - Write as agreed only what was agreed, as open only what the review left to be settled, and leave out an idea nobody took up.

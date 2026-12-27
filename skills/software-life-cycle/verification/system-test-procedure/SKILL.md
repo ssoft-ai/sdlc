@@ -50,7 +50,7 @@ Use these parts and no others, unless the project sets another form.
 
 ## Work
 
-Do the work on the procedure by the tasks of `verification`; the rules below add what it takes to write the procedure well.
+Do the work on the procedure by the workflow of `verification`; the rules below add what it takes to write the procedure well.
 
 - Take the expected result from the requirement, not from what the system does; where it gives no figure, ask for one before the run.
 - Word what is expected so that two people watching write down the same: what is seen, how many, within which time and tolerance, not "works".

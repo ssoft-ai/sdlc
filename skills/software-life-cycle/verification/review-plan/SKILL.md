@@ -51,7 +51,7 @@ Use these parts and no others, unless the project sets another form.
 
 ## Work
 
-Do the work on the plan by the tasks of `verification`; the rules below add what it takes to write the plan well.
+Do the work on the plan by the workflow of `verification`; the rules below add what it takes to write the plan well.
 
 - Plan a review where a fault would be costly and can be seen by reading; leave to tests and tools what they find better.
 - Set each review before others build on the work, with time to correct after it.

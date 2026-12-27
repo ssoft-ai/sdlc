@@ -12,7 +12,7 @@ Outcomes served: model working.
 
 | Step | What the agent does |
 |---|---|
-| Practices | Implement the model by the tasks of `SKILL.md` as any other element, with the particulars below, and the rest of the application that contains it, developed without machine learning or knowledge engineering, by those tasks alone |
+| Practices | Implement the model by the workflow of `SKILL.md` as any other element, with the particulars below, and the rest of the application that contains it, developed without machine learning or knowledge engineering, by those tasks alone |
 | Backlog | You should keep the work on the model in the backlog the project maintains for the rest of its work, so that the disciplines coordinate, plan and estimate it together |
 | Data engineering | You should coordinate the model engineering with the AI data engineering process, which prepares the data the model is built from, and carry out together with it the activities that combine model engineering and data engineering |
 | Computing | You should count among the enabling systems and in the plans the computing capacity and the time that training and optimisation can take |

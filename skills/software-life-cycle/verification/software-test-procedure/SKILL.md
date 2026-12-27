@@ -16,7 +16,7 @@ This skill refines `verification` for its work product, the software test proced
 
 The test item is the software tested; a test double, such as a mock, a stub or a fake, takes the place of something it works with.
 A run gives evidence whether the test item meets its requirements.
-It serves the outcomes approach defined, element verified and evidence provided.
+Mostly a tool runs the tests, and their code is the procedure; for a person it is a document.
 
 ## Before the work
 
@@ -31,41 +31,32 @@ It serves the outcomes approach defined, element verified and evidence provided.
 | you use or consider a test double or a fixed clock | `references/doubles.md` |
 | a test cannot run everywhere, passes only sometimes, or is disabled or removed | `references/skipping.md` |
 | you add tests for behaviour the work does not change | `references/failing-new-tests.md` |
-| an agreement, a standard or the user asks for an element the form below does not hold, or you review a procedure | `references/elements.md` |
+| an agreement, a standard or the user asks for particular elements | `references/elements.md` |
 | the work itself baselines, replaces or retires a procedure, or changes one baselined apart from the code | `references/states.md` |
 | a document, such as the requirements or a test plan, changes with the tests | `references/relations.md` |
-| you form tests for a tool and the project has none to follow | `references/example.md` |
-
-## Form
-
-Mostly a tool runs the tests, and their code is the procedure, in the framework, the folder and the style of the project.
-Give it no headings, and no fields or comments for a person, a version, a schedule or its identifier.
-
-| Part | Where it stands |
-|---|---|
-| Identification | names of file and suite: what is tested |
-| Test cases | a function or its like for each; you should name it by the condition and the outcome expected |
-| Preconditions | the start of the test case, or a fixture where several share them |
-| Evaluation | the end of the test case |
-| Wrap-up | the means of the framework that run after a failure too |
-
-- You should keep preconditions, action and evaluation apart, in this order.
-- You should write test cases that differ only in values as the same steps over a table.
-- Leave visible in the test case each value its expected result depends on.
-- For a person the procedure is a document: `references/by-hand.md`.
-- Write only what you were given or what follows from it.
-- Deal with what is missing by "What the reader of an output needs" in `software-life-cycle`: propose what is still to be decided, never what happened, what was said or why somebody decided.
-- Leave out a part or a column that would stay empty, and do not write that there is nothing.
+| you form tests for a tool and the project has none to follow | `references/form.md`, `references/example.md` |
 
 ## Work
 
-Do the work on the procedure by the tasks of `verification`, or of the process that forms it; the rules below add how tests are written well.
+Find out what is to be shown by the workflow of `verification`; the rules below tell how tests are written.
+
+Where you form tests:
+
+1. List the requirements the work touches, and for each the cases in a line: what it allows, what it forbids, its limit and just beyond, and the other ways to the same act.
+2. Strike a case that would fail only together with another one, and one that shows nothing a requirement asks for.
+3. Write the cases, those first whose failure would do most harm.
+4. See each fail and pass, as the rules below state.
+
+Rules:
 
 - A rule of the project on tests stands above the rules of this skill.
 - Reuse the suites, fixtures, helpers and test doubles there are; report, rather than copy, a pattern that breaks a rule of this skill.
 - Take each expected result from the requirement, the design or the interface, never from the test item, unless the test is named as keeping its current behaviour.
 - Write expected values out where the requirement gives them; a condition in a test, or the calculation of the test item repeated, hides a defect.
-- Give each behaviour a test case of its own, with as many evaluations as it needs.
+- Give each behaviour a test case of its own, with as many evaluations as it needs, and name it by the condition and the outcome expected.
+- Keep preconditions, action and evaluation apart, in this order, and leave visible each value the expected result depends on.
+- You should write test cases that differ only in values as the same steps over a table.
+- Show a requirement at the outermost place where it can be shown quickly and alike each time, so that the inside can be rewritten without touching the test.
 - Evaluate the whole result expected, not a sign of it, such as that a value is there or has changed.
 - Evaluate nothing the requirement, the language or the platform leaves open, such as the order of an unordered collection or the wording of a library's message.
 - Reach the test item through the interface its requirement describes, and through its internals only where that shows no result, reporting it.
@@ -84,26 +75,14 @@ Do the work on the procedure by the tasks of `verification`, or of the process t
 
 Where you change the procedure:
 
-- Put what is new where the old stood, and take the old out.
 - Correct names, values and helpers that no longer hold.
-- Write no list of changes into it, unless the project keeps one there; tell the user in the reply what changed and what follows from it.
 
 Where a test fails after a code change, settle by the requirement which is wrong; change an expected result only where the requirement changed or the test misread it, and tell the user.
 
 Change tests kept with the code as the project changes its code, and any other baselined procedure by the transition Revise of `references/states.md`.
 
-Where you judge a procedure made by somebody else:
-
-- Say first whether it can be used as it is, and what has to change before that.
-- Give each point once: what is wrong, what comes of it and what to put in its place, the gravest first; leave out what changes nothing in the verdict.
-- Do not retell it: whoever asked has it before them.
-
 ## Checks
 
-1. For each day, limit, duty and reason, search the text for a second place that states it, and cut that place down to a pointer or take it out; a test may repeat a value it needs.
-2. Take out what whoever runs or reads the tests cannot use: a person who has no part in it, a value no result depends on, how a test came about.
-3. See that each requirement, design property and interface tested has a test case that would fail were it not met.
-4. See that no expected result rests on what the test item does, unless the test is named as keeping it.
-5. Hold each test case written or changed against Form, Work and the files read, the failure seen included.
-6. See that the tests need nothing they do not name, such as a service started by hand.
-7. Take out every word on the text itself, such as what it was made from or what is not in it, unless its readers rely on it, such as on the state of the procedure; what the user has to know of that goes into the reply.
+1. Hold each test case written or changed against the rules above and the files read, the failure seen included.
+2. See that the tests need nothing they do not name, such as a service started by hand.
+3. Ask of the finished tests which would fail were the inside rewritten with the same behaviour, and change those.

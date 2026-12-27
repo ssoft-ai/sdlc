@@ -51,7 +51,7 @@ Use these parts and no others, unless the project sets another form.
 
 ## Work
 
-Do the work on the strategy by the tasks of `decision-management`; the rules below add what it takes to write the strategy well.
+Do the work on the strategy by the workflow of `decision-management`; the rules below add what it takes to write the strategy well.
 
 - Begin with the decisions of the last months, where there are some: who took each, how long it took, which were taken twice; run the draft on them.
 - Tell the kinds apart by the harm of a mistake and the effort of undoing it, not by subject or size, and keep them few.

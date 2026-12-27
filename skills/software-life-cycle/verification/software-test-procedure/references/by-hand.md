@@ -1,6 +1,6 @@
 # Tests a person carries out
 
-The form of `SKILL.md` and `references/example.md` are for tests a tool runs, and so are the rules on running alone, in any order and in parallel, on restoring after each test case and on seeing one fail.
+`references/form.md` and `references/example.md` are for tests a tool runs, and so are the rules on running alone, in any order and in parallel, on restoring after each test case and on seeing one fail.
 The form below is also for tests a tool runs where a document of them is asked for; the document then names the tool and refers to the tests.
 
 ## Form

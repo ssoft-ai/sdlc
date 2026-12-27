@@ -10,90 +10,55 @@ metadata:
 
 Force: a bare imperative is a duty - the work is wrong or harmful without it; "you should" lets you depart with a stated reason; "you may" grants a permitted option, not a duty.
 
-This skill refines `software-life-cycle` for the verification process: objective evidence is provided that a system element or the system fulfils its specified requirements and has its specified characteristics, so that each software work product and service of the project reflects the specified requirements.
-By the methods, techniques, standards or rules that suit them, the process identifies the anomalies - errors, defects, faults - in any information item, such as the system requirements or the architecture description, in the implemented elements and in the life cycle processes, and provides the information for the decision on them.
-Carry out its tasks under the organization's policy and procedures, where set.
+This skill refines `software-life-cycle` for showing that the software and what is written about it are as required: it tells how tests are made and how a review is carried out.
 
-| Term | Stands for |
-|---|---|
-| verification | confirmation by objective evidence that the specified requirements are fulfilled: the product is built right; whether the right product is built is validation |
-| work product verified | what a verification action checks: an information item, such as requirements, an architecture description, a design, the source code or a document; a system element; the system; or a process |
-| system element, element | a member of the set of elements that make up a system: in software, a software item, a software component or a software unit; also a hardware element, a manual operation or another system |
-| software item | source code, object code, control code, control data, or a collection of these |
-| verification action | an action checking a work product by a method: inspection, an independent review included; analysis, modelling, simulation and analogy or similarity included; demonstration; or testing |
-| verification criteria | what an action checks a work product against: the requirements, the architectural characteristics and the design properties it is to satisfy, and the expected results of the action |
-| verification procedure | the defined way of performing verification actions, such as a test procedure, an analysis run or a review checklist |
-| verification strategy | the verification actions with their methods, techniques and tools, the work products or processes verified, the degree of independence and the schedule of the actions |
-| verification plan | how the verification actions the strategy sets are carried out |
-| regression strategy | the verification actions to be repeated on a verified element, and when, after a change of it or of what it rests on |
-| objective evidence | the record of an action performed and of its result, such as a test log, an analysis output or the review minutes |
-| anomaly | a condition the work meets that departs from what was expected |
-| defect | an imperfection of a work product that keeps it from meeting its requirements or its specification |
-| nonconformity | a requirement not fulfilled |
-| enabling system | a system or a service that supports verification without becoming part of the system |
-| accepted | of an output of a process, such as a requirement, an architecture or a design: accepted by a decision, as the project records it |
+## Purpose
+
+Find what is wrong before those who rely on the work do, and leave evidence of what holds.
 
 ## Before the work
 
 1. Where the rules of `software-life-cycle` are not in the conversation, load that skill first.
-2. Before your next edit or other act that changes or judges something, such as a commit, a finding of a review or an assessment, decide for each reference file of this skill named under a condition whether that condition holds, by what you have read and what you will do.
-3. Write the decisions in a message to the user before that act, not in your final message: a line for each reference file with its skill, its name, yes or no, and the reason.
-4. Read each file with yes by its path in the folder of its skill, not as a skill.
-5. Do not edit, change or judge anything until you have written these lines and read these files.
-6. Where the condition of a file you have not read comes to hold later, or a rule you carry out refers to that file, read it before going on.
-7. Where the condition of a file holds, apply its rules in addition to those of this file.
+2. Before your first edit or judgement, decide for each file below whether its condition holds, and write the decisions in a message to the user, not the final one: a line for each file with yes or no and the reason.
+3. Read each file with yes before that edit or judgement, and apply its rules in addition to those of this file.
+4. Where a condition comes to hold later, read the file before going on.
 
-| Situation | File | Enters at |
-|---|---|---|
-| the project records no verification strategy, plan or regression strategy covering the work products verified or the work at hand, or any of them is defined or changed; or an enabling system verification needs is not yet available | `references/preparation.md` | Strategy in force; Plans in force; Enabling systems; Access |
-| the work products verified include requirements, a design, the source code, an integration of elements or documentation | `references/criteria.md` | Criteria; Performance |
-| test cases are derived for a test, or the expected result of a test case is set or changed | `references/test-cases.md` | Criteria; Procedures |
-| a software item or the system is qualification-tested, or the system is concluded ready for delivery | `references/qualification.md` | Criteria; Procedures; Performance; Results |
-| a work product or a change of it is reviewed, in a review of any kind | `references/reviews.md` | Criteria; Performance; Results; Report |
-| a technical review - an evaluation of the project's products or services by the parties taking part, on an agenda and criteria they agree - is planned, held or followed up | `references/technical-reviews.md` | Plans in force; Access; Procedures; Performance; Results; Problems; Report |
-| the project supplies the product or a service under an agreement, or an element verified is acquired from a supplier | `references/agreement.md` | Performance |
-| the system is an AI system or includes one, as `software-life-cycle` defines one | `references/ai-system.md` | Strategy in force; Criteria; Performance |
-| the outcomes of the process are checked, assessed or reported on | `references/process.md` | none: the file is consulted |
-| the source of an input or the receiver of an output is named | `references/work-products.md` | any step |
-
-## Tasks
-
-Outcomes served: constraints identified, approach defined, enabling inputs identified, enabling systems available, element verified, report made, evidence provided, traceability established.
-
-The tasks apply whenever a work product is verified, whatever process produced or changed it, from a run of the tests of a change - "check that the fix passes the tests" - to the verification of the whole system.
-
-| Step | What the agent does |
+| Condition | File |
 |---|---|
-| Strategy in force | Follow the verification strategy and the regression strategy the project records for the work products verified |
-| Plans in force | Carry out the verification plan the project records |
-| Constraints | Identify the constraints the verification strategy places on the system that are to enter the system requirements, the architecture or the design |
-| Constraint content | You should include among them the practical constraints of accuracy, uncertainty, repeatability, verification means, measurement methods, the needs of system integration, suitability, availability and the interactions with the enabling systems |
-| Constraints passed | Record the verification constraints and pass them to the system/software requirements definition, architecture definition and design definition processes |
-| Enabling systems | Identify and plan the enabling systems and services verification needs |
-| Enabling kinds | You should count among them verification equipment, simulators, test tools and facilities |
-| Enabling inputs | Identify the inputs for the requirements of the enabling systems and of the system elements that serve verification |
-| Access | Obtain or acquire access to the enabling systems and services to be used |
-| Criteria | Develop, for each work product verified, the verification criteria it lacks: the criteria of each requirement, architectural characteristic and design property in the scope, with the expected results of each action |
-| Changed criteria | Where a decided change alters what the actions check a work product against, change the criteria and the actions |
-| Procedures | Define the verification procedures the actions lack, a procedure supporting any number of actions |
-| Procedure content | You should define in a procedure its expected results, the verification techniques applied, the enabling systems it needs, such as services and equipment, and the conditions of its performance, such as the environment, the resources and the qualified personnel |
-| Performance | Perform the verification procedures, verifying the work products the strategy defines |
-| Conditions | You should verify on the schedule, in the environment, with the enabling systems and with the resources defined |
-| Evidence | Conclude on the conformance of a work product from objective evidence alone, whatever a request names: capture the results of the procedures performed, compare them with the expected results, and conclude the degree of conformance of the work product |
-| Not performed | Report an action not performed, not completed or whose result cannot be observed as not performed, with its reason and, where a command performs it, the command, never as passed, and count a result not known to have passed as not passed |
-| Regression | Where a verified work product, or the requirements, the design or the code it rests on, change, repeat the verification actions the change affects, under the regression strategy |
-| Others' outputs | Where the work needs a change in an accepted output of another process, such as a requirement, the architecture, the design, the project plan or a rule on quality the organization sets, such as the coding standard, or the correction of a defect found in it, and no decision opening an act of this skill, such as an agreed change request, carries that change, pass a change request to that process, which decides it, rather than changing that output |
-| Results | Record the results of verification, the test logs among them, as a quality record, and each anomaly met in a problem report, as the information management process has the project keep its information items |
-| Anomalies | Look for anomalies in all that the results rest on, such as the verification itself, the enabling systems, the execution of verification and the definition of the system |
-| Source of an anomaly | Name the source of each anomaly found |
-| Anomaly analysis | You should have the project assessment and control process analyse the data of the anomalies, passed in a problem report, for their root cause, corrective actions, improvements and lessons learned |
-| Defects | Identify and record each defect found in a defect report, and pass it to the problem resolution of the quality assurance process and, for a defect in an element, to the implementation process with the element |
-| Problems | Record the incidents and problems met, each test incident in a test incident report and each problem in a problem report |
-| Problems passed on | Pass the incidents, the problems and the nonconformities found to the problem resolution of the quality assurance process, so that each problem is resolved and each nonconformity eliminated |
-| Problems resolved | Follow each of them to its resolution before concluding that the work product has passed verification |
-| Resolution | You should leave the resolution of the problems to the quality assurance and project assessment and control processes, and the changes of the requirements, the architecture, the design or the elements to the other technical processes |
-| Report | Make the verification report available to the acquirer and the other stakeholders, customers included, by the procedure for forwarding reports the verification plan sets, and record what was made available, to whom and when, in the communication record |
-| Traceability | Maintain and record the traceability of the verified elements in the traceability record |
-| Traceability extent | Keep it bidirectional throughout the life cycle, between the verified elements and the verification strategy, the architecture, the design and the system requirements |
-| Baseline | Change an information item of this process that stands in a baseline only through change control, and do so when what it describes changes |
-| Baseline candidates | You should offer the verification strategy, the typical baseline item of this process, and the other information items of verification to the configuration management process as candidates for the baseline, which that process identifies, establishes and maintains |
+| a piece of work or a change of it is reviewed | `references/reviews.md` |
+| test cases are thought out, or the expected result of one is set or changed | `references/test-cases.md` |
+| several parties hold a review together, on an agenda and criteria they agree | `references/technical-reviews.md` |
+| the user, an agreement or the project asks for a strategy or a plan of this work | `references/preparation.md` |
+| a finished software item or system is tested for release or delivery | `references/qualification.md` |
+| the work is done for an acquirer under an agreement, or a part comes from a supplier | `references/agreement.md` |
+| the system uses or contains a machine learning model | `references/ai-system.md` |
+| an agreement, a standard or the user asks for the tasks, the criteria or the outcomes of the process, it is assessed, or a rule names a step of it | `references/process.md`, `references/criteria.md` |
+| the source of an input or the receiver of an output is asked for | `references/work-products.md` |
+
+## Workflow
+
+1. **What would be bad.**
+   Read the need and the requirements before you look at the work itself.
+   Write down what would do most harm if it were wrong: something lost or falsified, somebody let in who may not, a rule passed by, a use that cannot be finished.
+2. **What shows it.**
+   Choose for each requirement what would tell met from missed: a test, a trial with users, a measurement, or reading.
+   Spend the effort by the harm, not evenly.
+3. **Try to break it.**
+   Do what the requirements forbid, in every way that is open to somebody who uses the software, and what they promise at its limits.
+   Look for what is not there, such as a use without an answer, before you judge what is.
+4. **Conclude.**
+   Take as shown only what was seen on the version at hand.
+   Settle by the requirement which is wrong where the work and the check disagree.
+5. **Report.**
+   Say first whether the work can be relied on, then what stands against it, by what it does to those who use or maintain it, the gravest first.
+   Name what was not checked, with the reason and, where a command does it, the command.
+6. **After a correction.**
+   Repeat what the correction can have changed, and the check that found the fault.
+
+## Checks
+
+1. Each requirement has something that would have failed were it missed, or stands among what was not checked.
+2. No result is taken from the work that is checked, such as an expected value computed by its own rule.
+3. Each fault told was seen: by a run, by the path that leads to it, or by a quotation.
+4. Nothing was made to pass by weakening, skipping or removing a check.
+5. Whoever corrects can begin with the first point and stop where the rest no longer matters.
