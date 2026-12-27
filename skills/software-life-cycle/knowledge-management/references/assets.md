@@ -17,7 +17,7 @@ Outcomes served: knowledge developed, knowledge available.
 | Evaluation | Evaluate the asset against the criteria for acceptance and certification |
 | Review | Have the asset reviewed with developers and the asset manager |
 | Acceptance | Certify the accepted asset, and set a baseline of it |
-| Register | Enter it in the software assets register, or a device in the hardware resources register |
+| Register | Enter it in the asset register |
 | Availability | Hand it over to the asset manager, and make it available in the store |
 
 ## An asset proposed for a product

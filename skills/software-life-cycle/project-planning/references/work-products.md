@@ -34,10 +34,8 @@ The project's stakeholders are parties outside the project or within the organiz
 | the personnel record | roles defined | the human resource management process |
 | the training plan | roles defined | the human resource management process |
 | the infrastructure requirements | plans defined, resources requested | the infrastructure management process |
-| the infrastructure strategy | plans defined, resources requested | the infrastructure management process |
 | the project plan: the staffing and the skill development the project needs | roles defined, resources requested | the human resource management process |
-| the development environment plan | plans defined, resources requested | this process; the infrastructure management process |
-| the logistics support plan | plans defined, resources requested | this process; the infrastructure management process |
+| the infrastructure plan | plans defined, resources requested | this process; the infrastructure management process |
 | the information management plan: the dates of the items | plans defined | the information management process |
 | the product release strategy | plans defined | this process |
 | the acquisition plan | plans defined, resources requested | this process; the acquisition process, for the plan it keeps |
@@ -59,8 +57,7 @@ The project's stakeholders are parties outside the project or within the organiz
 | the improvement plan: its implementation in the project | plans defined | the life cycle model management process |
 | the project plan: the work breakdown structure, the project network diagram and the schedule | plans defined, resources requested | the project assessment and control process |
 | the infrastructure requirements | plans defined, resources requested | the infrastructure management process, for the project's requirements |
-| the development environment plan | plans defined, resources requested | the infrastructure management process |
-| the logistics support plan | plans defined, resources requested | the infrastructure management process |
+| the infrastructure plan: the development environment, the delivery and the support the project needs | plans defined, resources requested | the infrastructure management process |
 | the resource requests: the project's need for personnel | roles defined, resources requested | the human resource management process |
 | the resource requests: the project's need for funds | resources requested | the portfolio management process |
 | the project plan: the handling of changes | plans defined, plans activated | every process that carries out the project's work under its plans; the configuration management process, for the versions of documents and outputs |
