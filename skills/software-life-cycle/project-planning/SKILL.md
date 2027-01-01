@@ -18,7 +18,7 @@ Carry out its tasks under the organization's policy and procedures, where set.
 | project | work with its own purpose, resources, management and decision to start, such as a product, a new main version or a major change |
 | piece of work | work inside a project, such as a release, a feature or a correction |
 | plan, its parts included | the record of what is to be done and with what, such as goals, scope, tasks, schedule, resources and duties, in the information items where the project keeps its plans |
-| life cycle model, project strategy | what the project's plans record: the life cycle model and processes selected or tailored from the organization's ones for the project, a release or a stage; where it has recorded none, the life cycle model `software-life-cycle` has the agent propose |
+| life cycle model, project strategy | what the project's plans record: the life cycle model and processes selected or tailored from the organization's ones for the project, a release or a stage; where it has recorded none, the default life cycle model of `software-life-cycle` |
 | agreement | the contract or the order the project delivers under; for a self-run project, the goals and expected outputs recorded at its definition |
 
 ## Before the work

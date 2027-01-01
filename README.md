@@ -65,8 +65,8 @@ git config --global core.longpaths true
 
 The agent follows the life cycle model the project describes: its stages, the decisions
 that open and close them, and where their outputs and records are kept. In a project that
-describes none, the agent proposes the default life cycle model of the catalog before the first
-work and asks; the life cycle model accepted is recorded as a decision and followed from then on.
+describes none, the agent works by the default life cycle model of the catalog, and proposes one
+only when asked how the project is to be run.
 
 ## See also
 
