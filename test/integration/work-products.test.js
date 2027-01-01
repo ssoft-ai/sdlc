@@ -133,16 +133,6 @@ test('reports nothing where a table names its own process', () => {
   assert.deepStrictEqual(checkCatalog(skill('sun', { outputs: [['the plan', 'the sun process']] })), []);
 });
 
-test('reports nothing where a work product other processes produce names this process as its receiver', () => {
-  assert.deepStrictEqual(
-    checkCatalog({
-      ...skill('sun', { inputs: [['the request', 'the beta process']], outputs: [['the request', 'this process']] }),
-      ...skill('beta', { outputs: [['the request', 'the sun process']] }),
-    }),
-    [],
-  );
-});
-
 test('reports a work product missing on the other side once, however many rows name it', () => {
   assert.deepStrictEqual(
     checkCatalog({

@@ -33,9 +33,10 @@ assessment model and ISO/IEC 5338 as references, and carries it alike in every s
 level carries the name of its work product.
 
 A skill of the level teaches to make its work product well: brief, useful to its readers, and free
-of what they cannot use. Its `SKILL.md` holds the workflow and the rules by which the content is
-told right from wrong. The rest stands in its references, the elements the standards give the work
-product complete, as ADR-0004 states.
+of what they cannot use. Its `SKILL.md` holds the workflow, the states of the work product with the
+transitions between them, and the rules by which the content is told right from wrong. The rest
+stands in its references, the elements the standards give the work product complete, as ADR-0004
+states.
 
 A statement stands by its subject, not by the process performing the work it describes. A statement
 holding only for a particular work product stands in the skill of that work product. Which work
