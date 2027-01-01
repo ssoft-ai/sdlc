@@ -50,7 +50,7 @@ describe('over a catalog breaking each check once, with a failing test', () => {
     'refinement-chain': /orphan: sdlc-refines names "nowhere"/,
     'file-references': /top: refers to references\/missing\.md, which does not exist/,
     frontmatter: /^misnamed: \S/m,
-    'work-products': /orphan: carries no references\/work-products\.md/,
+    'work-products': /orphan: SKILL\.md holds neither "## Inputs" nor "## Outputs"/,
     placement: /misnamed: stands at skills\/misnamed, but its sdlc-refines places it at skills\/top\/misnamed/,
     'path-length': /skills\/top\/references\/l+\.md: 151 characters long, longer than 150/,
     'catalog-index': /skills\/INDEX\.md does not exist; regenerate it with node scripts\/tools\/catalog-index\.js --write/,
