@@ -57,15 +57,21 @@ metadata:
   A line stands there because the work needs it; where it came from is no reason.
 - Each step of the workflow states what it takes, what it gives and what holds before the next
   begins. The workflow states what has to exist before the work, and what the agent does where that
-  is missing. A language-or-tool skill holds what it changes of the workflow it refines.
+  is missing. A work-product skill takes what has to exist from the skill of its process, and says
+  only what is done where it is missing. A language-or-tool skill holds what it changes of the
+  workflow it refines.
 - A rule by which content is told to be right leads different readers of the same text to the same
   answer.
 - What the standards list stands in the reference files, complete: every item of its process in a
-  process skill, every element of its work product in a work-product skill (`catalog.md`).
-  `SKILL.md` takes from it what a step or a rule needs.
+  process skill, the inputs and the outputs apart, every element of its work product in a
+  work-product skill (`catalog.md`). `SKILL.md` takes from it what a step or a rule needs, and holds
+  the inputs and the outputs of a process.
 - A statement stands in the most general skill whose work it belongs to. A statement whose subject
   is a particular work product, language or tool stands in the skill of that subject, and in no
   other skill. The `description` may still use any word a request for the skill's work carries.
+- The question a work product answers, what it is formed from and when it is needed are statements
+  about a process. They stand in the skill of the process whose purpose the work product serves, and
+  in no other skill.
 - A narrower skill builds on the statements of the skills above it without restating them, the
   convention of force and the section "Before the work" excepted.
 - A skill holds no item bound to the regulation of a particular jurisdiction.
@@ -90,6 +96,9 @@ metadata:
   clause or document - and no remark on a rule's source or its verification. It names no file,
   branch or path of this repository outside its own folder, and no rule of it relies on a part
   read by a particular agent.
+- A skill does not depend on how many do the work. A line that assumes an agent working alone,
+  or assumes several agents sharing the work, stands in no skill, the section "Before the work"
+  excepted.
 
 ## Terms
 
@@ -108,16 +117,33 @@ metadata:
 | Purpose | the goal of performing the process, stated in a sentence |
 | Workflow | the steps by which the process is performed on the work at hand, and the decisions taken on the way |
 | Checks | the rules, holding alike for the outputs of the process, by which they are told right from wrong |
-| Outcomes | the outcomes the life cycle standards give the process; each named and observable as an artifact produced, a change of state or a constraint met |
+| Outcomes | the outcomes the life cycle standards give the process; each named and observable as an artifact produced, a change of state or a constraint met, with the inputs and the outputs that serve it |
 | Activities and tasks | the activities and tasks the life cycle standards give the process, its base practices among them; each task tied to the outcomes it contributes to |
-| Inputs | the work products the process uses, each with the outcomes it serves and its source: the process or the party outside the life cycle it comes from |
-| Outputs | the work products the process produces, each with the outcomes it serves and its receiver: the process or the party outside the life cycle it passes to |
+| Inputs | the work products the process uses, each with what the process uses it for and its source: the process or the party outside the life cycle it comes from |
+| Outputs | the work products the process produces, and those serving its purpose that other processes produce, each with what the process says of it, as below, and its receiver: the process or the party outside the life cycle it passes to |
 
-Purpose, Workflow and Checks stand in `SKILL.md`, the other parts in reference files. Inputs and
-Outputs stand in the skill's `references/work-products.md`, under the headings
-`## Inputs` and `## Outputs`, each a table whose first column, headed "Work product", names
-the work product and whose last column, headed "Source" or "Receiver", names where it comes
-from or goes to.
+Purpose, Workflow, Checks, Inputs and Outputs stand in `SKILL.md`, the other parts in reference
+files. Inputs and Outputs stand under the headings `## Inputs` and `## Outputs`, each a table whose
+first column, headed "Work product", names the work product and whose last column, headed "Source"
+or "Receiver", names where it comes from or goes to. A process skill not yet reworked holds these
+tables in its `references/work-products.md`.
+
+| The output serves the purpose of | The process says of it |
+|---|---|
+| this process | the question it answers; what it cannot be formed without and, told apart from it, what is taken only where it exists; when it is needed |
+| another process | what this process puts into it, and when |
+
+A work product serving the purpose of this process that only other processes produce names them in
+its row, and "this process" as its receiver.
+
+```
+## Outputs
+
+| Work product | Question, or what is put into it | Formed from | When | Receiver |
+|---|---|---|---|---|
+| the test log | what happened in each test run | the software item or the source code; where they exist, the test procedure and the test data | a test is run | this process |
+| the problem report | puts in the failed test, what came out and what was expected | - | the product fails a test | the quality assurance process |
+```
 
 ## Parts of a work-product skill
 
@@ -125,7 +151,7 @@ from or goes to.
 
 | Part | Holds |
 |---|---|
-| Purpose | what the work product is for, the outcomes it serves and who reads it |
+| Purpose | who reads the work product, and what they act or decide on by it |
 | Work | the workflow of the work product: the steps by which it is formed and by which one already formed is changed, the rules by which its parts are written well and the decisions taken on the way |
 | Checks | the rules by which its content is told right from wrong, held against it before it is handed over |
 
@@ -136,8 +162,8 @@ The references hold the parts read under a condition:
 | Form | the few parts the work product takes, each with what stands in it; for a work product that is no document, how it is laid out; where an example can show it, a typical example | the agent forms one and the project sets no form of its own |
 | Content | the elements of the work product, each with the condition under which it is required and what makes it complete | an agreement, a standard or the user asks for particular elements |
 | States | the states the work product passes through from its creation to its disposal | the work approves, issues, replaces or ends the work product, or changes one already approved or issued |
-| Transitions | each transition between its states: who performs it, the result that completes it and the condition that starts it, such as a change of state of another work product | as the states |
-| Relations | the work products it relates to, with the relation to each | a change in the work product reaches another, or a change in another reaches it |
+| Transitions | each transition between its states: who performs it, the result that completes it and the condition that starts it, such as a change of state of another work product; the condition of its creation stands in the skill of its process | as the states |
+| Relations | the work products to check when it changes, and those whose change has it checked, each with what to check | a change in the work product reaches another, or a change in another reaches it |
 
 - The rules name what the readers of the work product act or decide on, and keep out what they do
   not, and what belongs to a work product made to fulfil it: a statement that another right

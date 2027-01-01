@@ -38,11 +38,15 @@ told right from wrong. The rest stands in its references, the elements the stand
 product complete, as ADR-0004 states.
 
 A statement stands by its subject, not by the process performing the work it describes. A statement
-holding only for a particular work product stands in the skill of that work product. A statement
-holding alike for the work products of several processes stands in the skill of the process whose
-purpose it serves, such as how a review is done in verification and how a problem is analysed,
-debugging included, in quality assurance. A rule a development method sets holds where the project
-has chosen the method, and stands where its subject places it; the method takes no skill of its own.
+holding only for a particular work product stands in the skill of that work product. Which work
+products a process takes and produces are statements about the process and stand in its skill. So are
+the question a work product answers, what it is formed from and when it is needed: they stand in the
+skill of the process whose purpose the work product serves. A process producing a work product for
+the purpose of another says what it puts into it, and when. A statement holding alike for the work
+products of several processes stands in the skill of the process whose purpose it serves, such as how
+a review is done in verification and how a problem is analysed, debugging included, in quality
+assurance. A rule a development method sets holds where the project has chosen the method, and stands
+where its subject places it; the method takes no skill of its own.
 
 A skill of the level below refines a work product: it holds what a language or a tool changes in the
 work on that work product.
@@ -59,6 +63,10 @@ This record supersedes ADR-0010.
 - **Each statement in the skill of the process performing the work.** The life cycle of a work
   product runs through several processes, so its rules would be spread over the process skills and
   repeated among them.
+- **What a work product is formed from and when it is needed, told by its own skill.** Told
+  there from the side of each work product, it came to contradict the inputs and the outputs of the
+  processes. An agent choosing what to form next would have to open the skill of every work product
+  of the process.
 - **A skill per kind of work done on every work product, such as a review or debugging.** Its
   criteria for each work product would be listed case by case, which ADR-0008 rules out.
 - **The elements as the body of the skill.** On tasks written for the measurement, documents formed

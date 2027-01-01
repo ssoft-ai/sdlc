@@ -21,7 +21,8 @@ reference material, and neither the goal of the work nor the plan of the skill.
 Until the catalog's skeleton is complete, a skill holds that material in full: every item the life
 cycle standards give the process stands in its reference files, written without repetition, in the
 most general skill whose work it belongs to, and refined below without being restated. `SKILL.md`
-takes from it what a step of the workflow or a rule needs.
+takes from it what a step of the workflow or a rule needs. The work products a process takes and
+produces are the exception: they stand in `SKILL.md`, as every work on the process needs them.
 
 An item bound to the regulation of a particular jurisdiction is a particular case and stays
 out of the skills.
