@@ -53,7 +53,7 @@ Use these parts and no others, unless the project sets another form.
 
 ## Work
 
-Do the work on the plan by the tasks of `verification`; the rules below add what it takes to write the plan well.
+Do the work on the plan by the workflow of `verification`; the rules below add what it takes to write the plan well.
 
 - Look first at which tests, checks and reviews the project does anyway; refer to them, and plan only what they leave open.
 - Begin with what can go wrong, not with the methods, and look most thoroughly where a fault does the most harm or is likeliest, such as in new, complex or often corrected parts.

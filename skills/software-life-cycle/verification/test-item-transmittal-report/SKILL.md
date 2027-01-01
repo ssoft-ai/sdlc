@@ -53,7 +53,7 @@ Use these parts and no others, unless the project sets another form; leave out w
 
 ## Work
 
-Do the work on the report by the tasks of `verification`; the rules below add what it takes to write the report well.
+Do the work on the report by the workflow of `verification`; the rules below add what it takes to write the report well.
 
 - Hand over a version that no longer changes, and name it by what cannot move, such as a commit, a digest, a serial number or the edition of a document, never "latest" or a branch.
 - See for yourself that the item is where the report says and answers with its version, before you tell the testers. Where you cannot look, have somebody do it, and say who did.

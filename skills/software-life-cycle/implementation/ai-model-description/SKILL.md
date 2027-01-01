@@ -53,7 +53,7 @@ Use these parts and no others, unless the project sets another form.
 
 ## Work
 
-Do the work on the description by the tasks of `implementation`; the rules below add what it takes to write the description well.
+Do the work on the description by the workflow of `implementation`; the rules below add what it takes to write the description well.
 
 - Enter each experiment when it is made, failed ones too, with the values its files show, and look through them before you make another.
 - Compare results only where data and measure agree.

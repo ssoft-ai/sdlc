@@ -1,4 +1,17 @@
-# Typical decision record
+# Form of a decision record
+
+Use these parts and no others, and leave out a part or a column that would stay empty.
+
+| Part | Holds |
+|---|---|
+| Title, with a line below it | the number; the decision itself, not its subject; its state, who decided and when; the record it replaces |
+| Decision, a few lines | what holds from now on, and for what; the ground that tipped it; before it is taken, what is recommended and who decides |
+| Why now, a few lines | the problem or the opportunity, with the figure that shows it, where there is one |
+| Alternatives, a table | where there was a choice: a row for each, the one chosen included, and a column for each criterion that tells them apart, with its limit where whoever decided had set one |
+| What we accept, what it rests on | what is worse with the one chosen; each assumption, with what one would see if it no longer held, and what is done then |
+| To do | each action left, with who, where that is settled |
+
+## Typical example
 
 Follow the form of the example below, and replace the content with that of the decision at hand.
 

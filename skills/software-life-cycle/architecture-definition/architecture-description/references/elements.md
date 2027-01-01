@@ -4,8 +4,8 @@ An element belongs in the description where its condition holds, in the part of 
 The parts What it is for, The parts, A use and When something fails are its Views; Known gaps stand under Not settled.
 The form leaves out: Terms, Stakeholders and concerns, Conventions, Principles, Cross-cutting solutions, Allocation, Reuse, Family, Evaluation.
 Such an element is required only where an agreement, a standard or the user asks for it.
-The last column lists what an element can hold; what the form of `SKILL.md` does not ask for is required only under the same condition.
-In a review of the description, report an element as missing only by these rules, and hold the description against the form, the rules and the checks of `SKILL.md` as well.
+The last column lists what an element can hold; what `references/form.md` does not ask for is required only under the same condition.
+In a review of the description, report an element as missing only by these rules, and hold the description against the rules and the checks of `SKILL.md` as well.
 
 | Element | Required where | Complete when it holds |
 |---|---|---|

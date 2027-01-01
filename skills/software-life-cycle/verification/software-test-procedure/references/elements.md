@@ -6,8 +6,8 @@ In tests a tool runs, the framework, the folder and the settings of the run hold
 What is left out below is left out of tests a tool runs; a procedure carried out by hand holds it where the form of `references/by-hand.md` has a place for it.
 The form leaves out: Schedule, Responsible, Approach, Conduct, Potential problems, Problem resolution.
 Such an element is required only where an agreement, a standard or the user asks for it.
-The last column lists what an element can hold; what the form of `SKILL.md` does not ask for is required only under the same condition.
-In a review of the procedure, report an element as missing only by these rules, and hold the procedure against the form, the rules and the checks of `SKILL.md` as well.
+The last column lists what an element can hold; what `references/form.md` does not ask for is required only under the same condition.
+In a review of the procedure, report an element as missing only by these rules, and hold the procedure against the rules and the checks of `SKILL.md` as well.
 
 | Element | Required where | Complete when it holds |
 |---|---|---|

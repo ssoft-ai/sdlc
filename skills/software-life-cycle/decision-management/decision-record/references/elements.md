@@ -2,8 +2,8 @@
 
 An element belongs in the record where its condition holds, in the part of the form whose question it answers, and may stand there as a reference to where the project holds it.
 The circumstances stand under Why now, the criteria and the comparison with the alternatives, the recommendation and the rationale under Decision, the assumptions with what is accepted, the unresolved actions under To do.
-The last column lists what an element can hold; what the form of `SKILL.md` does not ask for is required only where an agreement, a standard or the user asks for it.
-In a review of the record, report an element as missing only by these rules, and hold the record against the form, the rules and the checks of `SKILL.md` as well.
+The last column lists what an element can hold; what `references/form.md` does not ask for is required only where an agreement, a standard or the user asks for it.
+In a review of the record, report an element as missing only by these rules, and hold the record against the rules and the checks of `SKILL.md` as well.
 
 | Element | Required where | Complete when it holds |
 |---|---|---|

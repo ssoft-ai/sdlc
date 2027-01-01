@@ -51,7 +51,7 @@ Use these parts and no others, unless the project sets another form or a tool wr
 
 ## Work
 
-Do the work on the list by the tasks of `implementation`; the rules below add what it takes to write the list well.
+Do the work on the list by the workflow of `implementation`; the rules below add what it takes to write the list well.
 
 - Have the build write the list from what it took, not somebody from what it was meant to take.
 - Name each part by what cannot come to mean something else, such as a commit or a digest beside the tag; "latest" names nothing.

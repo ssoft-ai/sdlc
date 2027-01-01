@@ -51,7 +51,7 @@ Use these parts and no others, unless the project sets another form.
 
 ## Work
 
-Do the work on the requirements by the tasks of `requirements-definition`; the rules below add what it takes to write the requirements well.
+Do the work on the requirements by the workflow of `requirements-definition`; the rules below add what it takes to write the requirements well.
 
 - Ask those who rely on the service what happens when it is late, wrong or gone, and how long they can bear it.
 - Say what has to come out and leave the way to the provider, without naming a product; where you have to settle the way, say why.

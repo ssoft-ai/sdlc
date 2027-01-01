@@ -1,6 +1,6 @@
 # Concurrent and asynchronous code
 
-These rules add to the steps of Work where other code of the program, or a process using the same data, can run at the same time as this code or between its steps, or the code waits for an event outside the process, such as in a thread, an asynchronous function or an event handler.
+These rules add to those of `SKILL.md` where other code of the program, or a process using the same data, can run at the same time as this code or between its steps, or the code waits for an event outside the process, such as in a thread, an asynchronous function or an event handler.
 
 | Step | What the agent does |
 |---|---|

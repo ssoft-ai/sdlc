@@ -50,7 +50,7 @@ Use these parts and no others, unless the project sets another form.
 
 ## Work
 
-Do the work on the record by the tasks of `requirements-definition`; the rules below add what it takes to write the record well.
+Do the work on the record by the workflow of `requirements-definition`; the rules below add what it takes to write the record well.
 
 - You should make the record from the references the project keeps, not by hand.
 - Where the items hold none, enter the traces in the record, and propose where to write references; change the items only where asked.
